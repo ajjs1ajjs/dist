@@ -38,9 +38,11 @@
 <a href="https://github.com/ajjs1ajjs/claude-account-switcher/releases"><img src="https://img.shields.io/badge/Claude_Switch-Win_%2F_Mac-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Switch"></a>
 <a href="https://github.com/ajjs1ajjs/codex-account-switcher/releases"><img src="https://img.shields.io/badge/Codex_Switch-Win_%2F_Mac-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="Codex Switch"></a>
 <a href="https://t.me/svitloifif_bot"><img src="https://img.shields.io/badge/Svitlo_IF-Telegram_Bot-F59E0B?style=for-the-badge&logo=telegram&logoColor=white" alt="Світло ІФ"></a>
+<a href="https://t.me/film_uabot"><img src="https://img.shields.io/badge/film__uabot-Telegram_Bot-E11D48?style=for-the-badge&logo=telegram&logoColor=white" alt="@film_uabot"></a>
+<a href="./five-dates-till-dawn/"><img src="https://img.shields.io/badge/Five_Dates-HTML5-BA8C3D?style=for-the-badge&logo=html5&logoColor=white" alt="П'ять побачень до світанку"></a>
 <a href="./p/slovakia/"><img src="https://img.shields.io/badge/Slovak_0→B2-Free_PDF-007ACC?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Slovak 0→B2"></a>
 
-<sub><b>19 позицій каталогу</b> &nbsp;·&nbsp; 11 автоматизованих релізних каналів &nbsp;·&nbsp; Linux &nbsp;·&nbsp; Windows &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Web / PWA · Games</sub>
+<sub><b>21 позиція каталогу</b> &nbsp;·&nbsp; 11 автоматизованих релізних каналів &nbsp;·&nbsp; Linux &nbsp;·&nbsp; Windows &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Web / PWA · Games</sub>
 
 </div>
 
@@ -73,13 +75,13 @@ Enterprise backup &amp; disaster recovery — Veeam-альтернатива
 </td>
 <td align="center" width="50%">
 <br>
-<a href="https://github.com/ajjs1ajjs/System-Design"><img src="https://img.shields.io/badge/NetScope_Enterprise--0EA5E9?style=for-the-badge&logo=windows&logoColor=white" alt="NetScope Enterprise"></a>
+<a href="./p/netscope/"><img src="https://img.shields.io/badge/NetScope_Enterprise--0EA5E9?style=for-the-badge&logo=windows&logoColor=white" alt="NetScope Enterprise"></a>
 <br>
-<sub>Windows 10 / 11 · x64 · From Source</sub>
+<sub>Windows 10 / 11 · x64 · Ed25519</sub>
 <br><br>
 Офлайн-карта мережі та інфраструктури: AD/LDAP, сайти, топологія
 <br><br>
-<a href="https://github.com/ajjs1ajjs/System-Design">📦 <b>GitHub Репозиторій</b></a>
+<a href="https://github.com/ajjs1ajjs/dist/releases?q=netscope">⬇️ <b>Завантажити</b></a>
 <br><br>
 </td>
 </tr>
@@ -276,7 +278,7 @@ Self-hosted Git-платформа — GitLab/Gitea-альтернатива
 </td>
 </tr>
 <tr>
-<td align="center" colspan="2">
+<td align="center" width="50%">
 <br>
 <a href="https://t.me/svitloifif_bot"><img src="https://img.shields.io/badge/Світло_ІФ-v1.3.0-F59E0B?style=for-the-badge&logo=telegram&logoColor=white" alt="Світло ІФ"></a>
 <br>
@@ -285,6 +287,30 @@ Self-hosted Git-платформа — GitLab/Gitea-альтернатива
 Графіки відключень світла в Івано-Франківську (@svitloifif_bot): HD-картки, пошук за адресою та сповіщення
 <br><br>
 <a href="https://t.me/svitloifif_bot">▶️ <b>Відкрити @svitloifif_bot</b></a>
+<br><br>
+</td>
+<td align="center" width="50%">
+<br>
+<a href="https://t.me/film_uabot"><img src="https://img.shields.io/badge/film__uabot-v1.0.0-E11D48?style=for-the-badge&logo=telegram&logoColor=white" alt="@film_uabot"></a>
+<br>
+<sub>Telegram Bot · Cloudflare Workers · D1</sub>
+<br><br>
+Агрегатор легальних кіноплатформ України (MEGOGO, SWEET.TV, Netflix, HBO Max, Takflix) зі скорингом і Smart-Redirect у Chrome
+<br><br>
+<a href="https://t.me/film_uabot">▶️ <b>Відкрити @film_uabot</b></a>
+<br><br>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
+<br>
+<a href="./five-dates-till-dawn/"><img src="https://img.shields.io/badge/П'ять_побачень_до_світанку-v1.0.0-BA8C3D?style=for-the-badge&logo=html5&logoColor=white" alt="П'ять побачень до світанку"></a>
+<br>
+<sub>Browser · HTML5 · Phaser 4 + inkjs</sub>
+<br><br>
+Українська візуальна новела з пошуком деталей: нічна зміна в Кривому Броді (23:00–06:00), 20 деталей і 4 кінцівки
+<br><br>
+<a href="./five-dates-till-dawn/game/">▶️ <b>Грати у браузері</b></a>
 <br><br>
 </td>
 </tr>
@@ -519,7 +545,7 @@ curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-moni
 
 ## 📦 Контакти
 
-Проєктую й супроводжую backup, моніторинг, self-hosted сервіси та десктоп-застосунки. DIST — власна екосистема з 19 продуктів для Linux, Windows і Web.
+Проєктую й супроводжую backup, моніторинг, self-hosted сервіси та десктоп-застосунки. DIST — власна екосистема з 21 продукту для Linux, Windows і Web.
 
-- 🌐 [DIST Hub (основний сайт)](https://ajjs1ajjs.github.io/dist/) — 19 продуктів зі скрінами, цінами, зведеною таблицею та інструкціями
+- 🌐 [DIST Hub (основний сайт)](https://ajjs1ajjs.github.io/dist/) — 21 продукт зі скрінами, цінами, зведеною таблицею та інструкціями
 - 📩 yaroslav.andreichuk@gmail.com · ✈️ [Telegram](https://t.me/+380979454941)

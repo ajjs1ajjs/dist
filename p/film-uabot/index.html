@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>@film_uabot — Агрегатор легальних кіноплатформ України в Telegram · DIST</title>
+  <meta name="description" content="@film_uabot — Telegram-бот 24/7 на Cloudflare Workers + D1, що щодня об'єднує новинки й топи фільмів і серіалів із 11 легальних кіноплатформ України (MEGOGO, SWEET.TV, Netflix, HBO Max, Apple TV+, Takflix та інших), обирає найкраще посилання за скорингом і відкриває перегляд у Google Chrome.">
+  <meta name="theme-color" content="#0c0c0e">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:title" content="@film_uabot — Агрегатор легальних кіноплатформ України в Telegram">
+  <meta property="og:description" content="Telegram-бот 24/7 на Cloudflare Workers + D1: дедуплікація 11 легальних платформ (MEGOGO, SWEET.TV, Netflix, HBO Max, Takflix), рейтинг найкращого посилання та Smart-Redirect у Google Chrome.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ajjs1ajjs.github.io/dist/p/film-uabot/">
+  <meta property="og:image" content="https://ajjs1ajjs.github.io/dist/og/film-uabot.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="@film_uabot — Агрегатор легальних кіноплатформ України в Telegram">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="@film_uabot — Агрегатор легальних кіноплатформ України в Telegram">
+  <meta name="twitter:description" content="Telegram-бот 24/7 на Cloudflare Workers + D1: дедуплікація 11 легальних кіноплатформ України, рейтинг найкращого посилання та Smart-Redirect у Google Chrome.">
+  <meta name="twitter:image" content="https://ajjs1ajjs.github.io/dist/og/film-uabot.png">
+  <meta name="twitter:image:alt" content="@film_uabot — Агрегатор легальних кіноплатформ України в Telegram">
+  <link rel="canonical" href="https://ajjs1ajjs.github.io/dist/p/film-uabot/">
+  <meta property="og:locale" content="uk_UA">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "@film_uabot",
+    "description": "@film_uabot — Telegram-бот 24/7 на Cloudflare Workers + D1, що щодня об'єднує новинки й топи фільмів і серіалів із 11 легальних кіноплатформ України, обирає найкраще посилання за скорингом і відкриває перегляд напряму в Google Chrome.",
+    "inLanguage": "uk",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web, Telegram",
+    "softwareVersion": "1.0.0",
+    "url": "https://ajjs1ajjs.github.io/dist/p/film-uabot/",
+    "image": "https://ajjs1ajjs.github.io/dist/og/film-uabot.png",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "UAH",
+      "description": "Безкоштовно"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "DIST Ecosystem",
+      "url": "https://ajjs1ajjs.github.io/dist/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Продукти",
+        "item": "https://ajjs1ajjs.github.io/dist/#products"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "@film_uabot",
+        "item": "https://ajjs1ajjs.github.io/dist/p/film-uabot/"
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css?v=20261128">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+</head>
+<body data-page="p-film-uabot">
+  <a class="skip" href="#main" data-i18n="skip">Перейти до контенту</a>
+
+<header class="site-head">
+    <div class="wrap head-in">
+      <a class="brand" href="../../#hero"><span class="b-mark">◢</span> DIST <em>release hub</em></a>
+      <nav class="nav-links" aria-label="Головна навігація" data-i18n-attr="aria-label:nav.aria">
+        <a href="../../#products" data-i18n="nav.products">Продукти</a>
+        <a href="../../#security" data-i18n="nav.security">Безпека</a>
+        <a href="../../#matrix" data-i18n="nav.matrix">Таблиця</a>
+        <div class="lang" role="group" aria-label="Мова сайту" data-i18n-attr="aria-label:nav.langAria">
+          <button type="button" class="active" data-lang="uk" aria-pressed="true">UA</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-sm btn-primary nav-cta" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="nav.contact">Написати</a>
+      </nav>
+      <div class="head-mobile">
+        <div class="lang" role="group" aria-label="Мова сайту" data-i18n-attr="aria-label:nav.langAria">
+          <button type="button" class="active" data-lang="uk" aria-pressed="true">UA</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" data-i18n-attr="aria-label:nav.menuAria" aria-controls="mobileMenu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="../../#hero" data-i18n="nav.m.home">Головна</a>
+      <a href="../../#products" data-i18n="nav.products">Продукти</a>
+      <a href="../../#security" data-i18n="nav.security">Безпека</a>
+      <a href="../../#matrix" data-i18n="nav.matrix">Таблиця</a>
+      <a href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="nav.contact">Написати</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="wrap crumbs" aria-label="Навігаційний ланцюжок" data-i18n-attr="aria-label:pd.crumbsAria">
+      <a href="../../#products" data-i18n="pd.crumbs">Продукти</a>
+      <span aria-hidden="true">›</span>
+      <span class="crumbs-cur">@film_uabot</span>
+    </nav>
+
+    <section class="wrap prod-hero">
+      <div class="prod-hero-copy">
+        <p class="badge-line" data-i18n="p.badgeLine">DIST ecosystem · Telegram · Cloudflare Workers</p>
+        <h1>@film_uabot <span class="ver">v1.0.0</span></h1>
+        <p class="prod-sub" data-i18n="p.film-uabot.sub">Агрегатор легальних кіноплатформ України в Telegram (Cloudflare Workers + D1)</p>
+        <div class="tags"><span>Cloudflare Workers</span><span>D1 (SQLite)</span><span>TypeScript</span><span>Telegram Bot</span></div>
+        <div class="prod-buy">
+          <a class="buy buy--free" href="https://t.me/film_uabot" target="_blank" rel="noopener">
+            <b data-i18n="prod.free">Безкоштовно</b><span data-i18n="prod.live">Відкрити ↗</span>
+          </a>
+        </div>
+        <div class="card-actions">
+          <div class="cmd"><code>t.me/film_uabot · live</code><a class="copybtn" href="https://t.me/film_uabot" target="_blank" rel="noopener" data-i18n="prod.live">Відкрити ↗</a></div>
+          <div class="links"><a href="https://t.me/film_uabot" target="_blank" rel="noopener">@film_uabot ↗</a><span class="mono">Workers · D1 SQLite</span></div>
+        </div>
+      </div>
+      <div class="prod-hero-shot">
+        <div class="frame">
+          <span class="frame-bar"><i></i><i></i><i></i><em data-i18n="p.film-uabot.shots.0.cap">Картка фільму у @film_uabot зі скорингом платформ</em></span>
+          <button class="prod-shot-btn" type="button" data-shot="../../shots/film-uabot.png" data-shot-alt="Картка фільму у @film_uabot зі скорингом платформ" aria-label="Картка фільму у @film_uabot зі скорингом платформ">
+            <img src="../../shots/film-uabot.png" alt="Картка фільму у @film_uabot зі скорингом платформ" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap prod-sec" id="shots">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.shots">01 / Скріни</p>
+        <h2 data-i18n="pd.title.shots">Інтерфейс</h2>
+      </div>
+      <div class="gallery">
+        <figure>
+          <button type="button" data-shot="../../shots/film-uabot/platforms.png" data-shot-alt="Аудит 11 легальних кіноплатформ та Smart-Redirect" aria-label="Аудит 11 легальних кіноплатформ та Smart-Redirect">
+            <img src="../../shots/film-uabot/platforms.png" alt="Аудит 11 легальних кіноплатформ та Smart-Redirect" width="1200" height="675" loading="lazy" decoding="async">
+          </button>
+          <figcaption data-i18n="p.film-uabot.shots.1.cap">Аудит 11 легальних кіноплатформ та Smart-Redirect</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-shot="../../shots/film-uabot/menu.png" data-shot-alt="Меню бота та архітектура на Cloudflare Free Tier" aria-label="Меню бота та архітектура на Cloudflare Free Tier">
+            <img src="../../shots/film-uabot/menu.png" alt="Меню бота та архітектура на Cloudflare Free Tier" width="1200" height="675" loading="lazy" decoding="async">
+          </button>
+          <figcaption data-i18n="p.film-uabot.shots.2.cap">Меню бота та архітектура на Cloudflare Free Tier</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap prod-sec" id="about">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.about">02 / Опис</p>
+        <h2 data-i18n="pd.title.about">Що це</h2>
+      </div>
+      <div class="prod-cols">
+        <div class="prod-prose">
+          <p data-i18n="p.film-uabot.intro.0">@film_uabot — Telegram-бот, який працює 24/7 на Cloudflare Workers + D1 і щодня збирає новинки та топи фільмів і серіалів із 11 легальних онлайн-кінотеатрів України: MEGOGO, SWEET.TV, Netflix, HBO Max, Apple TV+, Takflix, Apple TV Store, Rakuten TV, Plex, Crunchyroll та MUBI.</p>
+          <p data-i18n="p.film-uabot.intro.1">Замість нестабільних піратських клонів із рекламою бот дедуплікує релізи за IMDb/TMDB/JustWatch ID, оцінює кожне посилання за якістю відео, моделлю доступу, українським дубляжем та пріоритетом платформи, а кнопка перегляду через /go/:linkId відкриває стрімінг напряму в Google Chrome.</p>
+        </div>
+        <aside class="prod-facts">
+          <h3 data-i18n="pd.facts.title">Коротко</h3>
+          <ul class="facts">
+            <li><b data-i18n="pd.facts.platform">Платформа</b><span data-i18n="p.cat">Telegram · Workers</span></li>
+            <li><b data-i18n="pd.facts.license">Ліцензія</b><span data-i18n="pd.facts.license.free">Безкоштовно</span></li>
+            <li><b data-i18n="pd.facts.updates">Оновлення</b><span data-i18n="pd.facts.updates.releases">Щоденний Cron · D1</span></li>
+            <li><b data-i18n="pd.facts.telemetry">Телеметрія</b><span data-i18n="pd.facts.telemetry.none">Нуль</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="wrap prod-sec" id="how">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.how">03 / Як працює</p>
+        <h2 data-i18n="pd.title.how">Принцип роботи</h2>
+      </div>
+      <div class="how-grid">
+        <div class="how-step">
+          <span class="how-num mono">01</span>
+          <h3 data-i18n="p.film-uabot.how.0.t">Щоденна синхронізація</h3>
+          <p data-i18n="p.film-uabot.how.0.d">Cron 07:00 UTC оновлює каталоги MEGOGO, SWEET.TV, Takflix та JustWatch UA, зберігаючи релізи у Cloudflare D1.</p>
+        </div>
+        <div class="how-step">
+          <span class="how-num mono">02</span>
+          <h3 data-i18n="p.film-uabot.how.1.t">Дедуплікація та скоринг</h3>
+          <p data-i18n="p.film-uabot.how.1.d">Одинакові тайтли склеюються в одну картку, а алгоритм Score = Q + M + L_UA + P + U обирає найкраще джерело.</p>
+        </div>
+        <div class="how-step">
+          <span class="how-num mono">03</span>
+          <h3 data-i18n="p.film-uabot.how.2.t">Зручна навігація</h3>
+          <p data-i18n="p.film-uabot.how.2.d">Окремі розділи новинок і топів для фільмів та серіалів, живий пошук, жанри, обране й щоденний дайджест.</p>
+        </div>
+        <div class="how-step">
+          <span class="how-num mono">04</span>
+          <h3 data-i18n="p.film-uabot.how.3.t">Smart-Redirect у Chrome</h3>
+          <p data-i18n="p.film-uabot.how.3.d">Ендпойнт /go/:linkId відкриває посилання у Google Chrome на Android (intent://), iOS (googlechromes://) або ПК (302).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap prod-sec" id="feat">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.feat">04 / Можливості</p>
+        <h2 data-i18n="pd.title.feat">Що вміє</h2>
+      </div>
+      <ul class="feat-list">
+          <li data-i18n="p.film-uabot.feat.0">Розділи «Новинки фільмів», «Новинки серіалів», «Топ фільмів» і «Топ серіалів»</li>
+          <li data-i18n="p.film-uabot.feat.1">11 легальних майданчиків України (MEGOGO, SWEET.TV, Netflix, HBO Max, Apple TV+, Takflix та ін.)</li>
+          <li data-i18n="p.film-uabot.feat.2">Кросплатформна дедуплікація та підсумковий рейтинг посилань за якістю, ціною й UA-дубляжем</li>
+          <li data-i18n="p.film-uabot.feat.3">Кнопка «Усі платформи» для вибору альтернативного сервісу, трейлери та рейтинги IMDb / TMDB</li>
+          <li data-i18n="p.film-uabot.feat.4">Пошук за назвою, фільтр за жанрами, список «Обране» та підписка на щоденний дайджест</li>
+          <li data-i18n="p.film-uabot.feat.5">Відкриття перегляду у Google Chrome на Android, iOS і десктопі без обмежень вбудованого браузера Telegram</li>
+      </ul>
+    </section>
+
+    <section class="wrap prod-sec" id="stack">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.stack">05 / Стек</p>
+        <h2 data-i18n="pd.title.stack">Технології</h2>
+      </div>
+      <div class="stack-grid">
+        <div class="stack-card">
+          <span class="stack-g" data-i18n="p.film-uabot.stack.0.g">Рантайм</span>
+          <div class="tags"><span>Cloudflare Workers</span><span>TypeScript</span><span>esbuild</span></div>
+        </div>
+        <div class="stack-card">
+          <span class="stack-g" data-i18n="p.film-uabot.stack.1.g">База даних</span>
+          <div class="tags"><span>Cloudflare D1</span><span>SQLite</span><span>Migrations</span></div>
+        </div>
+        <div class="stack-card">
+          <span class="stack-g" data-i18n="p.film-uabot.stack.2.g">Джерела</span>
+          <div class="tags"><span>MEGOGO</span><span>SWEET.TV</span><span>Takflix</span><span>JustWatch UA</span></div>
+        </div>
+        <div class="stack-card">
+          <span class="stack-g" data-i18n="p.film-uabot.stack.3.g">Автоматизація</span>
+          <div class="tags"><span>Cron 07:00 UTC</span><span>Telegram Webhook</span><span>/go/:linkId</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap prod-sec" id="install">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.install">06 / Встановлення</p>
+        <h2 data-i18n="pd.title.install">Як почати</h2>
+      </div>
+      <div class="prod-cols">
+        <div>
+          <div class="card-actions">
+            <div class="cmd"><code>t.me/film_uabot · live</code><a class="copybtn" href="https://t.me/film_uabot" target="_blank" rel="noopener" data-i18n="prod.live">Відкрити ↗</a></div>
+          </div>
+          <p class="prod-note" data-i18n="p.film-uabot.install.note">Встановлення не потрібне — відкрийте @film_uabot у Telegram і натисніть Start.</p>
+          <p class="prod-links">
+            <a href="https://t.me/film_uabot" target="_blank" rel="noopener" data-i18n="p.film-uabot.links.0">Відкрити @film_uabot ↗</a>
+          </p>
+        </div>
+        <ul class="reqs">
+          <li data-i18n="p.film-uabot.reqs.0">Акаунт Telegram — бот працює безпосередньо у месенджері</li>
+          <li data-i18n="p.film-uabot.reqs.1">Google Chrome на ПК або телефоні для Smart-Redirect посилань</li>
+          <li data-i18n="p.film-uabot.reqs.2">Безкоштовно, без реклами та без піратських дзеркал</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap prod-cta">
+      <div class="prod-cta-box">
+        <div>
+          <h2 data-i18n="p.film-uabot.cta.title">Знаходьте кіно на легальних сервісах за секунду</h2>
+          <p data-i18n="p.film-uabot.cta.desc">Відкрийте @film_uabot у Telegram — новинки, топи, пошук і пряме відкриття в Chrome.</p>
+        </div>
+        <div class="prod-cta-btns">
+          <a class="btn btn-primary" href="https://t.me/film_uabot" target="_blank" rel="noopener" data-i18n="prod.live">Відкрити ↗</a>
+          <a class="btn" href="../../#products" data-i18n="pd.cta.products">Усі продукти</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="footer">
+    <div class="wrap footer-in">
+      <p><span data-i18n="footer.tagline">DIST Ecosystem · Інфраструктура, десктоп і веб</span> · <span data-i18n="footer.note">Чистий HTML/CSS/JS · без cookies · cookieless-аналітика</span> · <span data-i18n="footer.rights">© {year} · Всі права захищені</span></p>
+      <nav aria-label="Футер" data-i18n-attr="aria-label:footer.navAria">
+        <a href="https://github.com/ajjs1ajjs/dist" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://t.me/+380979454941" target="_blank" rel="noopener">Telegram</a>
+        <a href="mailto:yaroslav.andreichuk@gmail.com">Email</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="totop" id="toTop" type="button" aria-label="Догори" data-i18n-attr="aria-label:footer.toTop">↑</button>
+
+<!-- BUY MODAL -->
+  <dialog class="modal" id="buyModal" aria-labelledby="buyTitle">
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Закрити" data-i18n-attr="aria-label:modal.close">✕</button>
+      <h3 id="buyTitle"><span data-i18n="buy.title">Ліцензія</span> · <span id="buyName">—</span></h3>
+      <p class="modal-sub" data-i18n="buy.sub">Оформлення підписки за 3 кроки.</p>
+      <div class="price-pair">
+        <a class="price-opt" id="buyMonthLink" href="https://send.monobank.ua/jar/89iqM1LmXv" target="_blank" rel="noopener">
+          <b id="buyMonth">—</b><span data-i18n="buy.month">за місяць</span><em data-i18n="buy.payHint">оплатити ↗</em>
+        </a>
+        <a class="price-opt hot" id="buyYearLink" href="https://send.monobank.ua/jar/89iqM1LmXv" target="_blank" rel="noopener">
+          <b id="buyYear">—</b><span data-i18n="buy.year">за рік</span><em data-i18n="buy.payHint">оплатити ↗</em>
+        </a>
+      </div>
+      <div class="buy-steps">
+        <div class="buy-step"><b data-i18n="buy.step1.t">1 · Встановіть програму</b><p data-i18n="buy.step1.d">Завантажте й встановіть програму. Ліцензія не потрібна для встановлення.</p></div>
+        <div class="buy-step"><b data-i18n="buy.step2.t">2 · Оплата</b><p data-i18n="buy.step2.d">Натисніть суму — відкриється банка Monobank. У коментарі вкажіть email і назву програми, наприклад: user@example.com Vilno VPN.</p></div>
+        <div class="buy-step"><b data-i18n="buy.step3.t">3 · Активація</b><p data-i18n="buy.step3.d">Після підтвердження платежу ключ надійде на email автоматично (зазвичай до 5 хвилин). Введіть його в програмі.</p></div>
+      </div>
+      <div class="modal-actions">
+        <a class="btn" id="buyEmail" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="buy.email">Написати на email</a>
+      </div>
+      <p class="modal-note" data-i18n="buy.note">Для команд — безкоштовні корпоративні ліцензії, напишіть на email.</p>
+    </div>
+  </dialog>
+
+<!-- SCREENSHOT MODAL -->
+  <dialog class="modal modal--shot" id="shotModal" aria-label="Перегляд знімка" data-i18n-attr="aria-label:modal.preview">
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Закрити" data-i18n-attr="aria-label:modal.close">✕</button>
+      <img id="shotImg" alt="">
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="../../translations.js?v=20261128" defer></script>
+  <script src="./i18n.js?v=20261128" defer></script>
+  <script src="../../app.js?v=20261128" defer></script>
+  <!-- Cloudflare Web Analytics -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a63bf4492b974ab09254d26723c9ef"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+
+</body>
+</html>
