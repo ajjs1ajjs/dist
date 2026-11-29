@@ -15871,6 +15871,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-11-29T02:00:34.193Z"
+    },
+    {
+      "id": "381152e7874547d42621d6c6",
+      "createdAt": "2026-11-29T06:00:30.483Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Little Kitty, Big City</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>819 грн</s> ➡️ <b>409,5 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2613/f955dce8f1abf7099b80418390ca6e038dd259f2457e451f.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/UP8274-PPSA13211_00-0497797529623691"
+            },
+            {
+              "text": "🌐 Сайт",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_UP8274-PPSA13211_00-0497797529623691",
+          "entry": {
+            "title": "Little Kitty, Big City",
+            "price": 409.5,
+            "percent": 50,
+            "timestamp": "2026-11-29T06:00:30.483Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
