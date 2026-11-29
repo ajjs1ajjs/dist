@@ -55,3 +55,24 @@ export function formatReviewCount(count: number): string {
   if (count >= 1_000) return `${(count / 1_000).toFixed(count >= 10_000 ? 0 : 1).replace(/\.0$/, '')}K`;
   return String(Math.round(count));
 }
+
+/**
+ * Returns true only when at least two observations exist in the given currency,
+ * a real price variation was observed (max > min), and currentPrice <= observed minimum.
+ */
+export function isObservedLowestPrice(
+  observations: ReadonlyArray<{ price: number; currency: string }> | undefined,
+  currentPrice: number | undefined,
+  currency: string | undefined,
+): boolean {
+  if (typeof currentPrice !== 'number' || !Number.isFinite(currentPrice) || !currency || !observations) {
+    return false;
+  }
+  const prices = observations
+    .filter((o) => o.currency === currency && typeof o.price === 'number' && Number.isFinite(o.price))
+    .map((o) => o.price);
+  if (prices.length < 2) return false;
+  const minPrice = Math.min(...prices);
+  const maxPrice = Math.max(...prices);
+  return maxPrice > minPrice && currentPrice <= minPrice;
+}

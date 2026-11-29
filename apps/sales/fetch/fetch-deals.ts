@@ -11,6 +11,7 @@ import {
   partitionMegaSteamDeals,
   planGamePassDealNotifications,
   planGamePassNewEntries,
+  planGamePassPopularEntries,
   planPlayStationNotifications,
   resolveCatalogTimestamps,
   selectSteamNotifications,
@@ -31,7 +32,7 @@ import {
 } from './outbox';
 import type { NotificationOutbox, OutboxReceipt } from './outbox';
 import type { SteamGame, GamePassGame, PlayStationGame, DealsData, NotifiedItem } from './types';
-import { formatPrice, formatReviewCount, escapeHtml } from './format';
+import { formatPrice, formatReviewCount, escapeHtml, isObservedLowestPrice } from './format';
 
 const runId = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
 const logger = pino({
@@ -227,8 +228,8 @@ interface StoreBrowseItemsResponse {
   };
 }
 
-function isLowResSteamCapsule(imageUrl: string): boolean {
-  return /\/capsule_(?:sm_120|184x69|231x87)(?:[_a-z]*)\./i.test(imageUrl);
+export function isLowResSteamCapsule(imageUrl: string): boolean {
+  return /\/capsule_(?:sm_120|184x69|231x87)(?:[_a-z0-9]*)\./i.test(imageUrl);
 }
 
 // Minimal typings for catalog.gamepass.com / displaycatalog responses.
@@ -929,7 +930,12 @@ async function sendTelegramMessage(
     // sent і чекало кулдауну 30 днів. Кидаємо зі статусом: викликач вирішує
     // (429/5xx — перервати ран і повторити наступного разу; решта 4xx —
     // перманентно, маркувати щоб не отруїти чергу).
-    logger.error({ url: logSafeUrl, status: response.status }, 'telegram api error');
+    const errBody = await response.text().catch(() => '');
+    const redactedErrBody = errBody.split(token).join('[REDACTED]');
+    logger.error(
+      { url: logSafeUrl, status: response.status, errBody: sanitizeLog(redactedErrBody).slice(0, 300) },
+      'telegram api error',
+    );
     const err = new Error(`Telegram send failed: HTTP ${response.status}`);
     (err as NodeJS.ErrnoException).code = `HTTP_${response.status}`;
     throw err;
@@ -1283,9 +1289,8 @@ async function runPrepare() {
   const hasGamePassHistory = Object.keys(notifiedHistory).some(
     (key) => key.startsWith('gamepass_') && !key.startsWith('gamepass_popular_') && !key.startsWith('gamepass_deal_'),
   );
-  const newGamePassGames = planGamePassNewEntries(gamepass, notifiedHistory);
-  if (!hasGamePassHistory) {
-    for (const game of gamepass) {
+  if (!hasGamePassHistory && gamepassUpdated) {
+    for (const game of freshGamePass) {
       if (game.isNew && !notifiedHistory[`gamepass_${game.id}`]) {
         markNotified(`gamepass_${game.id}`, {
           title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'gamepass',
@@ -1293,40 +1298,48 @@ async function runPrepare() {
       }
     }
   }
-  if (newGamePassGames.length > CONFIG.tgMaxDealsPerRun) {
-    newGamePassGames.length = CONFIG.tgMaxDealsPerRun;
-  }
+  const newGamePassGames = gamepassUpdated
+    ? planGamePassNewEntries(freshGamePass, notifiedHistory, queuedKeys).slice(0, CONFIG.tgMaxDealsPerRun)
+    : [];
 
   const hasGamePassPopularHistory = Object.keys(notifiedHistory).some((key) => key.startsWith('gamepass_popular_'));
-  const newPopularGamePassGames: GamePassGame[] = [];
   const justPostedGamePassIds = new Set(newGamePassGames.map((g) => g.id));
-  for (const game of gamepass) {
-    if (!game.isPopular) continue;
-    const historyKey = `gamepass_popular_${game.id}`;
-    if (notifiedHistory[historyKey]) continue;
-    if (!hasGamePassPopularHistory || justPostedGamePassIds.has(game.id)) {
-      markNotified(historyKey, {
-        title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'gamepass',
-      });
-      continue;
+  if (!hasGamePassPopularHistory && gamepassUpdated) {
+    for (const game of freshGamePass) {
+      if (game.isPopular && !notifiedHistory[`gamepass_popular_${game.id}`]) {
+        markNotified(`gamepass_popular_${game.id}`, {
+          title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'gamepass',
+        });
+      }
     }
-    newPopularGamePassGames.push(game);
   }
-  if (newPopularGamePassGames.length > CONFIG.tgMaxDealsPerRun) {
-    newPopularGamePassGames.length = CONFIG.tgMaxDealsPerRun;
+  const newPopularGamePassGames: GamePassGame[] = [];
+  if (gamepassUpdated) {
+    for (const game of planGamePassPopularEntries(freshGamePass, notifiedHistory, queuedKeys)) {
+      if (justPostedGamePassIds.has(game.id)) {
+        markNotified(`gamepass_popular_${game.id}`, {
+          title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'gamepass',
+        });
+        continue;
+      }
+      newPopularGamePassGames.push(game);
+      if (newPopularGamePassGames.length >= CONFIG.tgMaxDealsPerRun) break;
+    }
   }
 
-  const newGamePassDeals = planGamePassDealNotifications(gamepass, notifiedHistory, queuedKeys, now, {
-    minDiscountPercent: CONFIG.gamepass.minDiscountPercent,
-    discountCooldownMs: DISCOUNT_COOLDOWN_MS,
-    maxDealsPerRun: CONFIG.gamepass.tgMaxDealsPerRun,
-  });
+  const newGamePassDeals = gamepassUpdated
+    ? planGamePassDealNotifications(freshGamePass, notifiedHistory, queuedKeys, now, {
+        minDiscountPercent: CONFIG.gamepass.minDiscountPercent,
+        discountCooldownMs: DISCOUNT_COOLDOWN_MS,
+        maxDealsPerRun: CONFIG.gamepass.tgMaxDealsPerRun,
+      })
+    : [];
 
   // PlayStation 5: PS Plus Essential (baseline-guarded), PS Plus Extra (baseline-guarded), and PS5 Deals
   const hasPsEssentialHistory = Object.keys(notifiedHistory).some((key) => key.startsWith('ps_essential_'));
   const hasPsExtraHistory = Object.keys(notifiedHistory).some((key) => key.startsWith('ps_extra_'));
-  if (!hasPsEssentialHistory) {
-    for (const game of playstation) {
+  if (!hasPsEssentialHistory && playstationUpdated) {
+    for (const game of freshPlayStation) {
       if (game.psPlusTier === 'essential' && !notifiedHistory[game.id]) {
         markNotified(game.id, {
           title: game.title, price: 0, percent: 100, timestamp: now.toISOString(), type: 'ps_essential',
@@ -1334,8 +1347,8 @@ async function runPrepare() {
       }
     }
   }
-  if (!hasPsExtraHistory) {
-    for (const game of playstation) {
+  if (!hasPsExtraHistory && playstationUpdated) {
+    for (const game of freshPlayStation) {
       if (game.psPlusTier === 'extra' && !notifiedHistory[game.id]) {
         markNotified(game.id, {
           title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'ps_extra',
@@ -1365,22 +1378,18 @@ async function runPrepare() {
   }
 
   const quietHours = isQuietHoursKyiv(now);
-  const gameTitle = (name: string) => `<b>${escapeHtml(name)}</b>`;
   const truncateText = (value: string | undefined, max: number): string => {
     const cleaned = value?.replace(/\s+/g, ' ').trim() ?? '';
     if (!cleaned) return '';
     return cleaned.length > max ? `${cleaned.slice(0, max - 1).trimEnd()}…` : cleaned;
   };
+  const gameTitle = (name: string) => `<b>${escapeHtml(truncateText(name, 140))}</b>`;
   const siteButtonRow = (label = '🌐 Всі знижки на сайті'): TelegramReplyMarkup => ({
     inline_keyboard: [[{ text: label, url: CONFIG.siteUrl }]],
   });
 
-  const isLowestObservedPrice = (id: string, currentPrice: number, currency: string): boolean => {
-    const obs = (priceHistory[id] ?? []).filter((o) => o.currency === currency);
-    if (obs.length < 2) return false;
-    const minObserved = Math.min(...obs.map((o) => o.price));
-    return currentPrice <= minObserved;
-  };
+  const isLowestObservedPrice = (id: string, currentPrice: number, currency: string): boolean =>
+    isObservedLowestPrice(priceHistory[id], currentPrice, currency);
 
   function formatSteamHeroDeal(deal: SteamGame): string {
     const lines = [
@@ -1422,7 +1431,13 @@ async function runPrepare() {
   ) {
     const eligible = items.filter(item => !queuedKeys.has(receiptFor(item).key));
     if (eligible.length === 0) return;
-    const batches = buildTelegramBatches(eligible, header, footer, buildItem, TG_MESSAGE_LIMIT - 100, CONFIG.tgMaxDealsPerRun, getPhotoUrl);
+    const safePhotoUrl = (item: T): string | undefined => {
+      const url = getPhotoUrl(item);
+      if (!url) return undefined;
+      const rendered = `${buildItem(item)}\n\n`;
+      return header.length + rendered.length + footer.length <= 1000 ? url : undefined;
+    };
+    const batches = buildTelegramBatches(eligible, header, footer, buildItem, TG_MESSAGE_LIMIT - 100, CONFIG.tgMaxDealsPerRun, safePhotoUrl);
     for (const batch of batches) {
       const receipts = batch.items.map(receiptFor);
       const replyMarkup = batch.items.length === 1 ? getReplyMarkup(batch.items[0]) : siteButtonRow();

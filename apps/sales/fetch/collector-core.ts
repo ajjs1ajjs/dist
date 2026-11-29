@@ -296,18 +296,32 @@ export function chooseSteamSnapshot(
   return { games: fresh, usedPrevious: false };
 }
 
-export function planGamePassNewEntries(games: GamePassGame[], history: Record<string, unknown>): GamePassGame[] {
+export function planGamePassNewEntries(
+  games: GamePassGame[],
+  history: Record<string, unknown>,
+  queuedKeys?: ReadonlySet<string>,
+): GamePassGame[] {
   const hasNewBaseline = Object.keys(history).some(
     (key) => key.startsWith('gamepass_') && !key.startsWith('gamepass_popular_') && !key.startsWith('gamepass_deal_'),
   );
   if (!hasNewBaseline) return [];
-  return games.filter((game) => game.isNew && !history[`gamepass_${game.id}`]);
+  return games.filter((game) => {
+    const key = `gamepass_${game.id}`;
+    return game.isNew && !history[key] && !queuedKeys?.has(key);
+  });
 }
 
-export function planGamePassPopularEntries(games: GamePassGame[], history: Record<string, unknown>): GamePassGame[] {
+export function planGamePassPopularEntries(
+  games: GamePassGame[],
+  history: Record<string, unknown>,
+  queuedKeys?: ReadonlySet<string>,
+): GamePassGame[] {
   const hasPopularBaseline = Object.keys(history).some((key) => key.startsWith('gamepass_popular_'));
   if (!hasPopularBaseline) return [];
-  return games.filter((game) => game.isPopular && !history[`gamepass_popular_${game.id}`]);
+  return games.filter((game) => {
+    const key = `gamepass_popular_${game.id}`;
+    return game.isPopular && !history[key] && !queuedKeys?.has(key);
+  });
 }
 
 export function planGamePassDealNotifications(
