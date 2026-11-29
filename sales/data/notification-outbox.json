@@ -2,27 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "ea3644ea434e1bea1dc06701",
-      "createdAt": "2026-11-15T22:00:38.387Z",
-      "text": "🎁 <b>БЕЗКОШТОВНІ ПРОПОЗИЦІЇ В STEAM!</b>\n\n🎮 <b>Active Matter - Upgrade to Advanced Edition</b>\n💰 <b>БЕЗКОШТОВНО</b>\n🔗 <a href=\"https://store.steampowered.com/app/4107830\">Забрати в Steam</a>\n\n🚀 Інші пропозиції дивіться на нашому сайті!",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4107830/4e3087624f5bbcc7fad67c0a57d5f44060c5ff44/capsule_616x353.jpg",
-      "receipts": [
-        {
-          "key": "steam_free_4107830",
-          "entry": {
-            "title": "Active Matter - Upgrade to Advanced Edition",
-            "price": 0,
-            "percent": 100,
-            "timestamp": "2026-11-15T22:00:38.387Z",
-            "type": "free"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-11-15T22:00:42.365Z"
-    },
-    {
       "id": "fcb3b7124b4abd5181a98885",
       "createdAt": "2026-11-16T00:00:30.438Z",
       "text": "🔥 <b>ГАРЯЧІ ЗНИЖКИ В STEAM (від 25%)!</b>\n\n🎮 <b>NASCAR 25</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>765 грн</s> ➡️ <b>382 грн</b>\n🔗 <a href=\"https://store.steampowered.com/app/3873970\">Детальніше в Steam</a>\n\n🚀 Більше знижок дивіться на нашому сайті!",
@@ -15143,6 +15122,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-11-29T08:00:42.981Z"
+    },
+    {
+      "id": "a09df07fd937b0297448d50a",
+      "createdAt": "2026-11-29T23:00:29.839Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM!</b>\n\n🎮 <b>Destiny 2: The Final Shape</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>599 грн</s> ➡️ <b>59 грн</b>\n👍 Відгуки: <b>78%</b> (5.5K)\n\n#steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2336880/a4b574b8dcf4002eaa631c3f038dcaa6acc405ce/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/2336880"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_dlc_2336880",
+          "entry": {
+            "title": "Destiny 2: The Final Shape",
+            "price": 59,
+            "percent": 90,
+            "timestamp": "2026-11-29T23:00:29.839Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
