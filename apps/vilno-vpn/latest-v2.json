@@ -1,11 +1,11 @@
 {
-    "notes":  "Vilno VPN 0.5.3: розширена підтримка .ovpn профілів VPNGate, очищення всіх 14 WFP-фільтрів та reconnect Kill Switch, покращена офлайн-стійкість ліцензії, трей «Відключитися», жива телеметрія RX/TX, фільтр TCP/UDP та модульний UI.",
-    "pub_date":  "2026-11-13T19:21:06Z",
-    "version":  "0.5.3",
+    "notes":  "Vilno VPN 0.5.4: виправлено фільтр TCP/UDP і сортування в режимі 1 сервер на країну, прогресивну перевірку затримок, авто-відновлення IPC та визначення тунелю Kill Switch, сумісність OpenVPN 2.7 (data-ciphers-fallback), локалізацію помилок ліцензії, потокове обмеження каталогу й атомарний кеш.",
+    "pub_date":  "2026-11-29T11:09:02Z",
+    "version":  "0.5.4",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://github.com/ajjs1ajjs/dist/releases/download/vilno-v0.5.3/Vilno.VPN_0.5.3_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUelR5RHQ1NUtCMHpRS1M4UEMwTDJ1ZHNrbjR3bUg2dnIvMlI4R1RTMVFuSEEzMGxmNUE2VENra0ZkZDQ0ODdRV1E5bzk2ZFpIazBsSzNTVHBxSG9kVXgvam5ZKzF6dmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NTk3NTk0CWZpbGU6Vmlsbm8gVlBOXzAuNS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMwpIZElMRS9hVW12VUJhM0Q0dGdDZEczQmQ4MWJVSlMxZyt3UmdiVExENUZ3aHhiOXdvU09ZMVhCTEVaaTBGZ29jR3VaWUJZY2YrdU14L3EzdmhuRHlEZz09Cg=="
+                                             "url":  "https://github.com/ajjs1ajjs/dist/releases/download/vilno-v0.5.4/Vilno.VPN_0.5.4_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUelR5RHQ1NUtCMHhXRXN6TDlCdFJwMlZINjdTZzVBQ01XdXRZVm1uWmJ4aGZrSzlXWFE2RTIxN0pLNzVBaTV3TWZwcUk1ZlBEMCt6MGpZaWlQMG1tWUdoL05MbGVlY0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUwNTA2CWZpbGU6Vmlsbm8gVlBOXzAuNS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNAp5VnFaUkRvWEVnOVAxcGxsdXJMU01FSG1uT250TU04anhQbHJMN1N3cGRpaURHaUdXc09NQmdnOWRUeUdpRXd6WmJKalRpUGNlY1hucStHZ0YvR3JBUT09Cg=="
                                          }
                   }
 }
