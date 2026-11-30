@@ -40,7 +40,6 @@ Object.assign(window.SITE_I18N, {
     "p.games.shots.0.cap": "GravityShift v1.3.0 — 3D endless runner у браузері",
     "p.games.links.0": "Грати в GravityShift ↗",
     "p.games.links.1": "Хаб завантажень DIST ↗",
-    "p.games.links.2": "Код на GitHub ↗",
     "p.games.install.note": "Встановлення не потрібне — гра запускається в браузері."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
@@ -82,7 +81,6 @@ Object.assign(window.SITE_I18N, {
     "p.games.shots.0.cap": "GravityShift v1.3.0 — browser 3D endless runner",
     "p.games.links.0": "Play GravityShift ↗",
     "p.games.links.1": "DIST download hub ↗",
-    "p.games.links.2": "Source on GitHub ↗",
     "p.games.install.note": "Nothing to install — the game runs in your browser."
   })
 });
