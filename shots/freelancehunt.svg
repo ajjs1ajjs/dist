@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="FreelanceHunt — профіль фрилансера">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c0c0e"/>
+      <stop offset="1" stop-color="#12201f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+  <g font-family="Inter, 'Segoe UI', sans-serif">
+    <text x="72" y="86" fill="#71717a" font-size="24" font-family="'JetBrains Mono', monospace">portfolio / freelance</text>
+    <text x="72" y="360" fill="#f4f4f5" font-size="82" font-weight="700">FreelanceHunt</text>
+    <text x="72" y="432" fill="#a1a1aa" font-size="34">Профіль фрилансера · Івано-Франківськ</text>
+    <rect x="72" y="500" width="560" height="72" rx="18" fill="#161619" stroke="#27272a"/>
+    <text x="100" y="547" fill="#2dd4bf" font-size="30" font-family="'JetBrains Mono', monospace">freelancehunt.com/my</text>
+  </g>
+</svg>
