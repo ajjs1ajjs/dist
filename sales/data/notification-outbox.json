@@ -2,27 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "9d0ca1c7b92e74411a0538d4",
-      "createdAt": "2026-11-16T01:00:30.519Z",
-      "text": "🔥 <b>ГАРЯЧІ ЗНИЖКИ В STEAM (від 25%)!</b>\n\n🎮 <b>Lay of the Land</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>430 грн</s> ➡️ <b>301 грн</b>\n🔗 <a href=\"https://store.steampowered.com/app/2776090\">Детальніше в Steam</a>\n\n🚀 Більше знижок дивіться на нашому сайті!",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2776090/a5436a53a6aad476cf39600dbb5e0ce0baeeaf8c/capsule_616x353.jpg",
-      "receipts": [
-        {
-          "key": "steam_discount_2776090",
-          "entry": {
-            "title": "Lay of the Land",
-            "price": 301,
-            "percent": 30,
-            "timestamp": "2026-11-16T01:00:30.519Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-11-16T01:00:34.873Z"
-    },
-    {
       "id": "5e487f975a72169786079900",
       "createdAt": "2026-11-16T03:00:33.815Z",
       "text": "🔥 <b>ГАРЯЧІ ЗНИЖКИ В STEAM (від 25%)!</b>\n\n🎮 <b>American Truck Simulator - Montana</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>240 грн</s> ➡️ <b>120 грн</b>\n🔗 <a href=\"https://store.steampowered.com/app/1811080\">Детальніше в Steam</a>\n\n🚀 Більше знижок дивіться на нашому сайті!",
@@ -15137,6 +15116,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-11-29T23:00:35.816Z"
+    },
+    {
+      "id": "10d4e9019d1504e63081460e",
+      "createdAt": "2026-11-30T01:00:31.615Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>S.T.A.L.K.E.R. 2: Heart of Chornobyl</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>1 799 грн</s> ➡️ <b>1 079,4 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0416/c4a1aa9f0a9712bfda430eb5bab5e8865092b4e641d1a0b7.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EB0236-PPSA28336_00-STALKER2UA000000"
+            },
+            {
+              "text": "🌐 Сайт",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EB0236-PPSA28336_00-STALKER2UA000000",
+          "entry": {
+            "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+            "price": 1079.4,
+            "percent": 40,
+            "timestamp": "2026-11-30T01:00:31.615Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "271a657960f0f685cc693432",
+      "createdAt": "2026-11-30T01:00:31.615Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Brothers: A Tale of Two Sons Remake</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>649 грн</s> ➡️ <b>259,6 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/2219/bb1245ce0aafaf269bc4a746606d2f213d008734a6bdfe71.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP4040-PPSA14502_00-BROTHERSFORPS5EU"
+            },
+            {
+              "text": "🌐 Сайт",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EP4040-PPSA14502_00-BROTHERSFORPS5EU",
+          "entry": {
+            "title": "Brothers: A Tale of Two Sons Remake",
+            "price": 259.6,
+            "percent": 60,
+            "timestamp": "2026-11-30T01:00:31.615Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
