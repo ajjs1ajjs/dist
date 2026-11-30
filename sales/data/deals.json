@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-11-30T02:00:32.171Z",
+  "lastUpdated": "2026-11-30T03:00:31.999Z",
   "sourceUpdates": {
-    "steam": "2026-11-30T02:00:32.171Z",
-    "gamepass": "2026-11-30T02:00:32.171Z",
-    "playstation": "2026-11-30T02:00:32.171Z"
+    "steam": "2026-11-30T03:00:31.999Z",
+    "gamepass": "2026-11-30T03:00:31.999Z",
+    "playstation": "2026-11-30T03:00:31.999Z"
   },
   "priceHistory": {
     "2600": [
@@ -5359,6 +5359,11 @@
       },
       {
         "date": "2026-11-24",
+        "price": 210,
+        "currency": "UAH"
+      },
+      {
+        "date": "2026-11-30",
         "price": 210,
         "currency": "UAH"
       }
@@ -26632,6 +26637,11 @@
         "date": "2026-11-29",
         "price": 649,
         "currency": "UAH"
+      },
+      {
+        "date": "2026-11-30",
+        "price": 649,
+        "currency": "UAH"
       }
     ],
     "EP0001-PPSA07497_00-AVATAR2GAME00001": [
@@ -26922,7 +26932,7 @@
       "isSpecial": false,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 9,
+      "popularRank": 8,
       "parentAppId": "1938090",
       "reviewCount": 12998,
       "reviewPercent": 68,
@@ -26958,7 +26968,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 11,
-      "reviewCount": 102493,
+      "reviewCount": 102526,
       "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
     },
@@ -26980,23 +26990,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2183900",
-      "title": "Warhammer 40,000: Space Marine 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/d6dcdc1aea01d895fad5f6c5dd5f785f614a27c5/capsule_616x353_alt_assets_15_ukrainian.jpg",
-      "originalPrice": 1559,
-      "discountPrice": 389,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2183900",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 15,
-      "reviewCount": 177649,
-      "reviewPercent": 84,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "1426210",
       "title": "It Takes Two",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_616x353.jpg?t=1777395376",
@@ -27008,26 +27001,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 16,
+      "popularRank": 15,
       "reviewCount": 222118,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
     {
-      "id": "2215430",
-      "title": "РЕЖИСЕРСЬКА ВЕРСІЯ Ghost of Tsushima",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/capsule_616x353.jpg?t=1763409398",
-      "originalPrice": 1699,
-      "discountPrice": 849,
-      "discountPercent": 50,
+      "id": "2183900",
+      "title": "Warhammer 40,000: Space Marine 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/d6dcdc1aea01d895fad5f6c5dd5f785f614a27c5/capsule_616x353_alt_assets_15_ukrainian.jpg",
+      "originalPrice": 1559,
+      "discountPrice": 389,
+      "discountPercent": 75,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2215430",
+      "url": "https://store.steampowered.com/app/2183900",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 17,
-      "reviewCount": 66863,
-      "reviewPercent": 93,
+      "popularRank": 16,
+      "reviewCount": 177649,
+      "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -27042,10 +27035,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 19,
+      "popularRank": 17,
       "reviewCount": 79930,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "2215430",
+      "title": "РЕЖИСЕРСЬКА ВЕРСІЯ Ghost of Tsushima",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/capsule_616x353.jpg?t=1763409398",
+      "originalPrice": 1699,
+      "discountPrice": 849,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2215430",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 18,
+      "reviewCount": 66863,
+      "reviewPercent": 93,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "2909400",
@@ -27144,9 +27154,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 29,
+      "popularRank": 28,
       "reviewCount": 95589,
       "reviewPercent": 90,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1551360",
+      "title": "Forza Horizon 5",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/capsule_616x353.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 479,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1551360",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 31,
+      "reviewCount": 263497,
+      "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -27178,27 +27205,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 33,
-      "reviewCount": 108780,
+      "popularRank": 34,
+      "reviewCount": 108896,
       "reviewPercent": 72,
       "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "1551360",
-      "title": "Forza Horizon 5",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/capsule_616x353.jpg",
-      "originalPrice": 1199,
-      "discountPrice": 479,
-      "discountPercent": 60,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1551360",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 34,
-      "reviewCount": 263497,
-      "reviewPercent": 89,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1817070",
@@ -27252,20 +27262,20 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "281990",
-      "title": "Stellaris",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/35a374c1cff7568b1442a9130f5c659b29177768/capsule_616x353_alt_assets_15.jpg",
-      "originalPrice": 1349,
-      "discountPrice": 404,
-      "discountPercent": 70,
+      "id": "2651280",
+      "title": "Marvel's Spider-Man 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/cb8da9b3e99cf7362cd88c10a0544b7fe892ccad/capsule_616x353.jpg",
+      "originalPrice": 1699,
+      "discountPrice": 1138,
+      "discountPercent": 33,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/281990",
+      "url": "https://store.steampowered.com/app/2651280",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
       "popularRank": 38,
-      "reviewCount": 140232,
-      "reviewPercent": 85,
+      "reviewCount": 35646,
+      "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -27286,20 +27296,20 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1888930",
-      "title": "The Last of Us™ Part I",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/capsule_616x353.jpg",
-      "originalPrice": 1699,
-      "discountPrice": 849,
-      "discountPercent": 50,
+      "id": "632360",
+      "title": "Risk of Rain 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/capsule_616x353.jpg",
+      "originalPrice": 329,
+      "discountPrice": 108,
+      "discountPercent": 67,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1888930",
+      "url": "https://store.steampowered.com/app/632360",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
       "popularRank": 40,
-      "reviewCount": 68160,
-      "reviewPercent": 85,
+      "reviewCount": 243302,
+      "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -27945,22 +27955,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "632360",
-      "title": "Risk of Rain 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/capsule_616x353.jpg",
-      "originalPrice": 329,
-      "discountPrice": 108,
-      "discountPercent": 67,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/632360",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 243302,
-      "reviewPercent": 93,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "784150",
       "title": "Workers & Resources: Soviet Republic",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/784150/capsule_616x353.jpg",
@@ -28038,6 +28032,22 @@
       "isPopular": false,
       "reviewCount": 188155,
       "reviewPercent": 91,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "281990",
+      "title": "Stellaris",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/35a374c1cff7568b1442a9130f5c659b29177768/capsule_616x353_alt_assets_15.jpg",
+      "originalPrice": 1349,
+      "discountPrice": 404,
+      "discountPercent": 70,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/281990",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 140232,
+      "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -28121,22 +28131,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "364360",
-      "title": "Total War: WARHAMMER",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/364360/capsule_616x353.jpg",
-      "originalPrice": 949,
-      "discountPrice": 237,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/364360",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 32163,
-      "reviewPercent": 79,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "784080",
       "title": "MechWarrior 5: Mercenaries",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/784080/0c623e030df4aad5cc8a49ffba7b2c8a06af2ded/capsule_616x353.jpg",
@@ -28183,6 +28177,22 @@
       "reviewCount": 13125,
       "reviewPercent": 71,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "637650",
+      "title": "FINAL FANTASY XV WINDOWS EDITION",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637650/capsule_616x353.jpg",
+      "originalPrice": 700,
+      "discountPrice": 210,
+      "discountPercent": 70,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/637650",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 45426,
+      "reviewPercent": 83,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "2161700",
@@ -28436,7 +28446,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 447200,
+      "reviewCount": 447275,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
@@ -28616,6 +28626,22 @@
       "isPopular": false,
       "reviewCount": 85549,
       "reviewPercent": 84,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1888930",
+      "title": "The Last of Us™ Part I",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/capsule_616x353.jpg",
+      "originalPrice": 1699,
+      "discountPrice": 849,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1888930",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 68160,
+      "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -28938,7 +28964,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 161566,
+      "reviewCount": 161579,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -29317,22 +29343,6 @@
       "reviewCount": 859,
       "reviewPercent": 75,
       "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "2651280",
-      "title": "Marvel's Spider-Man 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/cb8da9b3e99cf7362cd88c10a0544b7fe892ccad/capsule_616x353.jpg",
-      "originalPrice": 1699,
-      "discountPrice": 1138,
-      "discountPercent": 33,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2651280",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 35646,
-      "reviewPercent": 84,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1643320",
@@ -29991,15 +30001,6 @@
       "isPopular": true
     },
     {
-      "id": "9WZDNCRFHWD2",
-      "title": "Microsoft Solitaire Collection",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.38773.9007199266246761.b535414e-52ea-483a-af68-de38ef6ba67a.af30b913-522a-4c46-a969-0b119479bc74",
-      "url": "https://www.xbox.com/uk-UA/games/store/microsoft-solitaire-collection/9WZDNCRFHWD2",
-      "description": "Святкуймо 30 років РОЗВАГ. Долучайтеся до мільйонів геймерів по всьому світу в одній із найпопулярніших ігор УСІХ ЧАСІВ! Відкрийте для себе КРАЩІ пасьянси Solitaire в одній програмі: Klondike Solitair",
-      "isNew": false,
-      "isPopular": true
-    },
-    {
       "id": "9P7RQ1QFFF8R",
       "title": "Call of Duty®: Modern Warfare® II - Standard Edition (Windows)",
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.24257.14101915825563460.e102526c-a483-423c-87f0-446d67ef06cd.0e90003c-a756-4b5f-bb24-1de42ee0a978",
@@ -30018,20 +30019,6 @@
       "isPopular": true
     },
     {
-      "id": "9P2VGCTBMM52",
-      "title": "Microsoft Flight Simulator 2024 - Standard Edition",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.2689.14550648823552491.458517e5-6b50-4124-b28b-b87004bdb3d1.70477e5a-c41e-494f-a710-995d5498a227",
-      "url": "https://www.xbox.com/uk-UA/games/store/microsoft-flight-simulator-2024-standard-edition/9P2VGCTBMM52",
-      "description": "Видання Standard Досліджуйте світ на літаках з нашого найбільшого для видання Standard авіаційного парку та відчуйте, що таке симулятор нового рівня, обравши кар’єру пілота авіації у Microsoft Flight ",
-      "isNew": false,
-      "isPopular": true,
-      "originalPrice": 2400,
-      "discountPrice": 1680,
-      "discountPercent": 30,
-      "currency": "UAH",
-      "isDeal": true
-    },
-    {
       "id": "9NP6WL1XQDBW",
       "title": "SnowRunner - Windows",
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.65189.13728552621924096.0f7a693b-b178-499b-ac11-0ea8578f8480.c526a0c4-d17f-4bfe-a151-fefe61d81f18",
@@ -30041,11 +30028,11 @@
       "isPopular": true
     },
     {
-      "id": "9N4W31HSMVVD",
-      "title": "Kingdom Come: Deliverance II",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.50178.13979588110779567.5e6f9542-73ca-4800-a714-e6819fafc7f7.3fb95d1a-9b8e-438b-a957-aff893d4fc07",
-      "url": "https://www.xbox.com/uk-UA/games/store/kingdom-come-deliverance-ii/9N4W31HSMVVD",
-      "description": "Kingdom Come: Deliverance II — це захоплива динамічна рольова гра, у якій події відбуваються посеред хаосу громадянської війни у Богемії в 15 столітті. Ви гратимете за Генрі зі Скеліце, потрапивши у н",
+      "id": "9WZDNCRFHWD2",
+      "title": "Microsoft Solitaire Collection",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.38773.9007199266246761.b535414e-52ea-483a-af68-de38ef6ba67a.af30b913-522a-4c46-a969-0b119479bc74",
+      "url": "https://www.xbox.com/uk-UA/games/store/microsoft-solitaire-collection/9WZDNCRFHWD2",
+      "description": "Святкуймо 30 років РОЗВАГ. Долучайтеся до мільйонів геймерів по всьому світу в одній із найпопулярніших ігор УСІХ ЧАСІВ! Відкрийте для себе КРАЩІ пасьянси Solitaire в одній програмі: Klondike Solitair",
       "isNew": false,
       "isPopular": true
     },
@@ -30064,11 +30051,43 @@
       "isDeal": true
     },
     {
+      "id": "9P2VGCTBMM52",
+      "title": "Microsoft Flight Simulator 2024 - Standard Edition",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.2689.14550648823552491.458517e5-6b50-4124-b28b-b87004bdb3d1.70477e5a-c41e-494f-a710-995d5498a227",
+      "url": "https://www.xbox.com/uk-UA/games/store/microsoft-flight-simulator-2024-standard-edition/9P2VGCTBMM52",
+      "description": "Видання Standard Досліджуйте світ на літаках з нашого найбільшого для видання Standard авіаційного парку та відчуйте, що таке симулятор нового рівня, обравши кар’єру пілота авіації у Microsoft Flight ",
+      "isNew": false,
+      "isPopular": true,
+      "originalPrice": 2400,
+      "discountPrice": 1680,
+      "discountPercent": 30,
+      "currency": "UAH",
+      "isDeal": true
+    },
+    {
+      "id": "9N4W31HSMVVD",
+      "title": "Kingdom Come: Deliverance II",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.50178.13979588110779567.5e6f9542-73ca-4800-a714-e6819fafc7f7.3fb95d1a-9b8e-438b-a957-aff893d4fc07",
+      "url": "https://www.xbox.com/uk-UA/games/store/kingdom-come-deliverance-ii/9N4W31HSMVVD",
+      "description": "Kingdom Come: Deliverance II — це захоплива динамічна рольова гра, у якій події відбуваються посеред хаосу громадянської війни у Богемії в 15 столітті. Ви гратимете за Генрі зі Скеліце, потрапивши у н",
+      "isNew": false,
+      "isPopular": true
+    },
+    {
       "id": "9N0H62KZ3BXV",
       "title": "Diablo® IV PC",
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.26296.13791399313063391.ee2580f0-6742-4993-affa-44a6d3f6e3e6.84c4b8aa-e82f-4829-8bba-3f02adf674b2",
       "url": "https://www.xbox.com/uk-UA/games/store/diablo-iv-pc/9N0H62KZ3BXV",
       "description": "Diablo® IV is the next-gen action RPG experience with endless evil to slaughter, countless abilities to master, nightmarish Dungeons, and legendary loot. Embark on the campaign solo or with friends, m",
+      "isNew": false,
+      "isPopular": true
+    },
+    {
+      "id": "9NDKFJ6XDX2M",
+      "title": "Call of Duty®: Modern Warfare® III - Standard Edition (Windows)",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.52449.13612848337674936.f9e71e15-6765-4282-8a3d-968dccfb729c.481c2f02-122c-4556-8e3c-4f329285b270",
+      "url": "https://www.xbox.com/uk-UA/games/store/call-of-duty-modern-warfare-iii-standard-edition-windows/9NDKFJ6XDX2M",
+      "description": "ADAPT OR DIE IN A FIGHT AGAINST THE ULTIMATE THREAT In the direct sequel to the record-breaking Call of Duty®: Modern Warfare® II, Captain Price and Task Force 141 face off against the ultimate threat",
       "isNew": false,
       "isPopular": true
     },
@@ -30085,15 +30104,6 @@
       "discountPercent": 30,
       "currency": "UAH",
       "isDeal": true
-    },
-    {
-      "id": "9NDKFJ6XDX2M",
-      "title": "Call of Duty®: Modern Warfare® III - Standard Edition (Windows)",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.52449.13612848337674936.f9e71e15-6765-4282-8a3d-968dccfb729c.481c2f02-122c-4556-8e3c-4f329285b270",
-      "url": "https://www.xbox.com/uk-UA/games/store/call-of-duty-modern-warfare-iii-standard-edition-windows/9NDKFJ6XDX2M",
-      "description": "ADAPT OR DIE IN A FIGHT AGAINST THE ULTIMATE THREAT In the direct sequel to the record-breaking Call of Duty®: Modern Warfare® II, Captain Price and Task Force 141 face off against the ultimate threat",
-      "isNew": false,
-      "isPopular": true
     }
   ],
   "playstation": [
@@ -30232,18 +30242,6 @@
       "isPopular": false
     },
     {
-      "id": "EP6848-PPSA04998_00-4085881659726287",
-      "title": "Arc Raiders",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2409/c7198d57ed2aca44047130287b8dd87465972225c4390f9b.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP6848-PPSA04998_00-4085881659726287",
-      "originalPrice": 1390,
-      "discountPrice": 695,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "EP0700-PPSA10594_00-TEKKEN8000000000",
       "title": "TEKKEN 8",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0312/1a7c7392295e02a8fa688fdadde8e75799526881f990ad2a.jpg",
@@ -30263,6 +30261,18 @@
       "originalPrice": 1499,
       "discountPrice": 899.4,
       "discountPercent": 40,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "EP6848-PPSA04998_00-4085881659726287",
+      "title": "Arc Raiders",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2409/c7198d57ed2aca44047130287b8dd87465972225c4390f9b.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP6848-PPSA04998_00-4085881659726287",
+      "originalPrice": 1390,
+      "discountPrice": 695,
+      "discountPercent": 50,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -30404,18 +30414,6 @@
       "isPopular": false
     },
     {
-      "id": "EP0006-PPSA07784_00-APPLEJACKGAME000",
-      "title": "STAR WARS Jedi: Survivor™",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202304/2814/24a5bc14faa8f69c74a9a8d7b729509841a1c9046bc9a7f3.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP0006-PPSA07784_00-APPLEJACKGAME000",
-      "originalPrice": 2399,
-      "discountPrice": 359.85,
-      "discountPercent": 85,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "UP1003-PPSA21203_00-ALTAR00000000000",
       "title": "The Elder Scrolls IV: Oblivion Remastered",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0320/68c80108fbd904cf27aeee9988153a34eaa5c1962547fcd7.jpg",
@@ -30423,6 +30421,18 @@
       "originalPrice": 1799,
       "discountPrice": 1079.4,
       "discountPercent": 40,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "EP0006-PPSA07784_00-APPLEJACKGAME000",
+      "title": "STAR WARS Jedi: Survivor™",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202304/2814/24a5bc14faa8f69c74a9a8d7b729509841a1c9046bc9a7f3.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP0006-PPSA07784_00-APPLEJACKGAME000",
+      "originalPrice": 2399,
+      "discountPrice": 359.85,
+      "discountPercent": 85,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -30649,6 +30659,19 @@
       "isPopular": false
     },
     {
+      "id": "EP0634-PPSA04677_00-9725862811759774",
+      "title": "Five Nights at Freddy's: Security Breach",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202112/0804/PAw2w50vib1r42swjSZrxaCd.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP0634-PPSA04677_00-9725862811759774",
+      "originalPrice": 1399,
+      "discountPrice": 699.5,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": true,
+      "popularRank": 15
+    },
+    {
       "id": "UP1003-PPSA24884_00-HELIUM0000000000",
       "title": "Starfield",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/0401/154e007ddacddf6ef08034822dbee7f9613936398b8d7743.jpg",
@@ -30683,7 +30706,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 16
+      "popularRank": 17
     },
     {
       "id": "JP0177-PPSA08804_00-SONICRACINGCW000",
@@ -30696,7 +30719,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 17
+      "popularRank": 18
     },
     {
       "id": "EP0082-PPSA28101_00-0821634695257710",
@@ -30721,19 +30744,6 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 18
-    },
-    {
-      "id": "EP0634-PPSA04677_00-9725862811759774",
-      "title": "Five Nights at Freddy's: Security Breach",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202112/0804/PAw2w50vib1r42swjSZrxaCd.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP0634-PPSA04677_00-9725862811759774",
-      "originalPrice": 1399,
-      "discountPrice": 699.5,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": true,
       "popularRank": 19
     },
     {
@@ -30747,7 +30757,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 21
+      "popularRank": 22
     },
     {
       "id": "EP0177-PPSA03832_00-SONICRANGERS0000",
@@ -30760,7 +30770,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 22
+      "popularRank": 23
     },
     {
       "id": "UP0006-PPSA29802_00-PVZRELOADEDGAME0",
@@ -30773,7 +30783,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 23
+      "popularRank": 24
     },
     {
       "id": "EP0006-PPSA01717_00-NEEDFORSPEED2022",
@@ -30809,8 +30819,7 @@
       "discountPercent": 90,
       "currency": "UAH",
       "isDeal": true,
-      "isPopular": true,
-      "popularRank": 24
+      "isPopular": false
     },
     {
       "id": "EP2911-PPSA02262_00-DL2GAME0000000EU",
@@ -30894,7 +30903,19 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 15
+      "popularRank": 16
+    },
+    {
+      "id": "EP1805-PPSA12544_00-HKSILKSONGPS5000",
+      "title": "Hollow Knight: Silksong",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2503/14c0b1d06ddbaafdac2278c174229e52b7863a2806a2e894.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP1805-PPSA12544_00-HKSILKSONGPS5000",
+      "originalPrice": 649,
+      "discountPrice": 649,
+      "currency": "UAH",
+      "isDeal": false,
+      "isPopular": true,
+      "popularRank": 20
     },
     {
       "id": "EP4497-PPSA04027_00-00000000000000N1",
@@ -30906,7 +30927,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 20
+      "popularRank": 21
     },
     {
       "id": "ps_essential_tony-hawk-s-pro-skater-3-4-cross-gen-edition",
