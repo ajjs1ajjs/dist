@@ -30,6 +30,6 @@ export default {
 
   // Смок-тест доступності воркера (секретів не торкається).
   async fetch() {
-    return new Response('ok');
+    return Response.json({ ok: true, service: 'sales-cron', now: new Date().toISOString() });
   },
 };

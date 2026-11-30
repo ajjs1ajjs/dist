@@ -31,6 +31,7 @@ jobs:
           node --test scripts/sync-hub.test.mjs scripts/hub-browser.test.mjs
           node scripts/sync-hub.mjs --check-catalog
           node scripts/validate-sales-worker.mjs
+          node scripts/validate-sales-outbox.mjs
         env:
           SITE_DIR: /tmp/no-site-here
       - name: Check installer shell syntax
