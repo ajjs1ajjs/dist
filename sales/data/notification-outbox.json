@@ -14910,6 +14910,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-11-30T19:00:52.739Z"
+    },
+    {
+      "id": "f46571a254a2fc76c37269a4",
+      "createdAt": "2026-11-30T19:59:27.779Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n🎮 <b>The Spell Brigade</b>\n🏷️ Знижка: <b>-55%</b>\n💰 Ціна: <s>280 грн</s> ➡️ <b>126 грн</b>\n👍 Відгуки: <b>82%</b> (16K)\n\n#steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/ca970f03430be0e1274ad76d31771c631b7d1208/capsule_616x353_alt_assets_5.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2904000"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2904000",
+          "entry": {
+            "title": "The Spell Brigade",
+            "price": 126,
+            "percent": 55,
+            "timestamp": "2026-11-30T19:59:27.779Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "09dbcc63c8058e607372bfff",
+      "createdAt": "2026-11-30T19:59:27.779Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Hotel Architect</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>620 грн</s> ➡️ <b>434 грн</b>\n👍 Відгуки: <b>94%</b> (2.3K)\n\n#steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602000/b60aa032bee824e16650ec6f83c9a4c213becc28/capsule_616x353_alt_assets_10.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1602000"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1602000",
+          "entry": {
+            "title": "Hotel Architect",
+            "price": 434,
+            "percent": 30,
+            "timestamp": "2026-11-30T19:59:27.779Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
