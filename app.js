@@ -29,6 +29,35 @@
     'faq.a1', 'faq.a4', 'faq.a5', 'faq.a6',
     'contact.note',
   ]);
+  function sanitizeHtml(html) {
+    if (typeof DOMParser === 'undefined') return html;
+    const doc = new DOMParser().parseFromString(String(html), 'text/html');
+    const allowedTags = new Set(['A', 'LI', 'STRONG', 'BR', 'UL', 'OL', 'P']);
+    const allowedAttrs = { A: new Set(['href', 'target', 'rel']) };
+    const walk = (node) => {
+      for (const child of [...node.childNodes]) {
+        if (child.nodeType === 1) {
+          if (!allowedTags.has(child.nodeName)) {
+            node.replaceChild(document.createTextNode(child.textContent || ''), child);
+          } else {
+            for (const attr of [...child.attributes]) {
+              if (!allowedAttrs[child.nodeName]?.has(attr.name)) child.removeAttribute(attr.name);
+            }
+            if (child.nodeName === 'A') {
+              const href = child.getAttribute('href') || '';
+              if (!/^(https?:|mailto:|tel:|#)/i.test(href)) child.removeAttribute('href');
+              if (child.getAttribute('target') === '_blank' && child.getAttribute('rel') !== 'noopener') {
+                child.setAttribute('rel', 'noopener');
+              }
+            }
+            walk(child);
+          }
+        }
+      }
+    };
+    walk(doc.body);
+    return doc.body.innerHTML;
+  }
   const interpolate = (value, el) => String(value)
     .replace(/\{year\}/g, String(new Date().getFullYear()))
     .replace(/\{name\}/g, el?.dataset?.i18nName || '');
@@ -64,7 +93,7 @@
       const k = el.dataset.i18n;
       if (dict[k] !== undefined) {
         const val = interpolate(dict[k], el);
-        if (HTML_I18N_KEYS.has(k)) el.innerHTML = val;
+        if (HTML_I18N_KEYS.has(k)) el.innerHTML = sanitizeHtml(val);
         else el.textContent = val;
       }
     });
