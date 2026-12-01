@@ -2877,9 +2877,10 @@
           }
         }
       ],
-      "status": "sending",
+      "status": "blocked",
       "attempts": 1,
-      "claimedAt": "2026-12-01T17:00:43.228Z"
+      "claimedAt": "2026-12-01T17:00:43.228Z",
+      "lastError": "Telegram send failed: HTTP 403"
     }
   ]
 }
