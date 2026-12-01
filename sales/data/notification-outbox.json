@@ -2,42 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "da6f3c983d287e890d1e7de7",
-      "createdAt": "2026-11-28T21:00:32.801Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Brick by Brick: Tidy Up the Small Town!</b>\n🏷️ Знижка: <b>-38%</b>\n💰 Ціна: <s>195 грн</s> ➡️ <b>120 грн</b>\n👍 Відгуки: <b>90%</b> (1.7K)\n\n#steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/be37a62a3c574086f8b69b5497cd9d8ff9d4e769/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/5228920"
-            },
-            {
-              "text": "🌐 Всі знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_discount_5228920",
-          "entry": {
-            "title": "Brick by Brick: Tidy Up the Small Town!",
-            "price": 120,
-            "percent": 38,
-            "timestamp": "2026-11-28T21:00:32.801Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-11-28T21:00:39.259Z"
-    },
-    {
       "id": "5af0b770f1cb77add350a36d",
       "createdAt": "2026-11-29T02:00:27.834Z",
       "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Chained Beasts</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>430 грн</s> ➡️ <b>279 грн</b>\n👍 Відгуки: <b>86%</b> (1.5K)\n\n#steam #знижки",
@@ -3020,6 +2984,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-01T18:14:04.547Z"
+    },
+    {
+      "id": "b006b5b769a71b89478d4e7d",
+      "createdAt": "2026-12-01T21:00:38.453Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Granblue Fantasy: Relink</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>1 599 грн</s> ➡️ <b>1 039 грн</b>\n👍 Відгуки: <b>89%</b> (42K)\n\n#steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/561059b191bc92de2409a0b6ebde56620ce66043/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/881020"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_881020",
+          "entry": {
+            "title": "Granblue Fantasy: Relink",
+            "price": 1039,
+            "percent": 35,
+            "timestamp": "2026-12-01T21:00:38.453Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }

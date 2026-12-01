@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-01T20:00:35.035Z",
+  "lastUpdated": "2026-12-01T21:00:38.453Z",
   "sourceUpdates": {
-    "steam": "2026-12-01T20:00:35.035Z",
-    "gamepass": "2026-12-01T20:00:35.035Z",
-    "playstation": "2026-12-01T20:00:35.035Z"
+    "steam": "2026-12-01T21:00:38.453Z",
+    "gamepass": "2026-12-01T21:00:38.453Z",
+    "playstation": "2026-12-01T21:00:38.453Z"
   },
   "priceHistory": {
     "2600": [
@@ -6607,6 +6607,13 @@
         "currency": "UAH"
       }
     ],
+    "881020": [
+      {
+        "date": "2026-12-01",
+        "price": 1039,
+        "currency": "UAH"
+      }
+    ],
     "885970": [
       {
         "date": "2026-11-16",
@@ -9499,6 +9506,11 @@
       },
       {
         "date": "2026-11-24",
+        "price": 239,
+        "currency": "UAH"
+      },
+      {
+        "date": "2026-12-01",
         "price": 239,
         "currency": "UAH"
       }
@@ -28863,7 +28875,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 17,
+      "popularRank": 20,
       "reviewCount": 263497,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
@@ -28937,23 +28949,6 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "2124490",
-      "title": "SILENT HILL 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/capsule_616x353.jpg",
-      "originalPrice": 1315,
-      "discountPrice": 368,
-      "discountPercent": 72,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2124490",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 28,
-      "reviewCount": 45325,
-      "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "3010850",
       "title": "Gears of War: E-Day",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/976e1a03f1dd94a80d962fdd734efe0d79b407f4/capsule_616x353.jpg",
@@ -28965,10 +28960,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 30,
+      "popularRank": 27,
       "reviewCount": 12907,
       "reviewPercent": 73,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "2124490",
+      "title": "SILENT HILL 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/capsule_616x353.jpg",
+      "originalPrice": 1315,
+      "discountPrice": 368,
+      "discountPercent": 72,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2124490",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 29,
+      "reviewCount": 45362,
+      "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "2904000",
@@ -28983,25 +28995,8 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 31,
-      "reviewCount": 16441,
+      "reviewCount": 16482,
       "reviewPercent": 82,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "281990",
-      "title": "Stellaris",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/35a374c1cff7568b1442a9130f5c659b29177768/capsule_616x353_alt_assets_15.jpg",
-      "originalPrice": 1349,
-      "discountPrice": 404,
-      "discountPercent": 70,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/281990",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 32,
-      "reviewCount": 140374,
-      "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -29016,26 +29011,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 34,
+      "popularRank": 32,
       "reviewCount": 324114,
       "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "374320",
-      "title": "DARK SOULS™ III",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/capsule_616x353.jpg",
-      "originalPrice": 990,
-      "discountPrice": 495,
-      "discountPercent": 50,
+      "id": "281990",
+      "title": "Stellaris",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/35a374c1cff7568b1442a9130f5c659b29177768/capsule_616x353_alt_assets_15.jpg",
+      "originalPrice": 1349,
+      "discountPrice": 404,
+      "discountPercent": 70,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/374320",
+      "url": "https://store.steampowered.com/app/281990",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 35,
-      "reviewCount": 280555,
-      "reviewPercent": 94,
+      "popularRank": 33,
+      "reviewCount": 140374,
+      "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -29050,9 +29045,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 36,
+      "popularRank": 34,
       "reviewCount": 243574,
       "reviewPercent": 93,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "374320",
+      "title": "DARK SOULS™ III",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/capsule_616x353.jpg",
+      "originalPrice": 990,
+      "discountPrice": 495,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/374320",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 36,
+      "reviewCount": 280555,
+      "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -29067,26 +29079,9 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 37,
+      "popularRank": 38,
       "reviewCount": 47352,
       "reviewPercent": 82,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "1401590",
-      "title": "Disney Dreamlight Valley",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/a1a110ca56198e86f785cedf854cb2ebbf3db328/capsule_616x353_alt_assets_11.jpg",
-      "originalPrice": 1199,
-      "discountPrice": 719,
-      "discountPercent": 40,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1401590",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 40,
-      "reviewCount": 22791,
-      "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -29135,22 +29130,6 @@
       "isPopular": false,
       "reviewCount": 278035,
       "reviewPercent": 86,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "1238860",
-      "title": "Battlefield 4™",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238860/capsule_616x353.jpg",
-      "originalPrice": 1199,
-      "discountPrice": 59,
-      "discountPercent": 95,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1238860",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 70197,
-      "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -29373,7 +29352,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 175134,
+      "reviewCount": 175443,
       "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
     },
@@ -29471,6 +29450,22 @@
       "isPopular": false,
       "reviewCount": 241510,
       "reviewPercent": 92,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1237950",
+      "title": "STAR WARS™ Battlefront™ II",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237950/capsule_616x353.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 239,
+      "discountPercent": 80,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1237950",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 88421,
+      "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -29933,23 +29928,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 73751,
-      "reviewPercent": 85,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "921570",
-      "title": "OCTOPATH TRAVELER™",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/921570/capsule_616x353.jpg",
-      "originalPrice": 1600,
-      "discountPrice": 480,
-      "discountPercent": 70,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/921570",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 14193,
+      "reviewCount": 73756,
       "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
     },
@@ -30146,22 +30125,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1113560",
-      "title": "NieR Replicant™ ver.1.22474487139...",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113560/capsule_616x353.jpg",
-      "originalPrice": 1399,
-      "discountPrice": 559,
-      "discountPercent": 60,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1113560",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 21802,
-      "reviewPercent": 88,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "801800",
       "title": "Atomfall",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/801800/90d302bd4bac575300dfa4bcae7531ee1af285c7/capsule_616x353.jpg",
@@ -30173,7 +30136,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 4685,
+      "reviewCount": 4721,
       "reviewPercent": 76,
       "reviewLabel": "переважно схвальні"
     },
@@ -30256,22 +30219,6 @@
       "reviewCount": 24935,
       "reviewPercent": 78,
       "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "1931770",
-      "title": "Chants of Sennaar",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/capsule_616x353.jpg",
-      "originalPrice": 539,
-      "discountPrice": 269,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1931770",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 31916,
-      "reviewPercent": 98,
-      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "945360",
@@ -30536,22 +30483,6 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "3097560",
-      "title": "Liar's Bar",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097560/caada793e3ba27c5c9775c8849d848c637f46afd/capsule_616x353.jpg",
-      "originalPrice": 163,
-      "discountPrice": 97,
-      "discountPercent": 40,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3097560",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 49054,
-      "reviewPercent": 89,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "2104890",
       "title": "RoadCraft",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2104890/27e6f025d930275450ba47ea683fb36055c20e40/capsule_616x353_alt_assets_1.jpg",
@@ -30582,6 +30513,22 @@
       "reviewCount": 161638,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "1401590",
+      "title": "Disney Dreamlight Valley",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/a1a110ca56198e86f785cedf854cb2ebbf3db328/capsule_616x353_alt_assets_11.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 719,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1401590",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 22791,
+      "reviewPercent": 92,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1486920",
@@ -30677,7 +30624,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 23625,
+      "reviewCount": 23626,
       "reviewPercent": 86,
       "reviewLabel": "дуже схвальні"
     },
@@ -30727,6 +30674,22 @@
       "isPopular": false,
       "reviewCount": 79059,
       "reviewPercent": 84,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "881020",
+      "title": "Granblue Fantasy: Relink",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/561059b191bc92de2409a0b6ebde56620ce66043/capsule_616x353.jpg",
+      "originalPrice": 1599,
+      "discountPrice": 1039,
+      "discountPercent": 35,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/881020",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 41646,
+      "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -30826,24 +30789,6 @@
       "reviewCount": 31031,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "2214821",
-      "title": "Atomic Heart - Annihilation Instinct",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2214821/capsule_616x353.jpg",
-      "originalPrice": 169,
-      "discountPrice": 84,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2214821",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "isDlc": true,
-      "parentAppId": "668580",
-      "reviewCount": 1814,
-      "reviewPercent": 70,
-      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "2840100",
@@ -30991,7 +30936,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 1860,
+      "reviewCount": 1869,
       "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
     },
