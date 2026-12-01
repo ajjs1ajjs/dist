@@ -194,30 +194,30 @@ ensure_rust() {
         return 0
     fi
     log "Installing Rust toolchain (rustup) ..."
+    if [ -n "${BCK_RUSTUP_SHA256:-}" ] && [[ ! "$BCK_RUSTUP_SHA256" =~ ^[a-fA-F0-9]{64}$ ]]; then
+        fail "BCK_RUSTUP_SHA256 must be a 64-character hex SHA-256 digest."
+    fi
     if command -v curl >/dev/null 2>&1; then
         curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs -o "$TMPDIR/rustup.sh"
-        test -s "$TMPDIR/rustup.sh"
-        # Verify rustup.sh is a shell script (starts with #!) and not an error page
-        head -n1 "$TMPDIR/rustup.sh" | grep -q "^#!" || fail "rustup.sh download integrity check failed"
-        if [ -n "${BCK_RUSTUP_SHA256:-}" ]; then
-            echo "$BCK_RUSTUP_SHA256  $TMPDIR/rustup.sh" | sha256sum -c - || fail "rustup.sh SHA256 mismatch (BCK_RUSTUP_SHA256)"
-            log "rustup.sh SHA256 verified"
-        else
-            warn "BCK_RUSTUP_SHA256 not set — skipping exact-hash pin (shebang check only)"
-        fi
-        sh "$TMPDIR/rustup.sh" -y --profile minimal --default-toolchain stable
     elif command -v wget >/dev/null 2>&1; then
         wget -q --secure-protocol=TLSv1_2 https://sh.rustup.rs -O "$TMPDIR/rustup.sh"
-        test -s "$TMPDIR/rustup.sh"
-        head -n1 "$TMPDIR/rustup.sh" | grep -q "^#!" || fail "rustup.sh download integrity check failed"
-        if [ -n "${BCK_RUSTUP_SHA256:-}" ]; then
-            echo "$BCK_RUSTUP_SHA256  $TMPDIR/rustup.sh" | sha256sum -c - || fail "rustup.sh SHA256 mismatch (BCK_RUSTUP_SHA256)"
-            log "rustup.sh SHA256 verified"
-        fi
-        sh "$TMPDIR/rustup.sh" -y --profile minimal --default-toolchain stable
     else
         fail "Need curl or wget to install Rust"
     fi
+    test -s "$TMPDIR/rustup.sh"
+    # Verify rustup.sh is a shell script (starts with #!) and looks like rustup, not an error page
+    head -n1 "$TMPDIR/rustup.sh" | grep -q "^#!" || fail "rustup.sh download integrity check failed"
+    grep -q "rustup-init" "$TMPDIR/rustup.sh" || fail "rustup.sh content check failed"
+    if [ -n "${BCK_RUSTUP_SHA256:-}" ]; then
+        printf '%s  %s\n' "$BCK_RUSTUP_SHA256" "$TMPDIR/rustup.sh" | sha256sum -c - || fail "rustup.sh SHA256 mismatch (BCK_RUSTUP_SHA256)"
+        log "rustup.sh SHA256 verified"
+    elif [ "${BCK_REQUIRE_RUSTUP_SHA256:-0}" = "1" ]; then
+        fail "BCK_REQUIRE_RUSTUP_SHA256=1 requires BCK_RUSTUP_SHA256 to be set."
+    else
+        warn "BCK_RUSTUP_SHA256 not set — skipping exact-hash pin (shebang + rustup-init check only)"
+    fi
+    sh "$TMPDIR/rustup.sh" -y --profile minimal --default-toolchain stable
+    rm -f -- "$TMPDIR/rustup.sh"
     # Source the environment so `cargo` is on PATH for this session.
     # shellcheck disable=SC1091
     if [ -f "$HOME/.cargo/env" ]; then

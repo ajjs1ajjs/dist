@@ -53,8 +53,16 @@ PG_DB_NAME="${PYMON_PG_DATABASE:-pymon}"
 PG_DB_USER="${PYMON_PG_USER:-pymon}"
 PG_DB_NAME="$(printf '%s' "$PG_DB_NAME" | tr -cd 'A-Za-z0-9_')"
 PG_DB_USER="$(printf '%s' "$PG_DB_USER" | tr -cd 'A-Za-z0-9_')"
+if [ -z "$PG_DB_NAME" ] || [ -z "$PG_DB_USER" ]; then
+    echo "ERROR: PYMON_PG_DATABASE and PYMON_PG_USER must contain alphanumeric or underscore characters."
+    exit 1
+fi
 PG_DB_HOST="${PYMON_PG_HOST:-127.0.0.1}"
 PG_DB_PORT="${PYMON_PG_PORT:-5432}"
+if ! printf '%s' "$PG_DB_PORT" | grep -qE '^[0-9]+$' || [ "$PG_DB_PORT" -lt 1 ] || [ "$PG_DB_PORT" -gt 65535 ]; then
+    echo "ERROR: Invalid PYMON_PG_PORT '$PG_DB_PORT'."
+    exit 1
+fi
 PG_PASSWORD="${PYMON_PG_PASSWORD:-}"
 PG_PASSWORD_FILE="$CONFIG_DIR/postgres_password.txt"
 
@@ -157,12 +165,28 @@ provision_postgres() {
         echo "ERROR: не вдалося згенерувати пароль PostgreSQL."
         exit 1
     fi
+    case "$PG_PASSWORD" in
+        *$'\n'*|*$'\r'*)
+            echo "ERROR: PYMON_PG_PASSWORD не може містити перенесення рядка."
+            exit 1
+            ;;
+    esac
+
+    local pg_password_sql pg_password_uri
+    pg_password_sql="${PG_PASSWORD//\'/\'\'}"
+    if command -v python3 >/dev/null 2>&1; then
+        pg_password_uri="$(PG_PW_RAW="$PG_PASSWORD" python3 -c 'import os, urllib.parse; print(urllib.parse.quote(os.environ["PG_PW_RAW"], safe=""))')"
+    else
+        pg_password_uri="$(PG_PW_RAW="$PG_PASSWORD" LC_ALL=C awk 'BEGIN{for(n=0;n<256;n++)ord[sprintf("%c",n)]=n; s=ENVIRON["PG_PW_RAW"]; for(i=1;i<=length(s);i++){c=substr(s,i,1);if(c~/[A-Za-z0-9_.~-]/){printf "%s",c}else{printf "%%%02X",ord[c]}}}')"
+    fi
 
     role_exists="$(sudo -u postgres psql -tAc "SELECT 1 FROM pg_roles WHERE rolname='${PG_DB_USER}'" 2>/dev/null || true)"
     if [ "$role_exists" = "1" ]; then
-        sudo -u postgres psql -v ON_ERROR_STOP=1 -c "ALTER ROLE \"${PG_DB_USER}\" WITH LOGIN PASSWORD '${PG_PASSWORD}'" >/dev/null
+        printf "SET standard_conforming_strings = on;\nALTER ROLE \"%s\" WITH LOGIN PASSWORD '%s';\n" "$PG_DB_USER" "$pg_password_sql" \
+            | sudo -u postgres psql -v ON_ERROR_STOP=1 -q -f - >/dev/null
     else
-        sudo -u postgres psql -v ON_ERROR_STOP=1 -c "CREATE ROLE \"${PG_DB_USER}\" LOGIN PASSWORD '${PG_PASSWORD}'" >/dev/null
+        printf "SET standard_conforming_strings = on;\nCREATE ROLE \"%s\" LOGIN PASSWORD '%s';\n" "$PG_DB_USER" "$pg_password_sql" \
+            | sudo -u postgres psql -v ON_ERROR_STOP=1 -q -f - >/dev/null
     fi
 
     db_exists="$(sudo -u postgres psql -tAc "SELECT 1 FROM pg_database WHERE datname='${PG_DB_NAME}'" 2>/dev/null || true)"
@@ -170,7 +194,7 @@ provision_postgres() {
         sudo -u postgres psql -v ON_ERROR_STOP=1 -c "CREATE DATABASE \"${PG_DB_NAME}\" OWNER \"${PG_DB_USER}\"" >/dev/null
     fi
 
-    DB_DSN="postgres://${PG_DB_USER}:${PG_PASSWORD}@${PG_DB_HOST}:${PG_DB_PORT}/${PG_DB_NAME}?sslmode=disable"
+    DB_DSN="postgres://${PG_DB_USER}:${pg_password_uri}@${PG_DB_HOST}:${PG_DB_PORT}/${PG_DB_NAME}?sslmode=disable"
     mkdir -p "$CONFIG_DIR"
     printf '%s\n' "$PG_PASSWORD" > "$PG_PASSWORD_FILE"
     chmod 600 "$PG_PASSWORD_FILE"
@@ -180,28 +204,75 @@ provision_postgres() {
 
 apply_storage_config() {
     chmod 600 "$CONFIG_FILE"
-    local dsn_esc
-    dsn_esc="$(printf '%s' "$DB_DSN" | sed 's/[\\&|]/\\&/g')"
-    if grep -q '^[[:space:]]*backend:' "$CONFIG_FILE"; then
-        sed -i "s|^\([[:space:]]*\)backend:.*|\1backend: ${EFFECTIVE_BACKEND}|" "$CONFIG_FILE"
-    else
-        sed -i "/^storage:/a\\  backend: ${EFFECTIVE_BACKEND}" "$CONFIG_FILE"
-    fi
-    if [ "$EFFECTIVE_BACKEND" = "postgres" ]; then
-        if grep -q '^[[:space:]]*dsn:' "$CONFIG_FILE"; then
-            sed -i "s|^\([[:space:]]*\)dsn:.*|\1dsn: ${dsn_esc}|" "$CONFIG_FILE"
-        else
-            sed -i "/^[[:space:]]*backend:/a\\  dsn: ${dsn_esc}" "$CONFIG_FILE"
-        fi
-    fi
-    if grep -q '^[[:space:]]*data_dir:' "$CONFIG_FILE"; then
-        sed -i "s|^\([[:space:]]*\)data_dir:.*|\1data_dir: ${DATA_DIR}|" "$CONFIG_FILE"
-    else
-        sed -i "/^[[:space:]]*backend:/a\\  data_dir: ${DATA_DIR}" "$CONFIG_FILE"
-    fi
-    if ! grep -q '^[[:space:]]*rollup_retention_days:' "$CONFIG_FILE"; then
-        sed -i "/^[[:space:]]*retention_hours:/a\\  rollup_retention_days: 90" "$CONFIG_FILE"
-    fi
+    case "$DB_DSN" in
+        *$'\n'*|*$'\r'*)
+            echo "ERROR: DB_DSN не може містити перенесення рядка."
+            exit 1
+            ;;
+    esac
+    local dsn_yaml tmp_cfg
+    dsn_yaml="'${DB_DSN//\'/\'\'}'"
+    tmp_cfg="$(mktemp "${CONFIG_FILE}.XXXXXX")"
+    chmod 600 "$tmp_cfg"
+    PYMON_CFG_BACKEND="$EFFECTIVE_BACKEND" \
+    PYMON_CFG_DSN="$dsn_yaml" \
+    PYMON_CFG_DATA_DIR="$DATA_DIR" \
+    awk \
+    -v has_backend="$(grep -q '^[[:space:]]*backend:' "$CONFIG_FILE" && echo 1 || echo 0)" \
+    -v has_dsn="$(grep -q '^[[:space:]]*dsn:' "$CONFIG_FILE" && echo 1 || echo 0)" \
+    -v has_data_dir="$(grep -q '^[[:space:]]*data_dir:' "$CONFIG_FILE" && echo 1 || echo 0)" \
+    -v has_rollup="$(grep -q '^[[:space:]]*rollup_retention_days:' "$CONFIG_FILE" && echo 1 || echo 0)" \
+    '
+        function indent_of(line,   m) { match(line, /^[[:space:]]*/); return substr(line, 1, RLENGTH) }
+        {
+            if ($0 ~ /^[[:space:]]*backend:/) {
+                ind = indent_of($0)
+                print ind "backend: " ENVIRON["PYMON_CFG_BACKEND"]
+                seen_backend = 1
+                if (ENVIRON["PYMON_CFG_BACKEND"] == "postgres" && !inserted_dsn && !has_dsn) {
+                    print ind "dsn: " ENVIRON["PYMON_CFG_DSN"]
+                    inserted_dsn = 1
+                }
+                next
+            }
+            if ($0 ~ /^[[:space:]]*dsn:/) {
+                if (ENVIRON["PYMON_CFG_BACKEND"] == "postgres") {
+                    print indent_of($0) "dsn: " ENVIRON["PYMON_CFG_DSN"]
+                } else {
+                    print $0
+                }
+                seen_dsn = 1
+                next
+            }
+            if ($0 ~ /^[[:space:]]*data_dir:/) {
+                print indent_of($0) "data_dir: " ENVIRON["PYMON_CFG_DATA_DIR"]
+                seen_data_dir = 1
+                next
+            }
+            if ($0 ~ /^[[:space:]]*rollup_retention_days:/) {
+                seen_rollup = 1
+            }
+            print $0
+            if ($0 ~ /^storage:[[:space:]]*$/ && !has_backend) {
+                print "  backend: " ENVIRON["PYMON_CFG_BACKEND"]
+                if (ENVIRON["PYMON_CFG_BACKEND"] == "postgres" && !has_dsn) {
+                    print "  dsn: " ENVIRON["PYMON_CFG_DSN"]
+                    seen_dsn = 1
+                }
+                if (!has_data_dir) {
+                    print "  data_dir: " ENVIRON["PYMON_CFG_DATA_DIR"]
+                    seen_data_dir = 1
+                }
+                seen_backend = 1
+            }
+            if ($0 ~ /^[[:space:]]*retention_hours:/ && !has_rollup) {
+                print indent_of($0) "rollup_retention_days: 90"
+                seen_rollup = 1
+            }
+        }
+    ' "$CONFIG_FILE" > "$tmp_cfg"
+    mv -f "$tmp_cfg" "$CONFIG_FILE"
+    chmod 600 "$CONFIG_FILE"
 }
 
 # --- Detect existing installation -------------------------------------------

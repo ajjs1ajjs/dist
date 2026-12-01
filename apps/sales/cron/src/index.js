@@ -19,6 +19,7 @@ export default {
           'User-Agent': 'sales-cron-worker',
         },
         body: JSON.stringify({ ref: 'main' }),
+        signal: AbortSignal.timeout(10_000),
       },
     );
     if (!res.ok) {

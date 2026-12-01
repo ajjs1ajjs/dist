@@ -38,6 +38,31 @@ test('detail pages load the release manifest and update only accepted releases',
   assert.equal(complete.link.href, url);
 });
 
+test('manifest URL falls back safely for subpath hosting when currentScript is unavailable', async () => {
+  const calls = [];
+  for (const href of ['https://ajjs1ajjs.github.io/dist/', 'https://ajjs1ajjs.github.io/dist/p/bck/']) {
+    const u = new URL(href);
+    const ctx = {
+      URL,
+      document: { currentScript: null, querySelector: () => null },
+      location: { href: u.href, pathname: u.pathname },
+      sessionStorage: { getItem() { return null; }, setItem() {} },
+      $$: () => [],
+      fetch: async (url) => {
+        calls.push(String(url));
+        return { ok: true, json: async () => ({ schemaVersion: 1, latest: {} }) };
+      },
+    };
+    vm.createContext(ctx);
+    vm.runInContext(source.slice(start, end) + '\nglobalThis.run = syncLatestReleases;', ctx);
+    await ctx.run();
+  }
+  assert.deepEqual(calls, [
+    'https://ajjs1ajjs.github.io/dist/releases.json',
+    'https://ajjs1ajjs.github.io/dist/releases.json',
+  ]);
+});
+
 test('buy modal opens via HTMLDialogElement and filter counts populate without {n}', () => {
   const listeners = [];
   const noop = () => {};

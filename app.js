@@ -557,10 +557,18 @@
     return 0;
   }
 
+  function resolveManifestUrl() {
+    const scriptSrc = document.currentScript?.src
+      || (typeof document.querySelector === 'function' ? document.querySelector('script[src*="app.js"]')?.src : null);
+    if (scriptSrc) return new URL('./releases.json', scriptSrc).href;
+    const isDetailPage = typeof location !== 'undefined' && /\/p\/[^/]+\/?$/.test(location.pathname || '');
+    const rel = isDetailPage ? '../../releases.json' : './releases.json';
+    if (typeof location !== 'undefined' && location.href) return new URL(rel, location.href).href;
+    return rel;
+  }
+
   async function syncLatestReleases() {
-    const manifestUrl = document.currentScript?.src
-      ? new URL('./releases.json', document.currentScript.src).href
-      : '/releases.json';
+    const manifestUrl = resolveManifestUrl();
     const CACHE_KEY = 'dist_latest_manifest_v1';
     let latest = null;
     try {
