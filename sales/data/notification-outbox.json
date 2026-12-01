@@ -3092,6 +3092,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-01T22:00:47.577Z"
+    },
+    {
+      "id": "c571a0f3ffe89db1300a9716",
+      "createdAt": "2026-12-01T23:00:34.507Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>YAPYAP</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>225 грн</s> ➡️ <b>157 грн</b>\n👍 Відгуки: <b>83%</b> (9.8K)\n\n#steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834090/d0041d2498bb233f73f121a811cc456467b01bd3/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/3834090"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_3834090",
+          "entry": {
+            "title": "YAPYAP",
+            "price": 157,
+            "percent": 30,
+            "timestamp": "2026-12-01T23:00:34.507Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
