@@ -3020,6 +3020,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-01T21:00:44.970Z"
+    },
+    {
+      "id": "bf901c5a209f9c3f6d7321f6",
+      "createdAt": "2026-12-01T22:00:36.650Z",
+      "text": "🔥 <b>ПОПУЛЯРНЕ У PC GAME PASS!</b>\n\n🎮 <b>DOOM: The Dark Ages</b>\n🔥 Топ популярних у PC Game Pass\n🏷️ Знижка на покупку: <b>-50%</b> (<s>1 490 грн</s> ➡️ <b>745 грн</b>)\n<i>BECOME THE SLAYER IN A MEDIEVAL WAR AGAINST HELL DOOM: The Dark Ages is the prequel to the critically acclaimed DOOM (2016) and DOOM Eterna…</i>\n\n#gamepass #pc #топ",
+      "photoUrl": "https://store-images.s-microsoft.com/image/apps.33609.14239344665439398.f72b7e9e-0a95-4e76-b1e3-8989c4d70e2e.eb5bff7c-1207-4e80-99d8-0e1cd50f04ea",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🎮 Відкрити в Xbox Store",
+              "url": "https://www.xbox.com/uk-UA/games/store/doom-the-dark-ages/9PH9X0760B0T"
+            },
+            {
+              "text": "🌐 Сайт",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "gamepass_popular_9PH9X0760B0T",
+          "entry": {
+            "title": "DOOM: The Dark Ages",
+            "price": 0,
+            "percent": 0,
+            "timestamp": "2026-12-01T22:00:36.650Z",
+            "type": "gamepass"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "ab11a72a7c5c5a9632433105",
+      "createdAt": "2026-12-01T22:00:36.650Z",
+      "text": "🏷️ <b>ЗНИЖКА НА ХІТ У GAME PASS / XBOX!</b>\n\n🎮 <b>DOOM: The Dark Ages</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>1 490 грн</s> ➡️ <b>745 грн</b>\n✅ Також у підписці PC Game Pass\n<i>BECOME THE SLAYER IN A MEDIEVAL WAR AGAINST HELL DOOM: The Dark Ages is the prequel to the critically acclaimed DOOM (2…</i>\n\n#gamepass #xbox #знижки",
+      "photoUrl": "https://store-images.s-microsoft.com/image/apps.33609.14239344665439398.f72b7e9e-0a95-4e76-b1e3-8989c4d70e2e.eb5bff7c-1207-4e80-99d8-0e1cd50f04ea",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Xbox Store",
+              "url": "https://www.xbox.com/uk-UA/games/store/doom-the-dark-ages/9PH9X0760B0T"
+            },
+            {
+              "text": "🌐 Сайт",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "gamepass_deal_9PH9X0760B0T",
+          "entry": {
+            "title": "DOOM: The Dark Ages",
+            "price": 745,
+            "percent": 50,
+            "timestamp": "2026-12-01T22:00:36.650Z",
+            "type": "gamepass_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
