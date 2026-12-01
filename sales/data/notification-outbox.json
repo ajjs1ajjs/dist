@@ -2917,6 +2917,108 @@
       "attempts": 1,
       "claimedAt": "2026-12-01T18:00:39.900Z",
       "lastError": "Telegram send failed: HTTP 403"
+    },
+    {
+      "id": "de9c5a3bea19d9c7269c4ce5",
+      "createdAt": "2026-12-01T18:13:51.204Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n🎮 <b>My Time at Sandrock</b>\n🏷️ Знижка: <b>-70%</b>\n💰 Ціна: <s>849 грн</s> ➡️ <b>254 грн</b>\n👍 Відгуки: <b>88%</b> (24K)\n\n#steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1084600"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1084600",
+          "entry": {
+            "title": "My Time at Sandrock",
+            "price": 254,
+            "percent": 70,
+            "timestamp": "2026-12-01T18:13:51.204Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "cd8551becb27590d94c3bd39",
+      "createdAt": "2026-12-01T18:13:51.204Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Liar&#39;s Bar</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>163 грн</s> ➡️ <b>97 грн</b>\n👍 Відгуки: <b>89%</b> (49K)\n\n#steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097560/caada793e3ba27c5c9775c8849d848c637f46afd/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/3097560"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_3097560",
+          "entry": {
+            "title": "Liar's Bar",
+            "price": 97,
+            "percent": 40,
+            "timestamp": "2026-12-01T18:13:51.204Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "0895f859d0977b0def492467",
+      "createdAt": "2026-12-01T18:13:51.204Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Necesse</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>249 грн</s> ➡️ <b>161 грн</b>\n👍 Відгуки: <b>92%</b> (25K)\n\n#steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1169040/60c32da294b9793ffbc1f57b47314ffff0227a68/capsule_616x353_alt_assets_8.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1169040"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1169040",
+          "entry": {
+            "title": "Necesse",
+            "price": 161,
+            "percent": 35,
+            "timestamp": "2026-12-01T18:13:51.204Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
