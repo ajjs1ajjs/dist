@@ -2670,6 +2670,108 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-01T08:01:19.817Z"
+    },
+    {
+      "id": "bd5d49bd66c10ce042664409",
+      "createdAt": "2026-12-01T09:00:31.687Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Devil May Cry 5 Special Edition</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>1 199 грн</s> ➡️ <b>299,75 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1710/cg4NptGK2ie69Z7HDYA9any2.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP0102-PPSA01443_00-DMC5SE0000000001"
+            },
+            {
+              "text": "🌐 Сайт",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_EP0102-PPSA01443_00-DMC5SE0000000001",
+          "entry": {
+            "title": "Devil May Cry 5 Special Edition",
+            "price": 299.75,
+            "percent": 75,
+            "timestamp": "2026-12-01T09:00:31.687Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "8e6b7d941afffb1c0d112efc",
+      "createdAt": "2026-12-01T09:00:31.687Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>JDM: Japanese Drift Master</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>1 109 грн</s> ➡️ <b>443,6 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0912/f83ec0a4892acb78a2be7434198c028b305833eb3e040bbb.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/UP8448-PPSA34032_00-0232861597218634"
+            },
+            {
+              "text": "🌐 Сайт",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_UP8448-PPSA34032_00-0232861597218634",
+          "entry": {
+            "title": "JDM: Japanese Drift Master",
+            "price": 443.6,
+            "percent": 60,
+            "timestamp": "2026-12-01T09:00:31.687Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "7b08f17d64a89abddac7f1a2",
+      "createdAt": "2026-12-01T09:00:31.687Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Hunt: Showdown 1896</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>999 грн</s> ➡️ <b>399,6 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0715/d6ebe6250c053e0a996959b6244245d7f751a0feeed87b17.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP4291-PPSA16357_00-0286411811680806"
+            },
+            {
+              "text": "🌐 Сайт",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_EP4291-PPSA16357_00-0286411811680806",
+          "entry": {
+            "title": "Hunt: Showdown 1896",
+            "price": 399.6,
+            "percent": 60,
+            "timestamp": "2026-12-01T09:00:31.687Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
