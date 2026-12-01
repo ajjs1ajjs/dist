@@ -2842,8 +2842,9 @@
           }
         }
       ],
-      "status": "pending",
-      "attempts": 0
+      "status": "sending",
+      "attempts": 1,
+      "claimedAt": "2026-12-01T13:00:41.523Z"
     }
   ]
 }
