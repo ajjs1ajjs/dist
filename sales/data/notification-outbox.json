@@ -3519,6 +3519,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-02T11:00:38.209Z"
+    },
+    {
+      "id": "372c8b29a402067d6f0d58ff",
+      "createdAt": "2026-12-02T15:00:38.425Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Barotrauma</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>749 грн</s> ➡️ <b>374 грн</b>\n👍 Відгуки: <b>94%</b> (64K)\n\n#steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/c917f7c22de3b18e5ed284f6aa0cba2dd7c77dfc/capsule_616x353_alt_assets_23.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/602960"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_602960",
+          "entry": {
+            "title": "Barotrauma",
+            "price": 374,
+            "percent": 50,
+            "timestamp": "2026-12-02T15:00:38.425Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "2cd47a0812466ccc04c377e7",
+      "createdAt": "2026-12-02T15:00:38.425Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Groundwork Simulator</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>530 грн</s> ➡️ <b>371 грн</b>\n👍 Відгуки: <b>79%</b> (1.4K)\n\n#steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306540/76218ea54c03972678e05b56b3bad5e8df016914/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/5306540"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_5306540",
+          "entry": {
+            "title": "Groundwork Simulator",
+            "price": 371,
+            "percent": 30,
+            "timestamp": "2026-12-02T15:00:38.425Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
