@@ -3128,6 +3128,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-01T23:00:40.180Z"
+    },
+    {
+      "id": "dc9919bb53bda1291dc9537d",
+      "createdAt": "2026-12-02T00:00:35.859Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Rivals of Aether II</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>300 грн</b>\n👍 Відгуки: <b>78%</b> (7.2K)\n\n#steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2217000/126ea6c3432963fa91387baca90a6c918c0f44bf/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2217000"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_2217000",
+          "entry": {
+            "title": "Rivals of Aether II",
+            "price": 300,
+            "percent": 50,
+            "timestamp": "2026-12-02T00:00:35.859Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
