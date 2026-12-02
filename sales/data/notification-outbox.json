@@ -3799,6 +3799,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-02T19:00:57.001Z"
+    },
+    {
+      "id": "c3ac376af11028c8548b37a0",
+      "createdAt": "2026-12-02T20:00:51.382Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Golf With Your Friends</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>1 165 грн</s> ➡️ <b>116 грн</b>\n👍 Відгуки: <b>88%</b> (51K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431240/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/431240"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_431240",
+          "entry": {
+            "title": "Golf With Your Friends",
+            "price": 116,
+            "percent": 90,
+            "timestamp": "2026-12-02T20:00:51.382Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "0c7d8359254dd001eb6b46ed",
+      "createdAt": "2026-12-02T20:00:51.382Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM!</b>\n\n🎮 <b>Assetto Corsa Competizione - 24H Nürburgring Pack</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>272 грн</s> ➡️ <b>136 грн</b>\n👍 Відгуки: <b>96%</b> (432)\n\n#steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700610/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/2700610"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_dlc_2700610",
+          "entry": {
+            "title": "Assetto Corsa Competizione - 24H Nürburgring Pack",
+            "price": 136,
+            "percent": 50,
+            "timestamp": "2026-12-02T20:00:51.382Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
