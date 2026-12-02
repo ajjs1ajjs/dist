@@ -3484,6 +3484,40 @@
       "attempts": 1,
       "claimedAt": "2026-12-02T08:00:35.140Z",
       "lastError": "Telegram send failed: fetch failed"
+    },
+    {
+      "id": "e2a526fbe1ed4c76636cd8fb",
+      "createdAt": "2026-12-02T11:00:31.132Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>隐藏真探</b>\n🏷️ Знижка: <b>-25%</b>\n💰 Ціна: <s>580 грн</s> ➡️ <b>435 грн</b>\n👍 Відгуки: <b>99%</b> (238)\n\n#steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647220/54e78b84a8592a8dc7dc28f46dcac1dda36b0065/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1647220"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1647220",
+          "entry": {
+            "title": "隐藏真探",
+            "price": 435,
+            "percent": 25,
+            "timestamp": "2026-12-02T11:00:31.132Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
