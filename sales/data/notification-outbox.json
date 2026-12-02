@@ -3589,6 +3589,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-02T15:00:54.482Z"
+    },
+    {
+      "id": "658d08688cc0a79ad7dd07d5",
+      "createdAt": "2026-12-02T16:00:44.438Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Across the Obelisk</b>\n🏷️ Знижка: <b>-65%</b>\n💰 Ціна: <s>489 грн</s> ➡️ <b>171 грн</b>\n👍 Відгуки: <b>80%</b> (11K)\n\n#steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1385380"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1385380",
+          "entry": {
+            "title": "Across the Obelisk",
+            "price": 171,
+            "percent": 65,
+            "timestamp": "2026-12-02T16:00:44.438Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
