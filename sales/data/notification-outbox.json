@@ -3200,6 +3200,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-02T02:00:45.637Z"
+    },
+    {
+      "id": "5204084d42b187348857dc45",
+      "createdAt": "2026-12-02T03:00:36.416Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>The Dark Pictures Anthology: Little Hope PS4 &amp; PS5</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>649 грн</s> ➡️ <b>324,5 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0919/4oeH7hTjuKgRjdpCqyGaVR2X.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA06487_00-SMGDARKPICTURESB"
+            },
+            {
+              "text": "🌐 Сайт",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EP0700-PPSA06487_00-SMGDARKPICTURESB",
+          "entry": {
+            "title": "The Dark Pictures Anthology: Little Hope PS4 & PS5",
+            "price": 324.5,
+            "percent": 50,
+            "timestamp": "2026-12-02T03:00:36.416Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
