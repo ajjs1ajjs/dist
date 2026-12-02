@@ -3483,6 +3483,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-02T07:00:48.162Z"
+    },
+    {
+      "id": "8892274c01b1bb8192ce9396",
+      "createdAt": "2026-12-02T08:00:29.365Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>The Outer Worlds: Spacer’s Choice Edition</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>1 599 грн</s> ➡️ <b>399,75 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/3117/DlXVNQlhFyuWbQnA9zBHrc8r.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP4829-PPSA07149_00-TOWSPACERSCHOICE"
+            },
+            {
+              "text": "🌐 Сайт",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_EP4829-PPSA07149_00-TOWSPACERSCHOICE",
+          "entry": {
+            "title": "The Outer Worlds: Spacer’s Choice Edition",
+            "price": 399.75,
+            "percent": 75,
+            "timestamp": "2026-12-02T08:00:29.365Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
