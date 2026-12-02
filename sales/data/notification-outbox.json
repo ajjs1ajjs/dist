@@ -3624,6 +3624,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-02T16:00:50.349Z"
+    },
+    {
+      "id": "de479949f5748149ddfa7570",
+      "createdAt": "2026-12-02T18:00:41.284Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Phasmophobia</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>389 грн</s> ➡️ <b>272 грн</b>\n👍 Відгуки: <b>94%</b> (689K)\n\n#steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/23d67688a32aef652dc7c67057a8b2468ff155f2/capsule_616x353_alt_assets_14.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/739630"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_739630",
+          "entry": {
+            "title": "Phasmophobia",
+            "price": 272,
+            "percent": 30,
+            "timestamp": "2026-12-02T18:00:41.284Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
