@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-02T16:00:44.438Z",
+  "lastUpdated": "2026-12-02T17:00:44.074Z",
   "sourceUpdates": {
-    "steam": "2026-12-02T16:00:44.438Z",
-    "gamepass": "2026-12-02T16:00:44.438Z",
-    "playstation": "2026-12-02T16:00:44.438Z"
+    "steam": "2026-12-02T17:00:44.074Z",
+    "gamepass": "2026-12-02T17:00:44.074Z",
+    "playstation": "2026-12-02T17:00:44.074Z"
   },
   "priceHistory": {
     "2600": [
@@ -10520,6 +10520,11 @@
         "date": "2026-12-01",
         "price": 128,
         "currency": "UAH"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 128,
+        "currency": "UAH"
       }
     ],
     "1275550": [
@@ -12044,6 +12049,11 @@
       },
       {
         "date": "2026-12-01",
+        "price": 576,
+        "currency": "UAH"
+      },
+      {
+        "date": "2026-12-02",
         "price": 576,
         "currency": "UAH"
       }
@@ -29979,7 +29989,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 3,
-      "reviewCount": 3409,
+      "reviewCount": 3492,
       "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
     },
@@ -30103,23 +30113,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1172710",
-      "title": "Dune: Awakening",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/22c32925bcab53b5ab3146db5a69176dc87de387/capsule_616x353_alt_assets_10_ukrainian.jpg",
-      "originalPrice": 1149,
-      "discountPrice": 574,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1172710",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 14,
-      "reviewCount": 69797,
-      "reviewPercent": 72,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "1462040",
       "title": "FINAL FANTASY VII REMAKE INTERGRADE",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/capsule_616x353.jpg?t=1789446715",
@@ -30131,26 +30124,43 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 15,
+      "popularRank": 14,
       "reviewCount": 46832,
       "reviewPercent": 86,
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1551360",
-      "title": "Forza Horizon 5",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/capsule_616x353.jpg",
-      "originalPrice": 1199,
-      "discountPrice": 479,
-      "discountPercent": 60,
+      "id": "1172710",
+      "title": "Dune: Awakening",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/22c32925bcab53b5ab3146db5a69176dc87de387/capsule_616x353_alt_assets_10_ukrainian.jpg",
+      "originalPrice": 1149,
+      "discountPrice": 574,
+      "discountPercent": 50,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1551360",
+      "url": "https://store.steampowered.com/app/1172710",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 15,
+      "reviewCount": 69797,
+      "reviewPercent": 72,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "1808500",
+      "title": "ARC Raiders",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/0e7ed146ffe377075b3ff5dd8bd930fb6e86a97a/capsule_616x353_alt_assets_10.jpg",
+      "originalPrice": 1390,
+      "discountPrice": 695,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1808500",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
       "popularRank": 16,
-      "reviewCount": 264134,
-      "reviewPercent": 89,
+      "reviewCount": 314243,
+      "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -30171,6 +30181,23 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "1551360",
+      "title": "Forza Horizon 5",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/capsule_616x353.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 479,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1551360",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 18,
+      "reviewCount": 264134,
+      "reviewPercent": 89,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "2001120",
       "title": "Split Fiction",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5a3209f496e911ff2fa6dccd58c682c89632d09b/capsule_616x353.jpg",
@@ -30182,26 +30209,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 18,
+      "popularRank": 19,
       "reviewCount": 80148,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
     },
     {
-      "id": "1808500",
-      "title": "ARC Raiders",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/0e7ed146ffe377075b3ff5dd8bd930fb6e86a97a/capsule_616x353_alt_assets_10.jpg",
-      "originalPrice": 1390,
-      "discountPrice": 695,
-      "discountPercent": 50,
+      "id": "1401590",
+      "title": "Disney Dreamlight Valley",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/a1a110ca56198e86f785cedf854cb2ebbf3db328/capsule_616x353_alt_assets_11.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 719,
+      "discountPercent": 40,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1808500",
+      "url": "https://store.steampowered.com/app/1401590",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 19,
-      "reviewCount": 314226,
-      "reviewPercent": 81,
+      "popularRank": 21,
+      "reviewCount": 22796,
+      "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -30222,40 +30249,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1401590",
-      "title": "Disney Dreamlight Valley",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/a1a110ca56198e86f785cedf854cb2ebbf3db328/capsule_616x353_alt_assets_11.jpg",
-      "originalPrice": 1199,
-      "discountPrice": 719,
-      "discountPercent": 40,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1401590",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 23,
-      "reviewCount": 22796,
-      "reviewPercent": 92,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "701160",
-      "title": "Kingdom Two Crowns",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701160/99113e412b2acd0e5532a5d702f9d9058d83b59d/capsule_616x353_alt_assets_19.jpg",
-      "originalPrice": 415,
-      "discountPrice": 83,
-      "discountPercent": 80,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/701160",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 25,
-      "reviewCount": 33512,
-      "reviewPercent": 90,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "3010850",
       "title": "Gears of War: E-Day",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/976e1a03f1dd94a80d962fdd734efe0d79b407f4/capsule_616x353.jpg",
@@ -30267,27 +30260,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 27,
+      "popularRank": 26,
       "reviewCount": 12946,
       "reviewPercent": 73,
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "1647220",
-      "title": "隐藏真探",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647220/54e78b84a8592a8dc7dc28f46dcac1dda36b0065/capsule_616x353.jpg",
-      "originalPrice": 580,
-      "discountPrice": 435,
-      "discountPercent": 25,
+      "id": "1172620",
+      "title": "Sea of Thieves: 2026 Edition",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/1617656502fd33cb55deaff55fe1ffada0c51e18/capsule_616x353.jpg",
+      "originalPrice": 1285,
+      "discountPrice": 449,
+      "discountPercent": 65,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1647220",
+      "url": "https://store.steampowered.com/app/1172620",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 29,
-      "reviewCount": 797,
-      "reviewPercent": 99,
-      "reviewLabel": "виключно схвальні"
+      "popularRank": 27,
+      "reviewCount": 324144,
+      "reviewPercent": 88,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1361210",
@@ -30301,10 +30294,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 30,
+      "popularRank": 28,
       "reviewCount": 110835,
       "reviewPercent": 72,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "701160",
+      "title": "Kingdom Two Crowns",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701160/99113e412b2acd0e5532a5d702f9d9058d83b59d/capsule_616x353_alt_assets_19.jpg",
+      "originalPrice": 415,
+      "discountPrice": 83,
+      "discountPercent": 80,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/701160",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 29,
+      "reviewCount": 33512,
+      "reviewPercent": 90,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "281990",
@@ -30324,20 +30334,37 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1172620",
-      "title": "Sea of Thieves: 2026 Edition",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/1617656502fd33cb55deaff55fe1ffada0c51e18/capsule_616x353.jpg",
-      "originalPrice": 1285,
-      "discountPrice": 449,
-      "discountPercent": 65,
+      "id": "1647220",
+      "title": "隐藏真探",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647220/54e78b84a8592a8dc7dc28f46dcac1dda36b0065/capsule_616x353.jpg",
+      "originalPrice": 580,
+      "discountPrice": 435,
+      "discountPercent": 25,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1172620",
+      "url": "https://store.steampowered.com/app/1647220",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
       "popularRank": 33,
-      "reviewCount": 324144,
-      "reviewPercent": 88,
+      "reviewCount": 846,
+      "reviewPercent": 99,
+      "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "1466860",
+      "title": "Age of Empires IV: Anniversary Edition",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/capsule_616x353.jpg",
+      "originalPrice": 699,
+      "discountPrice": 244,
+      "discountPercent": 65,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1466860",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 34,
+      "reviewCount": 73761,
+      "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -30352,42 +30379,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 34,
+      "popularRank": 37,
       "reviewCount": 45373,
-      "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "1466860",
-      "title": "Age of Empires IV: Anniversary Edition",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/capsule_616x353.jpg",
-      "originalPrice": 699,
-      "discountPrice": 244,
-      "discountPercent": 65,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1466860",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 35,
-      "reviewCount": 73761,
-      "reviewPercent": 85,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "374320",
-      "title": "DARK SOULS™ III",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/capsule_616x353.jpg",
-      "originalPrice": 990,
-      "discountPrice": 495,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/374320",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 38,
-      "reviewCount": 280901,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -30403,10 +30396,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 39,
+      "popularRank": 38,
       "reviewCount": 16485,
       "reviewPercent": 82,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "960090",
+      "title": "Bloons TD 6",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/capsule_616x353.jpg",
+      "originalPrice": 219,
+      "discountPrice": 43,
+      "discountPercent": 80,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/960090",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 39,
+      "reviewCount": 355695,
+      "reviewPercent": 97,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "1238840",
@@ -30537,22 +30547,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "960090",
-      "title": "Bloons TD 6",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/capsule_616x353.jpg",
-      "originalPrice": 219,
-      "discountPrice": 43,
-      "discountPercent": 80,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/960090",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 355695,
-      "reviewPercent": 97,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "1659040",
       "title": "HITMAN World of Assassination",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/a330164a400d4ddf475e962017d169389bc7fa80/capsule_616x353_alt_assets_16.jpg",
@@ -30665,54 +30659,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "552520",
-      "title": "Far Cry® 5",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552520/fc7eabeaaf868041538c9c10628f8848fd71c948/capsule_616x353.jpg",
-      "originalPrice": 915,
-      "discountPrice": 137,
-      "discountPercent": 85,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/552520",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 175444,
-      "reviewPercent": 81,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "2290180",
-      "title": "Riders Republic",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/4470baeaa927aa7d21edaefc17581d2ee7cbe2f7/capsule_616x353.jpg",
-      "originalPrice": 1199,
-      "discountPrice": 119,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2290180",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 33346,
-      "reviewPercent": 82,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "447040",
-      "title": "Watch_Dogs® 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447040/capsule_616x353.jpg",
-      "originalPrice": 915,
-      "discountPrice": 137,
-      "discountPercent": 85,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/447040",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 100217,
-      "reviewPercent": 81,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "208650",
       "title": "Batman™: Arkham Knight",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208650/capsule_616x353.jpg",
@@ -30791,6 +30737,22 @@
       "reviewCount": 120947,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "1030840",
+      "title": "Mafia: Definitive Edition",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/capsule_616x353.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 239,
+      "discountPercent": 80,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1030840",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 90377,
+      "reviewPercent": 86,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1222700",
@@ -31017,22 +30979,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2231380",
-      "title": "Tom Clancy's Ghost Recon® Breakpoint",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231380/5e6e2ce9f3eb1cfdf4618ab0b2ad7756e84f1662/capsule_616x353.jpg",
-      "originalPrice": 915,
-      "discountPrice": 183,
-      "discountPercent": 80,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2231380",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 46146,
-      "reviewPercent": 72,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "292030",
       "title": "Відьмак 3: Дикий гін — Перевидання",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f719671b6983e490fedb357c8e5f7c9925751d50/capsule_616x353_ukrainian.jpg",
@@ -31049,22 +30995,6 @@
       "reviewLabel": "виключно схвальні"
     },
     {
-      "id": "916440",
-      "title": "Anno 1800",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/916440/bda65ed0b2a022b7fa304b6a87aec3f2248bf6e8/capsule_616x353.jpg",
-      "originalPrice": 915,
-      "discountPrice": 228,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/916440",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 30459,
-      "reviewPercent": 81,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "699130",
       "title": "World War Z",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/699130/312f7a491b3b773dcee4f6ac13da41a872afc003/capsule_616x353.jpg",
@@ -31078,6 +31008,22 @@
       "isPopular": false,
       "reviewCount": 25856,
       "reviewPercent": 82,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "848450",
+      "title": "Subnautica: Below Zero",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/capsule_616x353.jpg",
+      "originalPrice": 799,
+      "discountPrice": 263,
+      "discountPercent": 67,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/848450",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 99943,
+      "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -31097,22 +31043,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2842040",
-      "title": "Star Wars Outlaws",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842040/5275d8f2b9395660b8c14d407651090f0e014587/capsule_616x353.jpg",
-      "originalPrice": 1519,
-      "discountPrice": 303,
-      "discountPercent": 80,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2842040",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 13241,
-      "reviewPercent": 71,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "637650",
       "title": "FINAL FANTASY XV WINDOWS EDITION",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637650/capsule_616x353.jpg",
@@ -31129,36 +31059,20 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "488790",
-      "title": "South Park™: The Fractured But Whole™",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/488790/capsule_616x353.jpg",
-      "originalPrice": 649,
-      "discountPrice": 194,
-      "discountPercent": 70,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/488790",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 32857,
-      "reviewPercent": 85,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "2369390",
-      "title": "Far Cry® 6",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2369390/b5ff5552cefe85aa71375403c988b848e96040b6/capsule_616x353.jpg",
-      "originalPrice": 915,
-      "discountPrice": 228,
+      "id": "1273400",
+      "title": "Construction Simulator",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1273400/capsule_616x353.jpg",
+      "originalPrice": 515,
+      "discountPrice": 128,
       "discountPercent": 75,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2369390",
+      "url": "https://store.steampowered.com/app/1273400",
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 37640,
-      "reviewPercent": 70,
-      "reviewLabel": "переважно схвальні"
+      "reviewCount": 11550,
+      "reviewPercent": 81,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "921570",
@@ -31188,7 +31102,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 1104163,
+      "reviewCount": 1104168,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
@@ -31287,6 +31201,22 @@
       "reviewCount": 24800,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "374320",
+      "title": "DARK SOULS™ III",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/capsule_616x353.jpg",
+      "originalPrice": 990,
+      "discountPrice": 495,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/374320",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 280901,
+      "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1608070",
@@ -31417,6 +31347,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "2688950",
+      "title": "Planet Coaster 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/capsule_616x353.jpg",
+      "originalPrice": 1200,
+      "discountPrice": 420,
+      "discountPercent": 65,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2688950",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 13705,
+      "reviewPercent": 75,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
       "id": "753640",
       "title": "Outer Wilds",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/d8d60759820aab1272090bb2edd60fde2b42dcf7/capsule_616x353.jpg",
@@ -31495,6 +31441,22 @@
       "reviewCount": 3179,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1931770",
+      "title": "Chants of Sennaar",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/capsule_616x353.jpg",
+      "originalPrice": 539,
+      "discountPrice": 269,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1931770",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 31982,
+      "reviewPercent": 98,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "335300",
@@ -31679,22 +31641,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2840770",
-      "title": "Avatar: Frontiers of Pandora™",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2840770/192cba5b2a29346ba8899042c4f72e03d8f6515c/capsule_616x353.jpg",
-      "originalPrice": 859,
-      "discountPrice": 429,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2840770",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 15712,
-      "reviewPercent": 78,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "1621690",
       "title": "Core Keeper",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/6c48cd5936a869e796c0cf817f3851f327131d21/capsule_616x353.jpg",
@@ -31791,6 +31737,22 @@
       "reviewLabel": "переважно схвальні"
     },
     {
+      "id": "1486920",
+      "title": "Tempest Rising",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486920/912913984858854c1e9e82a1ad4eecef9e5c5c54/capsule_616x353.jpg",
+      "originalPrice": 1049,
+      "discountPrice": 576,
+      "discountPercent": 45,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1486920",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 10262,
+      "reviewPercent": 86,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "2138330",
       "title": "Cyberpunk 2077: Ілюзія свободи",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/4fc31975413513de4f1ca313b8459f7606b0112f/capsule_616x353.jpg",
@@ -31836,7 +31798,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 16081,
+      "reviewCount": 16084,
       "reviewPercent": 79,
       "reviewLabel": "переважно схвальні"
     },
@@ -31852,7 +31814,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 12216,
+      "reviewCount": 12218,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
@@ -32037,6 +31999,22 @@
       "reviewLabel": "переважно схвальні"
     },
     {
+      "id": "1941540",
+      "title": "Mafia: The Old Country",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/480ec5d21e6d63e1b9eedbb32d3bce88c19a0542/capsule_616x353.jpg",
+      "originalPrice": 1999,
+      "discountPrice": 1199,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1941540",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 21588,
+      "reviewPercent": 71,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
       "id": "1643320",
       "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/9a8e16d21fc4e6e15e204fcd14626dabcc77c6a1/capsule_616x353.jpg",
@@ -32185,6 +32163,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "2499860",
+      "title": "DRAGON QUEST VII Reimagined",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2499860/2f5ecf8d4a17a0bf959f96145a41250703ee7993/capsule_616x353.jpg",
+      "originalPrice": 1799,
+      "discountPrice": 1169,
+      "discountPercent": 35,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2499860",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 2326,
+      "reviewPercent": 88,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "3834090",
       "title": "YAPYAP",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834090/d0041d2498bb233f73f121a811cc456467b01bd3/capsule_616x353.jpg",
@@ -32310,7 +32304,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 225,
+      "reviewCount": 228,
       "reviewPercent": 75,
       "reviewLabel": "переважно схвальні"
     }
@@ -32758,29 +32752,11 @@
       "isPopular": true
     },
     {
-      "id": "9P7RQ1QFFF8R",
-      "title": "Call of Duty®: Modern Warfare® II - Standard Edition (Windows)",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.24257.14101915825563460.e102526c-a483-423c-87f0-446d67ef06cd.0e90003c-a756-4b5f-bb24-1de42ee0a978",
-      "url": "https://www.xbox.com/uk-UA/games/store/call-of-duty-modern-warfare-ii-standard-edition-windows/9P7RQ1QFFF8R",
-      "description": "Call of Duty®: Modern Warfare® II drops players into an unprecedented global conflict that features the return of the iconic Operators of Task Force 141. From small-scale, high-stakes infiltration tac",
-      "isNew": false,
-      "isPopular": true
-    },
-    {
       "id": "9WZDNCRFHWD2",
       "title": "Microsoft Solitaire Collection",
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.38773.9007199266246761.b535414e-52ea-483a-af68-de38ef6ba67a.af30b913-522a-4c46-a969-0b119479bc74",
       "url": "https://www.xbox.com/uk-UA/games/store/microsoft-solitaire-collection/9WZDNCRFHWD2",
       "description": "Святкуймо 30 років РОЗВАГ. Долучайтеся до мільйонів геймерів по всьому світу в одній із найпопулярніших ігор УСІХ ЧАСІВ! Відкрийте для себе КРАЩІ пасьянси Solitaire в одній програмі: Klondike Solitair",
-      "isNew": false,
-      "isPopular": true
-    },
-    {
-      "id": "9PM709J61828",
-      "title": "Farming Simulator 25 (PC)",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.45596.14299110548313627.7e916051-145b-467d-9222-536b54bd914d.f88fe704-4245-490c-b2cd-ced627636e14",
-      "url": "https://www.xbox.com/uk-UA/games/store/farming-simulator-25-pc/9PM709J61828",
-      "description": "Farming Simulator 25 запрошує вас долучитися до фермерського життя. Чи будуватимете ви своє господарство самостійно або спільно в багатоосібній грі — вирішувати вам: ця ферма тепер ваша! До нових функ",
       "isNew": false,
       "isPopular": true
     },
@@ -32799,20 +32775,29 @@
       "isDeal": true
     },
     {
+      "id": "9P7RQ1QFFF8R",
+      "title": "Call of Duty®: Modern Warfare® II - Standard Edition (Windows)",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.24257.14101915825563460.e102526c-a483-423c-87f0-446d67ef06cd.0e90003c-a756-4b5f-bb24-1de42ee0a978",
+      "url": "https://www.xbox.com/uk-UA/games/store/call-of-duty-modern-warfare-ii-standard-edition-windows/9P7RQ1QFFF8R",
+      "description": "Call of Duty®: Modern Warfare® II drops players into an unprecedented global conflict that features the return of the iconic Operators of Task Force 141. From small-scale, high-stakes infiltration tac",
+      "isNew": false,
+      "isPopular": true
+    },
+    {
+      "id": "9PM709J61828",
+      "title": "Farming Simulator 25 (PC)",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.45596.14299110548313627.7e916051-145b-467d-9222-536b54bd914d.f88fe704-4245-490c-b2cd-ced627636e14",
+      "url": "https://www.xbox.com/uk-UA/games/store/farming-simulator-25-pc/9PM709J61828",
+      "description": "Farming Simulator 25 запрошує вас долучитися до фермерського життя. Чи будуватимете ви своє господарство самостійно або спільно в багатоосібній грі — вирішувати вам: ця ферма тепер ваша! До нових функ",
+      "isNew": false,
+      "isPopular": true
+    },
+    {
       "id": "9N4W31HSMVVD",
       "title": "Kingdom Come: Deliverance II",
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.50178.13979588110779567.5e6f9542-73ca-4800-a714-e6819fafc7f7.3fb95d1a-9b8e-438b-a957-aff893d4fc07",
       "url": "https://www.xbox.com/uk-UA/games/store/kingdom-come-deliverance-ii/9N4W31HSMVVD",
       "description": "Kingdom Come: Deliverance II — це захоплива динамічна рольова гра, у якій події відбуваються посеред хаосу громадянської війни у Богемії в 15 столітті. Ви гратимете за Генрі зі Скеліце, потрапивши у н",
-      "isNew": false,
-      "isPopular": true
-    },
-    {
-      "id": "9NDKFJ6XDX2M",
-      "title": "Call of Duty®: Modern Warfare® III - Standard Edition (Windows)",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.52449.13612848337674936.f9e71e15-6765-4282-8a3d-968dccfb729c.481c2f02-122c-4556-8e3c-4f329285b270",
-      "url": "https://www.xbox.com/uk-UA/games/store/call-of-duty-modern-warfare-iii-standard-edition-windows/9NDKFJ6XDX2M",
-      "description": "ADAPT OR DIE IN A FIGHT AGAINST THE ULTIMATE THREAT In the direct sequel to the record-breaking Call of Duty®: Modern Warfare® II, Captain Price and Task Force 141 face off against the ultimate threat",
       "isNew": false,
       "isPopular": true
     },
@@ -32831,6 +32816,15 @@
       "isDeal": true
     },
     {
+      "id": "9NDKFJ6XDX2M",
+      "title": "Call of Duty®: Modern Warfare® III - Standard Edition (Windows)",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.52449.13612848337674936.f9e71e15-6765-4282-8a3d-968dccfb729c.481c2f02-122c-4556-8e3c-4f329285b270",
+      "url": "https://www.xbox.com/uk-UA/games/store/call-of-duty-modern-warfare-iii-standard-edition-windows/9NDKFJ6XDX2M",
+      "description": "ADAPT OR DIE IN A FIGHT AGAINST THE ULTIMATE THREAT In the direct sequel to the record-breaking Call of Duty®: Modern Warfare® II, Captain Price and Task Force 141 face off against the ultimate threat",
+      "isNew": false,
+      "isPopular": true
+    },
+    {
       "id": "9PJ6FV3130QZ",
       "title": "Dune: Awakening",
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.48591.14221973547534254.b1c68e4d-b4a8-426c-905c-9bdbb5f6b934.15e9b371-fe3e-4852-9e7f-efa70e6a8353",
@@ -32845,18 +32839,13 @@
       "isDeal": true
     },
     {
-      "id": "9PH9X0760B0T",
-      "title": "DOOM: The Dark Ages",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.33609.14239344665439398.f72b7e9e-0a95-4e76-b1e3-8989c4d70e2e.eb5bff7c-1207-4e80-99d8-0e1cd50f04ea",
-      "url": "https://www.xbox.com/uk-UA/games/store/doom-the-dark-ages/9PH9X0760B0T",
-      "description": "BECOME THE SLAYER IN A MEDIEVAL WAR AGAINST HELL DOOM: The Dark Ages is the prequel to the critically acclaimed DOOM (2016) and DOOM Eternal that tells an epic cinematic story worthy of the DOOM Slaye",
+      "id": "9PBRN7JS4XPC",
+      "title": "Heroes of the Storm™",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.38378.14113515594390646.9e638c04-e7d6-468d-8441-ec0f6cc4f7b7.674600de-b6eb-4b18-8c64-ad133a32434e",
+      "url": "https://www.xbox.com/uk-UA/games/store/heroes-of-the-storm/9PBRN7JS4XPC",
+      "description": "JUMP INTO THE NEXUS Heroes of the Storm is a raucous MOBA starring your favorite Blizzard characters. Build and customize heroes from across every Blizzard universe to suit your play style. Team up wi",
       "isNew": false,
-      "isPopular": true,
-      "originalPrice": 1490,
-      "discountPrice": 745,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "isDeal": true
+      "isPopular": true
     }
   ],
   "playstation": [
