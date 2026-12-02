@@ -3236,6 +3236,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-02T03:00:43.538Z"
+    },
+    {
+      "id": "4abca7f2ee89d737b44f44d5",
+      "createdAt": "2026-12-02T05:00:31.178Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM!</b>\n\n🎮 <b>Brawlhalla - All Legends (Current and Future)</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>1 399 грн</s> ➡️ <b>699 грн</b>\n👍 Відгуки: <b>82%</b> (386)\n\n#steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/387020/61a1501f204db034f3a74db2e071a6515aef0c6c/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/387020"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_dlc_387020",
+          "entry": {
+            "title": "Brawlhalla - All Legends (Current and Future)",
+            "price": 699,
+            "percent": 50,
+            "timestamp": "2026-12-02T05:00:31.178Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "197cc8131e65a073b06f9ed0",
+      "createdAt": "2026-12-02T05:00:31.178Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Like a Dragon: Ishin! PS4 &amp; PS5</b>\n🏷️ Знижка: <b>-80%</b>\n💰 Ціна: <s>1 799 грн</s> ➡️ <b>359,8 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/2906/gEKGIdI3ETg8tJ7NpTfYg2PX.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP0177-PPSA06455_00-ISHIN00000000000"
+            },
+            {
+              "text": "🌐 Сайт",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EP0177-PPSA06455_00-ISHIN00000000000",
+          "entry": {
+            "title": "Like a Dragon: Ishin! PS4 & PS5",
+            "price": 359.8,
+            "percent": 80,
+            "timestamp": "2026-12-02T05:00:31.178Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
