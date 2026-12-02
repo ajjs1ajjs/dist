@@ -3869,6 +3869,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-02T20:01:06.801Z"
+    },
+    {
+      "id": "6ac5afcfe64810bbccf24d59",
+      "createdAt": "2026-12-02T21:00:42.887Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>RAILGRADE</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>60 грн</b>\n👍 Відгуки: <b>84%</b> (1.2K)\n\n#steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1355090/8aa9d93786ce3b1718f80a2b5dd734916c6284bb/capsule_616x353_alt_assets_2_ukrainian.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1355090"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_1355090",
+          "entry": {
+            "title": "RAILGRADE",
+            "price": 60,
+            "percent": 90,
+            "timestamp": "2026-12-02T21:00:42.887Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
