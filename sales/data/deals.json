@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-02T06:00:33.534Z",
+  "lastUpdated": "2026-12-02T07:00:38.236Z",
   "sourceUpdates": {
-    "steam": "2026-12-02T06:00:33.534Z",
-    "gamepass": "2026-12-02T06:00:33.534Z",
-    "playstation": "2026-12-02T06:00:33.534Z"
+    "steam": "2026-12-02T07:00:38.236Z",
+    "gamepass": "2026-12-02T07:00:38.236Z",
+    "playstation": "2026-12-02T07:00:38.236Z"
   },
   "priceHistory": {
     "2600": [
@@ -15038,6 +15038,11 @@
         "date": "2026-12-01",
         "price": 269,
         "currency": "UAH"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 269,
+        "currency": "UAH"
       }
     ],
     "1934680": [
@@ -17493,6 +17498,13 @@
       {
         "date": "2026-11-23",
         "price": 149,
+        "currency": "UAH"
+      }
+    ],
+    "2305840": [
+      {
+        "date": "2026-12-02",
+        "price": 238,
         "currency": "UAH"
       }
     ],
@@ -29845,6 +29857,13 @@
         "price": 389.4,
         "currency": "UAH"
       }
+    ],
+    "EP1003-PPSA09017_00-FALLOUT4GOTY0000": [
+      {
+        "date": "2026-12-02",
+        "price": 299.75,
+        "currency": "UAH"
+      }
     ]
   },
   "steam": [
@@ -29866,6 +29885,23 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "2272360",
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/56e19a45e893e5a16a07b7a59570ce20d4a9ebfe/capsule_616x353.jpg?t=1796146711",
+      "originalPrice": 1890,
+      "discountPrice": 1701,
+      "discountPercent": 10,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2272360",
+      "isSpecial": false,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 2,
+      "reviewCount": 3030,
+      "reviewPercent": 86,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "1174180",
       "title": "Red Dead Redemption 2",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_616x353.jpg?t=1759502961",
@@ -29880,23 +29916,6 @@
       "popularRank": 3,
       "reviewCount": 885621,
       "reviewPercent": 92,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "2272360",
-      "title": "Warhammer 40,000: Dawn of War IV",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/56e19a45e893e5a16a07b7a59570ce20d4a9ebfe/capsule_616x353.jpg?t=1796146711",
-      "originalPrice": 1890,
-      "discountPrice": 1701,
-      "discountPercent": 10,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2272360",
-      "isSpecial": false,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 4,
-      "reviewCount": 3030,
-      "reviewPercent": 86,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -30036,23 +30055,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1808500",
-      "title": "ARC Raiders",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/0e7ed146ffe377075b3ff5dd8bd930fb6e86a97a/capsule_616x353_alt_assets_10.jpg",
-      "originalPrice": 1390,
-      "discountPrice": 695,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1808500",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 15,
-      "reviewCount": 314181,
-      "reviewPercent": 82,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "2001120",
       "title": "Split Fiction",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5a3209f496e911ff2fa6dccd58c682c89632d09b/capsule_616x353.jpg",
@@ -30064,10 +30066,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 17,
+      "popularRank": 15,
       "reviewCount": 80148,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "1808500",
+      "title": "ARC Raiders",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/0e7ed146ffe377075b3ff5dd8bd930fb6e86a97a/capsule_616x353_alt_assets_10.jpg",
+      "originalPrice": 1390,
+      "discountPrice": 695,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1808500",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 17,
+      "reviewCount": 314181,
+      "reviewPercent": 82,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1551360",
@@ -30183,7 +30202,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 31,
+      "popularRank": 30,
       "reviewCount": 45373,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
@@ -30869,20 +30888,20 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "204360",
-      "title": "Castle Crashers®",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204360/capsule_616x353.jpg",
-      "originalPrice": 229,
-      "discountPrice": 68,
-      "discountPercent": 70,
+      "id": "1824220",
+      "title": "Chivalry 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1824220/capsule_616x353.jpg",
+      "originalPrice": 479,
+      "discountPrice": 95,
+      "discountPercent": 80,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/204360",
+      "url": "https://store.steampowered.com/app/1824220",
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 110590,
-      "reviewPercent": 96,
-      "reviewLabel": "виключно схвальні"
+      "reviewCount": 47637,
+      "reviewPercent": 79,
+      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "2950340",
@@ -31280,7 +31299,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 13777,
+      "reviewCount": 13778,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
@@ -31395,6 +31414,38 @@
       "reviewCount": 24945,
       "reviewPercent": 78,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "2305840",
+      "title": "Cat Quest III",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2305840/c67340f23a33b4b8f093ec1c1ad7f4bc4e8dbbe9/capsule_616x353.jpg",
+      "originalPrice": 595,
+      "discountPrice": 238,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2305840",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 3179,
+      "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1931770",
+      "title": "Chants of Sennaar",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/capsule_616x353.jpg",
+      "originalPrice": 539,
+      "discountPrice": 269,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1931770",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 31982,
+      "reviewPercent": 98,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "335300",
@@ -32962,18 +33013,6 @@
       "isPopular": false
     },
     {
-      "id": "EP3678-PPSA05519_00-GIGANTORACER0004",
-      "title": "Gigantosaurus: Dino Kart",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202302/1309/1c5181e424cb751a2b72e72ecefda3781d88c2347823eafe.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP3678-PPSA05519_00-GIGANTORACER0004",
-      "originalPrice": 1199,
-      "discountPrice": 239.8,
-      "discountPercent": 80,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "EP5347-PPSA11333_00-HOUSEFLIPPER02EU",
       "title": "House Flipper 2",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0410/bea516ec138602d31862e19cd1b5a7fc86425f4c5568847f.jpg",
@@ -33029,6 +33068,18 @@
       "originalPrice": 949,
       "discountPrice": 237.25,
       "discountPercent": 75,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "EP4062-PPSA03797_00-OUTWARDDEFEU0000",
+      "title": "Outward Definitive Edition",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/2613/Oq8tiJGRfp29YK7nn92bjMvW.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP4062-PPSA03797_00-OUTWARDDEFEU0000",
+      "originalPrice": 1199,
+      "discountPrice": 179.85,
+      "discountPercent": 85,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -33118,18 +33169,6 @@
       "isPopular": false
     },
     {
-      "id": "EP4062-PPSA03797_00-OUTWARDDEFEU0000",
-      "title": "Outward Definitive Edition",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/2613/Oq8tiJGRfp29YK7nn92bjMvW.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP4062-PPSA03797_00-OUTWARDDEFEU0000",
-      "originalPrice": 1199,
-      "discountPrice": 179.85,
-      "discountPercent": 85,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "EP2865-PPSA17451_00-0228355199693725",
       "title": "CityDriver",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202311/2912/929f4a63b3b5f205f8b5132962dee9df8732d8a8c8d15bd8.jpg",
@@ -33173,18 +33212,6 @@
       "originalPrice": 649,
       "discountPrice": 421.85,
       "discountPercent": 35,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EB2251-PPSA35334_00-0602377351351497",
-      "title": "Kamikaze Strike: FPV Drone",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/2812/86170406398f73a97d85f8c061e3531a6d611627ed04da03.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EB2251-PPSA35334_00-0602377351351497",
-      "originalPrice": 329,
-      "discountPrice": 197.4,
-      "discountPercent": 40,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -33245,6 +33272,18 @@
       "originalPrice": 1109,
       "discountPrice": 443.6,
       "discountPercent": 60,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "EB2251-PPSA35334_00-0602377351351497",
+      "title": "Kamikaze Strike: FPV Drone",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/2812/86170406398f73a97d85f8c061e3531a6d611627ed04da03.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EB2251-PPSA35334_00-0602377351351497",
+      "originalPrice": 329,
+      "discountPrice": 197.4,
+      "discountPercent": 40,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -33382,6 +33421,18 @@
       "isPopular": false
     },
     {
+      "id": "EP1003-PPSA09017_00-FALLOUT4GOTY0000",
+      "title": "Fallout 4: Game of the Year Edition",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/lFmwpBg2muGrOa4DwRCD6KZa.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP1003-PPSA09017_00-FALLOUT4GOTY0000",
+      "originalPrice": 1199,
+      "discountPrice": 299.75,
+      "discountPercent": 75,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "UP8650-PPSA16947_00-0186662604269082",
       "title": "The Crimson Manor",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1702/2cb354af27a61711947692782596b97e82d0ce9524ac064d.jpg",
@@ -33437,18 +33488,6 @@
       "originalPrice": 649,
       "discountPrice": 259.6,
       "discountPercent": 60,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EP4539-PPSA05438_00-3206583217370833",
-      "title": "Chicken Police – Paint it RED!",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202103/2310/v6IijIkIMt05wld5xlyRzu1j.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP4539-PPSA05438_00-3206583217370833",
-      "originalPrice": 649,
-      "discountPrice": 194.7,
-      "discountPercent": 70,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
