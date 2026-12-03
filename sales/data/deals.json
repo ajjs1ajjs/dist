@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-03T12:00:32.169Z",
+  "lastUpdated": "2026-12-03T13:00:33.031Z",
   "sourceUpdates": {
-    "steam": "2026-12-03T12:00:32.169Z",
-    "playstation": "2026-12-03T12:00:32.169Z"
+    "steam": "2026-12-03T13:00:33.031Z",
+    "playstation": "2026-12-03T13:00:33.031Z"
   },
   "priceHistory": {
     "2600": [
@@ -14373,6 +14373,13 @@
       {
         "date": "2026-11-24",
         "price": 164,
+        "currency": "UAH"
+      }
+    ],
+    "1752080": [
+      {
+        "date": "2026-12-03",
+        "price": 629,
         "currency": "UAH"
       }
     ],
@@ -31406,6 +31413,23 @@
   },
   "steam": [
     {
+      "id": "1752080",
+      "title": "HUNGER",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_616x353.jpg?t=1796291355",
+      "originalPrice": 699,
+      "discountPrice": 629,
+      "discountPercent": 10,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1752080",
+      "isSpecial": false,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 1,
+      "reviewCount": 105,
+      "reviewPercent": 75,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
       "id": "2272360",
       "title": "Warhammer 40,000: Dawn of War IV",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/56e19a45e893e5a16a07b7a59570ce20d4a9ebfe/capsule_616x353.jpg?t=1796146711",
@@ -31418,7 +31442,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 2,
-      "reviewCount": 4131,
+      "reviewCount": 4168,
       "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
     },
@@ -31537,7 +31561,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 10,
-      "reviewCount": 314302,
+      "reviewCount": 314327,
       "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
     },
@@ -31553,7 +31577,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 12,
+      "popularRank": 13,
       "reviewCount": 20041,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
@@ -31576,23 +31600,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1551360",
-      "title": "Forza Horizon 5",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/capsule_616x353.jpg",
-      "originalPrice": 1199,
-      "discountPrice": 479,
-      "discountPercent": 60,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1551360",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 16,
-      "reviewCount": 264199,
-      "reviewPercent": 89,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "2183900",
       "title": "Warhammer 40,000: Space Marine 2",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/d6dcdc1aea01d895fad5f6c5dd5f785f614a27c5/capsule_616x353_alt_assets_15_ukrainian.jpg",
@@ -31604,15 +31611,32 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 17,
+      "popularRank": 16,
       "reviewCount": 178092,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "1551360",
+      "title": "Forza Horizon 5",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/capsule_616x353.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 479,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1551360",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 17,
+      "reviewCount": 264199,
+      "reviewPercent": 89,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "2001120",
       "title": "Split Fiction",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5a3209f496e911ff2fa6dccd58c682c89632d09b/capsule_616x353.jpg?t=1763484567",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5a3209f496e911ff2fa6dccd58c682c89632d09b/capsule_616x353.jpg",
       "originalPrice": 1299,
       "discountPrice": 779,
       "discountPercent": 40,
@@ -31706,10 +31730,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 28,
+      "popularRank": 27,
       "reviewCount": 41657,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "2052410",
+      "title": "WITCH ON THE HOLY NIGHT",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2052410/capsule_616x353.jpg",
+      "originalPrice": 1125,
+      "discountPrice": 562,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2052410",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 29,
+      "reviewCount": 7691,
+      "reviewPercent": 98,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "2124490",
@@ -31723,7 +31764,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 29,
+      "popularRank": 30,
       "reviewCount": 45373,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
@@ -31740,7 +31781,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 30,
+      "popularRank": 31,
       "reviewCount": 355908,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
@@ -31757,9 +31798,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 31,
+      "popularRank": 32,
       "reviewCount": 47411,
       "reviewPercent": 82,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "281990",
+      "title": "Stellaris",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/35a374c1cff7568b1442a9130f5c659b29177768/capsule_616x353_alt_assets_15.jpg",
+      "originalPrice": 1349,
+      "discountPrice": 404,
+      "discountPercent": 70,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/281990",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 33,
+      "reviewCount": 140426,
+      "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -31774,7 +31832,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 32,
+      "popularRank": 34,
       "reviewCount": 280901,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
@@ -31791,43 +31849,9 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 34,
+      "popularRank": 35,
       "reviewCount": 8342,
       "reviewPercent": 86,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "281990",
-      "title": "Stellaris",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/35a374c1cff7568b1442a9130f5c659b29177768/capsule_616x353_alt_assets_15.jpg",
-      "originalPrice": 1349,
-      "discountPrice": 404,
-      "discountPercent": 70,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/281990",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 35,
-      "reviewCount": 140426,
-      "reviewPercent": 85,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "632360",
-      "title": "Risk of Rain 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/capsule_616x353.jpg",
-      "originalPrice": 329,
-      "discountPrice": 108,
-      "discountPercent": 67,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/632360",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 36,
-      "reviewCount": 243650,
-      "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -31848,6 +31872,23 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "632360",
+      "title": "Risk of Rain 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/capsule_616x353.jpg",
+      "originalPrice": 329,
+      "discountPrice": 108,
+      "discountPercent": 67,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/632360",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 38,
+      "reviewCount": 243650,
+      "reviewPercent": 93,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "2904000",
       "title": "The Spell Brigade",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/ca970f03430be0e1274ad76d31771c631b7d1208/capsule_616x353_alt_assets_5.jpg",
@@ -31859,7 +31900,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 38,
+      "popularRank": 39,
       "reviewCount": 16550,
       "reviewPercent": 82,
       "reviewLabel": "дуже схвальні"
@@ -31876,27 +31917,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 39,
+      "popularRank": 40,
       "reviewCount": 173135,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "2052410",
-      "title": "WITCH ON THE HOLY NIGHT",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2052410/capsule_616x353.jpg",
-      "originalPrice": 1125,
-      "discountPrice": 562,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2052410",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 40,
-      "reviewCount": 7691,
-      "reviewPercent": 98,
-      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "1238840",
@@ -32155,22 +32179,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "397540",
-      "title": "Borderlands 3",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/capsule_616x353.jpg",
-      "originalPrice": 1299,
-      "discountPrice": 194,
-      "discountPercent": 85,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/397540",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 128593,
-      "reviewPercent": 81,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "208650",
       "title": "Batman™: Arkham Knight",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208650/capsule_616x353.jpg",
@@ -32326,7 +32334,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 122700,
+      "reviewCount": 122723,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -32566,7 +32574,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 858434,
+      "reviewCount": 858445,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
@@ -32806,7 +32814,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 13706,
+      "reviewCount": 13707,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
     },
@@ -33132,7 +33140,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 2306,
+      "reviewCount": 2308,
       "reviewPercent": 82,
       "reviewLabel": "дуже схвальні"
     },
