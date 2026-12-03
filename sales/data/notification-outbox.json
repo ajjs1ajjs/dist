@@ -4407,6 +4407,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-03T07:00:47.467Z"
+    },
+    {
+      "id": "fe54622131bfc443934e609f",
+      "createdAt": "2026-12-03T14:00:33.257Z",
+      "text": "рџ”Ґ <b>РўРћРџ Р—РќРР–РљРђ Р’ STEAM (PC)!</b>\n\nрџЋ® <b>DayZ</b>\nрџЏ·пёЏ Р—РЅРёР¶РєР°: <b>-55%</b>\nрџ’° Р¦С–РЅР°: <s>1 199 грн</s> вћЎпёЏ <b>539 грн</b>\nрџ‘Ќ Р’С–РґРіСѓРєРё: <b>78%</b> (392K)\n\n#pc #steam #Р·РЅРёР¶РєРё",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "рџ›’ РљСѓРїРёС‚Рё РІ Steam",
+              "url": "https://store.steampowered.com/app/221100"
+            },
+            {
+              "text": "рџЊђ PC Р·РЅРёР¶РєРё",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_221100",
+          "entry": {
+            "title": "DayZ",
+            "price": 539,
+            "percent": 55,
+            "timestamp": "2026-12-03T14:00:33.257Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
