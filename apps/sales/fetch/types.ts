@@ -18,25 +18,6 @@ export interface SteamGame {
   popularRank?: number;
 }
 
-/** Гра, що входить до каталогу Game Pass для ПК (Microsoft Store). */
-export interface GamePassGame {
-  id: string;
-  title: string;
-  imageUrl: string;
-  url: string;
-  /** Короткий опис з каталогу (використовується в Telegram-постах). */
-  description?: string;
-  /** Є у списку «Recently added» каталогу. */
-  isNew: boolean;
-  /** Є у списку «Most popular» каталогу. */
-  isPopular: boolean;
-  originalPrice?: number;
-  discountPrice?: number;
-  discountPercent?: number;
-  currency?: string;
-  isDeal?: boolean;
-}
-
 export type PsPlusTier = 'essential' | 'extra';
 
 /** Гра або підписна пропозиція PlayStation 5 (PS Store / PS Plus). */
@@ -63,15 +44,11 @@ export interface NotifiedItem {
   price: number;
   percent: number;
   timestamp: string;
-  /** 'xbox_new' — легасі-тип першої версії Game Pass (UI мапить його на 'gamepass'). */
   type:
     | 'free'
     | 'discount'
     | 'popular'
     | 'dlc'
-    | 'gamepass'
-    | 'gamepass_deal'
-    | 'xbox_new'
     | 'ps_deal'
     | 'ps_essential'
     | 'ps_extra';
@@ -79,7 +56,6 @@ export interface NotifiedItem {
 
 export interface SourceUpdates {
   steam?: string;
-  gamepass?: string;
   playstation?: string;
 }
 
@@ -94,14 +70,12 @@ export interface DealsData {
   sourceUpdates?: SourceUpdates;
   priceHistory?: Record<string, PriceObservation[]>;
   steam: SteamGame[];
-  /** Каталог Game Pass для ПК. Поле відсутнє у старих файлах — UI це терпить. */
-  gamepass?: GamePassGame[];
   /** PlayStation 5: знижки, топи продажів, PS Plus Essential та PS Plus Extra. */
   playstation?: PlayStationGame[];
   notifiedHistory?: Record<string, NotifiedItem>;
 }
 
-export type PlatformTab = 'all' | 'steam' | 'gamepass' | 'playstation' | 'wishlist';
+export type PlatformTab = 'all' | 'steam' | 'playstation' | 'wishlist';
 
 export type FilterType =
   | 'all'
@@ -110,10 +84,6 @@ export type FilterType =
   | 'steam_specials'
   | 'steam_popular'
   | 'steam_dlc'
-  | 'gamepass_all'
-  | 'gamepass_new'
-  | 'gamepass_popular'
-  | 'gamepass_deals'
   | 'ps_all'
   | 'ps_essential'
   | 'ps_extra'

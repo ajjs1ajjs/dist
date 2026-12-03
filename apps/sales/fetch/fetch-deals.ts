@@ -1,4 +1,4 @@
-import fs from 'fs';
+﻿import fs from 'fs';
 import path from 'path';
 import pino from 'pino';
 import { fileURLToPath } from 'node:url';
@@ -9,9 +9,6 @@ import {
   filterQualitySteamGames,
   isValidSteamSearchPage,
   partitionMegaSteamDeals,
-  planGamePassDealNotifications,
-  planGamePassNewEntries,
-  planGamePassPopularEntries,
   planPlayStationNotifications,
   resolveCatalogTimestamps,
   selectSteamNotifications,
@@ -31,7 +28,7 @@ import {
   pruneDelivered, recordDeliveryOutcome,
 } from './outbox';
 import type { NotificationOutbox, OutboxReceipt } from './outbox';
-import type { SteamGame, GamePassGame, PlayStationGame, DealsData, NotifiedItem } from './types';
+import type { SteamGame, PlayStationGame, DealsData, NotifiedItem } from './types';
 import { formatPrice, formatReviewCount, escapeHtml, isObservedLowestPrice } from './format';
 
 const runId = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
@@ -72,24 +69,6 @@ const CONFIG = {
     dlcMinReviewPercent: 70,
     dlcMinOriginalPriceUah: 120,
   },
-  // Game Pass для ПК: неофіційний каталог catalog.gamepass.com (списки
-  // «Recently added» / «Most popular», як на xbox.com) + displaycatalog
-  // для назв/зображень. Без ключа; ~5 запитів на ран.
-  gamepass: {
-    market: 'UA',
-    language: 'uk-ua',
-    /** BigId підписки Game Pass Ultimate (cfq7ttc0khs0 на xbox.com). */
-    subscriptionUltimate: 'cfq7ttc0khs0',
-    /** Sigl-колекції xbox.com: PC «Recently added» та «Most popular». */
-    siglNew: '06323672-b8c8-43cc-b0de-32d5a9834749',
-    siglPopular: 'a884932a-f02b-40c8-a903-a008c23b1df1',
-    detailsBatchSize: 20,
-    minDiscountPercent: 25,
-    tgMaxDealsPerRun: 5,
-    // Ключі gamepass_ живуть довше за 30 днів: інакше гра, що тижнями
-    // висить у «Recently added», після очистки сповістилася б повторно.
-    historyRetentionMs: 120 * 24 * 60 * 60 * 1000,
-  },
   playstation: {
     minDiscountPercent: 25,
     historyRetentionMs: 120 * 24 * 60 * 60 * 1000,
@@ -117,13 +96,10 @@ const finiteOr = (v: number, dflt: number): number =>
 
 const STEAM_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36';
 
-// Один лімітер на весь Steam (categories + search + metadata): безкоштовно, без ключа.
+// РћРґРёРЅ Р»С–РјС–С‚РµСЂ РЅР° РІРµСЃСЊ Steam (categories + search + metadata): Р±РµР·РєРѕС€С‚РѕРІРЅРѕ, Р±РµР· РєР»СЋС‡Р°.
 const steamLimiter = new RateLimiter(60);
 
-// Microsoft-каталог: ~5 запитів на ран (2 списки + батчі деталей).
-const gamepassLimiter = new RateLimiter(30);
-
-// PlayStation Store GraphQL + PS Blog RSS: ~4 запити на ран.
+// PlayStation Store GraphQL + PS Blog RSS: ~4 Р·Р°РїРёС‚Рё РЅР° СЂР°РЅ.
 const psLimiter = new RateLimiter(20);
 
 export async function fetchWithRetry(url: string, options?: RequestInit, retries = 3, delay = 2000, timeoutMs = 30000): Promise<Response> {
@@ -152,8 +128,8 @@ export async function fetchWithRetry(url: string, options?: RequestInit, retries
 
     if (res) {
       if (res.ok) return res;
-      // 4xx — клієнтська помилка (404/400/403): повторювати безглуздо, перериваємо одразу.
-      // 429 (Too Many Requests) — виняток: це тимчасове обмеження, повторюємо з backoff.
+      // 4xx вЂ” РєР»С–С”РЅС‚СЃСЊРєР° РїРѕРјРёР»РєР° (404/400/403): РїРѕРІС‚РѕСЂСЋРІР°С‚Рё Р±РµР·РіР»СѓР·РґРѕ, РїРµСЂРµСЂРёРІР°С”РјРѕ РѕРґСЂР°Р·Сѓ.
+      // 429 (Too Many Requests) вЂ” РІРёРЅСЏС‚РѕРє: С†Рµ С‚РёРјС‡Р°СЃРѕРІРµ РѕР±РјРµР¶РµРЅРЅСЏ, РїРѕРІС‚РѕСЂСЋС”РјРѕ Р· backoff.
       if (res.status >= 400 && res.status < 500 && res.status !== 429) {
         throw new Error(`Failed to fetch ${url}: non-retryable client error ${res.status}.`);
       }
@@ -230,42 +206,6 @@ interface StoreBrowseItemsResponse {
 
 export function isLowResSteamCapsule(imageUrl: string): boolean {
   return /\/capsule_(?:sm_120|184x69|231x87)(?:[_a-z0-9]*)\./i.test(imageUrl);
-}
-
-// Minimal typings for catalog.gamepass.com / displaycatalog responses.
-interface GamePassCatalogEntry {
-  id?: string;
-}
-interface GamePassImage {
-  ImagePurpose?: string;
-  Uri?: string;
-}
-interface GamePassLocalizedProperty {
-  Language?: string;
-  ProductTitle?: string;
-  ProductDescription?: string;
-  Images?: GamePassImage[];
-}
-interface GamePassAvailability {
-  Actions?: string[];
-  OrderManagementData?: {
-    Price?: {
-      MSRP?: number;
-      ListPrice?: number;
-      CurrencyCode?: string;
-    };
-  };
-}
-interface GamePassSkuAvailability {
-  Availabilities?: GamePassAvailability[];
-}
-interface GamePassProduct {
-  ProductId?: string;
-  LocalizedProperties?: GamePassLocalizedProperty[];
-  DisplaySkuAvailabilities?: GamePassSkuAvailability[];
-}
-interface GamePassDetailsResponse {
-  Products?: GamePassProduct[];
 }
 
 function decodeEntities(s: string): string {
@@ -401,8 +341,8 @@ async function fetchSteamCategories(gamesMap: Map<string, SteamGame>): Promise<v
   const res = await fetchWithRetry(url);
   const data = (await res.json()) as SteamResponse;
 
-  // specials — гарячі знижки (маленький бакет ~10, тому доповнюємо search API);
-  // top_sellers — топи продажів (isPopular + знижки серед них).
+  // specials вЂ” РіР°СЂСЏС‡С– Р·РЅРёР¶РєРё (РјР°Р»РµРЅСЊРєРёР№ Р±Р°РєРµС‚ ~10, С‚РѕРјСѓ РґРѕРїРѕРІРЅСЋС”РјРѕ search API);
+  // top_sellers вЂ” С‚РѕРїРё РїСЂРѕРґР°Р¶С–РІ (isPopular + Р·РЅРёР¶РєРё СЃРµСЂРµРґ РЅРёС…).
   processCategoryItems(gamesMap, data.specials?.items || [], { specialBucket: true, popularBucket: false });
   processCategoryItems(gamesMap, data.top_sellers?.items || [], { specialBucket: false, popularBucket: true });
   logger.info(
@@ -421,7 +361,7 @@ function parseSteamPriceText(raw: string): number | null {
   return Number.isFinite(n) && n >= 0 ? n : null;
 }
 
-/** Парсинг однієї сторінки search API (topsellers + specials, ігри або DLC). */
+/** РџР°СЂСЃРёРЅРі РѕРґРЅС–С”С— СЃС‚РѕСЂС–РЅРєРё search API (topsellers + specials, С–РіСЂРё Р°Р±Рѕ DLC). */
 export function parseSearchHtml(
   html: string,
   gamesMap: Map<string, SteamGame>,
@@ -434,7 +374,7 @@ export function parseSearchHtml(
   while ((m = anchorRe.exec(html)) !== null) {
     const appId = m[1];
     const itemKey = m[2] || '';
-    // Тільки застосунки; Bundle/Package/Sub пропускаємо (ціни там за набір).
+    // РўС–Р»СЊРєРё Р·Р°СЃС‚РѕСЃСѓРЅРєРё; Bundle/Package/Sub РїСЂРѕРїСѓСЃРєР°С”РјРѕ (С†С–РЅРё С‚Р°Рј Р·Р° РЅР°Р±С–СЂ).
     if (!itemKey.startsWith('App_')) continue;
     const currentRank = (opts?.startOffset ?? 0) + rowIndex + 1;
     rowIndex++;
@@ -486,11 +426,11 @@ export function parseSearchHtml(
     const title = decodeEntities(titleM[1].trim()).slice(0, 300);
     let imageUrl = imgM ? imgM[1] : '';
     try {
-      // Прибираємо query для стабільності кешу, лишаємо шлях до капсули.
+      // РџСЂРёР±РёСЂР°С”РјРѕ query РґР»СЏ СЃС‚Р°Р±С–Р»СЊРЅРѕСЃС‚С– РєРµС€Сѓ, Р»РёС€Р°С”РјРѕ С€Р»СЏС… РґРѕ РєР°РїСЃСѓР»Рё.
       const u = new URL(imageUrl);
       imageUrl = `${u.origin}${u.pathname}`;
     } catch {
-      /* лишаємо як є */
+      /* Р»РёС€Р°С”РјРѕ СЏРє С” */
     }
 
     upsertGame(
@@ -668,186 +608,6 @@ async function fetchSteamGames(): Promise<SteamGame[]> {
   return filtered;
 }
 
-/** Порядок переваги зображень каталогу (усі landscape або близькі до 16:9). */
-const GAMEPASS_IMAGE_PRIORITY = ['TitledHeroArt', 'SuperHeroArt', 'FeaturePromotionalSquareArt', 'BoxArt', 'Poster'] as const;
-
-/** Protocol-relative URI (`//store-images...`) → https — safeUrl у UI такі відкидає. */
-function toHttpsUri(uri: string): string {
-  return uri.startsWith('//') ? `https:${uri}` : uri;
-}
-
-/** Slug у шляху xbox.com довільний (реальний slug підставляє сам сайт), тому робимо з назви. */
-function gamepassProductUrl(id: string, title: string): string {
-  const slug = title
-    .toLowerCase()
-    .normalize('NFKD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '')
-    .slice(0, 80) || 'game';
-  return `https://www.xbox.com/uk-UA/games/store/${slug}/${id}`;
-}
-
-function pickGamePassTitle(product: GamePassProduct): string {
-  const localized = product.LocalizedProperties ?? [];
-  const uk = localized.find((l) => typeof l.Language === 'string' && l.Language.toLowerCase().startsWith('uk'));
-  const title = (uk ?? localized[0])?.ProductTitle;
-  return typeof title === 'string' ? title.trim().slice(0, 300) : '';
-}
-
-function pickGamePassDescription(product: GamePassProduct): string {
-  const localized = product.LocalizedProperties ?? [];
-  const uk = localized.find((l) => typeof l.Language === 'string' && l.Language.toLowerCase().startsWith('uk'));
-  const description = (uk ?? localized[0])?.ProductDescription;
-  // Один рядок без переносів — інакше TG-пост «пливе».
-  return typeof description === 'string' ? description.replace(/\s+/g, ' ').trim().slice(0, 200) : '';
-}
-
-function pickGamePassImage(product: GamePassProduct): string {
-  const images = (product.LocalizedProperties ?? []).flatMap((l) => l.Images ?? []);
-  for (const purpose of GAMEPASS_IMAGE_PRIORITY) {
-    const image = images.find((i) => i.ImagePurpose === purpose && typeof i.Uri === 'string' && i.Uri.length > 0);
-    if (image && image.Uri) return toHttpsUri(image.Uri);
-  }
-  const any = images.find((i) => typeof i.Uri === 'string' && i.Uri.length > 0);
-  return any && any.Uri ? toHttpsUri(any.Uri) : '';
-}
-
-/** Id з sigl-колекції Game Pass (перший елемент відповіді — заголовок колекції). */
-async function fetchGamePassIds(siglId: string): Promise<string[]> {
-  await gamepassLimiter.take();
-  const url =
-    `https://catalog.gamepass.com/sigls/v3?id=${siglId}` +
-    `&language=${CONFIG.gamepass.language}&market=${CONFIG.gamepass.market}` +
-    `&platformContext=pc&subscriptionContext=${CONFIG.gamepass.subscriptionUltimate}`;
-  const res = await fetchWithRetry(url, { headers: { 'User-Agent': STEAM_UA, Accept: 'application/json' } });
-  const data: unknown = await res.json();
-  if (!Array.isArray(data)) {
-    logger.warn({ siglId }, 'gamepass sigl response is not an array');
-    return [];
-  }
-
-  const ids: string[] = [];
-  for (const entry of data as GamePassCatalogEntry[]) {
-    const id = typeof entry?.id === 'string' ? entry.id.trim().toUpperCase() : '';
-    if (/^[A-Z0-9]{8,20}$/.test(id)) ids.push(id);
-  }
-  logger.info({ siglId, count: ids.length }, 'gamepass list fetched');
-  return [...new Set(ids)];
-}
-
-interface GamePassPricing {
-  originalPrice?: number;
-  discountPrice?: number;
-  discountPercent?: number;
-  currency?: string;
-  isDeal?: boolean;
-}
-
-function pickGamePassPricing(product: GamePassProduct): GamePassPricing {
-  let best: GamePassPricing | null = null;
-  for (const sku of product.DisplaySkuAvailabilities ?? []) {
-    for (const avail of sku.Availabilities ?? []) {
-      const actions = avail.Actions ?? [];
-      if (!actions.includes('Purchase')) continue;
-      const price = avail.OrderManagementData?.Price;
-      const msrp = Number(price?.MSRP);
-      const list = Number(price?.ListPrice);
-      if (!Number.isFinite(msrp) || !Number.isFinite(list) || msrp <= 0 || list <= 0 || list >= msrp) continue;
-      const discountPercent = Math.round((1 - list / msrp) * 100);
-      if (discountPercent <= 0) continue;
-      if (!best || discountPercent > (best.discountPercent ?? 0)) {
-        best = {
-          originalPrice: Math.round(msrp * 100) / 100,
-          discountPrice: Math.round(list * 100) / 100,
-          discountPercent,
-          currency: typeof price?.CurrencyCode === 'string' && /^[A-Z]{3}$/.test(price.CurrencyCode) ? price.CurrencyCode : 'UAH',
-          isDeal: discountPercent >= CONFIG.gamepass.minDiscountPercent,
-        };
-      }
-    }
-  }
-  return best ?? {};
-}
-
-/** Деталі продуктів (назва/опис/зображення/ціна) батчами через displaycatalog. */
-async function fetchGamePassDetails(
-  ids: string[],
-): Promise<Map<string, { title: string; description: string; imageUrl: string; pricing: GamePassPricing }>> {
-  const details = new Map<string, { title: string; description: string; imageUrl: string; pricing: GamePassPricing }>();
-  for (let i = 0; i < ids.length; i += CONFIG.gamepass.detailsBatchSize) {
-    const batch = ids.slice(i, i + CONFIG.gamepass.detailsBatchSize);
-    try {
-      await gamepassLimiter.take();
-      const url =
-        `https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=${batch.join(',')}` +
-        `&market=${CONFIG.gamepass.market}&languages=${CONFIG.gamepass.language}`;
-      const res = await fetchWithRetry(url, { headers: { 'User-Agent': STEAM_UA, Accept: 'application/json' } });
-      const data = (await res.json()) as GamePassDetailsResponse;
-      for (const product of data.Products ?? []) {
-        const id = typeof product.ProductId === 'string' ? product.ProductId.trim().toUpperCase() : '';
-        const title = pickGamePassTitle(product);
-        if (!id || !title) continue;
-        details.set(id, {
-          title,
-          description: pickGamePassDescription(product),
-          imageUrl: pickGamePassImage(product),
-          pricing: pickGamePassPricing(product),
-        });
-      }
-    } catch (err) {
-      // Частковий збій батча не має валити весь каталог — решта батчів іде далі.
-      logger.warn({ offset: i, err: err instanceof Error ? err.message : String(err) }, 'gamepass details batch failed');
-    }
-  }
-  return details;
-}
-
-async function fetchGamePassGames(): Promise<GamePassGame[]> {
-  logger.info('Fetching Game Pass for PC: recently added + most popular...');
-  const [newIds, popularIds] = await Promise.all([
-    fetchGamePassIds(CONFIG.gamepass.siglNew),
-    fetchGamePassIds(CONFIG.gamepass.siglPopular),
-  ]);
-
-  const flags = new Map<string, { isNew: boolean; isPopular: boolean }>();
-  for (const id of newIds) flags.set(id, { isNew: true, isPopular: false });
-  for (const id of popularIds) {
-    const entry = flags.get(id) ?? { isNew: false, isPopular: false };
-    entry.isPopular = true;
-    flags.set(id, entry);
-  }
-
-  const ids = [...flags.keys()];
-  const details = await fetchGamePassDetails(ids);
-  // A missing detail can mean a transient/partial catalogue response. Keep the
-  // previously published snapshot rather than advancing a partial one.
-  if (details.size < ids.length) {
-    throw new Error(`gamepass details resolved only ${details.size}/${ids.length}`);
-  }
-
-  const games: GamePassGame[] = [];
-  for (const [id, flag] of flags) {
-    const detail = details.get(id);
-    if (!detail) continue; // без назви картка марна — краще пропустити
-    games.push({
-      id,
-      title: detail.title,
-      imageUrl: detail.imageUrl,
-      url: gamepassProductUrl(id, detail.title),
-      description: detail.description,
-      isNew: flag.isNew,
-      isPopular: flag.isPopular,
-      ...detail.pricing,
-    });
-  }
-  logger.info(
-    { total: games.length, recentlyAdded: newIds.length, mostPopular: popularIds.length },
-    'gamepass catalog fetched',
-  );
-  return games;
-}
-
 async function postTelegramEndpoint(
   token: string,
   endpoint: 'sendMessage' | 'sendPhoto',
@@ -888,7 +648,7 @@ async function sendTelegramMessage(
   const chatId = process.env.TELEGRAM_CHAT_ID;
 
   if (!token || !chatId) {
-    logger.info('⚠️ Telegram credentials not found (TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID). Skipping notification.');
+    logger.info('вљ пёЏ Telegram credentials not found (TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID). Skipping notification.');
     return false;
   }
 
@@ -926,10 +686,10 @@ async function sendTelegramMessage(
 
   const { response, logSafeUrl } = result;
   if (!response.ok) {
-    // M1: тихий пропуск гірший за падіння рану — невідправлене маркувалось
-    // sent і чекало кулдауну 30 днів. Кидаємо зі статусом: викликач вирішує
-    // (429/5xx — перервати ран і повторити наступного разу; решта 4xx —
-    // перманентно, маркувати щоб не отруїти чергу).
+    // M1: С‚РёС…РёР№ РїСЂРѕРїСѓСЃРє РіС–СЂС€РёР№ Р·Р° РїР°РґС–РЅРЅСЏ СЂР°РЅСѓ вЂ” РЅРµРІС–РґРїСЂР°РІР»РµРЅРµ РјР°СЂРєСѓРІР°Р»РѕСЃСЊ
+    // sent С– С‡РµРєР°Р»Рѕ РєСѓР»РґР°СѓРЅСѓ 30 РґРЅС–РІ. РљРёРґР°С”РјРѕ Р·С– СЃС‚Р°С‚СѓСЃРѕРј: РІРёРєР»РёРєР°С‡ РІРёСЂС–С€СѓС”
+    // (429/5xx вЂ” РїРµСЂРµСЂРІР°С‚Рё СЂР°РЅ С– РїРѕРІС‚РѕСЂРёС‚Рё РЅР°СЃС‚СѓРїРЅРѕРіРѕ СЂР°Р·Сѓ; СЂРµС€С‚Р° 4xx вЂ”
+    // РїРµСЂРјР°РЅРµРЅС‚РЅРѕ, РјР°СЂРєСѓРІР°С‚Рё С‰РѕР± РЅРµ РѕС‚СЂСѓС—С‚Рё С‡РµСЂРіСѓ).
     const errBody = await response.text().catch(() => '');
     const redactedErrBody = errBody.split(token).join('[REDACTED]');
     logger.error(
@@ -940,7 +700,7 @@ async function sendTelegramMessage(
     (err as NodeJS.ErrnoException).code = `HTTP_${response.status}`;
     throw err;
   }
-  logger.info('✅ Telegram message sent successfully.');
+  logger.info('вњ… Telegram message sent successfully.');
   return true;
 }
 
@@ -1045,7 +805,7 @@ type HistoryLogger = {
   error: (obj: unknown, msg: string) => void;
 };
 
-/** Keep only well-formed history entries; drop legacy epic_* keys. */
+/** Keep only well-formed history entries; drop legacy epic, gamepass, and xbox_new keys. */
 export function coerceHistory(parsed: unknown): Record<string, NotifiedItem> {
   if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return {};
   const out: Record<string, NotifiedItem> = {};
@@ -1054,8 +814,8 @@ export function coerceHistory(parsed: unknown): Record<string, NotifiedItem> {
     const item = v as Record<string, unknown>;
     if (typeof item.timestamp !== 'string' || Number.isNaN(new Date(item.timestamp).getTime())) continue;
     if (typeof item.type !== 'string' || typeof item.title !== 'string') continue;
-    // Старі epic-ключі чистимо: джерела більше нема, історію не тягнемо.
-    if (k.startsWith('epic_')) continue;
+    // РЎС‚Р°СЂС– epic/gamepass/xbox-РєР»СЋС‡С– С‡РёСЃС‚РёРјРѕ: РґР¶РµСЂРµР» Р±С–Р»СЊС€Рµ РЅРµРјР°, С–СЃС‚РѕСЂС–СЋ РЅРµ С‚СЏРіРЅРµРјРѕ.
+    if (k.startsWith('epic_') || k.startsWith('gamepass_') || k.startsWith('xbox_new_')) continue;
     out[k] = item as unknown as NotifiedItem;
   }
   return out;
@@ -1070,7 +830,7 @@ export interface HistorySource {
  * Load the notification history without ever turning a corrupt file into an
  * empty one. An unreadable local file is recovered from the published copy; if
  * that also fails the run is aborted, because "history unreadable" must not be
- * treated as "nothing was ever notified" — that would re-send the whole catalog.
+ * treated as "nothing was ever notified" вЂ” that would re-send the whole catalog.
  */
 export async function loadNotifiedHistory(
   source: HistorySource,
@@ -1094,10 +854,10 @@ export async function loadNotifiedHistory(
   try {
     remote = await source.readRemote();
   } catch {
-    log.info('⚠️ Could not fetch remote notified history.');
+    log.info('вљ пёЏ Could not fetch remote notified history.');
   }
   if (remote !== undefined) {
-    log.info('✅ Loaded notified history from GitHub Pages.');
+    log.info('вњ… Loaded notified history from GitHub Pages.');
     return coerceHistory(remote);
   }
 
@@ -1107,12 +867,12 @@ export async function loadNotifiedHistory(
     );
   }
 
-  log.info('⚠️ Could not fetch notified history from GitHub Pages, starting fresh.');
+  log.info('вљ пёЏ Could not fetch notified history from GitHub Pages, starting fresh.');
   return {};
 }
 
 async function runPrepare() {
-  logger.info('Starting deals fetcher script (Steam + Game Pass PC + PlayStation 5)...');
+  logger.info('Starting deals fetcher script (PC Steam + PlayStation 5)...');
 
   // Load previous deals for comparison.
   const coerceOldData = (parsed: unknown): DealsData => {
@@ -1127,7 +887,6 @@ async function runPrepare() {
     const sourceUpdates = rawUpdates
       ? {
           steam: typeof rawUpdates.steam === 'string' ? rawUpdates.steam : undefined,
-          gamepass: typeof rawUpdates.gamepass === 'string' ? rawUpdates.gamepass : undefined,
           playstation: typeof rawUpdates.playstation === 'string' ? rawUpdates.playstation : undefined,
         }
       : undefined;
@@ -1136,13 +895,12 @@ async function runPrepare() {
       sourceUpdates,
       priceHistory: p.priceHistory as DealsData['priceHistory'],
       steam: Array.isArray(p.steam) ? (p.steam as DealsData['steam']) : [],
-      gamepass: Array.isArray(p.gamepass) ? (p.gamepass as GamePassGame[]) : [],
       playstation: Array.isArray(p.playstation) ? (p.playstation as PlayStationGame[]) : [],
       notifiedHistory: {},
     };
   };
 
-  let oldData: DealsData = { lastUpdated: '', steam: [], gamepass: [], playstation: [], notifiedHistory: {} };
+  let oldData: DealsData = { lastUpdated: '', steam: [], playstation: [], notifiedHistory: {} };
   if (fs.existsSync(DEALS_PATH)) {
     try {
       oldData = coerceOldData(JSON.parse(fs.readFileSync(DEALS_PATH, 'utf-8')));
@@ -1158,10 +916,10 @@ async function runPrepare() {
       const res = await fetch(githubPagesUrl, { signal: AbortSignal.timeout(CONFIG.fetchTimeoutMs) });
       if (res.ok) {
         oldData = coerceOldData(await res.json());
-        logger.info('✅ Loaded previous deals from GitHub Pages.');
+        logger.info('вњ… Loaded previous deals from GitHub Pages.');
       }
     } catch {
-      logger.info('⚠️ Could not fetch from GitHub Pages, starting fresh.');
+      logger.info('вљ пёЏ Could not fetch from GitHub Pages, starting fresh.');
     }
   }
 
@@ -1184,10 +942,9 @@ async function runPrepare() {
   for (const [key, value] of Object.entries(notifiedHistory)) {
     const notifiedTime = new Date(value.timestamp).getTime();
     const isLongRetention =
-      (key.startsWith('gamepass_') && !key.startsWith('gamepass_deal_')) ||
       key.startsWith('ps_essential_') ||
       key.startsWith('ps_extra_');
-    const maxAgeMs = isLongRetention ? CONFIG.gamepass.historyRetentionMs : CONFIG.historyRetentionMs;
+    const maxAgeMs = isLongRetention ? CONFIG.playstation.historyRetentionMs : CONFIG.historyRetentionMs;
     if (Number.isNaN(notifiedTime) || notifiedTime < now.getTime() - maxAgeMs) {
       delete notifiedHistory[key];
     }
@@ -1210,23 +967,6 @@ async function runPrepare() {
   }
   const steam = steamSnapshot.games;
   const steamUpdated = !steamSnapshot.usedPrevious && freshSteam.length > 0;
-
-  // Fetch Game Pass for PC catalog
-  let freshGamePass: GamePassGame[] = [];
-  let gamepassFetchSuccess = false;
-  try {
-    freshGamePass = await fetchGamePassGames();
-    gamepassFetchSuccess = true;
-  } catch (err) {
-    logger.error({ err: err instanceof Error ? err.message : String(err) }, 'gamepass fetch failed');
-  }
-  if (gamepassFetchSuccess && freshGamePass.length === 0 && (oldData.gamepass?.length ?? 0) > 0) {
-    logger.warn('⚠️ gamepass fetch succeeded but returned an empty list. Keeping previous catalog.');
-  }
-  const gamepassUsedPrevious = !gamepassFetchSuccess || (freshGamePass.length === 0 && (oldData.gamepass?.length ?? 0) > 0);
-  const gamepass: GamePassGame[] =
-    gamepassUsedPrevious ? (oldData.gamepass ?? []) : freshGamePass;
-  const gamepassUpdated = !gamepassUsedPrevious && freshGamePass.length > 0;
 
   // Fetch PlayStation 5 (PS Store Deals + Top Sellers + PS Plus Essential & Extra)
   let freshPlayStation: PlayStationGame[] = [];
@@ -1285,56 +1025,6 @@ async function runPrepare() {
     CONFIG.tgMaxMegaCardsPerRun,
   );
 
-  // Game Pass: новинки, популярне та знижки
-  const hasGamePassHistory = Object.keys(notifiedHistory).some(
-    (key) => key.startsWith('gamepass_') && !key.startsWith('gamepass_popular_') && !key.startsWith('gamepass_deal_'),
-  );
-  if (!hasGamePassHistory && gamepassUpdated) {
-    for (const game of freshGamePass) {
-      if (game.isNew && !notifiedHistory[`gamepass_${game.id}`]) {
-        markNotified(`gamepass_${game.id}`, {
-          title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'gamepass',
-        });
-      }
-    }
-  }
-  const newGamePassGames = gamepassUpdated
-    ? planGamePassNewEntries(freshGamePass, notifiedHistory, queuedKeys).slice(0, CONFIG.tgMaxDealsPerRun)
-    : [];
-
-  const hasGamePassPopularHistory = Object.keys(notifiedHistory).some((key) => key.startsWith('gamepass_popular_'));
-  const justPostedGamePassIds = new Set(newGamePassGames.map((g) => g.id));
-  if (!hasGamePassPopularHistory && gamepassUpdated) {
-    for (const game of freshGamePass) {
-      if (game.isPopular && !notifiedHistory[`gamepass_popular_${game.id}`]) {
-        markNotified(`gamepass_popular_${game.id}`, {
-          title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'gamepass',
-        });
-      }
-    }
-  }
-  const newPopularGamePassGames: GamePassGame[] = [];
-  if (gamepassUpdated) {
-    for (const game of planGamePassPopularEntries(freshGamePass, notifiedHistory, queuedKeys)) {
-      if (justPostedGamePassIds.has(game.id)) {
-        markNotified(`gamepass_popular_${game.id}`, {
-          title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'gamepass',
-        });
-        continue;
-      }
-      newPopularGamePassGames.push(game);
-      if (newPopularGamePassGames.length >= CONFIG.tgMaxDealsPerRun) break;
-    }
-  }
-
-  const newGamePassDeals = gamepassUpdated
-    ? planGamePassDealNotifications(freshGamePass, notifiedHistory, queuedKeys, now, {
-        minDiscountPercent: CONFIG.gamepass.minDiscountPercent,
-        discountCooldownMs: DISCOUNT_COOLDOWN_MS,
-        maxDealsPerRun: CONFIG.gamepass.tgMaxDealsPerRun,
-      })
-    : [];
-
   // PlayStation 5: PS Plus Essential (baseline-guarded), PS Plus Extra (baseline-guarded), and PS5 Deals
   const hasPsEssentialHistory = Object.keys(notifiedHistory).some((key) => key.startsWith('ps_essential_'));
   const hasPsExtraHistory = Object.keys(notifiedHistory).some((key) => key.startsWith('ps_extra_'));
@@ -1369,7 +1059,6 @@ async function runPrepare() {
   logger.info(
     `Detected: ${newSteamFreeGames.length} free Steam, ${newSteamMegaDeals.length} mega + ${newSteamDigestDeals.length} Steam deals, ` +
     `${newSteamDlcDeals.length} Steam DLC (total ${freshSteam.length}), ` +
-    `${newGamePassGames.length} new + ${newPopularGamePassGames.length} popular + ${newGamePassDeals.length} deals Game Pass (${gamepass.length}), ` +
     `${newPsEssentialGames.length} PS+ Essential, ${newPsExtraGames.length} PS+ Extra, ${newPsDeals.length} PS5 deals (${playstation.length}).`,
   );
 
@@ -1381,11 +1070,13 @@ async function runPrepare() {
   const truncateText = (value: string | undefined, max: number): string => {
     const cleaned = value?.replace(/\s+/g, ' ').trim() ?? '';
     if (!cleaned) return '';
-    return cleaned.length > max ? `${cleaned.slice(0, max - 1).trimEnd()}…` : cleaned;
+    return cleaned.length > max ? `${cleaned.slice(0, max - 1).trimEnd()}вЂ¦` : cleaned;
   };
   const gameTitle = (name: string) => `<b>${escapeHtml(truncateText(name, 140))}</b>`;
-  const siteButtonRow = (label = '🌐 Всі знижки на сайті'): TelegramReplyMarkup => ({
-    inline_keyboard: [[{ text: label, url: CONFIG.siteUrl }]],
+  const pcSiteUrl = `${CONFIG.siteUrl}#/?platform=pc`;
+  const psSiteUrl = `${CONFIG.siteUrl}#/?platform=ps5`;
+  const siteButtonRow = (label = 'рџЊђ Р’СЃС– Р·РЅРёР¶РєРё РЅР° СЃР°Р№С‚С–', url: string = CONFIG.siteUrl): TelegramReplyMarkup => ({
+    inline_keyboard: [[{ text: label, url }]],
   });
 
   const isLowestObservedPrice = (id: string, currentPrice: number, currency: string): boolean =>
@@ -1393,30 +1084,16 @@ async function runPrepare() {
 
   function formatSteamHeroDeal(deal: SteamGame): string {
     const lines = [
-      `🎮 ${gameTitle(deal.title)}`,
-      `🏷️ Знижка: <b>-${deal.discountPercent}%</b>`,
-      `💰 Ціна: <s>${formatPrice(deal.originalPrice, deal.currency)}</s> ➡️ <b>${formatPrice(deal.discountPrice, deal.currency)}</b>`,
+      `рџЋ® ${gameTitle(deal.title)}`,
+      `рџЏ·пёЏ Р—РЅРёР¶РєР°: <b>-${deal.discountPercent}%</b>`,
+      `рџ’° Р¦С–РЅР°: <s>${formatPrice(deal.originalPrice, deal.currency)}</s> вћЎпёЏ <b>${formatPrice(deal.discountPrice, deal.currency)}</b>`,
     ];
     if (deal.reviewPercent !== undefined && deal.reviewCount) {
-      lines.push(`👍 Відгуки: <b>${deal.reviewPercent}%</b> (${formatReviewCount(deal.reviewCount)})`);
+      lines.push(`рџ‘Ќ Р’С–РґРіСѓРєРё: <b>${deal.reviewPercent}%</b> (${formatReviewCount(deal.reviewCount)})`);
     }
     if (isLowestObservedPrice(deal.id, deal.discountPrice, deal.currency)) {
-      lines.push(`📉 <b>Найнижча ціна за 90 днів</b>`);
+      lines.push(`рџ“‰ <b>РќР°Р№РЅРёР¶С‡Р° С†С–РЅР° Р·Р° 90 РґРЅС–РІ</b>`);
     }
-    return lines.join('\n');
-  }
-
-  function formatGamePassSubscriptionCard(game: GamePassGame, statusLine: string): string {
-    const lines = [`🎮 ${gameTitle(game.title)}`, statusLine];
-    if (game.isDeal && game.discountPercent && typeof game.discountPrice === 'number') {
-      const currency = game.currency ?? 'UAH';
-      const orig = game.originalPrice ?? game.discountPrice;
-      lines.push(
-        `🏷️ Знижка на покупку: <b>-${game.discountPercent}%</b> (<s>${formatPrice(orig, currency)}</s> ➡️ <b>${formatPrice(game.discountPrice, currency)}</b>)`,
-      );
-    }
-    const shortDesc = truncateText(game.description, 140);
-    if (shortDesc) lines.push(`<i>${escapeHtml(shortDesc)}</i>`);
     return lines.join('\n');
   }
 
@@ -1428,6 +1105,7 @@ async function runPrepare() {
     receiptFor: (item: T) => OutboxReceipt,
     getPhotoUrl: (item: T) => string | undefined,
     getReplyMarkup: (item: T) => TelegramReplyMarkup,
+    batchSiteButton?: { label: string; url: string },
   ) {
     const eligible = items.filter(item => !queuedKeys.has(receiptFor(item).key));
     if (eligible.length === 0) return;
@@ -1440,7 +1118,9 @@ async function runPrepare() {
     const batches = buildTelegramBatches(eligible, header, footer, buildItem, TG_MESSAGE_LIMIT - 100, CONFIG.tgMaxDealsPerRun, safePhotoUrl);
     for (const batch of batches) {
       const receipts = batch.items.map(receiptFor);
-      const replyMarkup = batch.items.length === 1 ? getReplyMarkup(batch.items[0]) : siteButtonRow();
+      const replyMarkup = batch.items.length === 1
+        ? getReplyMarkup(batch.items[0])
+        : siteButtonRow(batchSiteButton?.label, batchSiteButton?.url);
       const queued = enqueueMessage(outbox, batch.text, receipts, now, batch.photoUrl, {
         replyMarkup,
         disableNotification: quietHours,
@@ -1451,32 +1131,33 @@ async function runPrepare() {
     }
   }
 
-  // 1. Steam Freebies (окремі картки з обкладинкою)
+  // 1. Steam Freebies (PC вЂ” РѕРєСЂРµРјС– РєР°СЂС‚РєРё Р· РѕР±РєР»Р°РґРёРЅРєРѕСЋ)
   if (newSteamFreeGames.length > 0) {
     await sendPhotoCards(
-      `🎁 <b>БЕЗКОШТОВНО В STEAM!</b>\n\n`,
+      `рџЋЃ <b>Р‘Р•Р—РљРћРЁРўРћР’РќРћ Р’ STEAM (PC)!</b>\n\n`,
       newSteamFreeGames,
-      `#steam #безкоштовно`,
-      (game) => `🎮 ${gameTitle(game.title)}\n💰 <b>БЕЗКОШТОВНО</b>`,
+      `#pc #steam #Р±РµР·РєРѕС€С‚РѕРІРЅРѕ`,
+      (game) => `рџЋ® ${gameTitle(game.title)}\nрџ’° <b>Р‘Р•Р—РљРћРЁРўРћР’РќРћ</b>`,
       (game) => ({ key: `steam_free_${game.id}`, entry: {
         title: game.title, price: 0, percent: 100, timestamp: now.toISOString(), type: 'free'
       } }),
       (game) => game.imageUrl,
       (game) => ({
         inline_keyboard: [[
-          { text: '🎁 Забрати в Steam', url: game.url },
-          { text: '🌐 Сайт', url: CONFIG.siteUrl },
+          { text: 'рџЋЃ Р—Р°Р±СЂР°С‚Рё РІ Steam', url: game.url },
+          { text: 'рџЊђ PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
         ]],
       }),
+      { label: 'рџЊђ Р’СЃС– PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
     );
   }
 
-  // 2. Steam Mega-Hits (окремі картки з обкладинкою та рейтингом)
+  // 2. Steam Mega-Hits (PC вЂ” РѕРєСЂРµРјС– РєР°СЂС‚РєРё Р· РѕР±РєР»Р°РґРёРЅРєРѕСЋ С‚Р° СЂРµР№С‚РёРЅРіРѕРј)
   if (newSteamMegaDeals.length > 0) {
     await sendPhotoCards(
-      `🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n`,
+      `рџ”Ґ <b>РҐР†Рў-Р—РќРР–РљРђ Р’ STEAM (PC)!</b>\n\n`,
       newSteamMegaDeals,
-      `#steam #знижки #хіт`,
+      `#pc #steam #Р·РЅРёР¶РєРё #С…С–С‚`,
       formatSteamHeroDeal,
       (deal) => ({ key: `steam_discount_${deal.id}`, entry: {
         title: deal.title, price: deal.discountPrice, percent: deal.discountPercent, timestamp: now.toISOString(), type: 'discount'
@@ -1484,19 +1165,20 @@ async function runPrepare() {
       (deal) => deal.imageUrl,
       (deal) => ({
         inline_keyboard: [[
-          { text: '🛒 Купити в Steam', url: deal.url },
-          { text: '🌐 Всі знижки', url: CONFIG.siteUrl },
+          { text: 'рџ›’ РљСѓРїРёС‚Рё РІ Steam', url: deal.url },
+          { text: 'рџЊђ PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
         ]],
       }),
+      { label: 'рџЊђ Р’СЃС– PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
     );
   }
 
-  // 3. Steam Regular Hot Deals (окремі картки з обкладинкою)
+  // 3. Steam Regular Hot Deals (PC вЂ” РѕРєСЂРµРјС– РєР°СЂС‚РєРё Р· РѕР±РєР»Р°РґРёРЅРєРѕСЋ)
   if (newSteamDigestDeals.length > 0) {
     await sendPhotoCards(
-      `🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n`,
+      `рџ”Ґ <b>РўРћРџ Р—РќРР–РљРђ Р’ STEAM (PC)!</b>\n\n`,
       newSteamDigestDeals,
-      `#steam #знижки`,
+      `#pc #steam #Р·РЅРёР¶РєРё`,
       formatSteamHeroDeal,
       (deal) => ({ key: `steam_discount_${deal.id}`, entry: {
         title: deal.title, price: deal.discountPrice, percent: deal.discountPercent, timestamp: now.toISOString(), type: 'discount'
@@ -1504,19 +1186,20 @@ async function runPrepare() {
       (deal) => deal.imageUrl,
       (deal) => ({
         inline_keyboard: [[
-          { text: '🛒 Купити в Steam', url: deal.url },
-          { text: '🌐 Всі знижки', url: CONFIG.siteUrl },
+          { text: 'рџ›’ РљСѓРїРёС‚Рё РІ Steam', url: deal.url },
+          { text: 'рџЊђ PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
         ]],
       }),
+      { label: 'рџЊђ Р’СЃС– PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
     );
   }
 
-  // 4. Steam Major DLC Deals (окремі картки з обкладинкою)
+  // 4. Steam Major DLC Deals (PC вЂ” РѕРєСЂРµРјС– РєР°СЂС‚РєРё Р· РѕР±РєР»Р°РґРёРЅРєРѕСЋ)
   if (newSteamDlcDeals.length > 0) {
     await sendPhotoCards(
-      `🧩 <b>ЗНИЖКА НА DLC У STEAM!</b>\n\n`,
+      `рџ§© <b>Р—РќРР–РљРђ РќРђ DLC РЈ STEAM (PC)!</b>\n\n`,
       newSteamDlcDeals,
-      `#steam #dlc #знижки`,
+      `#pc #steam #dlc #Р·РЅРёР¶РєРё`,
       formatSteamHeroDeal,
       (deal) => ({ key: `steam_dlc_${deal.id}`, entry: {
         title: deal.title, price: deal.discountPrice, percent: deal.discountPercent, timestamp: now.toISOString(), type: 'dlc'
@@ -1524,96 +1207,24 @@ async function runPrepare() {
       (deal) => deal.imageUrl,
       (deal) => ({
         inline_keyboard: [[
-          { text: '🛒 Купити DLC в Steam', url: deal.url },
-          { text: '🌐 Всі знижки', url: CONFIG.siteUrl },
+          { text: 'рџ›’ РљСѓРїРёС‚Рё DLC РІ Steam', url: deal.url },
+          { text: 'рџЊђ PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
         ]],
       }),
+      { label: 'рџЊђ Р’СЃС– PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
     );
   }
 
-  // 5. PC Game Pass — Нові надходження (окремі картки з обкладинкою)
-  if (newGamePassGames.length > 0) {
-    await sendPhotoCards(
-      `🎮 <b>НОВИНКА В PC GAME PASS!</b>\n\n`,
-      newGamePassGames,
-      `#gamepass #pc`,
-      (game) => formatGamePassSubscriptionCard(game, '✅ Включено у підписку PC Game Pass'),
-      (game) => ({ key: `gamepass_${game.id}`, entry: {
-        title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'gamepass'
-      } }),
-      (game) => game.imageUrl,
-      (game) => ({
-        inline_keyboard: [[
-          { text: '🎮 Відкрити в Xbox Store', url: game.url },
-          { text: '🌐 Сайт', url: CONFIG.siteUrl },
-        ]],
-      }),
-    );
-  }
-
-  // 6. PC Game Pass — Популярні у підписці (окремі картки з обкладинкою)
-  if (newPopularGamePassGames.length > 0) {
-    await sendPhotoCards(
-      `🔥 <b>ПОПУЛЯРНЕ У PC GAME PASS!</b>\n\n`,
-      newPopularGamePassGames,
-      `#gamepass #pc #топ`,
-      (game) => formatGamePassSubscriptionCard(game, '🔥 Топ популярних у PC Game Pass'),
-      (game) => ({ key: `gamepass_popular_${game.id}`, entry: {
-        title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'gamepass'
-      } }),
-      (game) => game.imageUrl,
-      (game) => ({
-        inline_keyboard: [[
-          { text: '🎮 Відкрити в Xbox Store', url: game.url },
-          { text: '🌐 Сайт', url: CONFIG.siteUrl },
-        ]],
-      }),
-    );
-  }
-
-  // 7. PC Game Pass / Xbox — Знижки на популярні та нові ігри (окремі картки з обкладинкою)
-  if (newGamePassDeals.length > 0) {
-    await sendPhotoCards(
-      `🏷️ <b>ЗНИЖКА НА ХІТ У GAME PASS / XBOX!</b>\n\n`,
-      newGamePassDeals,
-      `#gamepass #xbox #знижки`,
-      (deal) => {
-        const currency = deal.currency ?? 'UAH';
-        const orig = deal.originalPrice ?? deal.discountPrice ?? 0;
-        const disc = deal.discountPrice ?? 0;
-        const lines = [
-          `🎮 ${gameTitle(deal.title)}`,
-          `🏷️ Знижка: <b>-${deal.discountPercent ?? 0}%</b>`,
-          `💰 Ціна: <s>${formatPrice(orig, currency)}</s> ➡️ <b>${formatPrice(disc, currency)}</b>`,
-          `✅ Також у підписці PC Game Pass`,
-        ];
-        const shortDesc = truncateText(deal.description, 120);
-        if (shortDesc) lines.push(`<i>${escapeHtml(shortDesc)}</i>`);
-        return lines.join('\n');
-      },
-      (deal) => ({ key: `gamepass_deal_${deal.id}`, entry: {
-        title: deal.title, price: deal.discountPrice ?? 0, percent: deal.discountPercent ?? 0, timestamp: now.toISOString(), type: 'gamepass_deal'
-      } }),
-      (deal) => deal.imageUrl,
-      (deal) => ({
-        inline_keyboard: [[
-          { text: '🛒 Купити в Xbox Store', url: deal.url },
-          { text: '🌐 Сайт', url: CONFIG.siteUrl },
-        ]],
-      }),
-    );
-  }
-
-  // 8. PS Plus Essential (Ігри місяця — окремі картки з обкладинкою)
+  // 5. PS Plus Essential (PS5 вЂ” Р†РіСЂРё РјС–СЃСЏС†СЏ, РѕРєСЂРµРјС– РєР°СЂС‚РєРё Р· РѕР±РєР»Р°РґРёРЅРєРѕСЋ)
   if (newPsEssentialGames.length > 0) {
     await sendPhotoCards(
-      `🎁 <b>PS PLUS ESSENTIAL — ГРА МІСЯЦЯ!</b>\n\n`,
+      `рџЋЃ <b>PS PLUS ESSENTIAL вЂ” Р“Р Рђ РњР†РЎРЇР¦РЇ (PS5)!</b>\n\n`,
       newPsEssentialGames,
-      `#ps5 #psplus #essential #безкоштовно`,
+      `#ps5 #psplus #essential #Р±РµР·РєРѕС€С‚РѕРІРЅРѕ`,
       (game) => {
-        const lines = [`🎮 ${gameTitle(game.title)}`];
-        if (game.psPlusMonth) lines.push(`📅 ${escapeHtml(game.psPlusMonth)}`);
-        lines.push(`🎁 Безкоштовно з підпискою PS Plus`);
+        const lines = [`рџЋ® ${gameTitle(game.title)}`];
+        if (game.psPlusMonth) lines.push(`рџ“… ${escapeHtml(game.psPlusMonth)}`);
+        lines.push(`рџЋЃ Р‘РµР·РєРѕС€С‚РѕРІРЅРѕ Р· РїС–РґРїРёСЃРєРѕСЋ PS Plus`);
         const shortDesc = truncateText(game.description, 150);
         if (shortDesc) lines.push(`<i>${escapeHtml(shortDesc)}</i>`);
         return lines.join('\n');
@@ -1624,23 +1235,24 @@ async function runPrepare() {
       (game) => game.imageUrl,
       (game) => ({
         inline_keyboard: [[
-          { text: '🎮 Відкрити в PS Store', url: game.url },
-          { text: '🌐 Сайт', url: CONFIG.siteUrl },
+          { text: 'рџЋ® Р’С–РґРєСЂРёС‚Рё РІ PS Store', url: game.url },
+          { text: 'рџЊђ PS5 Р·РЅРёР¶РєРё', url: psSiteUrl },
         ]],
       }),
+      { label: 'рџЊђ Р’СЃС– PS5 РїСЂРѕРїРѕР·РёС†С–С—', url: psSiteUrl },
     );
   }
 
-  // 9. PS Plus Extra (Новинки каталогу — окремі картки з обкладинкою)
+  // 6. PS Plus Extra (PS5 вЂ” РќРѕРІРёРЅРєРё РєР°С‚Р°Р»РѕРіСѓ, РѕРєСЂРµРјС– РєР°СЂС‚РєРё Р· РѕР±РєР»Р°РґРёРЅРєРѕСЋ)
   if (newPsExtraGames.length > 0) {
     await sendPhotoCards(
-      `⭐ <b>НОВИНКА КАТАЛОГУ PS PLUS EXTRA!</b>\n\n`,
+      `в­ђ <b>РќРћР’РРќРљРђ РљРђРўРђР›РћР“РЈ PS PLUS EXTRA (PS5)!</b>\n\n`,
       newPsExtraGames,
       `#ps5 #psplus #extra`,
       (game) => {
-        const lines = [`🎮 ${gameTitle(game.title)}`];
-        if (game.psPlusMonth) lines.push(`📅 ${escapeHtml(game.psPlusMonth)}`);
-        lines.push(`⭐ Доступно у підписці PS Plus Extra`);
+        const lines = [`рџЋ® ${gameTitle(game.title)}`];
+        if (game.psPlusMonth) lines.push(`рџ“… ${escapeHtml(game.psPlusMonth)}`);
+        lines.push(`в­ђ Р”РѕСЃС‚СѓРїРЅРѕ Сѓ РїС–РґРїРёСЃС†С– PS Plus Extra`);
         const shortDesc = truncateText(game.description, 150);
         if (shortDesc) lines.push(`<i>${escapeHtml(shortDesc)}</i>`);
         return lines.join('\n');
@@ -1651,31 +1263,32 @@ async function runPrepare() {
       (game) => game.imageUrl,
       (game) => ({
         inline_keyboard: [[
-          { text: '🎮 Відкрити в PS Store', url: game.url },
-          { text: '🌐 Сайт', url: CONFIG.siteUrl },
+          { text: 'рџЋ® Р’С–РґРєСЂРёС‚Рё РІ PS Store', url: game.url },
+          { text: 'рџЊђ PS5 Р·РЅРёР¶РєРё', url: psSiteUrl },
         ]],
       }),
+      { label: 'рџЊђ Р’СЃС– PS5 РїСЂРѕРїРѕР·РёС†С–С—', url: psSiteUrl },
     );
   }
 
-  // 10. PS5 Hot Deals (окремі картки з обкладинкою)
+  // 7. PS5 Hot Deals (PS5 вЂ” РѕРєСЂРµРјС– РєР°СЂС‚РєРё Р· РѕР±РєР»Р°РґРёРЅРєРѕСЋ)
   if (newPsDeals.length > 0) {
     await sendPhotoCards(
-      `🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n`,
+      `рџЋ® <b>Р—РќРР–РљРђ PLAYSTATION 5!</b>\n\n`,
       newPsDeals,
-      `#ps5 #знижки`,
+      `#ps5 #Р·РЅРёР¶РєРё`,
       (deal) => {
         const currency = deal.currency ?? 'UAH';
         const orig = deal.originalPrice ?? deal.discountPrice ?? 0;
         const disc = deal.discountPrice ?? 0;
         const lines = [
-          `🎮 ${gameTitle(deal.title)}`,
-          `🏷️ Знижка: <b>-${deal.discountPercent ?? 0}%</b>`,
-          `💰 Ціна: <s>${formatPrice(orig, currency)}</s> ➡️ <b>${formatPrice(disc, currency)}</b>`,
+          `рџЋ® ${gameTitle(deal.title)}`,
+          `рџЏ·пёЏ Р—РЅРёР¶РєР°: <b>-${deal.discountPercent ?? 0}%</b>`,
+          `рџ’° Р¦С–РЅР°: <s>${formatPrice(orig, currency)}</s> вћЎпёЏ <b>${formatPrice(disc, currency)}</b>`,
         ];
-        if (deal.isPsPlusExclusive) lines.push(`⭐ Додаткова знижка з PS+`);
+        if (deal.isPsPlusExclusive) lines.push(`в­ђ Р”РѕРґР°С‚РєРѕРІР° Р·РЅРёР¶РєР° Р· PS+`);
         if (typeof deal.discountPrice === 'number' && isLowestObservedPrice(deal.id, deal.discountPrice, currency)) {
-          lines.push(`📉 <b>Найнижча ціна за 90 днів</b>`);
+          lines.push(`рџ“‰ <b>РќР°Р№РЅРёР¶С‡Р° С†С–РЅР° Р·Р° 90 РґРЅС–РІ</b>`);
         }
         return lines.join('\n');
       },
@@ -1685,19 +1298,19 @@ async function runPrepare() {
       (deal) => deal.imageUrl,
       (deal) => ({
         inline_keyboard: [[
-          { text: '🛒 Купити в PS Store', url: deal.url },
-          { text: '🌐 Сайт', url: CONFIG.siteUrl },
+          { text: 'рџ›’ РљСѓРїРёС‚Рё РІ PS Store', url: deal.url },
+          { text: 'рџЊђ PS5 Р·РЅРёР¶РєРё', url: psSiteUrl },
         ]],
       }),
+      { label: 'рџЊђ Р’СЃС– PS5 Р·РЅРёР¶РєРё', url: psSiteUrl },
     );
   }
 
-  // Save updated data (Steam + Game Pass for PC + PlayStation 5).
+  // Save updated data (PC Steam + PlayStation 5).
   const { lastUpdated, sourceUpdates } = resolveCatalogTimestamps({
     nowIso: now.toISOString(),
     oldData,
     steamUpdated,
-    gamepassUpdated,
     playstationUpdated,
   });
 
@@ -1706,19 +1319,18 @@ async function runPrepare() {
     sourceUpdates,
     priceHistory,
     steam,
-    gamepass,
     playstation,
     notifiedHistory,
   };
 
   await writeJsonAtomically(DEALS_PATH, newData);
-  logger.info(`✅ Saved new data to ${DEALS_PATH}`);
+  logger.info(`вњ… Saved new data to ${DEALS_PATH}`);
 
   pruneDelivered(outbox, now);
   await writeJsonAtomically(OUTBOX_PATH, outbox);
 
   await saveHistory();
-  logger.info(`✅ Saved notified history to ${HISTORY_PATH}`);
+  logger.info(`вњ… Saved notified history to ${HISTORY_PATH}`);
 }
 
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);

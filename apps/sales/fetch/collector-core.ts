@@ -1,4 +1,4 @@
-import type { GamePassGame, NotifiedItem, PlayStationGame, PriceObservation, SteamGame } from './types';
+﻿import type { NotifiedItem, PlayStationGame, PriceObservation, SteamGame } from './types';
 import { isPriceTrackedId } from './format';
 
 export interface SteamNotificationOptions {
@@ -296,71 +296,6 @@ export function chooseSteamSnapshot(
   return { games: fresh, usedPrevious: false };
 }
 
-export function planGamePassNewEntries(
-  games: GamePassGame[],
-  history: Record<string, unknown>,
-  queuedKeys?: ReadonlySet<string>,
-): GamePassGame[] {
-  const hasNewBaseline = Object.keys(history).some(
-    (key) => key.startsWith('gamepass_') && !key.startsWith('gamepass_popular_') && !key.startsWith('gamepass_deal_'),
-  );
-  if (!hasNewBaseline) return [];
-  return games.filter((game) => {
-    const key = `gamepass_${game.id}`;
-    return game.isNew && !history[key] && !queuedKeys?.has(key);
-  });
-}
-
-export function planGamePassPopularEntries(
-  games: GamePassGame[],
-  history: Record<string, unknown>,
-  queuedKeys?: ReadonlySet<string>,
-): GamePassGame[] {
-  const hasPopularBaseline = Object.keys(history).some((key) => key.startsWith('gamepass_popular_'));
-  if (!hasPopularBaseline) return [];
-  return games.filter((game) => {
-    const key = `gamepass_popular_${game.id}`;
-    return game.isPopular && !history[key] && !queuedKeys?.has(key);
-  });
-}
-
-export function planGamePassDealNotifications(
-  games: GamePassGame[],
-  history: Record<string, NotifiedItem>,
-  queuedKeys: ReadonlySet<string>,
-  now: Date,
-  opts: { minDiscountPercent: number; discountCooldownMs: number; maxDealsPerRun: number },
-): GamePassGame[] {
-  const nowMs = now.getTime();
-  const deals: GamePassGame[] = [];
-
-  for (const game of games) {
-    if (!game.isDeal || (game.discountPercent ?? 0) < opts.minDiscountPercent) continue;
-    if (typeof game.discountPrice !== 'number' || game.discountPrice <= 0) continue;
-    const key = `gamepass_deal_${game.id}`;
-    if (queuedKeys.has(key)) continue;
-    const entry = history[key];
-    if (!entry) {
-      deals.push(game);
-      continue;
-    }
-    const lastMs = Date.parse(entry.timestamp);
-    const priceDropped = game.discountPrice < entry.price * 0.95;
-    const cooldownExpired = Number.isNaN(lastMs) || nowMs - lastMs > opts.discountCooldownMs;
-    if (priceDropped || cooldownExpired) {
-      deals.push(game);
-    }
-  }
-
-  deals.sort(
-    (a, b) =>
-      (b.isPopular ? 1 : 0) - (a.isPopular ? 1 : 0) ||
-      (b.discountPercent ?? 0) - (a.discountPercent ?? 0),
-  );
-
-  return deals.slice(0, opts.maxDealsPerRun);
-}
-
 export function choosePlayStationSnapshot(
   fresh: PlayStationGame[],
   previous: PlayStationGame[],
@@ -431,7 +366,6 @@ export interface CatalogUpdateTimestamps {
   lastUpdated: string;
   sourceUpdates: {
     steam?: string;
-    gamepass?: string;
     playstation?: string;
   };
 }
@@ -440,32 +374,26 @@ export function resolveCatalogTimestamps(params: {
   nowIso: string;
   oldData: {
     lastUpdated?: string;
-    sourceUpdates?: { steam?: string; gamepass?: string; playstation?: string };
+    sourceUpdates?: { steam?: string; playstation?: string };
     steam?: unknown[];
-    gamepass?: unknown[];
     playstation?: unknown[];
   };
   steamUpdated: boolean;
-  gamepassUpdated: boolean;
   playstationUpdated?: boolean;
 }): CatalogUpdateTimestamps {
   const oldSteam =
     params.oldData.sourceUpdates?.steam ||
     (params.oldData.steam && params.oldData.steam.length > 0 ? params.oldData.lastUpdated : undefined);
-  const oldGamepass =
-    params.oldData.sourceUpdates?.gamepass ||
-    (params.oldData.gamepass && params.oldData.gamepass.length > 0 ? params.oldData.lastUpdated : undefined);
   const oldPlaystation =
     params.oldData.sourceUpdates?.playstation ||
     (params.oldData.playstation && params.oldData.playstation.length > 0 ? params.oldData.lastUpdated : undefined);
 
   const steam = params.steamUpdated ? params.nowIso : oldSteam;
-  const gamepass = params.gamepassUpdated ? params.nowIso : oldGamepass;
   const playstation = params.playstationUpdated ? params.nowIso : oldPlaystation;
 
   // When all sources fail or keep previous catalogs, preserve old lastUpdated
   let lastUpdated = params.oldData.lastUpdated || '';
-  if (params.steamUpdated || params.gamepassUpdated || params.playstationUpdated) {
+  if (params.steamUpdated || params.playstationUpdated) {
     lastUpdated = params.nowIso;
   }
 
@@ -473,7 +401,6 @@ export function resolveCatalogTimestamps(params: {
     lastUpdated,
     sourceUpdates: {
       ...(steam ? { steam } : {}),
-      ...(gamepass ? { gamepass } : {}),
       ...(playstation ? { playstation } : {}),
     },
   };
