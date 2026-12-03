@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-03T10:00:37.058Z",
+  "lastUpdated": "2026-12-03T11:00:33.005Z",
   "sourceUpdates": {
-    "steam": "2026-12-03T10:00:37.058Z",
-    "playstation": "2026-12-03T10:00:37.058Z"
+    "steam": "2026-12-03T11:00:33.005Z",
+    "playstation": "2026-12-03T11:00:33.005Z"
   },
   "priceHistory": {
     "2600": [
@@ -17594,6 +17594,11 @@
         "date": "2026-12-02",
         "price": 84,
         "currency": "UAH"
+      },
+      {
+        "date": "2026-12-03",
+        "price": 84,
+        "currency": "UAH"
       }
     ],
     "2214823": [
@@ -31412,8 +31417,8 @@
       "isSpecial": false,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 1,
-      "reviewCount": 4103,
+      "popularRank": 2,
+      "reviewCount": 4131,
       "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
     },
@@ -31429,7 +31434,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 2,
+      "popularRank": 3,
       "reviewCount": 63602,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
@@ -31446,7 +31451,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 4,
+      "popularRank": 5,
       "reviewCount": 914038,
       "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
@@ -31463,27 +31468,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 5,
+      "popularRank": 6,
       "reviewCount": 886335,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "1426210",
-      "title": "It Takes Two",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_616x353.jpg?t=1777395376",
-      "originalPrice": 999,
-      "discountPrice": 199,
-      "discountPercent": 80,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1426210",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 7,
-      "reviewCount": 223066,
-      "reviewPercent": 95,
-      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "3240220",
@@ -31501,6 +31489,23 @@
       "reviewCount": 242342,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1426210",
+      "title": "It Takes Two",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_616x353.jpg?t=1777395376",
+      "originalPrice": 999,
+      "discountPrice": 199,
+      "discountPercent": 80,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1426210",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 8,
+      "reviewCount": 223066,
+      "reviewPercent": 95,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "2483190",
@@ -31607,7 +31612,7 @@
     {
       "id": "2001120",
       "title": "Split Fiction",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5a3209f496e911ff2fa6dccd58c682c89632d09b/capsule_616x353.jpg",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5a3209f496e911ff2fa6dccd58c682c89632d09b/capsule_616x353.jpg?t=1763484567",
       "originalPrice": 1299,
       "discountPrice": 779,
       "discountPercent": 40,
@@ -31620,23 +31625,6 @@
       "reviewCount": 80148,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "1172710",
-      "title": "Dune: Awakening",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/22c32925bcab53b5ab3146db5a69176dc87de387/capsule_616x353_alt_assets_10_ukrainian.jpg",
-      "originalPrice": 1149,
-      "discountPrice": 574,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1172710",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 19,
-      "reviewCount": 69830,
-      "reviewPercent": 72,
-      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "1151340",
@@ -31653,6 +31641,23 @@
       "popularRank": 20,
       "reviewCount": 79545,
       "reviewPercent": 74,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "1172710",
+      "title": "Dune: Awakening",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/22c32925bcab53b5ab3146db5a69176dc87de387/capsule_616x353_alt_assets_10_ukrainian.jpg",
+      "originalPrice": 1149,
+      "discountPrice": 574,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1172710",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 21,
+      "reviewCount": 69830,
+      "reviewPercent": 72,
       "reviewLabel": "переважно схвальні"
     },
     {
@@ -31690,23 +31695,6 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "960090",
-      "title": "Bloons TD 6",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/capsule_616x353.jpg",
-      "originalPrice": 219,
-      "discountPrice": 43,
-      "discountPercent": 80,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/960090",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 28,
-      "reviewCount": 355908,
-      "reviewPercent": 97,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "2124490",
       "title": "SILENT HILL 2",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/capsule_616x353.jpg",
@@ -31718,10 +31706,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 29,
+      "popularRank": 28,
       "reviewCount": 45373,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "960090",
+      "title": "Bloons TD 6",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/capsule_616x353.jpg",
+      "originalPrice": 219,
+      "discountPrice": 43,
+      "discountPercent": 80,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/960090",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 29,
+      "reviewCount": 355908,
+      "reviewPercent": 97,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "881020",
@@ -31741,21 +31746,21 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1647220",
-      "title": "隐藏真探",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647220/54e78b84a8592a8dc7dc28f46dcac1dda36b0065/capsule_616x353.jpg",
-      "originalPrice": 580,
-      "discountPrice": 435,
-      "discountPercent": 25,
+      "id": "374320",
+      "title": "DARK SOULS™ III",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/capsule_616x353.jpg",
+      "originalPrice": 990,
+      "discountPrice": 495,
+      "discountPercent": 50,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1647220",
+      "url": "https://store.steampowered.com/app/374320",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
       "popularRank": 31,
-      "reviewCount": 989,
-      "reviewPercent": 98,
-      "reviewLabel": "виключно схвальні"
+      "reviewCount": 280901,
+      "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "2101960",
@@ -31769,26 +31774,9 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 33,
-      "reviewCount": 8339,
+      "popularRank": 32,
+      "reviewCount": 8342,
       "reviewPercent": 86,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "632360",
-      "title": "Risk of Rain 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/capsule_616x353.jpg",
-      "originalPrice": 329,
-      "discountPrice": 108,
-      "discountPercent": 67,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/632360",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 34,
-      "reviewCount": 243650,
-      "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -31803,26 +31791,9 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 35,
+      "popularRank": 34,
       "reviewCount": 140413,
       "reviewPercent": 85,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "374320",
-      "title": "DARK SOULS™ III",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/capsule_616x353.jpg",
-      "originalPrice": 990,
-      "discountPrice": 495,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/374320",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 36,
-      "reviewCount": 280901,
-      "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -31837,9 +31808,60 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 37,
+      "popularRank": 35,
       "reviewCount": 47411,
       "reviewPercent": 82,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "632360",
+      "title": "Risk of Rain 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/capsule_616x353.jpg",
+      "originalPrice": 329,
+      "discountPrice": 108,
+      "discountPercent": 67,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/632360",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 36,
+      "reviewCount": 243650,
+      "reviewPercent": 93,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1647220",
+      "title": "隐藏真探",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647220/54e78b84a8592a8dc7dc28f46dcac1dda36b0065/capsule_616x353.jpg",
+      "originalPrice": 580,
+      "discountPrice": 435,
+      "discountPercent": 25,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1647220",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 37,
+      "reviewCount": 1226,
+      "reviewPercent": 98,
+      "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "3059520",
+      "title": "F1® 25",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059520/111acdc401454a19bc728b030bcc4b49769677e0/capsule_616x353.jpg",
+      "originalPrice": 1599,
+      "discountPrice": 959,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3059520",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 38,
+      "reviewCount": 27612,
+      "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -31854,26 +31876,9 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 38,
+      "popularRank": 39,
       "reviewCount": 16485,
       "reviewPercent": 82,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "3059520",
-      "title": "F1® 25",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059520/111acdc401454a19bc728b030bcc4b49769677e0/capsule_616x353.jpg",
-      "originalPrice": 1599,
-      "discountPrice": 959,
-      "discountPercent": 40,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3059520",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 39,
-      "reviewCount": 27612,
-      "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -32032,7 +32037,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 91307,
+      "reviewCount": 91309,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
     },
@@ -32597,22 +32602,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "848450",
-      "title": "Subnautica: Below Zero",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/capsule_616x353.jpg",
-      "originalPrice": 799,
-      "discountPrice": 263,
-      "discountPercent": 67,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/848450",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 99943,
-      "reviewPercent": 90,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "1372110",
       "title": "JoJo's Bizarre Adventure: All-Star Battle R",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372110/capsule_616x353.jpg",
@@ -33019,7 +33008,7 @@
     {
       "id": "1631270",
       "title": "StarRupture",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631270/499c70b8b3f40f0117803936370e6ffd5607361c/capsule_616x353_alt_assets_5.jpg",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631270/4803bec19ab9ddbec91ef0171ac64c98a6e98aa6/capsule_616x353.jpg",
       "originalPrice": 718,
       "discountPrice": 479,
       "discountPercent": 50,
@@ -33060,7 +33049,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 689154,
+      "reviewCount": 689153,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -33158,7 +33147,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 12220,
+      "reviewCount": 12223,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
@@ -33174,26 +33163,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 2304,
+      "reviewCount": 2306,
       "reviewPercent": 82,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "2700610",
-      "title": "Assetto Corsa Competizione - 24H Nürburgring Pack",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2700610/capsule_616x353.jpg",
-      "originalPrice": 272,
-      "discountPrice": 136,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2700610",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "isDlc": true,
-      "parentAppId": "805550",
-      "reviewCount": 432,
-      "reviewPercent": 96,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -33343,6 +33314,24 @@
       "reviewLabel": "виключно схвальні"
     },
     {
+      "id": "2214821",
+      "title": "Atomic Heart - Annihilation Instinct",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2214821/capsule_616x353.jpg",
+      "originalPrice": 169,
+      "discountPrice": 84,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2214821",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "isDlc": true,
+      "parentAppId": "668580",
+      "reviewCount": 1825,
+      "reviewPercent": 70,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
       "id": "2840100",
       "title": "Stellaris: The Machine Age",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2840100/capsule_616x353.jpg",
@@ -33422,7 +33411,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 13263,
+      "reviewCount": 13294,
       "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
