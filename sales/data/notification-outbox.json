@@ -4441,6 +4441,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-03T14:00:38.232Z"
+    },
+    {
+      "id": "7a6cbf3468fa944ba50c3bf1",
+      "createdAt": "2026-12-03T15:00:32.329Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Cronos: The New Dawn</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>1 399 грн</s> ➡️ <b>699 грн</b>\n👍 Відгуки: <b>86%</b> (8.3K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/b5a6560d9c6bb7239a26b5776b539260e6ef66e2/capsule_616x353_alt_assets_5.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2101960"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2101960",
+          "entry": {
+            "title": "Cronos: The New Dawn",
+            "price": 699,
+            "percent": 50,
+            "timestamp": "2026-12-03T15:00:32.329Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
