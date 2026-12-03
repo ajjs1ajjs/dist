@@ -4476,6 +4476,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-03T15:00:37.209Z"
+    },
+    {
+      "id": "85cc5d74ea640fae2ff371cf",
+      "createdAt": "2026-12-03T16:00:39.449Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Sherlock Holmes: Crimes and Punishments</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>499 грн</s> ➡️ <b>49 грн</b>\n👍 Відгуки: <b>89%</b> (7.2K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/241260/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/241260"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_241260",
+          "entry": {
+            "title": "Sherlock Holmes: Crimes and Punishments",
+            "price": 49,
+            "percent": 90,
+            "timestamp": "2026-12-03T16:00:39.449Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "8f77b58e8350ab0a2c77f185",
+      "createdAt": "2026-12-03T16:00:39.449Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Victoria 3</b>\n🏷️ Знижка: <b>-70%</b>\n💰 Ціна: <s>1 349 грн</s> ➡️ <b>404 грн</b>\n👍 Відгуки: <b>71%</b> (42K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/5d2299303d12bf1266714fbebf6feaa2ddf4afeb/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/529340"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_529340",
+          "entry": {
+            "title": "Victoria 3",
+            "price": 404,
+            "percent": 70,
+            "timestamp": "2026-12-03T16:00:39.449Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
