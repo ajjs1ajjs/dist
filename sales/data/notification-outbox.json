@@ -4337,6 +4337,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-03T04:00:40.964Z"
+    },
+    {
+      "id": "52b6ec27d7cc8d9de83ab246",
+      "createdAt": "2026-12-03T07:00:33.836Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>DRAGON QUEST VII Reimagined</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>1 999 грн</s> ➡️ <b>1 299,35 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1808/51cc0a5794fa43b8b092f51a65c8045e6996e6ae5d7636ca.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP0082-PPSA17942_00-DQ7RE00000000000"
+            },
+            {
+              "text": "🌐 Сайт",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_EP0082-PPSA17942_00-DQ7RE00000000000",
+          "entry": {
+            "title": "DRAGON QUEST VII Reimagined",
+            "price": 1299.35,
+            "percent": 35,
+            "timestamp": "2026-12-03T07:00:33.836Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "25b41ce7b258709bf9aa3e7f",
+      "createdAt": "2026-12-03T07:00:33.836Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Townsmen VR</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>1 199 грн</s> ➡️ <b>599,5 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202212/1412/I3EGbjSY1uCNll0JoBY1YoA7.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP4539-PPSA08310_00-4462717252188557"
+            },
+            {
+              "text": "🌐 Сайт",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_EP4539-PPSA08310_00-4462717252188557",
+          "entry": {
+            "title": "Townsmen VR",
+            "price": 599.5,
+            "percent": 50,
+            "timestamp": "2026-12-03T07:00:33.836Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
