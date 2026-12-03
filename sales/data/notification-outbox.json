@@ -2,78 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "10d4e9019d1504e63081460e",
-      "createdAt": "2026-11-30T01:00:31.615Z",
-      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>S.T.A.L.K.E.R. 2: Heart of Chornobyl</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>1 799 грн</s> ➡️ <b>1 079,4 грн</b>\n\n#ps5 #знижки",
-      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0416/c4a1aa9f0a9712bfda430eb5bab5e8865092b4e641d1a0b7.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в PS Store",
-              "url": "https://store.playstation.com/uk-ua/product/EB0236-PPSA28336_00-STALKER2UA000000"
-            },
-            {
-              "text": "🌐 Сайт",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "ps_deal_EB0236-PPSA28336_00-STALKER2UA000000",
-          "entry": {
-            "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-            "price": 1079.4,
-            "percent": 40,
-            "timestamp": "2026-11-30T01:00:31.615Z",
-            "type": "ps_deal"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-11-30T01:00:38.340Z"
-    },
-    {
-      "id": "271a657960f0f685cc693432",
-      "createdAt": "2026-11-30T01:00:31.615Z",
-      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Brothers: A Tale of Two Sons Remake</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>649 грн</s> ➡️ <b>259,6 грн</b>\n\n#ps5 #знижки",
-      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/2219/bb1245ce0aafaf269bc4a746606d2f213d008734a6bdfe71.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в PS Store",
-              "url": "https://store.playstation.com/uk-ua/product/EP4040-PPSA14502_00-BROTHERSFORPS5EU"
-            },
-            {
-              "text": "🌐 Сайт",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "ps_deal_EP4040-PPSA14502_00-BROTHERSFORPS5EU",
-          "entry": {
-            "title": "Brothers: A Tale of Two Sons Remake",
-            "price": 259.6,
-            "percent": 60,
-            "timestamp": "2026-11-30T01:00:31.615Z",
-            "type": "ps_deal"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-11-30T01:00:42.927Z"
-    },
-    {
       "id": "59e9df55f8b711f0c197ec48",
       "createdAt": "2026-11-30T02:00:32.171Z",
       "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Quarantine Zone: The Last Check</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>415 грн</s> ➡️ <b>269 грн</b>\n👍 Відгуки: <b>82%</b> (14K)\n\n#steam #знижки",
@@ -4337,6 +4265,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-02T23:00:58.502Z"
+    },
+    {
+      "id": "fa78913cdf330dfa556f449f",
+      "createdAt": "2026-12-03T01:00:43.089Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n🎮 <b>SOMA</b>\n🏷️ Знижка: <b>-80%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>120 грн</b>\n👍 Відгуки: <b>95%</b> (48K)\n\n#steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/82afd3490c20c764eaf6a798869ce13a39e31f5c/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/282140"
+            },
+            {
+              "text": "🌐 Всі знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_282140",
+          "entry": {
+            "title": "SOMA",
+            "price": 120,
+            "percent": 80,
+            "timestamp": "2026-12-03T01:00:43.089Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
