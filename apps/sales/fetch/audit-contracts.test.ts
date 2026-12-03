@@ -146,3 +146,14 @@ test('parseSearchHtml handles Steam discount_pct attributes and selectSteamNotif
   });
   assert.deepEqual(selection.deals.map((g) => g.id), ['777']);
 });
+
+test('fetcher TypeScript files stay UTF-8 without BOM or cp1251 mojibake', async () => {
+  const dir = process.cwd();
+  const tsFiles = (await readdir(dir)).filter((name) => name.endsWith('.ts'));
+  const mojibakePattern = /\u0440\u045f|\u0432\u0402[\u201d\u2122\u201c\u2014\u2013]|\u0432\u045b\u040e|\u0432\u045a\u2026|\u043f\u0451\u040f|\u0420[\u00b0\u00b1\u00b6\u00b7\u0491\u0454\u00bb\u0458\u0405\u0457]|\u0421[\u0402\u0403\u201a\u0453\u2013\u2014\u201d]/;
+  for (const file of tsFiles) {
+    const buf = await readFile(path.join(dir, file));
+    assert.equal(buf[0] === 0xef && buf[1] === 0xbb && buf[2] === 0xbf, false, `${file} must not have a UTF-8 BOM`);
+    assert.equal(mojibakePattern.test(buf.toString('utf8')), false, `${file} contains cp1251 mojibake`);
+  }
+});

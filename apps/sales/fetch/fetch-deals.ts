@@ -1,4 +1,4 @@
-﻿import fs from 'fs';
+import fs from 'fs';
 import path from 'path';
 import pino from 'pino';
 import { fileURLToPath } from 'node:url';
@@ -96,10 +96,10 @@ const finiteOr = (v: number, dflt: number): number =>
 
 const STEAM_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36';
 
-// РћРґРёРЅ Р»С–РјС–С‚РµСЂ РЅР° РІРµСЃСЊ Steam (categories + search + metadata): Р±РµР·РєРѕС€С‚РѕРІРЅРѕ, Р±РµР· РєР»СЋС‡Р°.
+// Один лімітер на весь Steam (categories + search + metadata): безкоштовно, без ключа.
 const steamLimiter = new RateLimiter(60);
 
-// PlayStation Store GraphQL + PS Blog RSS: ~4 Р·Р°РїРёС‚Рё РЅР° СЂР°РЅ.
+// PlayStation Store GraphQL + PS Blog RSS: ~4 запити на ран.
 const psLimiter = new RateLimiter(20);
 
 export async function fetchWithRetry(url: string, options?: RequestInit, retries = 3, delay = 2000, timeoutMs = 30000): Promise<Response> {
@@ -128,8 +128,8 @@ export async function fetchWithRetry(url: string, options?: RequestInit, retries
 
     if (res) {
       if (res.ok) return res;
-      // 4xx вЂ” РєР»С–С”РЅС‚СЃСЊРєР° РїРѕРјРёР»РєР° (404/400/403): РїРѕРІС‚РѕСЂСЋРІР°С‚Рё Р±РµР·РіР»СѓР·РґРѕ, РїРµСЂРµСЂРёРІР°С”РјРѕ РѕРґСЂР°Р·Сѓ.
-      // 429 (Too Many Requests) вЂ” РІРёРЅСЏС‚РѕРє: С†Рµ С‚РёРјС‡Р°СЃРѕРІРµ РѕР±РјРµР¶РµРЅРЅСЏ, РїРѕРІС‚РѕСЂСЋС”РјРѕ Р· backoff.
+      // 4xx — клієнтська помилка (404/400/403): повторювати безглуздо, перериваємо одразу.
+      // 429 (Too Many Requests) — виняток: це тимчасове обмеження, повторюємо з backoff.
       if (res.status >= 400 && res.status < 500 && res.status !== 429) {
         throw new Error(`Failed to fetch ${url}: non-retryable client error ${res.status}.`);
       }
@@ -341,8 +341,8 @@ async function fetchSteamCategories(gamesMap: Map<string, SteamGame>): Promise<v
   const res = await fetchWithRetry(url);
   const data = (await res.json()) as SteamResponse;
 
-  // specials вЂ” РіР°СЂСЏС‡С– Р·РЅРёР¶РєРё (РјР°Р»РµРЅСЊРєРёР№ Р±Р°РєРµС‚ ~10, С‚РѕРјСѓ РґРѕРїРѕРІРЅСЋС”РјРѕ search API);
-  // top_sellers вЂ” С‚РѕРїРё РїСЂРѕРґР°Р¶С–РІ (isPopular + Р·РЅРёР¶РєРё СЃРµСЂРµРґ РЅРёС…).
+  // specials — гарячі знижки (маленький бакет ~10, тому доповнюємо search API);
+  // top_sellers — топи продажів (isPopular + знижки серед них).
   processCategoryItems(gamesMap, data.specials?.items || [], { specialBucket: true, popularBucket: false });
   processCategoryItems(gamesMap, data.top_sellers?.items || [], { specialBucket: false, popularBucket: true });
   logger.info(
@@ -361,7 +361,7 @@ function parseSteamPriceText(raw: string): number | null {
   return Number.isFinite(n) && n >= 0 ? n : null;
 }
 
-/** РџР°СЂСЃРёРЅРі РѕРґРЅС–С”С— СЃС‚РѕСЂС–РЅРєРё search API (topsellers + specials, С–РіСЂРё Р°Р±Рѕ DLC). */
+/** Парсинг однієї сторінки search API (topsellers + specials, ігри або DLC). */
 export function parseSearchHtml(
   html: string,
   gamesMap: Map<string, SteamGame>,
@@ -374,7 +374,7 @@ export function parseSearchHtml(
   while ((m = anchorRe.exec(html)) !== null) {
     const appId = m[1];
     const itemKey = m[2] || '';
-    // РўС–Р»СЊРєРё Р·Р°СЃС‚РѕСЃСѓРЅРєРё; Bundle/Package/Sub РїСЂРѕРїСѓСЃРєР°С”РјРѕ (С†С–РЅРё С‚Р°Рј Р·Р° РЅР°Р±С–СЂ).
+    // Тільки застосунки; Bundle/Package/Sub пропускаємо (ціни там за набір).
     if (!itemKey.startsWith('App_')) continue;
     const currentRank = (opts?.startOffset ?? 0) + rowIndex + 1;
     rowIndex++;
@@ -426,11 +426,11 @@ export function parseSearchHtml(
     const title = decodeEntities(titleM[1].trim()).slice(0, 300);
     let imageUrl = imgM ? imgM[1] : '';
     try {
-      // РџСЂРёР±РёСЂР°С”РјРѕ query РґР»СЏ СЃС‚Р°Р±С–Р»СЊРЅРѕСЃС‚С– РєРµС€Сѓ, Р»РёС€Р°С”РјРѕ С€Р»СЏС… РґРѕ РєР°РїСЃСѓР»Рё.
+      // Прибираємо query для стабільності кешу, лишаємо шлях до капсули.
       const u = new URL(imageUrl);
       imageUrl = `${u.origin}${u.pathname}`;
     } catch {
-      /* Р»РёС€Р°С”РјРѕ СЏРє С” */
+      /* лишаємо як є */
     }
 
     upsertGame(
@@ -648,7 +648,7 @@ async function sendTelegramMessage(
   const chatId = process.env.TELEGRAM_CHAT_ID;
 
   if (!token || !chatId) {
-    logger.info('вљ пёЏ Telegram credentials not found (TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID). Skipping notification.');
+    logger.info('⚠️ Telegram credentials not found (TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID). Skipping notification.');
     return false;
   }
 
@@ -686,10 +686,10 @@ async function sendTelegramMessage(
 
   const { response, logSafeUrl } = result;
   if (!response.ok) {
-    // M1: С‚РёС…РёР№ РїСЂРѕРїСѓСЃРє РіС–СЂС€РёР№ Р·Р° РїР°РґС–РЅРЅСЏ СЂР°РЅСѓ вЂ” РЅРµРІС–РґРїСЂР°РІР»РµРЅРµ РјР°СЂРєСѓРІР°Р»РѕСЃСЊ
-    // sent С– С‡РµРєР°Р»Рѕ РєСѓР»РґР°СѓРЅСѓ 30 РґРЅС–РІ. РљРёРґР°С”РјРѕ Р·С– СЃС‚Р°С‚СѓСЃРѕРј: РІРёРєР»РёРєР°С‡ РІРёСЂС–С€СѓС”
-    // (429/5xx вЂ” РїРµСЂРµСЂРІР°С‚Рё СЂР°РЅ С– РїРѕРІС‚РѕСЂРёС‚Рё РЅР°СЃС‚СѓРїРЅРѕРіРѕ СЂР°Р·Сѓ; СЂРµС€С‚Р° 4xx вЂ”
-    // РїРµСЂРјР°РЅРµРЅС‚РЅРѕ, РјР°СЂРєСѓРІР°С‚Рё С‰РѕР± РЅРµ РѕС‚СЂСѓС—С‚Рё С‡РµСЂРіСѓ).
+    // M1: тихий пропуск гірший за падіння рану — невідправлене маркувалось
+    // sent і чекало кулдауну 30 днів. Кидаємо зі статусом: викликач вирішує
+    // (429/5xx — перервати ран і повторити наступного разу; решта 4xx —
+    // перманентно, маркувати щоб не отруїти чергу).
     const errBody = await response.text().catch(() => '');
     const redactedErrBody = errBody.split(token).join('[REDACTED]');
     logger.error(
@@ -700,7 +700,7 @@ async function sendTelegramMessage(
     (err as NodeJS.ErrnoException).code = `HTTP_${response.status}`;
     throw err;
   }
-  logger.info('вњ… Telegram message sent successfully.');
+  logger.info('✅ Telegram message sent successfully.');
   return true;
 }
 
@@ -814,7 +814,7 @@ export function coerceHistory(parsed: unknown): Record<string, NotifiedItem> {
     const item = v as Record<string, unknown>;
     if (typeof item.timestamp !== 'string' || Number.isNaN(new Date(item.timestamp).getTime())) continue;
     if (typeof item.type !== 'string' || typeof item.title !== 'string') continue;
-    // РЎС‚Р°СЂС– epic/gamepass/xbox-РєР»СЋС‡С– С‡РёСЃС‚РёРјРѕ: РґР¶РµСЂРµР» Р±С–Р»СЊС€Рµ РЅРµРјР°, С–СЃС‚РѕСЂС–СЋ РЅРµ С‚СЏРіРЅРµРјРѕ.
+    // Старі epic/gamepass/xbox-ключі чистимо: джерел більше нема, історію не тягнемо.
     if (k.startsWith('epic_') || k.startsWith('gamepass_') || k.startsWith('xbox_new_')) continue;
     out[k] = item as unknown as NotifiedItem;
   }
@@ -830,7 +830,7 @@ export interface HistorySource {
  * Load the notification history without ever turning a corrupt file into an
  * empty one. An unreadable local file is recovered from the published copy; if
  * that also fails the run is aborted, because "history unreadable" must not be
- * treated as "nothing was ever notified" вЂ” that would re-send the whole catalog.
+ * treated as "nothing was ever notified" — that would re-send the whole catalog.
  */
 export async function loadNotifiedHistory(
   source: HistorySource,
@@ -854,10 +854,10 @@ export async function loadNotifiedHistory(
   try {
     remote = await source.readRemote();
   } catch {
-    log.info('вљ пёЏ Could not fetch remote notified history.');
+    log.info('⚠️ Could not fetch remote notified history.');
   }
   if (remote !== undefined) {
-    log.info('вњ… Loaded notified history from GitHub Pages.');
+    log.info('✅ Loaded notified history from GitHub Pages.');
     return coerceHistory(remote);
   }
 
@@ -867,7 +867,7 @@ export async function loadNotifiedHistory(
     );
   }
 
-  log.info('вљ пёЏ Could not fetch notified history from GitHub Pages, starting fresh.');
+  log.info('⚠️ Could not fetch notified history from GitHub Pages, starting fresh.');
   return {};
 }
 
@@ -916,10 +916,10 @@ async function runPrepare() {
       const res = await fetch(githubPagesUrl, { signal: AbortSignal.timeout(CONFIG.fetchTimeoutMs) });
       if (res.ok) {
         oldData = coerceOldData(await res.json());
-        logger.info('вњ… Loaded previous deals from GitHub Pages.');
+        logger.info('✅ Loaded previous deals from GitHub Pages.');
       }
     } catch {
-      logger.info('вљ пёЏ Could not fetch from GitHub Pages, starting fresh.');
+      logger.info('⚠️ Could not fetch from GitHub Pages, starting fresh.');
     }
   }
 
@@ -1070,12 +1070,12 @@ async function runPrepare() {
   const truncateText = (value: string | undefined, max: number): string => {
     const cleaned = value?.replace(/\s+/g, ' ').trim() ?? '';
     if (!cleaned) return '';
-    return cleaned.length > max ? `${cleaned.slice(0, max - 1).trimEnd()}вЂ¦` : cleaned;
+    return cleaned.length > max ? `${cleaned.slice(0, max - 1).trimEnd()}…` : cleaned;
   };
   const gameTitle = (name: string) => `<b>${escapeHtml(truncateText(name, 140))}</b>`;
   const pcSiteUrl = `${CONFIG.siteUrl}#/?platform=pc`;
   const psSiteUrl = `${CONFIG.siteUrl}#/?platform=ps5`;
-  const siteButtonRow = (label = 'рџЊђ Р’СЃС– Р·РЅРёР¶РєРё РЅР° СЃР°Р№С‚С–', url: string = CONFIG.siteUrl): TelegramReplyMarkup => ({
+  const siteButtonRow = (label = '🌐 Всі знижки на сайті', url: string = CONFIG.siteUrl): TelegramReplyMarkup => ({
     inline_keyboard: [[{ text: label, url }]],
   });
 
@@ -1084,15 +1084,15 @@ async function runPrepare() {
 
   function formatSteamHeroDeal(deal: SteamGame): string {
     const lines = [
-      `рџЋ® ${gameTitle(deal.title)}`,
-      `рџЏ·пёЏ Р—РЅРёР¶РєР°: <b>-${deal.discountPercent}%</b>`,
-      `рџ’° Р¦С–РЅР°: <s>${formatPrice(deal.originalPrice, deal.currency)}</s> вћЎпёЏ <b>${formatPrice(deal.discountPrice, deal.currency)}</b>`,
+      `🎮 ${gameTitle(deal.title)}`,
+      `🏷️ Знижка: <b>-${deal.discountPercent}%</b>`,
+      `💰 Ціна: <s>${formatPrice(deal.originalPrice, deal.currency)}</s> ➡️ <b>${formatPrice(deal.discountPrice, deal.currency)}</b>`,
     ];
     if (deal.reviewPercent !== undefined && deal.reviewCount) {
-      lines.push(`рџ‘Ќ Р’С–РґРіСѓРєРё: <b>${deal.reviewPercent}%</b> (${formatReviewCount(deal.reviewCount)})`);
+      lines.push(`👍 Відгуки: <b>${deal.reviewPercent}%</b> (${formatReviewCount(deal.reviewCount)})`);
     }
     if (isLowestObservedPrice(deal.id, deal.discountPrice, deal.currency)) {
-      lines.push(`рџ“‰ <b>РќР°Р№РЅРёР¶С‡Р° С†С–РЅР° Р·Р° 90 РґРЅС–РІ</b>`);
+      lines.push(`📉 <b>Найнижча ціна за 90 днів</b>`);
     }
     return lines.join('\n');
   }
@@ -1131,33 +1131,33 @@ async function runPrepare() {
     }
   }
 
-  // 1. Steam Freebies (PC вЂ” РѕРєСЂРµРјС– РєР°СЂС‚РєРё Р· РѕР±РєР»Р°РґРёРЅРєРѕСЋ)
+  // 1. Steam Freebies (PC — окремі картки з обкладинкою)
   if (newSteamFreeGames.length > 0) {
     await sendPhotoCards(
-      `рџЋЃ <b>Р‘Р•Р—РљРћРЁРўРћР’РќРћ Р’ STEAM (PC)!</b>\n\n`,
+      `🎁 <b>БЕЗКОШТОВНО В STEAM (PC)!</b>\n\n`,
       newSteamFreeGames,
-      `#pc #steam #Р±РµР·РєРѕС€С‚РѕРІРЅРѕ`,
-      (game) => `рџЋ® ${gameTitle(game.title)}\nрџ’° <b>Р‘Р•Р—РљРћРЁРўРћР’РќРћ</b>`,
+      `#pc #steam #безкоштовно`,
+      (game) => `🎮 ${gameTitle(game.title)}\n💰 <b>БЕЗКОШТОВНО</b>`,
       (game) => ({ key: `steam_free_${game.id}`, entry: {
         title: game.title, price: 0, percent: 100, timestamp: now.toISOString(), type: 'free'
       } }),
       (game) => game.imageUrl,
       (game) => ({
         inline_keyboard: [[
-          { text: 'рџЋЃ Р—Р°Р±СЂР°С‚Рё РІ Steam', url: game.url },
-          { text: 'рџЊђ PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
+          { text: '🎁 Забрати в Steam', url: game.url },
+          { text: '🌐 PC знижки', url: pcSiteUrl },
         ]],
       }),
-      { label: 'рџЊђ Р’СЃС– PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
+      { label: '🌐 Всі PC знижки', url: pcSiteUrl },
     );
   }
 
-  // 2. Steam Mega-Hits (PC вЂ” РѕРєСЂРµРјС– РєР°СЂС‚РєРё Р· РѕР±РєР»Р°РґРёРЅРєРѕСЋ С‚Р° СЂРµР№С‚РёРЅРіРѕРј)
+  // 2. Steam Mega-Hits (PC — окремі картки з обкладинкою та рейтингом)
   if (newSteamMegaDeals.length > 0) {
     await sendPhotoCards(
-      `рџ”Ґ <b>РҐР†Рў-Р—РќРР–РљРђ Р’ STEAM (PC)!</b>\n\n`,
+      `🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n`,
       newSteamMegaDeals,
-      `#pc #steam #Р·РЅРёР¶РєРё #С…С–С‚`,
+      `#pc #steam #знижки #хіт`,
       formatSteamHeroDeal,
       (deal) => ({ key: `steam_discount_${deal.id}`, entry: {
         title: deal.title, price: deal.discountPrice, percent: deal.discountPercent, timestamp: now.toISOString(), type: 'discount'
@@ -1165,20 +1165,20 @@ async function runPrepare() {
       (deal) => deal.imageUrl,
       (deal) => ({
         inline_keyboard: [[
-          { text: 'рџ›’ РљСѓРїРёС‚Рё РІ Steam', url: deal.url },
-          { text: 'рџЊђ PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
+          { text: '🛒 Купити в Steam', url: deal.url },
+          { text: '🌐 PC знижки', url: pcSiteUrl },
         ]],
       }),
-      { label: 'рџЊђ Р’СЃС– PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
+      { label: '🌐 Всі PC знижки', url: pcSiteUrl },
     );
   }
 
-  // 3. Steam Regular Hot Deals (PC вЂ” РѕРєСЂРµРјС– РєР°СЂС‚РєРё Р· РѕР±РєР»Р°РґРёРЅРєРѕСЋ)
+  // 3. Steam Regular Hot Deals (PC — окремі картки з обкладинкою)
   if (newSteamDigestDeals.length > 0) {
     await sendPhotoCards(
-      `рџ”Ґ <b>РўРћРџ Р—РќРР–РљРђ Р’ STEAM (PC)!</b>\n\n`,
+      `🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n`,
       newSteamDigestDeals,
-      `#pc #steam #Р·РЅРёР¶РєРё`,
+      `#pc #steam #знижки`,
       formatSteamHeroDeal,
       (deal) => ({ key: `steam_discount_${deal.id}`, entry: {
         title: deal.title, price: deal.discountPrice, percent: deal.discountPercent, timestamp: now.toISOString(), type: 'discount'
@@ -1186,20 +1186,20 @@ async function runPrepare() {
       (deal) => deal.imageUrl,
       (deal) => ({
         inline_keyboard: [[
-          { text: 'рџ›’ РљСѓРїРёС‚Рё РІ Steam', url: deal.url },
-          { text: 'рџЊђ PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
+          { text: '🛒 Купити в Steam', url: deal.url },
+          { text: '🌐 PC знижки', url: pcSiteUrl },
         ]],
       }),
-      { label: 'рџЊђ Р’СЃС– PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
+      { label: '🌐 Всі PC знижки', url: pcSiteUrl },
     );
   }
 
-  // 4. Steam Major DLC Deals (PC вЂ” РѕРєСЂРµРјС– РєР°СЂС‚РєРё Р· РѕР±РєР»Р°РґРёРЅРєРѕСЋ)
+  // 4. Steam Major DLC Deals (PC — окремі картки з обкладинкою)
   if (newSteamDlcDeals.length > 0) {
     await sendPhotoCards(
-      `рџ§© <b>Р—РќРР–РљРђ РќРђ DLC РЈ STEAM (PC)!</b>\n\n`,
+      `🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n`,
       newSteamDlcDeals,
-      `#pc #steam #dlc #Р·РЅРёР¶РєРё`,
+      `#pc #steam #dlc #знижки`,
       formatSteamHeroDeal,
       (deal) => ({ key: `steam_dlc_${deal.id}`, entry: {
         title: deal.title, price: deal.discountPrice, percent: deal.discountPercent, timestamp: now.toISOString(), type: 'dlc'
@@ -1207,24 +1207,24 @@ async function runPrepare() {
       (deal) => deal.imageUrl,
       (deal) => ({
         inline_keyboard: [[
-          { text: 'рџ›’ РљСѓРїРёС‚Рё DLC РІ Steam', url: deal.url },
-          { text: 'рџЊђ PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
+          { text: '🛒 Купити DLC в Steam', url: deal.url },
+          { text: '🌐 PC знижки', url: pcSiteUrl },
         ]],
       }),
-      { label: 'рџЊђ Р’СЃС– PC Р·РЅРёР¶РєРё', url: pcSiteUrl },
+      { label: '🌐 Всі PC знижки', url: pcSiteUrl },
     );
   }
 
-  // 5. PS Plus Essential (PS5 вЂ” Р†РіСЂРё РјС–СЃСЏС†СЏ, РѕРєСЂРµРјС– РєР°СЂС‚РєРё Р· РѕР±РєР»Р°РґРёРЅРєРѕСЋ)
+  // 5. PS Plus Essential (PS5 — Ігри місяця, окремі картки з обкладинкою)
   if (newPsEssentialGames.length > 0) {
     await sendPhotoCards(
-      `рџЋЃ <b>PS PLUS ESSENTIAL вЂ” Р“Р Рђ РњР†РЎРЇР¦РЇ (PS5)!</b>\n\n`,
+      `🎁 <b>PS PLUS ESSENTIAL — ГРА МІСЯЦЯ (PS5)!</b>\n\n`,
       newPsEssentialGames,
-      `#ps5 #psplus #essential #Р±РµР·РєРѕС€С‚РѕРІРЅРѕ`,
+      `#ps5 #psplus #essential #безкоштовно`,
       (game) => {
-        const lines = [`рџЋ® ${gameTitle(game.title)}`];
-        if (game.psPlusMonth) lines.push(`рџ“… ${escapeHtml(game.psPlusMonth)}`);
-        lines.push(`рџЋЃ Р‘РµР·РєРѕС€С‚РѕРІРЅРѕ Р· РїС–РґРїРёСЃРєРѕСЋ PS Plus`);
+        const lines = [`🎮 ${gameTitle(game.title)}`];
+        if (game.psPlusMonth) lines.push(`📅 ${escapeHtml(game.psPlusMonth)}`);
+        lines.push(`🎁 Безкоштовно з підпискою PS Plus`);
         const shortDesc = truncateText(game.description, 150);
         if (shortDesc) lines.push(`<i>${escapeHtml(shortDesc)}</i>`);
         return lines.join('\n');
@@ -1235,24 +1235,24 @@ async function runPrepare() {
       (game) => game.imageUrl,
       (game) => ({
         inline_keyboard: [[
-          { text: 'рџЋ® Р’С–РґРєСЂРёС‚Рё РІ PS Store', url: game.url },
-          { text: 'рџЊђ PS5 Р·РЅРёР¶РєРё', url: psSiteUrl },
+          { text: '🎮 Відкрити в PS Store', url: game.url },
+          { text: '🌐 PS5 знижки', url: psSiteUrl },
         ]],
       }),
-      { label: 'рџЊђ Р’СЃС– PS5 РїСЂРѕРїРѕР·РёС†С–С—', url: psSiteUrl },
+      { label: '🌐 Всі PS5 пропозиції', url: psSiteUrl },
     );
   }
 
-  // 6. PS Plus Extra (PS5 вЂ” РќРѕРІРёРЅРєРё РєР°С‚Р°Р»РѕРіСѓ, РѕРєСЂРµРјС– РєР°СЂС‚РєРё Р· РѕР±РєР»Р°РґРёРЅРєРѕСЋ)
+  // 6. PS Plus Extra (PS5 — Новинки каталогу, окремі картки з обкладинкою)
   if (newPsExtraGames.length > 0) {
     await sendPhotoCards(
-      `в­ђ <b>РќРћР’РРќРљРђ РљРђРўРђР›РћР“РЈ PS PLUS EXTRA (PS5)!</b>\n\n`,
+      `⭐ <b>НОВИНКА КАТАЛОГУ PS PLUS EXTRA (PS5)!</b>\n\n`,
       newPsExtraGames,
       `#ps5 #psplus #extra`,
       (game) => {
-        const lines = [`рџЋ® ${gameTitle(game.title)}`];
-        if (game.psPlusMonth) lines.push(`рџ“… ${escapeHtml(game.psPlusMonth)}`);
-        lines.push(`в­ђ Р”РѕСЃС‚СѓРїРЅРѕ Сѓ РїС–РґРїРёСЃС†С– PS Plus Extra`);
+        const lines = [`🎮 ${gameTitle(game.title)}`];
+        if (game.psPlusMonth) lines.push(`📅 ${escapeHtml(game.psPlusMonth)}`);
+        lines.push(`⭐ Доступно у підписці PS Plus Extra`);
         const shortDesc = truncateText(game.description, 150);
         if (shortDesc) lines.push(`<i>${escapeHtml(shortDesc)}</i>`);
         return lines.join('\n');
@@ -1263,32 +1263,32 @@ async function runPrepare() {
       (game) => game.imageUrl,
       (game) => ({
         inline_keyboard: [[
-          { text: 'рџЋ® Р’С–РґРєСЂРёС‚Рё РІ PS Store', url: game.url },
-          { text: 'рџЊђ PS5 Р·РЅРёР¶РєРё', url: psSiteUrl },
+          { text: '🎮 Відкрити в PS Store', url: game.url },
+          { text: '🌐 PS5 знижки', url: psSiteUrl },
         ]],
       }),
-      { label: 'рџЊђ Р’СЃС– PS5 РїСЂРѕРїРѕР·РёС†С–С—', url: psSiteUrl },
+      { label: '🌐 Всі PS5 пропозиції', url: psSiteUrl },
     );
   }
 
-  // 7. PS5 Hot Deals (PS5 вЂ” РѕРєСЂРµРјС– РєР°СЂС‚РєРё Р· РѕР±РєР»Р°РґРёРЅРєРѕСЋ)
+  // 7. PS5 Hot Deals (PS5 — окремі картки з обкладинкою)
   if (newPsDeals.length > 0) {
     await sendPhotoCards(
-      `рџЋ® <b>Р—РќРР–РљРђ PLAYSTATION 5!</b>\n\n`,
+      `🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n`,
       newPsDeals,
-      `#ps5 #Р·РЅРёР¶РєРё`,
+      `#ps5 #знижки`,
       (deal) => {
         const currency = deal.currency ?? 'UAH';
         const orig = deal.originalPrice ?? deal.discountPrice ?? 0;
         const disc = deal.discountPrice ?? 0;
         const lines = [
-          `рџЋ® ${gameTitle(deal.title)}`,
-          `рџЏ·пёЏ Р—РЅРёР¶РєР°: <b>-${deal.discountPercent ?? 0}%</b>`,
-          `рџ’° Р¦С–РЅР°: <s>${formatPrice(orig, currency)}</s> вћЎпёЏ <b>${formatPrice(disc, currency)}</b>`,
+          `🎮 ${gameTitle(deal.title)}`,
+          `🏷️ Знижка: <b>-${deal.discountPercent ?? 0}%</b>`,
+          `💰 Ціна: <s>${formatPrice(orig, currency)}</s> ➡️ <b>${formatPrice(disc, currency)}</b>`,
         ];
-        if (deal.isPsPlusExclusive) lines.push(`в­ђ Р”РѕРґР°С‚РєРѕРІР° Р·РЅРёР¶РєР° Р· PS+`);
+        if (deal.isPsPlusExclusive) lines.push(`⭐ Додаткова знижка з PS+`);
         if (typeof deal.discountPrice === 'number' && isLowestObservedPrice(deal.id, deal.discountPrice, currency)) {
-          lines.push(`рџ“‰ <b>РќР°Р№РЅРёР¶С‡Р° С†С–РЅР° Р·Р° 90 РґРЅС–РІ</b>`);
+          lines.push(`📉 <b>Найнижча ціна за 90 днів</b>`);
         }
         return lines.join('\n');
       },
@@ -1298,11 +1298,11 @@ async function runPrepare() {
       (deal) => deal.imageUrl,
       (deal) => ({
         inline_keyboard: [[
-          { text: 'рџ›’ РљСѓРїРёС‚Рё РІ PS Store', url: deal.url },
-          { text: 'рџЊђ PS5 Р·РЅРёР¶РєРё', url: psSiteUrl },
+          { text: '🛒 Купити в PS Store', url: deal.url },
+          { text: '🌐 PS5 знижки', url: psSiteUrl },
         ]],
       }),
-      { label: 'рџЊђ Р’СЃС– PS5 Р·РЅРёР¶РєРё', url: psSiteUrl },
+      { label: '🌐 Всі PS5 знижки', url: psSiteUrl },
     );
   }
 
@@ -1324,13 +1324,13 @@ async function runPrepare() {
   };
 
   await writeJsonAtomically(DEALS_PATH, newData);
-  logger.info(`вњ… Saved new data to ${DEALS_PATH}`);
+  logger.info(`✅ Saved new data to ${DEALS_PATH}`);
 
   pruneDelivered(outbox, now);
   await writeJsonAtomically(OUTBOX_PATH, outbox);
 
   await saveHistory();
-  logger.info(`вњ… Saved notified history to ${HISTORY_PATH}`);
+  logger.info(`✅ Saved notified history to ${HISTORY_PATH}`);
 }
 
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);

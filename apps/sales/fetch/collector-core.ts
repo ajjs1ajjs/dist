@@ -1,4 +1,4 @@
-﻿import type { NotifiedItem, PlayStationGame, PriceObservation, SteamGame } from './types';
+import type { NotifiedItem, PlayStationGame, PriceObservation, SteamGame } from './types';
 import { isPriceTrackedId } from './format';
 
 export interface SteamNotificationOptions {
