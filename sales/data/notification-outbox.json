@@ -2,41 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "d7041047363b9e74bf4e9d5b",
-      "createdAt": "2026-12-01T18:00:33.438Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n🎮 <b>HITMAN World of Assassination</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>60 грн</b>\n👍 Відгуки: <b>87%</b> (61K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/a330164a400d4ddf475e962017d169389bc7fa80/capsule_616x353_alt_assets_16.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/1659040"
-            },
-            {
-              "text": "🌐 Всі знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_1659040",
-          "entry": {
-            "title": "HITMAN World of Assassination",
-            "price": 60,
-            "percent": 90,
-            "timestamp": "2026-12-01T18:00:33.438Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 2,
-      "claimedAt": "2026-12-01T18:14:34.374Z"
-    },
-    {
       "id": "de9c5a3bea19d9c7269c4ce5",
       "createdAt": "2026-12-01T18:13:51.204Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n🎮 <b>My Time at Sandrock</b>\n🏷️ Знижка: <b>-70%</b>\n💰 Ціна: <s>849 грн</s> ➡️ <b>254 грн</b>\n👍 Відгуки: <b>88%</b> (24K)\n\n#steam #знижки #хіт",
@@ -4724,6 +4689,40 @@
       "attempts": 1,
       "claimedAt": "2026-12-04T17:00:48.067Z",
       "lastError": "Telegram send failed: fetch failed"
+    },
+    {
+      "id": "2f7f361c8628ebb3f16d9d9f",
+      "createdAt": "2026-12-04T18:00:35.680Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Suikoden I&amp;II HD Remaster Gate Rune and Dunan Unification Wars</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>925 грн</s> ➡️ <b>462 грн</b>\n👍 Відгуки: <b>94%</b> (2.1K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1932640/19fa84e2bf75e6d1fea4a94f274b05404431b075/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1932640"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1932640",
+          "entry": {
+            "title": "Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars",
+            "price": 462,
+            "percent": 50,
+            "timestamp": "2026-12-04T18:00:35.680Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
