@@ -5,12 +5,16 @@
     "rdm-v": {
       "version": "v2.1.56",
       "name": "RDM.Manager_2.1.56_x64-setup.exe",
-      "downloadUrl": "https://github.com/ajjs1ajjs/dist/releases/download/rdm-v2.1.56/RDM.Manager_2.1.56_x64-setup.exe"
+      "downloadUrl": "https://github.com/ajjs1ajjs/dist/releases/download/rdm-v2.1.56/RDM.Manager_2.1.56_x64-setup.exe",
+      "macosName": "RDM.Manager_2.1.56_aarch64.dmg",
+      "macosDownloadUrl": "https://github.com/ajjs1ajjs/dist/releases/download/rdm-v2.1.56/RDM.Manager_2.1.56_aarch64.dmg"
     },
     "kubelens-v": {
       "version": "v0.3.46",
       "name": "KubeLens_0.3.46_x64-setup.exe",
-      "downloadUrl": "https://github.com/ajjs1ajjs/dist/releases/download/kubelens-v0.3.46/KubeLens_0.3.46_x64-setup.exe"
+      "downloadUrl": "https://github.com/ajjs1ajjs/dist/releases/download/kubelens-v0.3.46/KubeLens_0.3.46_x64-setup.exe",
+      "macosName": "KubeLens_0.3.46_aarch64.dmg",
+      "macosDownloadUrl": "https://github.com/ajjs1ajjs/dist/releases/download/kubelens-v0.3.46/KubeLens_0.3.46_aarch64.dmg"
     },
     "sales-v": {
       "version": "v0.3.1"
@@ -18,7 +22,9 @@
     "netscope-v": {
       "version": "v2.4.11",
       "name": "NetScope-v2.4.11-portable.zip",
-      "downloadUrl": "https://github.com/ajjs1ajjs/dist/releases/download/netscope-v2.4.11/NetScope-v2.4.11-portable.zip"
+      "downloadUrl": "https://github.com/ajjs1ajjs/dist/releases/download/netscope-v2.4.11/NetScope-v2.4.11-portable.zip",
+      "macosName": "NetScope-v2.4.11-macos-arm64.dmg",
+      "macosDownloadUrl": "https://github.com/ajjs1ajjs/dist/releases/download/netscope-v2.4.11/NetScope-v2.4.11-macos-arm64.dmg"
     },
     "vilno-v": {
       "version": "v0.5.4",

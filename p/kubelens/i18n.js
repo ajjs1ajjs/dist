@@ -38,10 +38,10 @@ Object.assign(window.SITE_I18N, {
     "p.kubelens.shots.1.cap": "Поди й ворклоади в реальному часі",
     "p.kubelens.shots.2.cap": "Стрім логів пода з пошуком",
     "p.kubelens.shots.3.cap": "Налаштування застосунку та kubeconfig",
-    "p.kubelens.links.0": "macOS ARM (.dmg) ↗",
+    "p.kubelens.links.0": "macOS ARM (.dmg, без підпису) ↗",
     "p.kubelens.links.1": "релізи ↗",
     "p.kubelens.links.2": "як встановити ↗",
-    "p.kubelens.install.note": "Windows (setup.exe) та macOS Apple Silicon (aarch64.dmg) з авто-оновленням — у релізах kubelens-v*"
+    "p.kubelens.install.note": "Windows (setup.exe) та macOS Apple Silicon (aarch64.dmg, без підпису) з авто-оновленням — у релізах kubelens-v*"
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-kubelens.title": "KubeLens — Kubernetes desktop IDE: workloads, logs, metrics, Helm and topology in one lightweight app",
@@ -80,9 +80,9 @@ Object.assign(window.SITE_I18N, {
     "p.kubelens.shots.1.cap": "Pods and workloads in real time",
     "p.kubelens.shots.2.cap": "Pod log stream with search",
     "p.kubelens.shots.3.cap": "App settings and kubeconfig",
-    "p.kubelens.links.0": "macOS ARM (.dmg) ↗",
+    "p.kubelens.links.0": "macOS ARM (.dmg, unsigned) ↗",
     "p.kubelens.links.1": "releases ↗",
     "p.kubelens.links.2": "how to install ↗",
-    "p.kubelens.install.note": "Windows (setup.exe) and macOS Apple Silicon (aarch64.dmg) with auto-updater — in the kubelens-v* releases"
+    "p.kubelens.install.note": "Windows (setup.exe) and macOS Apple Silicon (aarch64.dmg, unsigned) with auto-updater — in the kubelens-v* releases"
   })
 });

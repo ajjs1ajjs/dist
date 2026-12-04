@@ -23,6 +23,7 @@
       "prefix": "kubelens-v",
       "name": "KubeLens",
       "assetPattern": "setup\\.exe$",
+      "macosAssetPattern": "aarch64\\.dmg$",
       "slug": "kubelens"
     },
     {
@@ -41,12 +42,14 @@
       "prefix": "netscope-v",
       "name": "NetScope",
       "assetPattern": "portable\\.zip$",
+      "macosAssetPattern": "macos-arm64\\.dmg$",
       "slug": "netscope"
     },
     {
       "prefix": "rdm-v",
       "name": "RDM",
       "assetPattern": "setup\\.exe$",
+      "macosAssetPattern": "aarch64\\.dmg$",
       "slug": "rdm"
     },
     {

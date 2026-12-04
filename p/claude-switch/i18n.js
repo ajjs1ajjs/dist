@@ -35,10 +35,10 @@ Object.assign(window.SITE_I18N, {
     "p.claude-switch.shots.0.cap": "Claude Switch — мінімалістичне меню в треї з лімітами та швидким перемиканням",
     "p.claude-switch.shots.1.cap": "Вікно вибору перерваних чатів Claude Code для продовження після перемикання",
     "p.claude-switch.links.0": "Завантажити для Windows (.exe) ↗",
-    "p.claude-switch.links.1": "Завантажити для macOS ↗",
+    "p.claude-switch.links.1": "Завантажити для macOS (без підпису) ↗",
     "p.claude-switch.links.2": "Релізи на GitHub ↗",
     "p.claude-switch.links.3": "Вихідний код (GitHub) ↗",
-    "p.claude-switch.install.note": "Завантажте claude-account-switcher-windows-amd64.exe (або macOS-бінарник) з релізу v0.4.0 та запустіть без встановлення."
+    "p.claude-switch.install.note": "Завантажте claude-account-switcher-windows-amd64.exe (або macOS-бінарник без підпису) з релізу v0.4.0 та запустіть без встановлення."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-claude-switch.title": "Claude Switch — One-click Claude Desktop account switcher in your system tray",
@@ -74,9 +74,9 @@ Object.assign(window.SITE_I18N, {
     "p.claude-switch.shots.0.cap": "Claude Switch — minimal tray menu with live limits and one-click switching",
     "p.claude-switch.shots.1.cap": "Resume dialog for continuing active Claude Code chats on the target account",
     "p.claude-switch.links.0": "Download for Windows (.exe) ↗",
-    "p.claude-switch.links.1": "Download for macOS ↗",
+    "p.claude-switch.links.1": "Download for macOS (unsigned) ↗",
     "p.claude-switch.links.2": "GitHub releases ↗",
     "p.claude-switch.links.3": "Source code (GitHub) ↗",
-    "p.claude-switch.install.note": "Download claude-account-switcher-windows-amd64.exe (or the macOS binary) from release v0.4.0 and run it directly."
+    "p.claude-switch.install.note": "Download claude-account-switcher-windows-amd64.exe (or the unsigned macOS binary) from release v0.4.0 and run it directly."
   })
 });

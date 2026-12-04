@@ -521,8 +521,8 @@
     if (currentLang === 'en') u.searchParams.set('lang', 'en');
     const url = u.toString();
     const text = currentLang === 'en'
-      ? 'DIST Ecosystem · 19 products, cases, services'
-      : 'DIST Ecosystem · 19 продуктів, кейси, послуги';
+      ? 'DIST Ecosystem · 21 products, cases, services'
+      : 'DIST Ecosystem · 21 продукт, кейси, послуги';
     if (kind === 'copy') {
       try { await navigator.clipboard.writeText(url); toast(t('toast.linkCopied')); } catch { toast(url); }
       return;
@@ -613,6 +613,16 @@
       if (accepted.get(el.dataset.latestCode) === false) return;
       const item = latest[el.dataset.latestCode];
       if (item?.name) el.textContent = item.name;
+    });
+    $$('[data-latest-mac-href]').forEach((el) => {
+      if (accepted.get(el.dataset.latestMacHref) === false) return;
+      const item = latest[el.dataset.latestMacHref];
+      if (item?.macosDownloadUrl && /^https:\/\/(?:github\.com\/ajjs1ajjs\/dist\/releases\/download\/|objects\.githubusercontent\.com\/)/.test(item.macosDownloadUrl)) el.href = item.macosDownloadUrl;
+    });
+    $$('[data-latest-mac-code]').forEach((el) => {
+      if (accepted.get(el.dataset.latestMacCode) === false) return;
+      const item = latest[el.dataset.latestMacCode];
+      if (item?.macosName) el.textContent = item.macosName;
     });
   }
 

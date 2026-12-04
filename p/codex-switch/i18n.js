@@ -35,10 +35,10 @@ Object.assign(window.SITE_I18N, {
     "p.codex-switch.shots.0.cap": "Codex Switch — чистий список акаунтів зі шкалою залишку лімітів і треєм",
     "p.codex-switch.shots.1.cap": "Мінімальні налаштування: автозапуск, індикатор у треї, мова та оновлення",
     "p.codex-switch.links.0": "Завантажити для Windows (.exe) ↗",
-    "p.codex-switch.links.1": "Завантажити для macOS (.dmg) ↗",
+    "p.codex-switch.links.1": "Завантажити для macOS (.dmg, без підпису) ↗",
     "p.codex-switch.links.2": "Релізи на GitHub ↗",
     "p.codex-switch.links.3": "Вихідний код (GitHub) ↗",
-    "p.codex-switch.install.note": "Завантажте Codex-Account-Switcher-windows-x64.exe (або .dmg для macOS) із релізу v0.1.28 — усі залежності вже вбудовані."
+    "p.codex-switch.install.note": "Завантажте Codex-Account-Switcher-windows-x64.exe (або .dmg без підпису для macOS) із релізу v0.1.28 — усі залежності вже вбудовані."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-codex-switch.title": "Codex Switch — Native Codex Desktop account switcher for Windows and macOS",
@@ -74,9 +74,9 @@ Object.assign(window.SITE_I18N, {
     "p.codex-switch.shots.0.cap": "Codex Switch — clean account list with usage bars and system tray",
     "p.codex-switch.shots.1.cap": "Minimal settings: launch at login, tray percentage, language and updates",
     "p.codex-switch.links.0": "Download for Windows (.exe) ↗",
-    "p.codex-switch.links.1": "Download for macOS (.dmg) ↗",
+    "p.codex-switch.links.1": "Download for macOS (.dmg, unsigned) ↗",
     "p.codex-switch.links.2": "GitHub releases ↗",
     "p.codex-switch.links.3": "Source code (GitHub) ↗",
-    "p.codex-switch.install.note": "Download Codex-Account-Switcher-windows-x64.exe (or .dmg for macOS) from release v0.1.28 — all dependencies are bundled."
+    "p.codex-switch.install.note": "Download Codex-Account-Switcher-windows-x64.exe (or the unsigned .dmg for macOS) from release v0.1.28 — all dependencies are bundled."
   })
 });

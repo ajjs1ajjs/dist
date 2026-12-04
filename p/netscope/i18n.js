@@ -37,10 +37,10 @@ Object.assign(window.SITE_I18N, {
     "p.netscope.shots.0.cap": "Карта топології: домен, сайти, підмережі, сервери",
     "p.netscope.shots.1.cap": "«Що змінилося» між сканами (diff)",
     "p.netscope.shots.2.cap": "Звіт для керівництва: PDF, Excel, HTML",
-    "p.netscope.links.0": "macOS ARM (.dmg) ↗",
+    "p.netscope.links.0": "macOS ARM (.dmg, без підпису) ↗",
     "p.netscope.links.1": "релізи ↗",
     "p.netscope.links.2": "завантажити ↗",
-    "p.netscope.install.note": "Windows (portable zip / setup.exe) та macOS Apple Silicon (NetScope-v2.4.11-macos-arm64.dmg) — Python та інтернет не потрібні."
+    "p.netscope.install.note": "Windows (portable zip / setup.exe) та macOS Apple Silicon (NetScope-v2.4.11-macos-arm64.dmg, без підпису) — Python та інтернет не потрібні."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-netscope.title": "NetScope Enterprise — Corporate network topology mapping — offline, no installation",
@@ -78,9 +78,9 @@ Object.assign(window.SITE_I18N, {
     "p.netscope.shots.0.cap": "Topology map: domain, sites, subnets, servers",
     "p.netscope.shots.1.cap": "\"What changed\" between scans (diff)",
     "p.netscope.shots.2.cap": "Management report: PDF, Excel, HTML",
-    "p.netscope.links.0": "macOS ARM (.dmg) ↗",
+    "p.netscope.links.0": "macOS ARM (.dmg, unsigned) ↗",
     "p.netscope.links.1": "releases ↗",
     "p.netscope.links.2": "downloads ↗",
-    "p.netscope.install.note": "Windows (portable zip / setup.exe) and macOS Apple Silicon (NetScope-v2.4.11-macos-arm64.dmg) — no Python or internet required."
+    "p.netscope.install.note": "Windows (portable zip / setup.exe) and macOS Apple Silicon (NetScope-v2.4.11-macos-arm64.dmg, unsigned) — no Python or internet required."
   })
 });

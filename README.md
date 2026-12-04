@@ -99,11 +99,11 @@ Enterprise backup &amp; disaster recovery — Veeam-альтернатива
 </td>
 <td align="center" width="50%">
 <br>
-<a href="#vilno-vpn"><img src="https://img.shields.io/badge/Vilno%20VPN-v0.5.3-16A34A?style=for-the-badge&logo=windows&logoColor=white" alt="Vilno VPN"></a>
+<a href="#vilno-vpn"><img src="https://img.shields.io/badge/Vilno%20VPN-v0.5.4-16A34A?style=for-the-badge&logo=windows&logoColor=white" alt="Vilno VPN"></a>
 <br>
 <sub>Windows 10 / 11 · x64 (NSIS)</sub>
 <br><br>
-Локальний WireGuard VPN-клієнт із вибором серверів та ротацією ключів
+VPN-клієнт на OpenVPN і VPN Gate із вибором найкращого сервера на країну
 <br><br>
 <a href="#vilno-vpn">⬇️ <b>Завантажити</b></a>
 <br><br>

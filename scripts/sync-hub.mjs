@@ -18,7 +18,11 @@ const REPO = process.env.DIST_REPO || 'ajjs1ajjs/dist';
 
 // Патерни асета для A-посилань — 1:1 з SITE release-catalog.json.
 const products = JSON.parse(readFileSync(CATALOG, 'utf8')).products;
-const CONFIG = Object.fromEntries(products.map(({ prefix, assetPattern, slug }) => [prefix, { pattern: assetPattern ? new RegExp(assetPattern, 'i') : null, slug }]));
+const CONFIG = Object.fromEntries(products.map(({ prefix, assetPattern, macosAssetPattern, slug }) => [prefix, {
+  pattern: assetPattern ? new RegExp(assetPattern, 'i') : null,
+  macosPattern: macosAssetPattern ? new RegExp(macosAssetPattern, 'i') : null,
+  slug,
+}]));
 
 export async function fetchReleases(fetchImpl = fetch) {
   const headers = { 'User-Agent': 'dist-hub-sync', Accept: 'application/vnd.github+json' };
@@ -105,11 +109,18 @@ async function main() {
   const latest = selectLatest(releases);
 
   const selectedAssets = {};
+  const selectedMacAssets = {};
   for (const [prefix, rel] of Object.entries(latest)) {
     const pattern = CONFIG[prefix].pattern;
     const asset = pattern ? rel.assets?.find(a => pattern.test(a.name)) : null;
     validateAsset(prefix, rel, asset);
     selectedAssets[prefix] = asset;
+    const macPattern = CONFIG[prefix].macosPattern;
+    const macAsset = macPattern ? rel.assets?.find(a => macPattern.test(a.name)) : null;
+    if (macAsset) {
+      validateAsset(prefix, rel, macAsset);
+      selectedMacAssets[prefix] = macAsset;
+    }
   }
 
   const changes = [];
@@ -140,6 +151,20 @@ async function main() {
         html = html.replace(codeRe, `$1${asset.name}<`);
         if (html !== c0) changes.push(`${label}: ${prefix} file -> ${asset.name}`);
       }
+      const macAsset = selectedMacAssets[prefix];
+      if (macAsset?.browser_download_url) {
+        const macUrl = macAsset.browser_download_url;
+        const mHrefRe1 = new RegExp(`(data-latest-mac-href="${escRe(prefix)}"[^>]*?href=")[^"]*(")`, 'g');
+        const mHrefRe2 = new RegExp(`(href=")[^"]*("[^>]*?data-latest-mac-href="${escRe(prefix)}")`, 'g');
+        const mh0 = html;
+        html = html.replace(mHrefRe1, `$1${macUrl}$2`).replace(mHrefRe2, `$1${macUrl}$2`);
+        if (html !== mh0) changes.push(`${label}: ${prefix} macHref -> ${macAsset.name}`);
+
+        const mCodeRe = new RegExp(`(data-latest-mac-code="${escRe(prefix)}">)[^<]*<`, 'g');
+        const mc0 = html;
+        html = html.replace(mCodeRe, `$1${macAsset.name}<`);
+        if (html !== mc0) changes.push(`${label}: ${prefix} macFile -> ${macAsset.name}`);
+      }
       if (cfg.slug && (file.includes(`/p/${cfg.slug}/`) || file.includes(`\\p\\${cfg.slug}\\`))) {
         const svRe = /("softwareVersion":\s*")[^"]*(")/;
         const s0 = html;
@@ -153,11 +178,16 @@ async function main() {
   const latestManifest = {};
   for (const [prefix, rel] of Object.entries(latest)) {
     const asset = selectedAssets[prefix];
+    const macAsset = selectedMacAssets[prefix];
     const version = 'v' + rel.tag_name.slice(prefix.length).replace(/^v/i, '');
     latestManifest[prefix] = {
       version,
       ...(asset?.name ? { name: String(asset.name).replace(/[<>]/g, '') } : {}),
       ...(asset?.browser_download_url ? { downloadUrl: asset.browser_download_url } : {}),
+      ...(macAsset?.name && macAsset?.browser_download_url ? {
+        macosName: String(macAsset.name).replace(/[<>]/g, ''),
+        macosDownloadUrl: macAsset.browser_download_url,
+      } : {}),
     };
   }
   let currentManifest = null;

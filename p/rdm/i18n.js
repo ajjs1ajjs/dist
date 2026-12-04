@@ -39,10 +39,10 @@ Object.assign(window.SITE_I18N, {
     "p.rdm.shots.1.cap": "Налаштування застосунку й термінала",
     "p.rdm.shots.2.cap": "Нове підключення: SSH, RDP, теги, сейф",
     "p.rdm.shots.3.cap": "Сховище облікових даних із шифруванням",
-    "p.rdm.links.0": "macOS ARM (.dmg) ↗",
+    "p.rdm.links.0": "macOS ARM (.dmg, без підпису) ↗",
     "p.rdm.links.1": "релізи ↗",
     "p.rdm.links.2": "як встановити ↗",
-    "p.rdm.install.note": "Windows (setup.exe) та macOS Apple Silicon (aarch64.dmg) — у релізах rdm-v*"
+    "p.rdm.install.note": "Windows (setup.exe) та macOS Apple Silicon (aarch64.dmg, без підпису) — у релізах rdm-v*"
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-rdm.title": "RDM Manager — Remote connection manager — SSH, RDP and SFTP with an encrypted credential vault",
@@ -82,9 +82,9 @@ Object.assign(window.SITE_I18N, {
     "p.rdm.shots.1.cap": "App and terminal settings",
     "p.rdm.shots.2.cap": "New connection: SSH, RDP, tags, vault",
     "p.rdm.shots.3.cap": "Encrypted credential vault",
-    "p.rdm.links.0": "macOS ARM (.dmg) ↗",
+    "p.rdm.links.0": "macOS ARM (.dmg, unsigned) ↗",
     "p.rdm.links.1": "releases ↗",
     "p.rdm.links.2": "how to install ↗",
-    "p.rdm.install.note": "Windows (setup.exe) and macOS Apple Silicon (aarch64.dmg) — in the rdm-v* releases"
+    "p.rdm.install.note": "Windows (setup.exe) and macOS Apple Silicon (aarch64.dmg, unsigned) — in the rdm-v* releases"
   })
 });
