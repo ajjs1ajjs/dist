@@ -5822,6 +5822,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-04T01:01:03.584Z"
+    },
+    {
+      "id": "edea626b776c42754d0eded9",
+      "createdAt": "2026-12-04T02:00:32.383Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Slay the Spire</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>499 грн</s> ➡️ <b>124 грн</b>\n👍 Відгуки: <b>97%</b> (194K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/646570"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_646570",
+          "entry": {
+            "title": "Slay the Spire",
+            "price": 124,
+            "percent": 75,
+            "timestamp": "2026-12-04T02:00:32.383Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "ddf0031ccf7bc2cb8507cf3e",
+      "createdAt": "2026-12-04T02:00:32.383Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Resident Evil 6</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>649 грн</s> ➡️ <b>162 грн</b>\n👍 Відгуки: <b>77%</b> (53K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/221040"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_221040",
+          "entry": {
+            "title": "Resident Evil 6",
+            "price": 162,
+            "percent": 75,
+            "timestamp": "2026-12-04T02:00:32.383Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
