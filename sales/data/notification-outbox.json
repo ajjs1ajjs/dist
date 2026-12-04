@@ -2,41 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "7014b6742a1f4c2aafd38ba5",
-      "createdAt": "2026-12-01T17:00:36.220Z",
-      "text": "🎮 <b>НОВИНКА В PC GAME PASS!</b>\n\n🎮 <b>World of Tanks Blitz</b>\n✅ Включено у підписку PC Game Pass\n<i>Легендарний ММО-екшен для твого мобільного пристрою. Приєднуйся до армії шанувальників цієї БЕЗКОШТОВНОЇ багатокористувацької танкової гри…</i>\n\n#gamepass #pc",
-      "photoUrl": "https://store-images.s-microsoft.com/image/apps.13442.13842422706067856.e04b465c-87df-4ad2-bd48-ab36bf6c938e.b4246547-b460-4e48-b188-67add19b65ae",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🎮 Відкрити в Xbox Store",
-              "url": "https://www.xbox.com/uk-UA/games/store/world-of-tanks-blitz/9MWBFDRGH1SW"
-            },
-            {
-              "text": "🌐 Сайт",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "gamepass_9MWBFDRGH1SW",
-          "entry": {
-            "title": "World of Tanks Blitz",
-            "price": 0,
-            "percent": 0,
-            "timestamp": "2026-12-01T17:00:36.220Z",
-            "type": "gamepass"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 2,
-      "claimedAt": "2026-12-01T18:14:29.724Z"
-    },
-    {
       "id": "d7041047363b9e74bf4e9d5b",
       "createdAt": "2026-12-01T18:00:33.438Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n🎮 <b>HITMAN World of Assassination</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>60 грн</b>\n👍 Відгуки: <b>87%</b> (61K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#steam #знижки #хіт",
@@ -4688,6 +4653,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-04T15:42:42.943Z"
+    },
+    {
+      "id": "ac6e6369584db40c2accce53",
+      "createdAt": "2026-12-04T17:00:38.301Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Bully: Scholarship Edition</b>\n🏷️ Знижка: <b>-66%</b>\n💰 Ціна: <s>65 грн</s> ➡️ <b>22 грн</b>\n👍 Відгуки: <b>84%</b> (38K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12200/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/12200"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_12200",
+          "entry": {
+            "title": "Bully: Scholarship Edition",
+            "price": 22,
+            "percent": 66,
+            "timestamp": "2026-12-04T17:00:38.301Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "90fcd8e53d3861b376aa518f",
+      "createdAt": "2026-12-04T17:00:38.301Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Prince of Persia The Lost Crown</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>859 грн</s> ➡️ <b>343 грн</b>\n👍 Відгуки: <b>83%</b> (7.4K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2751000"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2751000",
+          "entry": {
+            "title": "Prince of Persia The Lost Crown",
+            "price": 343,
+            "percent": 60,
+            "timestamp": "2026-12-04T17:00:38.301Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
