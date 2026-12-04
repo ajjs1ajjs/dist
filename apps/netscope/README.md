@@ -1,17 +1,18 @@
 # NetScope Enterprise — завантаження
 
-Портативний нативний десктоп-додаток Windows для топології інфраструктури
-(AD/VPN/сайти/підмережі/DC/сервери). Без встановлення Python, офлайн.
+Нативний десктоп-додаток для топології інфраструктури (AD/VPN/сайти/підмережі/DC/сервери).
+**Windows 10/11 (x64) · macOS Apple Silicon (ARM64, M1–M4).** Без встановлення Python, офлайн.
 
 ---
 
 ## Завантажити
 
 - [⬇️ Усі релізи NetScope](https://github.com/ajjs1ajjs/dist/releases?q=netscope)
-- ``NetScope-v2.4.11-portable.zip`` — **портативна версія** (розпакувати в будь-яку теку, запуск ``NetScope.exe`` в 1 клік).
-- ``NetScope-v2.4.11-update.zip`` — службовий архів **внутрішнього апдейтера** (той самий вміст без обгортки; качається самим застосунком).
+- **Windows (x64):** `NetScope-v2.4.11-portable.zip` (розпакувати в будь-яку теку, запуск `NetScope.exe` в 1 клік) або `NetScope-v2.4.11-setup.exe`
+- **macOS (Apple Silicon ARM64):** `NetScope-v2.4.11-macos-arm64.dmg` — перетягніть **NetScope** у `Applications` (для сканування AD вкажіть доменні облікові дані у вікні «Доступ»; для першого запуску непідписаної збірки виконайте `xattr -cr "/Applications/NetScope.app"`)
+- `NetScope-v2.4.11-update.zip` — службовий архів **внутрішнього апдейтера** (качається самим застосунком).
 
-Поруч публікується ``SHA256SUMS.txt`` для перевірки цілісності:
+Поруч публікується `SHA256SUMS.txt` для перевірки цілісності:
 
 ```powershell
 (Get-FileHash .\NetScope-v2.4.11-portable.zip -Algorithm SHA256).Hash

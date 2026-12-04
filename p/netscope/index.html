@@ -117,7 +117,7 @@
 
     <section class="wrap prod-hero">
       <div class="prod-hero-copy">
-        <p class="badge-line" data-i18n="p.badgeLine">DIST ecosystem · Windows · Offline</p>
+        <p class="badge-line" data-i18n="p.badgeLine">DIST ecosystem · Windows 10/11 (x64) · macOS (Apple Silicon)</p>
         <h1>NetScope Enterprise <span class="ver" data-latest-ver="netscope-v">v2.4.11</span></h1>
         <p class="prod-sub" data-i18n="p.netscope.sub">Карта топології корпоративної мережі — офлайн, без встановлення</p>
         <div class="tags"><span>AD/LDAP</span><span>IP-сканер</span><span>Ed25519</span><span>CSV/PNG</span></div>
@@ -176,7 +176,7 @@
         <aside class="prod-facts">
           <h3 data-i18n="pd.facts.title">Коротко</h3>
           <ul class="facts">
-            <li><b data-i18n="pd.facts.platform">Платформа</b><span data-i18n="p.cat">Windows · Offline</span></li>
+            <li><b data-i18n="pd.facts.platform">Платформа</b><span data-i18n="p.cat">Windows 10/11 (x64) · macOS (Apple Silicon)</span></li>
             <li><b data-i18n="pd.facts.license">Ліцензія</b><span data-i18n="pd.facts.license.paid">Підписка · ключ після оплати</span></li>
             <li><b data-i18n="pd.facts.updates">Оновлення</b><span data-i18n="pd.facts.updates.auto">Автооновлення · підпис</span></li>
             <li><b data-i18n="pd.facts.telemetry">Телеметрія</b><span data-i18n="pd.facts.telemetry.none">Нуль</span></li>
@@ -266,18 +266,19 @@
           <div class="card-actions">
             <div class="cmd"><code data-latest-code="netscope-v">NetScope-v2.4.11-portable.zip</code><a class="copybtn" data-latest-href="netscope-v" data-i18n="prod.download" href="https://github.com/ajjs1ajjs/dist/releases/download/netscope-v2.4.11/NetScope-v2.4.11-portable.zip">завантажити</a></div>
           </div>
-          <p class="prod-note" data-i18n="p.netscope.install.note">Портативний zip — розпакуйте й запустіть NetScope.exe; Python та інтернет не потрібні.</p>
+          <p class="prod-note" data-i18n="p.netscope.install.note">Windows (portable zip / setup.exe) та macOS Apple Silicon (NetScope-v2.4.11-macos-arm64.dmg) — Python та інтернет не потрібні.</p>
           <p class="prod-links">
-            <a href="https://github.com/ajjs1ajjs/dist/releases?q=netscope" target="_blank" rel="noopener" data-i18n="p.netscope.links.0">релізи ↗</a>
-            <a href="https://github.com/ajjs1ajjs/dist/tree/main/apps/netscope" target="_blank" rel="noopener" data-i18n="p.netscope.links.1">завантажити ↗</a>
+            <a href="https://github.com/ajjs1ajjs/dist/releases/download/netscope-v2.4.11/NetScope-v2.4.11-macos-arm64.dmg" target="_blank" rel="noopener" data-i18n="p.netscope.links.0">macOS ARM (.dmg) ↗</a>
+            <a href="https://github.com/ajjs1ajjs/dist/releases?q=netscope" target="_blank" rel="noopener" data-i18n="p.netscope.links.1">релізи ↗</a>
+            <a href="https://github.com/ajjs1ajjs/dist/tree/main/apps/netscope" target="_blank" rel="noopener" data-i18n="p.netscope.links.2">завантажити ↗</a>
           </p>
         </div>
         <ul class="reqs">
-          <li data-i18n="p.netscope.reqs.0">Windows — робочий ПК або сервер адміністратора</li>
-          <li data-i18n="p.netscope.reqs.1">Облікові дані доменного адміна або SSO для збору AD; для VPN — окремі</li>
+          <li data-i18n="p.netscope.reqs.0">Windows (10/11 x64) або macOS Apple Silicon (ARM64, M1–M4)</li>
+          <li data-i18n="p.netscope.reqs.1">Облікові дані доменного адміна або SSO (на Windows) для збору AD; через LDAP (389/636) працює і з macOS</li>
           <li data-i18n="p.netscope.reqs.2">Мережева досяжність цільових підмереж: AD, ICMP, enterprise-порти</li>
-          <li data-i18n="p.netscope.reqs.3">Інтернет не потрібен — усі залежності вбудовано в exe</li>
-          <li data-i18n="p.netscope.reqs.4">Встановлення не потрібне: розпакувати zip і запустити NetScope.exe</li>
+          <li data-i18n="p.netscope.reqs.3">Інтернет не потрібен — усі залежності вбудовано в застосунок</li>
+          <li data-i18n="p.netscope.reqs.4">Windows: розпакувати zip і запустити NetScope.exe; macOS: перетягнути NetScope.app у Applications</li>
         </ul>
       </div>
     </section>
@@ -346,7 +347,7 @@
   <div class="toast" id="toast" role="status"></div>
 
 <script src="../../translations.js?v=5603f6873f" defer></script>
-  <script src="./i18n.js?v=bb6b326cc3" defer></script>
+  <script src="./i18n.js?v=8980914e9e" defer></script>
   <script src="../../app.js?v=5603f6873f" defer></script>
   <!-- Cloudflare Web Analytics -->
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a63bf4492b974ab09254d26723c9ef"}'></script>
