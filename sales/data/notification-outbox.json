@@ -4720,9 +4720,10 @@
           }
         }
       ],
-      "status": "sending",
+      "status": "uncertain",
       "attempts": 1,
-      "claimedAt": "2026-12-04T17:00:48.067Z"
+      "claimedAt": "2026-12-04T17:00:48.067Z",
+      "lastError": "Telegram send failed: fetch failed"
     }
   ]
 }
