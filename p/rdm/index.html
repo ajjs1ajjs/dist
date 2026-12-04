@@ -117,7 +117,7 @@
 
     <section class="wrap prod-hero">
       <div class="prod-hero-copy">
-        <p class="badge-line" data-i18n="p.badgeLine">DIST ecosystem · Windows 10/11 · x64</p>
+        <p class="badge-line" data-i18n="p.badgeLine">DIST ecosystem · Windows 10/11 (x64) · macOS (Apple Silicon)</p>
         <h1>RDM Manager <span class="ver" data-latest-ver="rdm-v">v2.1.56</span></h1>
         <p class="prod-sub" data-i18n="p.rdm.sub">Remote Connection Manager — SSH, RDP і SFTP з шифрованим сейфом облікових даних</p>
         <div class="tags"><span>Tauri 2</span><span>Rust</span><span>SQLite</span><span>Portable</span></div>
@@ -177,12 +177,12 @@
       <div class="prod-cols">
         <div class="prod-prose">
           <p data-i18n="p.rdm.intro.0">RDM Manager — легкий менеджер віддалених підключень, побудований на Tauri v2, Rust, React і SQLite. Він тримає SSH-сервери, вбудовані RDP-сесії та SFTP в одному вікні з вкладками, а логіни, паролі й ключі — у зашифрованому сейфі. У базі даних немає жодного пароля у відкритому вигляді.</p>
-          <p data-i18n="p.rdm.intro.1">SSH-термінал працює на xterm.js через системний PTY на Rust, RDP-сесії вбудовуються у вкладки через нативний mstsc із Win32 reparenting, а SFTP дає файл-менеджер поверх SSH. Для міграції є імпорт із Devolutions RDM, для перенесення між машинами — експорт бази під окремим паролем. Оновлення застосунок ставить сам.</p>
+          <p data-i18n="p.rdm.intro.1">SSH-термінал працює на xterm.js через системний PTY на Rust, на Windows RDP-сесії вбудовуються у вкладки через нативний mstsc із Win32 reparenting, а на macOS Apple Silicon (M1–M4) RDP запускається у Windows App. SFTP дає файл-менеджер поверх SSH. Для міграції є імпорт із Devolutions RDM, для перенесення між машинами — експорт бази під окремим паролем. Оновлення застосунок ставить сам.</p>
         </div>
         <aside class="prod-facts">
           <h3 data-i18n="pd.facts.title">Коротко</h3>
           <ul class="facts">
-            <li><b data-i18n="pd.facts.platform">Платформа</b><span data-i18n="p.cat">Windows 10/11 · x64</span></li>
+            <li><b data-i18n="pd.facts.platform">Платформа</b><span data-i18n="p.cat">Windows 10/11 (x64) · macOS (Apple Silicon)</span></li>
             <li><b data-i18n="pd.facts.license">Ліцензія</b><span data-i18n="pd.facts.license.paid">Підписка · ключ після оплати</span></li>
             <li><b data-i18n="pd.facts.updates">Оновлення</b><span data-i18n="pd.facts.updates.auto">Автооновлення · підпис</span></li>
             <li><b data-i18n="pd.facts.telemetry">Телеметрія</b><span data-i18n="pd.facts.telemetry.none">Нуль</span></li>
@@ -227,9 +227,9 @@
       </div>
       <ul class="feat-list">
           <li data-i18n="p.rdm.feat.0">SSH-термінал на xterm.js через системний PTY</li>
-          <li data-i18n="p.rdm.feat.1">Вбудовані RDP-сесії: нативний mstsc і Win32 reparenting</li>
+          <li data-i18n="p.rdm.feat.1">RDP-сесії: вбудований mstsc на Windows і запуск через Windows App на macOS</li>
           <li data-i18n="p.rdm.feat.2">SFTP-файлменеджер для передачі файлів поверх SSH</li>
-          <li data-i18n="p.rdm.feat.3">Сейф облікових даних: AES-256-GCM, ключ у сховищі ОС</li>
+          <li data-i18n="p.rdm.feat.3">Сейф облікових даних: AES-256-GCM, ключ у сховищі ОС (Credential Manager / macOS Keychain)</li>
           <li data-i18n="p.rdm.feat.4">Командна палітра Ctrl+P / Ctrl+K — підключення без миші</li>
           <li data-i18n="p.rdm.feat.5">Буфер обміну очищається через 15 секунд після копіювання пароля</li>
           <li data-i18n="p.rdm.feat.6">Імпорт із Devolutions RDM і бекап бази під окремим паролем</li>
@@ -276,18 +276,19 @@
           <div class="card-actions">
             <div class="cmd"><code data-latest-code="rdm-v">RDM.Manager_2.1.56_x64-setup.exe</code><a class="copybtn" data-latest-href="rdm-v" data-i18n="prod.download" href="https://github.com/ajjs1ajjs/dist/releases/download/rdm-v2.1.56/RDM.Manager_2.1.56_x64-setup.exe">завантажити</a></div>
           </div>
-          <p class="prod-note" data-i18n="p.rdm.install.note">NSIS-інсталятор, MSI або portable ZIP — усе в релізах rdm-v*</p>
+          <p class="prod-note" data-i18n="p.rdm.install.note">Windows (setup.exe) та macOS Apple Silicon (aarch64.dmg) — у релізах rdm-v*</p>
           <p class="prod-links">
-            <a href="https://github.com/ajjs1ajjs/dist/releases?q=rdm" target="_blank" rel="noopener" data-i18n="p.rdm.links.0">релізи ↗</a>
-            <a href="https://github.com/ajjs1ajjs/dist/tree/main/apps/rdm" target="_blank" rel="noopener" data-i18n="p.rdm.links.1">як встановити ↗</a>
+            <a href="https://github.com/ajjs1ajjs/dist/releases/download/rdm-v2.1.56/RDM.Manager_2.1.56_aarch64.dmg" target="_blank" rel="noopener" data-i18n="p.rdm.links.0">macOS ARM (.dmg) ↗</a>
+            <a href="https://github.com/ajjs1ajjs/dist/releases?q=rdm" target="_blank" rel="noopener" data-i18n="p.rdm.links.1">релізи ↗</a>
+            <a href="https://github.com/ajjs1ajjs/dist/tree/main/apps/rdm" target="_blank" rel="noopener" data-i18n="p.rdm.links.2">як встановити ↗</a>
           </p>
         </div>
         <ul class="reqs">
-          <li data-i18n="p.rdm.reqs.0">Windows 10 або 11 (64-bit)</li>
+          <li data-i18n="p.rdm.reqs.0">Windows 10 або 11 (64-bit) чи macOS Apple Silicon (ARM64, M1–M4)</li>
           <li data-i18n="p.rdm.reqs.1">OpenSSH Client для передачі файлів через SFTP (ssh/scp)</li>
-          <li data-i18n="p.rdm.reqs.2">WebView2 — ставиться разом з NSIS-інсталятором; для portable покладіть WebView2Loader.dll поруч із rdm-manager.exe</li>
-          <li data-i18n="p.rdm.reqs.3">Сейф прив'язаний до користувача через Windows Credential Manager</li>
-          <li data-i18n="p.rdm.reqs.4">Для збірки з вихідників: Node.js 20+, Rust 1.75+ і C++ Build Tools (MSVC)</li>
+          <li data-i18n="p.rdm.reqs.2">Windows: WebView2 (ставиться разом з NSIS-інсталятором); macOS: Windows App із Mac App Store для RDP</li>
+          <li data-i18n="p.rdm.reqs.3">Сейф прив'язаний до користувача через Windows Credential Manager або macOS Keychain</li>
+          <li data-i18n="p.rdm.reqs.4">Для збірки з вихідників: Node.js 22+, Rust і C++ Build Tools (MSVC на Windows / Xcode CLT на macOS)</li>
         </ul>
       </div>
     </section>
@@ -356,7 +357,7 @@
   <div class="toast" id="toast" role="status"></div>
 
 <script src="../../translations.js?v=5603f6873f" defer></script>
-  <script src="./i18n.js?v=658f44ec5b" defer></script>
+  <script src="./i18n.js?v=06a28b1867" defer></script>
   <script src="../../app.js?v=5603f6873f" defer></script>
   <!-- Cloudflare Web Analytics -->
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a63bf4492b974ab09254d26723c9ef"}'></script>
