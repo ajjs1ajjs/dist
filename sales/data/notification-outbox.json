@@ -4618,6 +4618,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-04T13:00:39.078Z"
+    },
+    {
+      "id": "3fcd024ffa4a1f1873b8ca8d",
+      "createdAt": "2026-12-04T15:42:33.252Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>shapez 2 - Factory</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>460 грн</s> ➡️ <b>230 грн</b>\n👍 Відгуки: <b>97%</b> (15K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/df8f2fec6fcbba5f1e014f17c95172d885c35e23/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2162800"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2162800",
+          "entry": {
+            "title": "shapez 2 - Factory",
+            "price": 230,
+            "percent": 50,
+            "timestamp": "2026-12-04T15:42:33.252Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "d9133f4a5671f5256fb5bf9e",
+      "createdAt": "2026-12-04T15:42:33.252Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Voyagers of Nera</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>599 грн</s> ➡️ <b>359 грн</b>\n👍 Відгуки: <b>83%</b> (2.1K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686630/570a969462424dafbe24c425f74fb110e5587650/capsule_616x353_alt_assets_7.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2686630"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2686630",
+          "entry": {
+            "title": "Voyagers of Nera",
+            "price": 359,
+            "percent": 40,
+            "timestamp": "2026-12-04T15:42:33.252Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
