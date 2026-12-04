@@ -4618,6 +4618,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-04T09:00:39.920Z"
+    },
+    {
+      "id": "4993de6bc1b04cbb53745d07",
+      "createdAt": "2026-12-04T13:00:34.240Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>Dead by Daylight - Castlevania Chapter</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>187 грн</s> ➡️ <b>93 грн</b>\n👍 Відгуки: <b>83%</b> (676)\n\n#pc #steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103150/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/3103150"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_dlc_3103150",
+          "entry": {
+            "title": "Dead by Daylight - Castlevania Chapter",
+            "price": 93,
+            "percent": 50,
+            "timestamp": "2026-12-04T13:00:34.240Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
