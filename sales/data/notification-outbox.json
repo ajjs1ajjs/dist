@@ -2,42 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "c571a0f3ffe89db1300a9716",
-      "createdAt": "2026-12-01T23:00:34.507Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>YAPYAP</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>225 грн</s> ➡️ <b>157 грн</b>\n👍 Відгуки: <b>83%</b> (9.8K)\n\n#steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834090/d0041d2498bb233f73f121a811cc456467b01bd3/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/3834090"
-            },
-            {
-              "text": "🌐 Всі знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_discount_3834090",
-          "entry": {
-            "title": "YAPYAP",
-            "price": 157,
-            "percent": 30,
-            "timestamp": "2026-12-01T23:00:34.507Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-01T23:00:40.180Z"
-    },
-    {
       "id": "dc9919bb53bda1291dc9537d",
       "createdAt": "2026-12-02T00:00:35.859Z",
       "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Rivals of Aether II</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>300 грн</b>\n👍 Відгуки: <b>78%</b> (7.2K)\n\n#steam #знижки",
@@ -4866,6 +4830,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-04T22:00:46.500Z"
+    },
+    {
+      "id": "daa93fc47b5a844990662494",
+      "createdAt": "2026-12-04T23:00:37.984Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>Tainted Grail: The Fall of Avalon - Sanctuary of Sarras DLC</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>325 грн</s> ➡️ <b>195 грн</b>\n👍 Відгуки: <b>84%</b> (564)\n\n#pc #steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4132150/6cc8aeea4acd68cb7b79776c5b784b9aa6e4f8b8/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/4132150"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_dlc_4132150",
+          "entry": {
+            "title": "Tainted Grail: The Fall of Avalon - Sanctuary of Sarras DLC",
+            "price": 195,
+            "percent": 40,
+            "timestamp": "2026-12-04T23:00:37.984Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
