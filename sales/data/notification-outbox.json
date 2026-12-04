@@ -5143,6 +5143,108 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-04T06:00:50.963Z"
+    },
+    {
+      "id": "f89efe59f9ee95f11105219a",
+      "createdAt": "2026-12-04T07:00:30.261Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>MY HERO ACADEMIA: All’s Justice</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>1 999 грн</s> ➡️ <b>999,5 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0709/d18d0b60041a632ef5c7b021a099a6ebb84e59134ad10d5b.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA26174_00-MAINGAME00000000"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_EP0700-PPSA26174_00-MAINGAME00000000",
+          "entry": {
+            "title": "MY HERO ACADEMIA: All’s Justice",
+            "price": 999.5,
+            "percent": 50,
+            "timestamp": "2026-12-04T07:00:30.261Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "08cbe0686c00897d16b6d4e1",
+      "createdAt": "2026-12-04T07:00:30.261Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>As Dusk Falls PS4™ &amp; PS5™</b>\n🏷️ Знижка: <b>-70%</b>\n💰 Ціна: <s>999 грн</s> ➡️ <b>299,7 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202311/3019/1a880851f40569c0e5b3377d142eff7a230d6d2e5f1df3f5.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP4805-PPSA17815_00-0116471426676322"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_EP4805-PPSA17815_00-0116471426676322",
+          "entry": {
+            "title": "As Dusk Falls PS4™ & PS5™",
+            "price": 299.7,
+            "percent": 70,
+            "timestamp": "2026-12-04T07:00:30.261Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "0c2b7d99417d91387ae5d17c",
+      "createdAt": "2026-12-04T07:00:30.261Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Into the Radius</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>949 грн</s> ➡️ <b>569,4 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/1015/91d45b531661eb671f7e9796c95a81e0068d8be0de4e8ed9.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP2907-PPSA23650_00-0333380899762521"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_EP2907-PPSA23650_00-0333380899762521",
+          "entry": {
+            "title": "Into the Radius",
+            "price": 569.4,
+            "percent": 40,
+            "timestamp": "2026-12-04T07:00:30.261Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
