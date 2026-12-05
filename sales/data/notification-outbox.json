@@ -2,41 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "658d08688cc0a79ad7dd07d5",
-      "createdAt": "2026-12-02T16:00:44.438Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Across the Obelisk</b>\n🏷️ Знижка: <b>-65%</b>\n💰 Ціна: <s>489 грн</s> ➡️ <b>171 грн</b>\n👍 Відгуки: <b>80%</b> (11K)\n\n#steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/1385380"
-            },
-            {
-              "text": "🌐 Всі знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_1385380",
-          "entry": {
-            "title": "Across the Obelisk",
-            "price": 171,
-            "percent": 65,
-            "timestamp": "2026-12-02T16:00:44.438Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-02T16:00:50.349Z"
-    },
-    {
       "id": "de479949f5748149ddfa7570",
       "createdAt": "2026-12-02T18:00:41.284Z",
       "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Phasmophobia</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>389 грн</s> ➡️ <b>272 грн</b>\n👍 Відгуки: <b>94%</b> (689K)\n\n#steam #знижки",
@@ -4764,6 +4729,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-05T15:00:46.025Z"
+    },
+    {
+      "id": "3daca3e8dfabcc74373bee74",
+      "createdAt": "2026-12-05T16:09:07.059Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Menace from the Deep</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>360 грн</s> ➡️ <b>90 грн</b>\n👍 Відгуки: <b>84%</b> (2.5K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644610/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2644610"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2644610",
+          "entry": {
+            "title": "Menace from the Deep",
+            "price": 90,
+            "percent": 75,
+            "timestamp": "2026-12-05T16:09:07.059Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
