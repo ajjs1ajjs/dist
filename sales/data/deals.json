@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-05T04:00:30.806Z",
+  "lastUpdated": "2026-12-05T05:00:32.605Z",
   "sourceUpdates": {
-    "steam": "2026-12-05T04:00:30.806Z",
-    "playstation": "2026-12-05T04:00:30.806Z"
+    "steam": "2026-12-05T05:00:32.605Z",
+    "playstation": "2026-12-05T05:00:32.605Z"
   },
   "priceHistory": {
     "2600": [
@@ -6912,6 +6912,13 @@
       {
         "date": "2026-11-14",
         "price": 37,
+        "currency": "UAH"
+      }
+    ],
+    "726840": [
+      {
+        "date": "2026-12-05",
+        "price": 90,
         "currency": "UAH"
       }
     ],
@@ -27423,6 +27430,13 @@
         "currency": "UAH"
       }
     ],
+    "4069520": [
+      {
+        "date": "2026-12-05",
+        "price": 179,
+        "currency": "UAH"
+      }
+    ],
     "4078430": [
       {
         "date": "2026-11-25",
@@ -34404,6 +34418,20 @@
         "price": 317.85,
         "currency": "UAH"
       }
+    ],
+    "EP1003-PPSA01670_00-DEATHLOOP0000000": [
+      {
+        "date": "2026-12-05",
+        "price": 399.8,
+        "currency": "UAH"
+      }
+    ],
+    "EP1003-PPSA30933_00-PROJECTSYMES0000": [
+      {
+        "date": "2026-12-05",
+        "price": 239.8,
+        "currency": "UAH"
+      }
     ]
   },
   "steam": [
@@ -34493,40 +34521,6 @@
       "reviewLabel": "виключно схвальні"
     },
     {
-      "id": "381210",
-      "title": "Dead by Daylight",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/21fa0ae3a9532f8d7988aa413ee1579a1aa29488/capsule_616x353_alt_assets_11.jpg",
-      "originalPrice": 429,
-      "discountPrice": 171,
-      "discountPercent": 60,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/381210",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 7,
-      "reviewCount": 683636,
-      "reviewPercent": 78,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "1752080",
-      "title": "HUNGER",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_616x353.jpg?t=1796336786",
-      "originalPrice": 699,
-      "discountPrice": 629,
-      "discountPercent": 10,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1752080",
-      "isSpecial": false,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 7,
-      "reviewCount": 1343,
-      "reviewPercent": 75,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "3240220",
       "title": "Grand Theft Auto V Enhanced",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
@@ -34538,7 +34532,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 8,
+      "popularRank": 7,
       "reviewCount": 242905,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
@@ -34555,10 +34549,44 @@
       "isSpecial": false,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 8,
+      "popularRank": 7,
       "reviewCount": 181,
       "reviewPercent": 83,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "381210",
+      "title": "Dead by Daylight",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/21fa0ae3a9532f8d7988aa413ee1579a1aa29488/capsule_616x353_alt_assets_11.jpg",
+      "originalPrice": 429,
+      "discountPrice": 171,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/381210",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 8,
+      "reviewCount": 683636,
+      "reviewPercent": 78,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "1752080",
+      "title": "HUNGER",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_616x353.jpg?t=1796336786",
+      "originalPrice": 699,
+      "discountPrice": 629,
+      "discountPercent": 10,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1752080",
+      "isSpecial": false,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 8,
+      "reviewCount": 1343,
+      "reviewPercent": 75,
+      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "3357650",
@@ -34629,23 +34657,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2050650",
-      "title": "Resident Evil 4",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/capsule_616x353.jpg",
-      "originalPrice": 1200,
-      "discountPrice": 300,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2050650",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 16,
-      "reviewCount": 197263,
-      "reviewPercent": 97,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "2001120",
       "title": "Split Fiction",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5a3209f496e911ff2fa6dccd58c682c89632d09b/capsule_616x353.jpg?t=1763484567",
@@ -34657,8 +34668,25 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 17,
+      "popularRank": 16,
       "reviewCount": 80223,
+      "reviewPercent": 97,
+      "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "2050650",
+      "title": "Resident Evil 4",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/capsule_616x353.jpg",
+      "originalPrice": 1200,
+      "discountPrice": 300,
+      "discountPercent": 75,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2050650",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 17,
+      "reviewCount": 197263,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
     },
@@ -34748,23 +34776,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1364780",
-      "title": "Street Fighter™ 6",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/a98f033cbda5b71dbd8db735808aaf232cf587dd/capsule_616x353_alt_assets_21.jpg",
-      "originalPrice": 1199,
-      "discountPrice": 599,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1364780",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 29,
-      "reviewCount": 52438,
-      "reviewPercent": 80,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "990080",
       "title": "Hogwarts Legacy",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/3f795a6fba1a710110ad16aa80583ecdf42812f4/capsule_616x353.jpg",
@@ -34776,9 +34787,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 30,
+      "popularRank": 29,
       "reviewCount": 280332,
       "reviewPercent": 89,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1364780",
+      "title": "Street Fighter™ 6",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/a98f033cbda5b71dbd8db735808aaf232cf587dd/capsule_616x353_alt_assets_21.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 599,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1364780",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 30,
+      "reviewCount": 52438,
+      "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -34810,27 +34838,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 33,
+      "popularRank": 32,
       "reviewCount": 12244,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "221100",
-      "title": "DayZ",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/capsule_616x353.jpg",
-      "originalPrice": 1199,
-      "discountPrice": 539,
-      "discountPercent": 55,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/221100",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 34,
-      "reviewCount": 391975,
-      "reviewPercent": 78,
-      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "546560",
@@ -34844,10 +34855,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 35,
+      "popularRank": 34,
       "reviewCount": 93950,
       "reviewPercent": 98,
       "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "221100",
+      "title": "DayZ",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/capsule_616x353.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 539,
+      "discountPercent": 55,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/221100",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 35,
+      "reviewCount": 391975,
+      "reviewPercent": 78,
+      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "582010",
@@ -35108,22 +35136,6 @@
       "isPopular": false,
       "reviewCount": 141258,
       "reviewPercent": 98,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "221260",
-      "title": "Little Inferno",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221260/capsule_616x353.jpg",
-      "originalPrice": 325,
-      "discountPrice": 32,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/221260",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 9234,
-      "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
     {
@@ -35636,9 +35648,25 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 24817,
+      "reviewCount": 24818,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "726840",
+      "title": "City Game Studio: Your Game Dev Adventure Begins",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/8a7e449aeed8adca37f34ffcf286391f6817e6c1/capsule_616x353_alt_assets_19.jpg",
+      "originalPrice": 300,
+      "discountPrice": 90,
+      "discountPercent": 70,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/726840",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 1836,
+      "reviewPercent": 92,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "2688950",
@@ -35931,22 +35959,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2162800",
-      "title": "shapez 2 - Factory",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/df8f2fec6fcbba5f1e014f17c95172d885c35e23/capsule_616x353.jpg",
-      "originalPrice": 460,
-      "discountPrice": 230,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2162800",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 15085,
-      "reviewPercent": 97,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "2904000",
       "title": "The Spell Brigade",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/ca970f03430be0e1274ad76d31771c631b7d1208/capsule_616x353_alt_assets_5.jpg",
@@ -36173,6 +36185,22 @@
       "reviewCount": 16111,
       "reviewPercent": 79,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "4069520",
+      "title": "Super Battle Golf",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4069520/79a6e6ae9df4f6de4ebc241462dad50d9abea215/capsule_616x353.jpg",
+      "originalPrice": 299,
+      "discountPrice": 179,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/4069520",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 10908,
+      "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "690830",
@@ -36730,8 +36758,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 353,
-      "reviewPercent": 76,
+      "reviewCount": 366,
+      "reviewPercent": 77,
       "reviewLabel": "переважно схвальні"
     },
     {
@@ -36777,7 +36805,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 5
+      "popularRank": 4
     },
     {
       "id": "EP1001-PPSA36865_00-MAFIA3DEPS500000",
@@ -36803,7 +36831,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 11
+      "popularRank": 10
     },
     {
       "id": "EP4040-PPSA14502_00-BROTHERSFORPS5EU",
@@ -36840,7 +36868,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 23
+      "popularRank": 19
     },
     {
       "id": "EP0102-PPSA01443_00-DMC5SE0000000001",
@@ -36891,6 +36919,18 @@
       "isPopular": false
     },
     {
+      "id": "EP6665-PPSA14175_00-TLCDS00000000000",
+      "title": "Taxi Life: A City Driving Simulator",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/3014/3f7c528f8ed4b2d8eed941e93b4b02f21241fc02a5d69296.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP6665-PPSA14175_00-TLCDS00000000000",
+      "originalPrice": 1199,
+      "discountPrice": 419.65,
+      "discountPercent": 65,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP5347-PPSA11333_00-HOUSEFLIPPER02EU",
       "title": "House Flipper 2",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0410/bea516ec138602d31862e19cd1b5a7fc86425f4c5568847f.jpg",
@@ -36922,18 +36962,6 @@
       "originalPrice": 1799,
       "discountPrice": 1259.3,
       "discountPercent": 30,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EP6665-PPSA14175_00-TLCDS00000000000",
-      "title": "Taxi Life: A City Driving Simulator",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/3014/3f7c528f8ed4b2d8eed941e93b4b02f21241fc02a5d69296.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP6665-PPSA14175_00-TLCDS00000000000",
-      "originalPrice": 1199,
-      "discountPrice": 419.65,
-      "discountPercent": 65,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -37131,18 +37159,6 @@
       "isPopular": false
     },
     {
-      "id": "EP0096-PPSA05588_00-7908299961189016",
-      "title": "Hellpoint",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202102/1921/oZeoLK6GV6jM46bUoCRBwi4G.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP0096-PPSA05588_00-7908299961189016",
-      "originalPrice": 1109,
-      "discountPrice": 277.25,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "UP3643-PPSA28243_00-0525517213088023",
       "title": "GORN 2",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2718/7e5a045f087f2ebaeeaeccd13e2187eba32fd80dd0f3688b.jpg",
@@ -37203,6 +37219,18 @@
       "isPopular": false
     },
     {
+      "id": "EP3717-PPSA07485_00-PROJECTWINGMAN0E",
+      "title": "Project Wingman: Frontline 59",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1515/e2db873bdc2547515a944a818e8ebe382f0d2f9f2ee16e61.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP3717-PPSA07485_00-PROJECTWINGMAN0E",
+      "originalPrice": 999,
+      "discountPrice": 499.5,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP0096-PPSA07426_00-2365742178691030",
       "title": "Hello Neighbor 2",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0613/27db3d585e033c19cdfd27f912621d4c08a5439a5127bc93.png",
@@ -37239,13 +37267,13 @@
       "isPopular": false
     },
     {
-      "id": "EB1843-PPSA30278_00-000000TAXICHAOS2",
-      "title": "Taxi Chaos 2",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2608/fe2b0210b52a7e7fc111a5bf9710ebd17e6241dfb2c36837.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EB1843-PPSA30278_00-000000TAXICHAOS2",
-      "originalPrice": 819,
-      "discountPrice": 409.5,
-      "discountPercent": 50,
+      "id": "EP0096-PPSA05588_00-7908299961189016",
+      "title": "Hellpoint",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202102/1921/oZeoLK6GV6jM46bUoCRBwi4G.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP0096-PPSA05588_00-7908299961189016",
+      "originalPrice": 1109,
+      "discountPrice": 277.25,
+      "discountPercent": 75,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -37294,18 +37322,6 @@
       "originalPrice": 999,
       "discountPrice": 749.25,
       "discountPercent": 25,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EP3717-PPSA07485_00-PROJECTWINGMAN0E",
-      "title": "Project Wingman: Frontline 59",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1515/e2db873bdc2547515a944a818e8ebe382f0d2f9f2ee16e61.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP3717-PPSA07485_00-PROJECTWINGMAN0E",
-      "originalPrice": 999,
-      "discountPrice": 499.5,
-      "discountPercent": 50,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -37431,18 +37447,6 @@
       "isPopular": false
     },
     {
-      "id": "UP8650-PPSA16947_00-0186662604269082",
-      "title": "The Crimson Manor",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1702/2cb354af27a61711947692782596b97e82d0ce9524ac064d.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/UP8650-PPSA16947_00-0186662604269082",
-      "originalPrice": 589,
-      "discountPrice": 117.8,
-      "discountPercent": 80,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "EP0822-PPSA31162_00-SUPERMEATBOY3D05",
       "title": "Super Meat Boy 3D",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0614/9929c55d85e3d52d506d1d168bda29efd8061be8cf913bbc.jpg",
@@ -37515,6 +37519,18 @@
       "isPopular": false
     },
     {
+      "id": "EP1003-PPSA01670_00-DEATHLOOP0000000",
+      "title": "DEATHLOOP",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202108/2622/wNjHxcWGmbNeYh59pAASEK8V.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP1003-PPSA01670_00-DEATHLOOP0000000",
+      "originalPrice": 1999,
+      "discountPrice": 399.8,
+      "discountPercent": 80,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "UP2158-PPSA37844_00-BLADESNBATTLESP5",
       "title": "Blades & Battles",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2923/9441342507d2e6094563b6320cb4cb63aa48a05f1d357c88.jpg",
@@ -37522,6 +37538,18 @@
       "originalPrice": 489,
       "discountPrice": 317.85,
       "discountPercent": 35,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "EP1003-PPSA30933_00-PROJECTSYMES0000",
+      "title": "Fallout 76 PS4 & PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1116/2544202c673cb0b1a16aee6dd966bf44df2a79b0c96419a5.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP1003-PPSA30933_00-PROJECTSYMES0000",
+      "originalPrice": 1199,
+      "discountPrice": 239.8,
+      "discountPercent": 80,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -37572,7 +37600,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 4
+      "popularRank": 5
     },
     {
       "id": "EP1004-PPSA30523_00-REDEMPTION000001",
@@ -37620,7 +37648,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 10
+      "popularRank": 11
     },
     {
       "id": "EP1805-PPSA12544_00-HKSILKSONGPS5000",
@@ -37716,7 +37744,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 19
+      "popularRank": 20
     },
     {
       "id": "UP0913-PPSA38212_00-0877603519890164",
@@ -37728,7 +37756,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 20
+      "popularRank": 21
     },
     {
       "id": "EP5067-PPSA15035_00-BEATSABERFULLPS5",
@@ -37740,7 +37768,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 21
+      "popularRank": 22
     },
     {
       "id": "JP0177-PPSA08804_00-SONICRACINGCW000",
@@ -37752,7 +37780,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 22
+      "popularRank": 23
     },
     {
       "id": "ps_essential_tony-hawk-s-pro-skater-3-4-cross-gen-edition",
