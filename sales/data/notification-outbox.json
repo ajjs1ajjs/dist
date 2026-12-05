@@ -4866,6 +4866,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-04T23:00:43.530Z"
+    },
+    {
+      "id": "c55c9db6f3dc6efad6d0c7d3",
+      "createdAt": "2026-12-05T00:00:34.919Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>The Long Dark: Tales from the Far Territory</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>399 грн</s> ➡️ <b>99 грн</b>\n👍 Відгуки: <b>72%</b> (1.7K)\n\n#pc #steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2091330/d33841fa6657095a09b65b071315a465d2a91e41/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/2091330"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_dlc_2091330",
+          "entry": {
+            "title": "The Long Dark: Tales from the Far Territory",
+            "price": 99,
+            "percent": 75,
+            "timestamp": "2026-12-05T00:00:34.919Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
