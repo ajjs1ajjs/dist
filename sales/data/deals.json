@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-05T09:00:33.396Z",
+  "lastUpdated": "2026-12-05T10:00:31.204Z",
   "sourceUpdates": {
-    "steam": "2026-12-05T09:00:33.396Z",
-    "playstation": "2026-12-05T09:00:33.396Z"
+    "steam": "2026-12-05T10:00:31.204Z",
+    "playstation": "2026-12-05T10:00:31.204Z"
   },
   "priceHistory": {
     "2600": [
@@ -13427,6 +13427,13 @@
       {
         "date": "2026-12-02",
         "price": 197,
+        "currency": "UAH"
+      }
+    ],
+    "1465460": [
+      {
+        "date": "2026-12-05",
+        "price": 314,
         "currency": "UAH"
       }
     ],
@@ -34566,7 +34573,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 5,
+      "popularRank": 7,
       "reviewCount": 242905,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
@@ -34674,23 +34681,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2050650",
-      "title": "Resident Evil 4",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/capsule_616x353.jpg",
-      "originalPrice": 1200,
-      "discountPrice": 300,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2050650",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 17,
-      "reviewCount": 197263,
-      "reviewPercent": 97,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "1643320",
       "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/9a8e16d21fc4e6e15e204fcd14626dabcc77c6a1/capsule_616x353.jpg",
@@ -34702,10 +34692,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 18,
+      "popularRank": 17,
       "reviewCount": 110637,
       "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "2050650",
+      "title": "Resident Evil 4",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/capsule_616x353.jpg",
+      "originalPrice": 1200,
+      "discountPrice": 300,
+      "discountPercent": 75,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2050650",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 18,
+      "reviewCount": 197263,
+      "reviewPercent": 97,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "602960",
@@ -34759,23 +34766,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1364780",
-      "title": "Street Fighter™ 6",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/a98f033cbda5b71dbd8db735808aaf232cf587dd/capsule_616x353_alt_assets_21.jpg",
-      "originalPrice": 1199,
-      "discountPrice": 599,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1364780",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 27,
-      "reviewCount": 52438,
-      "reviewPercent": 80,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "526870",
       "title": "Satisfactory",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/290c413f4075e43a5d2e106dcbbaa036b3271621/capsule_616x353.jpg",
@@ -34787,10 +34777,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 28,
+      "popularRank": 27,
       "reviewCount": 240119,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "1364780",
+      "title": "Street Fighter™ 6",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/a98f033cbda5b71dbd8db735808aaf232cf587dd/capsule_616x353_alt_assets_21.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 599,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1364780",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 28,
+      "reviewCount": 52438,
+      "reviewPercent": 80,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1151340",
@@ -34827,23 +34834,6 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "546560",
-      "title": "Half-Life: Alyx",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/capsule_616x353.jpg",
-      "originalPrice": 1400,
-      "discountPrice": 350,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/546560",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 31,
-      "reviewCount": 93950,
-      "reviewPercent": 98,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "2958130",
       "title": "Jurassic World Evolution 3",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/616c3965d246dbb92f857c5aa93afdc845fa6fce/capsule_616x353.jpg",
@@ -34855,27 +34845,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 32,
+      "popularRank": 31,
       "reviewCount": 12244,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2968420",
-      "title": "PowerWash Simulator 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968420/374fc7a0419c7361cda3ae7fa6fe4e383f206e5d/capsule_616x353.jpg",
-      "originalPrice": 500,
-      "discountPrice": 375,
-      "discountPercent": 25,
+      "id": "546560",
+      "title": "Half-Life: Alyx",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/capsule_616x353.jpg",
+      "originalPrice": 1400,
+      "discountPrice": 350,
+      "discountPercent": 75,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2968420",
+      "url": "https://store.steampowered.com/app/546560",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 33,
-      "reviewCount": 11341,
-      "reviewPercent": 91,
-      "reviewLabel": "дуже схвальні"
+      "popularRank": 32,
+      "reviewCount": 93950,
+      "reviewPercent": 98,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "221100",
@@ -34889,10 +34879,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 34,
+      "popularRank": 33,
       "reviewCount": 391975,
       "reviewPercent": 78,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "2968420",
+      "title": "PowerWash Simulator 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968420/374fc7a0419c7361cda3ae7fa6fe4e383f206e5d/capsule_616x353.jpg",
+      "originalPrice": 500,
+      "discountPrice": 375,
+      "discountPercent": 25,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2968420",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 34,
+      "reviewCount": 11341,
+      "reviewPercent": 91,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "582010",
@@ -34943,23 +34950,6 @@
       "popularRank": 38,
       "reviewCount": 45551,
       "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "281990",
-      "title": "Stellaris",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/35a374c1cff7568b1442a9130f5c659b29177768/capsule_616x353_alt_assets_15.jpg",
-      "originalPrice": 1349,
-      "discountPrice": 404,
-      "discountPercent": 70,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/281990",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 40,
-      "reviewCount": 140449,
-      "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -35457,6 +35447,22 @@
       "reviewCount": 858602,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "281990",
+      "title": "Stellaris",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/35a374c1cff7568b1442a9130f5c659b29177768/capsule_616x353_alt_assets_15.jpg",
+      "originalPrice": 1349,
+      "discountPrice": 404,
+      "discountPercent": 70,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/281990",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 140449,
+      "reviewPercent": 85,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "221040",
@@ -36100,7 +36106,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 3766,
+      "reviewCount": 3768,
       "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
     },
@@ -36426,7 +36432,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 3043,
+      "reviewCount": 3045,
       "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
@@ -36474,7 +36480,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 67893,
+      "reviewCount": 67894,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -36592,6 +36598,22 @@
       "parentAppId": "2054970",
       "reviewCount": 2128,
       "reviewPercent": 89,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1465460",
+      "title": "Infection Free Zone",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465460/9e6516d1628f51b26e83e5f11cf25108357996d5/capsule_616x353_alt_assets_4.jpg",
+      "originalPrice": 449,
+      "discountPrice": 314,
+      "discountPercent": 30,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1465460",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 17055,
+      "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
     {
