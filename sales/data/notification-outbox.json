@@ -2,41 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "de479949f5748149ddfa7570",
-      "createdAt": "2026-12-02T18:00:41.284Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Phasmophobia</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>389 грн</s> ➡️ <b>272 грн</b>\n👍 Відгуки: <b>94%</b> (689K)\n\n#steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/23d67688a32aef652dc7c67057a8b2468ff155f2/capsule_616x353_alt_assets_14.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/739630"
-            },
-            {
-              "text": "🌐 Всі знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_739630",
-          "entry": {
-            "title": "Phasmophobia",
-            "price": 272,
-            "percent": 30,
-            "timestamp": "2026-12-02T18:00:41.284Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-02T18:00:47.304Z"
-    },
-    {
       "id": "b7b8cabcf16cfee9727107fc",
       "createdAt": "2026-12-02T19:00:35.582Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Warhammer: Vermintide 2</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>379 грн</s> ➡️ <b>37 грн</b>\n👍 Відгуки: <b>84%</b> (91K)\n\n#steam #знижки #хіт",
@@ -4764,6 +4729,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-05T16:09:11.681Z"
+    },
+    {
+      "id": "3a47213320c787cfa1abe384",
+      "createdAt": "2026-12-05T19:00:35.558Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Mewgenics</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>420 грн</b>\n👍 Відгуки: <b>92%</b> (66K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/eedbfb4875ec6e0ffe25c17a02aaa15609e9136c/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/686060"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_686060",
+          "entry": {
+            "title": "Mewgenics",
+            "price": 420,
+            "percent": 30,
+            "timestamp": "2026-12-05T19:00:35.558Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "a180fb8646ae1d1e698221f3",
+      "createdAt": "2026-12-05T19:00:35.558Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>Deep Rock Galactic - Skullcrusher Pack</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>225 грн</s> ➡️ <b>112 грн</b>\n👍 Відгуки: <b>98%</b> (342)\n\n#pc #steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3481460/9822af0e49aa92894245a36ca51847e6c5b5bfc8/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/3481460"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_dlc_3481460",
+          "entry": {
+            "title": "Deep Rock Galactic - Skullcrusher Pack",
+            "price": 112,
+            "percent": 50,
+            "timestamp": "2026-12-05T19:00:35.558Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
