@@ -2,76 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "372c8b29a402067d6f0d58ff",
-      "createdAt": "2026-12-02T15:00:38.425Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Barotrauma</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>749 грн</s> ➡️ <b>374 грн</b>\n👍 Відгуки: <b>94%</b> (64K)\n\n#steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/c917f7c22de3b18e5ed284f6aa0cba2dd7c77dfc/capsule_616x353_alt_assets_23.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/602960"
-            },
-            {
-              "text": "🌐 Всі знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_602960",
-          "entry": {
-            "title": "Barotrauma",
-            "price": 374,
-            "percent": 50,
-            "timestamp": "2026-12-02T15:00:38.425Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-02T15:00:45.725Z"
-    },
-    {
-      "id": "2cd47a0812466ccc04c377e7",
-      "createdAt": "2026-12-02T15:00:38.425Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Groundwork Simulator</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>530 грн</s> ➡️ <b>371 грн</b>\n👍 Відгуки: <b>79%</b> (1.4K)\n\n#steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306540/76218ea54c03972678e05b56b3bad5e8df016914/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/5306540"
-            },
-            {
-              "text": "🌐 Всі знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_5306540",
-          "entry": {
-            "title": "Groundwork Simulator",
-            "price": 371,
-            "percent": 30,
-            "timestamp": "2026-12-02T15:00:38.425Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-02T15:00:54.482Z"
-    },
-    {
       "id": "658d08688cc0a79ad7dd07d5",
       "createdAt": "2026-12-02T16:00:44.438Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Across the Obelisk</b>\n🏷️ Знижка: <b>-65%</b>\n💰 Ціна: <s>489 грн</s> ➡️ <b>171 грн</b>\n👍 Відгуки: <b>80%</b> (11K)\n\n#steam #знижки #хіт",
@@ -4799,6 +4729,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-05T14:00:36.492Z"
+    },
+    {
+      "id": "4b5d364829b6eafae0ade5fb",
+      "createdAt": "2026-12-05T15:00:41.541Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Horde of Distraction</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>166 грн</s> ➡️ <b>99 грн</b>\n👍 Відгуки: <b>82%</b> (105)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/2ebaff24745c709bf5960809d4b787511947f66a/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/4167640"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_4167640",
+          "entry": {
+            "title": "Horde of Distraction",
+            "price": 99,
+            "percent": 40,
+            "timestamp": "2026-12-05T15:00:41.541Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
