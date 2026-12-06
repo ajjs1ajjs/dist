@@ -3638,6 +3638,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-06T20:00:39.143Z"
+    },
+    {
+      "id": "fd4fa81671eea6d95a9b5e05",
+      "createdAt": "2026-12-06T21:00:34.728Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>theHunter: Call of the Wild™ - Emerald Coast Australia</b>\n🏷️ Знижка: <b>-55%</b>\n💰 Ціна: <s>187 грн</s> ➡️ <b>84 грн</b>\n👍 Відгуки: <b>88%</b> (524)\n\n#pc #steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2383430/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/2383430"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_dlc_2383430",
+          "entry": {
+            "title": "theHunter: Call of the Wild™ - Emerald Coast Australia",
+            "price": 84,
+            "percent": 55,
+            "timestamp": "2026-12-06T21:00:34.728Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
