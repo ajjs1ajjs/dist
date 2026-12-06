@@ -2,42 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "fa78913cdf330dfa556f449f",
-      "createdAt": "2026-12-03T01:00:43.089Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n🎮 <b>SOMA</b>\n🏷️ Знижка: <b>-80%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>120 грн</b>\n👍 Відгуки: <b>95%</b> (48K)\n\n#steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/82afd3490c20c764eaf6a798869ce13a39e31f5c/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/282140"
-            },
-            {
-              "text": "🌐 Всі знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_discount_282140",
-          "entry": {
-            "title": "SOMA",
-            "price": 120,
-            "percent": 80,
-            "timestamp": "2026-12-03T01:00:43.089Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-03T01:00:51.196Z"
-    },
-    {
       "id": "86d27ac5106ee541f1cf16f3",
       "createdAt": "2026-12-03T02:00:38.439Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM!</b>\n\n🎮 <b>Empires of the Undergrowth</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>399 грн</s> ➡️ <b>99 грн</b>\n👍 Відгуки: <b>94%</b> (18K)\n\n#steam #знижки #хіт",
@@ -4335,6 +4299,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-06T01:00:36.810Z"
+    },
+    {
+      "id": "3c6ba5d7a7418d7464172813",
+      "createdAt": "2026-12-06T02:00:30.316Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Honeycomb: The World Beyond</b>\n🏷️ Знижка: <b>-34%</b>\n💰 Ціна: <s>999 грн</s> ➡️ <b>659,34 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0709/4c0f2482b98b3f3c490bd66f84fa332bb3252587c5d62de4.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP6941-PPSA18725_00-0787994066757704"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EP6941-PPSA18725_00-0787994066757704",
+          "entry": {
+            "title": "Honeycomb: The World Beyond",
+            "price": 659.34,
+            "percent": 34,
+            "timestamp": "2026-12-06T02:00:30.316Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
