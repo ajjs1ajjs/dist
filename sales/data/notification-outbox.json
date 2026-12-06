@@ -4299,6 +4299,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-06T00:00:41.729Z"
+    },
+    {
+      "id": "302fbe9f3e32b8fd63b2d015",
+      "createdAt": "2026-12-06T01:00:31.503Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Soulmask</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>360 грн</b>\n👍 Відгуки: <b>76%</b> (19K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/15e5bcffe99fd6030d96d1392e53b34d84e8332e/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2646460"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_2646460",
+          "entry": {
+            "title": "Soulmask",
+            "price": 360,
+            "percent": 40,
+            "timestamp": "2026-12-06T01:00:31.503Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }

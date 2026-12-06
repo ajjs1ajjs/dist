@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-06T00:00:30.392Z",
+  "lastUpdated": "2026-12-06T01:00:31.503Z",
   "sourceUpdates": {
-    "steam": "2026-12-06T00:00:30.392Z",
-    "playstation": "2026-12-06T00:00:30.392Z"
+    "steam": "2026-12-06T01:00:31.503Z",
+    "playstation": "2026-12-06T01:00:31.503Z"
   },
   "priceHistory": {
     "2600": [
@@ -14987,6 +14987,11 @@
         "date": "2026-11-24",
         "price": 450,
         "currency": "UAH"
+      },
+      {
+        "date": "2026-12-06",
+        "price": 599,
+        "currency": "UAH"
       }
     ],
     "1621690": [
@@ -22828,6 +22833,13 @@
       {
         "date": "2026-12-05",
         "price": 90,
+        "currency": "UAH"
+      }
+    ],
+    "2646460": [
+      {
+        "date": "2026-12-06",
+        "price": 360,
         "currency": "UAH"
       }
     ],
@@ -35727,9 +35739,9 @@
       "isSpecial": false,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 4,
-      "reviewCount": 701,
-      "reviewPercent": 96,
+      "popularRank": 5,
+      "reviewCount": 718,
+      "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
     {
@@ -35854,7 +35866,7 @@
     {
       "id": "2001120",
       "title": "Split Fiction",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5a3209f496e911ff2fa6dccd58c682c89632d09b/capsule_616x353.jpg?t=1763484567",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5a3209f496e911ff2fa6dccd58c682c89632d09b/capsule_616x353.jpg",
       "originalPrice": 1299,
       "discountPrice": 779,
       "discountPercent": 40,
@@ -35897,7 +35909,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 20,
+      "popularRank": 19,
       "reviewCount": 110637,
       "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
@@ -36016,9 +36028,43 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 30,
+      "popularRank": 29,
       "reviewCount": 45551,
       "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1361210",
+      "title": "Warhammer 40,000: Darktide",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/23326a5e175da2ed2930699d06bb6ecae2d0964d/capsule_616x353_alt_assets_21.jpg",
+      "originalPrice": 759,
+      "discountPrice": 189,
+      "discountPercent": 75,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1361210",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 31,
+      "reviewCount": 110896,
+      "reviewPercent": 72,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "686060",
+      "title": "Mewgenics",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/eedbfb4875ec6e0ffe25c17a02aaa15609e9136c/capsule_616x353.jpg?t=1788661023",
+      "originalPrice": 600,
+      "discountPrice": 420,
+      "discountPercent": 30,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/686060",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 32,
+      "reviewCount": 66329,
+      "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -36033,26 +36079,9 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 31,
+      "popularRank": 34,
       "reviewCount": 391975,
       "reviewPercent": 78,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "1361210",
-      "title": "Warhammer 40,000: Darktide",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/23326a5e175da2ed2930699d06bb6ecae2d0964d/capsule_616x353_alt_assets_21.jpg",
-      "originalPrice": 759,
-      "discountPrice": 189,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1361210",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 32,
-      "reviewCount": 110896,
-      "reviewPercent": 72,
       "reviewLabel": "переважно схвальні"
     },
     {
@@ -36067,7 +36096,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 33,
+      "popularRank": 35,
       "reviewCount": 240119,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
@@ -36084,7 +36113,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 36,
+      "popularRank": 37,
       "reviewCount": 140449,
       "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
@@ -36101,27 +36130,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 37,
+      "popularRank": 38,
       "reviewCount": 307555,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "1466060",
-      "title": "Tainted Grail: The Fall of Avalon",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466060/00ad11fb97becadc742bcbb4e871e6d0494c7428/capsule_616x353.jpg",
-      "originalPrice": 835,
-      "discountPrice": 417,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1466060",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 38,
-      "reviewCount": 35048,
-      "reviewPercent": 87,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "374320",
@@ -36761,7 +36773,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 17273,
+      "reviewCount": 17281,
       "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
@@ -36909,6 +36921,22 @@
       "isPopular": false,
       "reviewCount": 1845,
       "reviewPercent": 92,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1620730",
+      "title": "Hell is Us",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1620730/1b050a999f09ce7648d857d736a5e23664fe5637/capsule_616x353.jpg",
+      "originalPrice": 1999,
+      "discountPrice": 599,
+      "discountPercent": 70,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1620730",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 4929,
+      "reviewPercent": 83,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -37138,6 +37166,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "1466060",
+      "title": "Tainted Grail: The Fall of Avalon",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466060/00ad11fb97becadc742bcbb4e871e6d0494c7428/capsule_616x353.jpg",
+      "originalPrice": 835,
+      "discountPrice": 417,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1466060",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 35048,
+      "reviewPercent": 87,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "440900",
       "title": "Conan Exiles Enhanced",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440900/ec7e04d5cc86f977d06ed4739d7c41037126445c/capsule_616x353.jpg",
@@ -37149,7 +37193,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 80548,
+      "reviewCount": 80556,
       "reviewPercent": 79,
       "reviewLabel": "переважно схвальні"
     },
@@ -37478,22 +37522,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "686060",
-      "title": "Mewgenics",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/eedbfb4875ec6e0ffe25c17a02aaa15609e9136c/capsule_616x353.jpg",
-      "originalPrice": 600,
-      "discountPrice": 420,
-      "discountPercent": 30,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/686060",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 66329,
-      "reviewPercent": 92,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "1062090",
       "title": "Timberborn",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/7d214b4263511c6d73ae887f478495fb132730c2/capsule_616x353.jpg",
@@ -37508,6 +37536,22 @@
       "reviewCount": 40532,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "2646460",
+      "title": "Soulmask",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/15e5bcffe99fd6030d96d1392e53b34d84e8332e/capsule_616x353.jpg",
+      "originalPrice": 600,
+      "discountPrice": 360,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2646460",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 18908,
+      "reviewPercent": 76,
+      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "3844970",
@@ -37635,7 +37679,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 67906,
+      "reviewCount": 67914,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -37996,7 +38040,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 4
+      "popularRank": 3
     },
     {
       "id": "EP0002-PPSA02050_00-CODCWTHEGAME0001",
@@ -38009,7 +38053,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 5
+      "popularRank": 4
     },
     {
       "id": "EP0002-PPSA02433_00-CB4THEGAME000001",
@@ -38291,6 +38335,18 @@
       "isPopular": false
     },
     {
+      "id": "JP0177-PPSA30223_00-MAINGAME00000000",
+      "title": "Yakuza Kiwami 3 & Dark Ties PS4 & PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0506/99fde35056fbe307ce1cd650b62f1f5fcb6e74dfdbc9a47c.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/JP0177-PPSA30223_00-MAINGAME00000000",
+      "originalPrice": 2299,
+      "discountPrice": 919.6,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP6764-PPSA27582_00-0630776202841609",
       "title": "Rooftops & Alleys: The Parkour Game",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/1807/67e2afdce673d445131e44c817e311f2f01a68682b425e67.png",
@@ -38382,18 +38438,6 @@
       "originalPrice": 649,
       "discountPrice": 454.3,
       "discountPercent": 30,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "JP0177-PPSA30223_00-MAINGAME00000000",
-      "title": "Yakuza Kiwami 3 & Dark Ties PS4 & PS5",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0506/99fde35056fbe307ce1cd650b62f1f5fcb6e74dfdbc9a47c.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/JP0177-PPSA30223_00-MAINGAME00000000",
-      "originalPrice": 2299,
-      "discountPrice": 919.6,
-      "discountPercent": 60,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -38771,18 +38815,6 @@
       "popularRank": 2
     },
     {
-      "id": "EP1018-PPSA01603_00-HOGWARTSLEGACY01",
-      "title": "Версія Hogwarts Legacy для PS5",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/3XopdGAJGRy3xNQKnQDvaCRs.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP1018-PPSA01603_00-HOGWARTSLEGACY01",
-      "originalPrice": 2099,
-      "discountPrice": 2099,
-      "currency": "UAH",
-      "isDeal": false,
-      "isPopular": true,
-      "popularRank": 3
-    },
-    {
       "id": "UP0002-PPSA34501_00-CODBO1GAME000001",
       "title": "Call of Duty®: Black Ops",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2618/0ac06ee1d52d1220f48459830eee7c6ae74006a302352731.jpg",
@@ -38792,7 +38824,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 6
+      "popularRank": 5
     },
     {
       "id": "EP2333-PPSA02101_00-STRAYSIEE0000000",
@@ -38801,6 +38833,18 @@
       "url": "https://store.playstation.com/uk-ua/product/EP2333-PPSA02101_00-STRAYSIEE0000000",
       "originalPrice": 949,
       "discountPrice": 949,
+      "currency": "UAH",
+      "isDeal": false,
+      "isPopular": true,
+      "popularRank": 6
+    },
+    {
+      "id": "EP1018-PPSA01603_00-HOGWARTSLEGACY01",
+      "title": "Версія Hogwarts Legacy для PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/3XopdGAJGRy3xNQKnQDvaCRs.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP1018-PPSA01603_00-HOGWARTSLEGACY01",
+      "originalPrice": 2099,
+      "discountPrice": 2099,
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
