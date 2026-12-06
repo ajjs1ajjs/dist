@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-06T22:00:33.220Z",
+  "lastUpdated": "2026-12-06T23:00:34.511Z",
   "sourceUpdates": {
-    "steam": "2026-12-06T22:00:33.220Z",
-    "playstation": "2026-12-06T22:00:33.220Z"
+    "steam": "2026-12-06T23:00:34.511Z",
+    "playstation": "2026-12-06T23:00:34.511Z"
   },
   "priceHistory": {
     "2600": [
@@ -3203,6 +3203,13 @@
       {
         "date": "2026-12-06",
         "price": 104,
+        "currency": "UAH"
+      }
+    ],
+    "359320": [
+      {
+        "date": "2026-12-06",
+        "price": 103,
         "currency": "UAH"
       }
     ],
@@ -14546,6 +14553,11 @@
       },
       {
         "date": "2026-12-03",
+        "price": 174,
+        "currency": "UAH"
+      },
+      {
+        "date": "2026-12-06",
         "price": 174,
         "currency": "UAH"
       }
@@ -35934,23 +35946,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "5275590",
-      "title": "Dirt Town",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/6b3fb8889b7b02b2291d818b4983a43496c45fa7/capsule_616x353.jpg?t=1796392453",
-      "originalPrice": 580,
-      "discountPrice": 464,
-      "discountPercent": 20,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/5275590",
-      "isSpecial": false,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 2,
-      "reviewCount": 997,
-      "reviewPercent": 95,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "3240220",
       "title": "Grand Theft Auto V Enhanced",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
@@ -35962,10 +35957,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 6,
+      "popularRank": 5,
       "reviewCount": 242905,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "5275590",
+      "title": "Dirt Town",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/6b3fb8889b7b02b2291d818b4983a43496c45fa7/capsule_616x353.jpg?t=1796392453",
+      "originalPrice": 580,
+      "discountPrice": 464,
+      "discountPercent": 20,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/5275590",
+      "isSpecial": false,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 6,
+      "reviewCount": 997,
+      "reviewPercent": 95,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "381210",
@@ -35996,7 +36008,7 @@
       "isSpecial": false,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 9,
+      "popularRank": 8,
       "reviewCount": 15743,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
@@ -36013,7 +36025,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 10,
+      "popularRank": 9,
       "reviewCount": 119842,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
@@ -36030,7 +36042,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 11,
+      "popularRank": 10,
       "reviewCount": 20215,
       "reviewPercent": 79,
       "reviewLabel": "переважно схвальні"
@@ -36115,7 +36127,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 20,
+      "popularRank": 19,
       "reviewCount": 79614,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
@@ -36132,7 +36144,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 22,
+      "popularRank": 21,
       "reviewCount": 110637,
       "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
@@ -36149,7 +36161,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 24,
+      "popularRank": 23,
       "reviewCount": 280332,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
@@ -36200,7 +36212,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 27,
+      "popularRank": 28,
       "reviewCount": 45551,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
@@ -36234,7 +36246,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 31,
+      "popularRank": 30,
       "reviewCount": 110896,
       "reviewPercent": 72,
       "reviewLabel": "переважно схвальні"
@@ -36274,40 +36286,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "221100",
-      "title": "DayZ",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/capsule_616x353.jpg",
-      "originalPrice": 1199,
-      "discountPrice": 539,
-      "discountPercent": 55,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/221100",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 35,
-      "reviewCount": 391975,
-      "reviewPercent": 78,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "281990",
-      "title": "Stellaris",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/35a374c1cff7568b1442a9130f5c659b29177768/capsule_616x353_alt_assets_15.jpg",
-      "originalPrice": 1349,
-      "discountPrice": 404,
-      "discountPercent": 70,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/281990",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 36,
-      "reviewCount": 140449,
-      "reviewPercent": 85,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "374320",
       "title": "DARK SOULS™ III",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/capsule_616x353.jpg",
@@ -36319,7 +36297,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 37,
+      "popularRank": 34,
       "reviewCount": 281017,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
@@ -36336,10 +36314,44 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 38,
+      "popularRank": 36,
       "reviewCount": 173193,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "281990",
+      "title": "Stellaris",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/35a374c1cff7568b1442a9130f5c659b29177768/capsule_616x353_alt_assets_15.jpg",
+      "originalPrice": 1349,
+      "discountPrice": 404,
+      "discountPercent": 70,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/281990",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 37,
+      "reviewCount": 140449,
+      "reviewPercent": 85,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "221100",
+      "title": "DayZ",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/capsule_616x353.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 539,
+      "discountPercent": 55,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/221100",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 38,
+      "reviewCount": 391975,
+      "reviewPercent": 78,
+      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "526870",
@@ -36564,6 +36576,22 @@
       "isPopular": false,
       "reviewCount": 53604,
       "reviewPercent": 86,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1577120",
+      "title": "The Quarry",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1577120/capsule_616x353.jpg",
+      "originalPrice": 1749,
+      "discountPrice": 174,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1577120",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 17037,
+      "reviewPercent": 83,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -36903,6 +36931,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "359320",
+      "title": "Elite Dangerous",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359320/capsule_616x353.jpg",
+      "originalPrice": 415,
+      "discountPrice": 103,
+      "discountPercent": 75,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/359320",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 83243,
+      "reviewPercent": 76,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
       "id": "221040",
       "title": "Resident Evil 6",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/capsule_616x353.jpg",
@@ -37090,7 +37134,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 29885,
+      "reviewCount": 29887,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -37127,22 +37171,6 @@
       "reviewCount": 5955,
       "reviewPercent": 73,
       "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "1620730",
-      "title": "Hell is Us",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1620730/1b050a999f09ce7648d857d736a5e23664fe5637/capsule_616x353.jpg",
-      "originalPrice": 1999,
-      "discountPrice": 599,
-      "discountPercent": 70,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1620730",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 4929,
-      "reviewPercent": 83,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "2688950",
@@ -37644,6 +37672,22 @@
       "isPopular": false,
       "reviewCount": 23645,
       "reviewPercent": 86,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "2914150",
+      "title": "Yunyun Syndrome!? Rhythm Psychosis",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2914150/b1c32284124f2c3b968ade703704d18ce1476100/capsule_616x353.jpg",
+      "originalPrice": 185,
+      "discountPrice": 107,
+      "discountPercent": 42,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2914150",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 5068,
+      "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
     {
