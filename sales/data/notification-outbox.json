@@ -4408,6 +4408,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-06T07:00:39.585Z"
+    },
+    {
+      "id": "99cd9d97ea115f5ecacdc223",
+      "createdAt": "2026-12-06T08:00:29.391Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Wobbly Life</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>799 грн</s> ➡️ <b>519,35 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202212/0810/l2VMZjLR9en9orx3nHGCaj8U.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/UP7742-PPSA29413_00-0632159817352246"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_UP7742-PPSA29413_00-0632159817352246",
+          "entry": {
+            "title": "Wobbly Life",
+            "price": 519.35,
+            "percent": 35,
+            "timestamp": "2026-12-06T08:00:29.391Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
