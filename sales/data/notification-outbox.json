@@ -4335,6 +4335,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-06T04:00:40.217Z"
+    },
+    {
+      "id": "3a6957bb30b04faab45c4577",
+      "createdAt": "2026-12-06T05:00:33.081Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>My Life: Zoo Vet</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>799 грн</s> ➡️ <b>479,4 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202412/0613/3e10f0da1f5fe6302b3546be5b8575bce94b1bfcc7306266.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP3024-PPSA23232_00-MYLIFZOOVETPS5WW"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EP3024-PPSA23232_00-MYLIFZOOVETPS5WW",
+          "entry": {
+            "title": "My Life: Zoo Vet",
+            "price": 479.4,
+            "percent": 40,
+            "timestamp": "2026-12-06T05:00:33.081Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "1604e7d0c6b6f49267058371",
+      "createdAt": "2026-12-06T05:00:33.081Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Hello Neighbor</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>999 грн</s> ➡️ <b>249,75 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1811/e4ac1f4c7e03c7c863c84d91ab8e3a6ac764de5ecd6f74df.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP0096-PPSA35154_00-HNREMASTERED0000"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EP0096-PPSA35154_00-HNREMASTERED0000",
+          "entry": {
+            "title": "Hello Neighbor",
+            "price": 249.75,
+            "percent": 75,
+            "timestamp": "2026-12-06T05:00:33.081Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
