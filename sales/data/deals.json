@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-06T02:00:30.316Z",
+  "lastUpdated": "2026-12-06T03:00:30.191Z",
   "sourceUpdates": {
-    "steam": "2026-12-06T02:00:30.316Z",
-    "playstation": "2026-12-06T02:00:30.316Z"
+    "steam": "2026-12-06T03:00:30.191Z",
+    "playstation": "2026-12-06T03:00:30.191Z"
   },
   "priceHistory": {
     "2600": [
@@ -28222,6 +28222,11 @@
         "date": "2026-12-05",
         "price": 179,
         "currency": "UAH"
+      },
+      {
+        "date": "2026-12-06",
+        "price": 179,
+        "currency": "UAH"
       }
     ],
     "4078430": [
@@ -35690,6 +35695,20 @@
         "price": 659.34,
         "currency": "UAH"
       }
+    ],
+    "EP0082-PPSA26353_00-0228219070712437": [
+      {
+        "date": "2026-12-06",
+        "price": 1399.3,
+        "currency": "UAH"
+      }
+    ],
+    "EP3678-PPSA17465_00-0471387876971658": [
+      {
+        "date": "2026-12-06",
+        "price": 479.6,
+        "currency": "UAH"
+      }
     ]
   },
   "steam": [
@@ -35756,7 +35775,7 @@
       "isSpecial": false,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 5,
+      "popularRank": 4,
       "reviewCount": 746,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
@@ -35943,7 +35962,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 21,
+      "popularRank": 20,
       "reviewCount": 197263,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
@@ -35966,23 +35985,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1172710",
-      "title": "Dune: Awakening",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/22c32925bcab53b5ab3146db5a69176dc87de387/capsule_616x353_alt_assets_10_ukrainian.jpg",
-      "originalPrice": 1149,
-      "discountPrice": 574,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1172710",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 23,
-      "reviewCount": 69883,
-      "reviewPercent": 72,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "1623730",
       "title": "Palworld",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/00d734574d232ce830d00f870f01dc44afd06b8b/capsule_616x353.jpg",
@@ -35994,7 +35996,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 24,
+      "popularRank": 23,
       "reviewCount": 431754,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
@@ -36011,26 +36013,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 26,
+      "popularRank": 24,
       "reviewCount": 280332,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1151340",
-      "title": "Fallout 76",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/64f49896bf91bf2ec5f424e0774b8f733e845a39/capsule_616x353.jpg",
-      "originalPrice": 533,
-      "discountPrice": 106,
-      "discountPercent": 80,
+      "id": "1172710",
+      "title": "Dune: Awakening",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/22c32925bcab53b5ab3146db5a69176dc87de387/capsule_616x353_alt_assets_10_ukrainian.jpg",
+      "originalPrice": 1149,
+      "discountPrice": 574,
+      "discountPercent": 50,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1151340",
+      "url": "https://store.steampowered.com/app/1172710",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 28,
-      "reviewCount": 79614,
-      "reviewPercent": 74,
+      "popularRank": 25,
+      "reviewCount": 69883,
+      "reviewPercent": 72,
       "reviewLabel": "переважно схвальні"
     },
     {
@@ -36045,10 +36047,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 29,
+      "popularRank": 28,
       "reviewCount": 45551,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1151340",
+      "title": "Fallout 76",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/64f49896bf91bf2ec5f424e0774b8f733e845a39/capsule_616x353.jpg",
+      "originalPrice": 533,
+      "discountPrice": 106,
+      "discountPercent": 80,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1151340",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 29,
+      "reviewCount": 79614,
+      "reviewPercent": 74,
+      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "2958130",
@@ -36079,7 +36098,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 32,
+      "popularRank": 31,
       "reviewCount": 110896,
       "reviewPercent": 72,
       "reviewLabel": "переважно схвальні"
@@ -36096,7 +36115,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 34,
+      "popularRank": 35,
       "reviewCount": 240119,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
@@ -36113,7 +36132,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 35,
+      "popularRank": 36,
       "reviewCount": 391975,
       "reviewPercent": 78,
       "reviewLabel": "переважно схвальні"
@@ -36164,7 +36183,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 40,
+      "popularRank": 39,
       "reviewCount": 173193,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
@@ -36789,7 +36808,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 17281,
+      "reviewCount": 17282,
       "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
@@ -36924,22 +36943,6 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "726840",
-      "title": "City Game Studio: Your Game Dev Adventure Begins",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/8a7e449aeed8adca37f34ffcf286391f6817e6c1/capsule_616x353_alt_assets_19.jpg",
-      "originalPrice": 300,
-      "discountPrice": 90,
-      "discountPercent": 70,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/726840",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 1845,
-      "reviewPercent": 92,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "1620730",
       "title": "Hell is Us",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1620730/1b050a999f09ce7648d857d736a5e23664fe5637/capsule_616x353.jpg",
@@ -36983,7 +36986,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 447352,
+      "reviewCount": 447358,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
@@ -37408,6 +37411,22 @@
       "reviewLabel": "переважно схвальні"
     },
     {
+      "id": "4069520",
+      "title": "Super Battle Golf",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4069520/79a6e6ae9df4f6de4ebc241462dad50d9abea215/capsule_616x353.jpg",
+      "originalPrice": 299,
+      "discountPrice": 179,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/4069520",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 10908,
+      "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "690830",
       "title": "Foundation",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690830/37414ec32fbe42bf19196602c65428bc46b14686/capsule_616x353.jpg",
@@ -37421,22 +37440,6 @@
       "isPopular": false,
       "reviewCount": 23645,
       "reviewPercent": 86,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "2914150",
-      "title": "Yunyun Syndrome!? Rhythm Psychosis",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2914150/b1c32284124f2c3b968ade703704d18ce1476100/capsule_616x353.jpg",
-      "originalPrice": 185,
-      "discountPrice": 107,
-      "discountPercent": 42,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2914150",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 5068,
-      "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -37693,7 +37696,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 20667,
+      "reviewCount": 20671,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -37862,22 +37865,6 @@
       "reviewCount": 3820,
       "reviewPercent": 78,
       "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "1602000",
-      "title": "Hotel Architect",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602000/b60aa032bee824e16650ec6f83c9a4c213becc28/capsule_616x353_alt_assets_10.jpg",
-      "originalPrice": 620,
-      "discountPrice": 434,
-      "discountPercent": 30,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1602000",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 2342,
-      "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "2254990",
@@ -38215,6 +38202,18 @@
       "isPopular": false
     },
     {
+      "id": "EP0700-PPSA06487_00-SMGDARKPICTURESB",
+      "title": "The Dark Pictures Anthology: Little Hope PS4 & PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0919/4oeH7hTjuKgRjdpCqyGaVR2X.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA06487_00-SMGDARKPICTURESB",
+      "originalPrice": 649,
+      "discountPrice": 324.5,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP2845-PPSA30659_00-TLDRKFULLGAMEPS5",
       "title": "The Long Dark PS4 & PS5",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202303/3019/cf1dcb7a60c7d9be021fc83ff5f393a25527e02a7aa6afb5.png",
@@ -38246,6 +38245,18 @@
       "originalPrice": 949,
       "discountPrice": 94.9,
       "discountPercent": 90,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "EP0082-PPSA26353_00-0228219070712437",
+      "title": "TRIANGLE STRATEGY",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2602/b6e1dbf745138d345cc68d8265832edeeb2454c927be53db.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP0082-PPSA26353_00-0228219070712437",
+      "originalPrice": 1999,
+      "discountPrice": 1399.3,
+      "discountPercent": 30,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -38311,13 +38322,13 @@
       "isPopular": false
     },
     {
-      "id": "EP0700-PPSA06487_00-SMGDARKPICTURESB",
-      "title": "The Dark Pictures Anthology: Little Hope PS4 & PS5",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0919/4oeH7hTjuKgRjdpCqyGaVR2X.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA06487_00-SMGDARKPICTURESB",
-      "originalPrice": 649,
-      "discountPrice": 324.5,
-      "discountPercent": 50,
+      "id": "EP8334-PPSA28822_00-0466479398570632",
+      "title": "Gallipoli",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1015/257dce7bddb39c42751d87d85d0cc9953f31842cdb09433c.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP8334-PPSA28822_00-0466479398570632",
+      "originalPrice": 999,
+      "discountPrice": 749.25,
+      "discountPercent": 25,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -38354,6 +38365,18 @@
       "originalPrice": 819,
       "discountPrice": 327.6,
       "discountPercent": 60,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "EP4361-PPSA15789_00-0000MOONLIGHTER2",
+      "title": "Moonlighter 2: The Endless Vault",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1809/ca478be14617df834eba564184801e0dc3ad2b34181be009.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP4361-PPSA15789_00-0000MOONLIGHTER2",
+      "originalPrice": 999,
+      "discountPrice": 749.25,
+      "discountPercent": 25,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -38527,6 +38550,18 @@
       "isPopular": false
     },
     {
+      "id": "EP3678-PPSA08027_00-6435071733426753",
+      "title": "«Щенячий патруль» — Мегащенки: Порятунок Бухти Пригод",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2713/4cPjJJax9jP6IFu3h73wu0Tp.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP3678-PPSA08027_00-6435071733426753",
+      "originalPrice": 999,
+      "discountPrice": 399.6,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP4805-PPSA17815_00-0116471426676322",
       "title": "As Dusk Falls PS4™ & PS5™",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202311/3019/1a880851f40569c0e5b3377d142eff7a230d6d2e5f1df3f5.png",
@@ -38575,48 +38610,12 @@
       "isPopular": false
     },
     {
-      "id": "EP0290-PPSA06517_00-RISKOFRAIN2SIEE0",
-      "title": "Risk of Rain 2",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0816/kssUl8XMS7rNA7pkqzZZNl6h.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP0290-PPSA06517_00-RISKOFRAIN2SIEE0",
-      "originalPrice": 1049,
-      "discountPrice": 262.25,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EP8334-PPSA28822_00-0466479398570632",
-      "title": "Gallipoli",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1015/257dce7bddb39c42751d87d85d0cc9953f31842cdb09433c.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP8334-PPSA28822_00-0466479398570632",
-      "originalPrice": 999,
-      "discountPrice": 749.25,
-      "discountPercent": 25,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "EB0474-PPSA18346_00-0378150337949493",
       "title": "Copycat",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202307/3107/dc6ad23188819eee85d4d488e829f2fa3795935f334ed945.jpg",
       "url": "https://store.playstation.com/uk-ua/product/EB0474-PPSA18346_00-0378150337949493",
       "originalPrice": 499,
       "discountPrice": 199.6,
-      "discountPercent": 60,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EP3678-PPSA08027_00-6435071733426753",
-      "title": "«Щенячий патруль» — Мегащенки: Порятунок Бухти Пригод",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2713/4cPjJJax9jP6IFu3h73wu0Tp.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP3678-PPSA08027_00-6435071733426753",
-      "originalPrice": 999,
-      "discountPrice": 399.6,
       "discountPercent": 60,
       "currency": "UAH",
       "isDeal": true,
@@ -38647,6 +38646,18 @@
       "isPopular": false
     },
     {
+      "id": "EP3678-PPSA17465_00-0471387876971658",
+      "title": "Barbie Project Friendship™",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202407/1708/f8f8953f94ddc5faa66622f8541bb0afb27f9a18b51480ce.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP3678-PPSA17465_00-0471387876971658",
+      "originalPrice": 1199,
+      "discountPrice": 479.6,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP3678-PPSA05728_00-MLPBASEGAME00001",
       "title": "MY LITTLE PONY: пригода в Мейртайм-Бей",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0512/XfSivVeQpRJi5Inxlxvd5NjI.jpg",
@@ -38654,18 +38665,6 @@
       "originalPrice": 1199,
       "discountPrice": 359.7,
       "discountPercent": 70,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EP4361-PPSA15789_00-0000MOONLIGHTER2",
-      "title": "Moonlighter 2: The Endless Vault",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1809/ca478be14617df834eba564184801e0dc3ad2b34181be009.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP4361-PPSA15789_00-0000MOONLIGHTER2",
-      "originalPrice": 999,
-      "discountPrice": 749.25,
-      "discountPercent": 25,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -38767,25 +38766,13 @@
       "isPopular": false
     },
     {
-      "id": "UP2158-PPSA37844_00-BLADESNBATTLESP5",
-      "title": "Blades & Battles",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2923/9441342507d2e6094563b6320cb4cb63aa48a05f1d357c88.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/UP2158-PPSA37844_00-BLADESNBATTLESP5",
-      "originalPrice": 489,
-      "discountPrice": 317.85,
-      "discountPercent": 35,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "UP8448-PPSA34032_00-0232861597218634",
-      "title": "JDM: Japanese Drift Master",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0912/f83ec0a4892acb78a2be7434198c028b305833eb3e040bbb.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/UP8448-PPSA34032_00-0232861597218634",
-      "originalPrice": 1109,
-      "discountPrice": 443.6,
-      "discountPercent": 60,
+      "id": "EP0290-PPSA06517_00-RISKOFRAIN2SIEE0",
+      "title": "Risk of Rain 2",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0816/kssUl8XMS7rNA7pkqzZZNl6h.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP0290-PPSA06517_00-RISKOFRAIN2SIEE0",
+      "originalPrice": 1049,
+      "discountPrice": 262.25,
+      "discountPercent": 75,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -38815,24 +38802,24 @@
       "popularRank": 2
     },
     {
-      "id": "UP0002-PPSA34501_00-CODBO1GAME000001",
-      "title": "Call of Duty®: Black Ops",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2618/0ac06ee1d52d1220f48459830eee7c6ae74006a302352731.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/UP0002-PPSA34501_00-CODBO1GAME000001",
-      "originalPrice": 1699,
-      "discountPrice": 1699,
-      "currency": "UAH",
-      "isDeal": false,
-      "isPopular": true,
-      "popularRank": 5
-    },
-    {
       "id": "EP2333-PPSA02101_00-STRAYSIEE0000000",
       "title": "Stray",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0300/UogbMjgPOJrYBn5QvUmuR7G9.jpg",
       "url": "https://store.playstation.com/uk-ua/product/EP2333-PPSA02101_00-STRAYSIEE0000000",
       "originalPrice": 949,
       "discountPrice": 949,
+      "currency": "UAH",
+      "isDeal": false,
+      "isPopular": true,
+      "popularRank": 5
+    },
+    {
+      "id": "UP0002-PPSA34501_00-CODBO1GAME000001",
+      "title": "Call of Duty®: Black Ops",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2618/0ac06ee1d52d1220f48459830eee7c6ae74006a302352731.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/UP0002-PPSA34501_00-CODBO1GAME000001",
+      "originalPrice": 1699,
+      "discountPrice": 1699,
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
