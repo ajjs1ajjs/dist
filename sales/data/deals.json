@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-06T16:11:12.623Z",
+  "lastUpdated": "2026-12-06T17:00:35.651Z",
   "sourceUpdates": {
-    "steam": "2026-12-06T16:11:12.623Z",
-    "playstation": "2026-12-06T16:11:12.623Z"
+    "steam": "2026-12-06T17:00:35.651Z",
+    "playstation": "2026-12-06T17:00:35.651Z"
   },
   "priceHistory": {
     "2600": [
@@ -1659,6 +1659,13 @@
       {
         "date": "2026-11-17",
         "price": 73,
+        "currency": "UAH"
+      }
+    ],
+    "239250": [
+      {
+        "date": "2026-12-06",
+        "price": 95,
         "currency": "UAH"
       }
     ],
@@ -35896,6 +35903,23 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "5275590",
+      "title": "Dirt Town",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/6b3fb8889b7b02b2291d818b4983a43496c45fa7/capsule_616x353.jpg?t=1796392453",
+      "originalPrice": 580,
+      "discountPrice": 464,
+      "discountPercent": 20,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/5275590",
+      "isSpecial": false,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 4,
+      "reviewCount": 954,
+      "reviewPercent": 95,
+      "reviewLabel": "виключно схвальні"
+    },
+    {
       "id": "3240220",
       "title": "Grand Theft Auto V Enhanced",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
@@ -35911,23 +35935,6 @@
       "reviewCount": 242905,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "5275590",
-      "title": "Dirt Town",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/6b3fb8889b7b02b2291d818b4983a43496c45fa7/capsule_616x353.jpg?t=1796392453",
-      "originalPrice": 580,
-      "discountPrice": 464,
-      "discountPercent": 20,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/5275590",
-      "isSpecial": false,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 5,
-      "reviewCount": 954,
-      "reviewPercent": 95,
-      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "381210",
@@ -35992,7 +35999,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 11,
+      "popularRank": 10,
       "reviewCount": 80223,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
@@ -36009,7 +36016,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 12,
+      "popularRank": 11,
       "reviewCount": 41125,
       "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
@@ -36145,7 +36152,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 25,
+      "popularRank": 26,
       "reviewCount": 45551,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
@@ -36168,23 +36175,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1172710",
-      "title": "Dune: Awakening",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/22c32925bcab53b5ab3146db5a69176dc87de387/capsule_616x353_alt_assets_10_ukrainian.jpg",
-      "originalPrice": 1149,
-      "discountPrice": 574,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1172710",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 28,
-      "reviewCount": 69883,
-      "reviewPercent": 72,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "2958130",
       "title": "Jurassic World Evolution 3",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/616c3965d246dbb92f857c5aa93afdc845fa6fce/capsule_616x353.jpg",
@@ -36196,27 +36186,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 29,
+      "popularRank": 28,
       "reviewCount": 12255,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "281990",
-      "title": "Stellaris",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/35a374c1cff7568b1442a9130f5c659b29177768/capsule_616x353_alt_assets_15.jpg",
-      "originalPrice": 1349,
-      "discountPrice": 404,
-      "discountPercent": 70,
+      "id": "1172710",
+      "title": "Dune: Awakening",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/22c32925bcab53b5ab3146db5a69176dc87de387/capsule_616x353_alt_assets_10_ukrainian.jpg",
+      "originalPrice": 1149,
+      "discountPrice": 574,
+      "discountPercent": 50,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/281990",
+      "url": "https://store.steampowered.com/app/1172710",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 32,
-      "reviewCount": 140449,
-      "reviewPercent": 85,
-      "reviewLabel": "дуже схвальні"
+      "popularRank": 30,
+      "reviewCount": 69883,
+      "reviewPercent": 72,
+      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "1361210",
@@ -36230,7 +36220,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 33,
+      "popularRank": 32,
       "reviewCount": 110896,
       "reviewPercent": 72,
       "reviewLabel": "переважно схвальні"
@@ -36247,7 +36237,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 34,
+      "popularRank": 33,
       "reviewCount": 391975,
       "reviewPercent": 78,
       "reviewLabel": "переважно схвальні"
@@ -36264,26 +36254,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 35,
+      "popularRank": 34,
       "reviewCount": 240119,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
     },
     {
-      "id": "518790",
-      "title": "theHunter: Call of the Wild™",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/0b2ce718a138724b7ce9172c6ed58578aa790002/capsule_616x353_alt_assets_11.jpg",
-      "originalPrice": 415,
-      "discountPrice": 62,
-      "discountPercent": 85,
+      "id": "281990",
+      "title": "Stellaris",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/35a374c1cff7568b1442a9130f5c659b29177768/capsule_616x353_alt_assets_15.jpg",
+      "originalPrice": 1349,
+      "discountPrice": 404,
+      "discountPercent": 70,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/518790",
+      "url": "https://store.steampowered.com/app/281990",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 36,
-      "reviewCount": 173193,
-      "reviewPercent": 89,
+      "popularRank": 35,
+      "reviewCount": 140449,
+      "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -36298,9 +36288,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 37,
+      "popularRank": 36,
       "reviewCount": 281017,
       "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "518790",
+      "title": "theHunter: Call of the Wild™",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/0b2ce718a138724b7ce9172c6ed58578aa790002/capsule_616x353_alt_assets_11.jpg",
+      "originalPrice": 415,
+      "discountPrice": 62,
+      "discountPercent": 85,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/518790",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 37,
+      "reviewCount": 173193,
+      "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -36315,7 +36322,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 39,
+      "popularRank": 40,
       "reviewCount": 52438,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
@@ -36865,22 +36872,6 @@
       "reviewLabel": "виключно схвальні"
     },
     {
-      "id": "2114740",
-      "title": "Blasphemous 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/c715c875c6ffa494cac384b7704941a45ccd3abb/capsule_616x353.jpg",
-      "originalPrice": 600,
-      "discountPrice": 150,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2114740",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 17764,
-      "reviewPercent": 91,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "221040",
       "title": "Resident Evil 6",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/capsule_616x353.jpg",
@@ -36895,6 +36886,22 @@
       "reviewCount": 52999,
       "reviewPercent": 77,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "239250",
+      "title": "Castlevania: Lords of Shadow 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239250/capsule_616x353.jpg",
+      "originalPrice": 479,
+      "discountPrice": 95,
+      "discountPercent": 80,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/239250",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 4945,
+      "reviewPercent": 84,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "2201320",
@@ -38076,8 +38083,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 168,
-      "reviewPercent": 82,
+      "reviewCount": 174,
+      "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
     },
     {

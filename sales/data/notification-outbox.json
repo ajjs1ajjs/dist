@@ -4408,6 +4408,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-06T16:00:41.268Z"
+    },
+    {
+      "id": "24631c939e347fcc96d7a223",
+      "createdAt": "2026-12-06T17:00:35.651Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Castlevania: Lords of Shadow 2</b>\n🏷️ Знижка: <b>-80%</b>\n💰 Ціна: <s>479 грн</s> ➡️ <b>95 грн</b>\n👍 Відгуки: <b>84%</b> (4.9K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239250/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/239250"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_239250",
+          "entry": {
+            "title": "Castlevania: Lords of Shadow 2",
+            "price": 95,
+            "percent": 80,
+            "timestamp": "2026-12-06T17:00:35.651Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
