@@ -2,42 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "93d4daf29877bd327cb7e2eb",
-      "createdAt": "2026-12-03T04:00:34.516Z",
-      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM!</b>\n\n🎮 <b>Rain World: Downpour</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>289 грн</s> ➡️ <b>187 грн</b>\n👍 Відгуки: <b>94%</b> (2.4K)\n\n#steam #dlc #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1933390/c28d38539231da0ab50e9bdcd2e70a365ad24d8c/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити DLC в Steam",
-              "url": "https://store.steampowered.com/app/1933390"
-            },
-            {
-              "text": "🌐 Всі знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_dlc_1933390",
-          "entry": {
-            "title": "Rain World: Downpour",
-            "price": 187,
-            "percent": 35,
-            "timestamp": "2026-12-03T04:00:34.516Z",
-            "type": "dlc"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-03T04:00:40.964Z"
-    },
-    {
       "id": "52b6ec27d7cc8d9de83ab246",
       "createdAt": "2026-12-03T07:00:33.836Z",
       "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>DRAGON QUEST VII Reimagined</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>1 999 грн</s> ➡️ <b>1 299,35 грн</b>\n\n#ps5 #знижки",
@@ -4335,6 +4299,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-06T03:00:39.969Z"
+    },
+    {
+      "id": "b2bc94ac311849734de2b220",
+      "createdAt": "2026-12-06T04:00:35.632Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>AWAKEN - Astral Blade</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>819 грн</s> ➡️ <b>409,5 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0515/9241f5ef7e373ada41d352e058faee3279ac9a12afdb6f0c.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP7860-PPSA22484_00-AWAKMGPS500000EU"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EP7860-PPSA22484_00-AWAKMGPS500000EU",
+          "entry": {
+            "title": "AWAKEN - Astral Blade",
+            "price": 409.5,
+            "percent": 50,
+            "timestamp": "2026-12-06T04:00:35.632Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
