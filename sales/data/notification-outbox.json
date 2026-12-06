@@ -4408,6 +4408,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-06T05:00:42.719Z"
+    },
+    {
+      "id": "7edd9aa218fd32904e643db4",
+      "createdAt": "2026-12-06T06:00:29.877Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Docked</b>\n🏷️ Знижка: <b>-34%</b>\n💰 Ціна: <s>999 грн</s> ➡️ <b>659,34 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/2212/4a508937860ce7d4f20d28a7c27d45a6b568411a34e10aa4.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP6853-PPSA22143_00-DOCKEDGAME000000"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_EP6853-PPSA22143_00-DOCKEDGAME000000",
+          "entry": {
+            "title": "Docked",
+            "price": 659.34,
+            "percent": 34,
+            "timestamp": "2026-12-06T06:00:29.877Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
