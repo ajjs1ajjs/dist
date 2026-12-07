@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-07T01:00:34.485Z",
+  "lastUpdated": "2026-12-07T02:00:33.855Z",
   "sourceUpdates": {
-    "steam": "2026-12-07T01:00:34.485Z",
-    "playstation": "2026-12-07T01:00:34.485Z"
+    "steam": "2026-12-07T02:00:33.855Z",
+    "playstation": "2026-12-07T02:00:33.855Z"
   },
   "priceHistory": {
     "2600": [
@@ -36893,6 +36893,11 @@
         "date": "2026-12-06",
         "price": 239.8,
         "currency": "UAH"
+      },
+      {
+        "date": "2026-12-07",
+        "price": 239.8,
+        "currency": "UAH"
       }
     ],
     "EP5347-PPSA34805_00-0714453594173286": [
@@ -37043,6 +37048,20 @@
         "price": 1199,
         "currency": "UAH"
       }
+    ],
+    "EP1302-PPSA15634_00-0412556424625266": [
+      {
+        "date": "2026-12-07",
+        "price": 419.6,
+        "currency": "UAH"
+      }
+    ],
+    "UP0182-PPSA33626_00-TOYSTORYCOMPLETE": [
+      {
+        "date": "2026-12-07",
+        "price": 819,
+        "currency": "UAH"
+      }
     ]
   },
   "steam": [
@@ -37127,7 +37146,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 6,
-      "reviewCount": 997,
+      "reviewCount": 1169,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -37178,7 +37197,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 9,
-      "reviewCount": 15743,
+      "reviewCount": 15917,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
@@ -37211,27 +37230,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 11,
-      "reviewCount": 41125,
+      "popularRank": 13,
+      "reviewCount": 41309,
       "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "3357650",
-      "title": "PRAGMATA",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/341da3fa5338fad44ae87b2d14edfe6be80ff4c3/capsule_616x353.jpg",
-      "originalPrice": 1799,
-      "discountPrice": 1187,
-      "discountPercent": 34,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3357650",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 14,
-      "reviewCount": 37485,
-      "reviewPercent": 96,
-      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "2001120",
@@ -37245,9 +37247,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 15,
+      "popularRank": 14,
       "reviewCount": 80223,
       "reviewPercent": 97,
+      "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "3357650",
+      "title": "PRAGMATA",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/341da3fa5338fad44ae87b2d14edfe6be80ff4c3/capsule_616x353.jpg",
+      "originalPrice": 1799,
+      "discountPrice": 1187,
+      "discountPercent": 34,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3357650",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 15,
+      "reviewCount": 37485,
+      "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
     {
@@ -37285,23 +37304,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "990080",
-      "title": "Hogwarts Legacy",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/3f795a6fba1a710110ad16aa80583ecdf42812f4/capsule_616x353.jpg",
-      "originalPrice": 1599,
-      "discountPrice": 159,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/990080",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 20,
-      "reviewCount": 280332,
-      "reviewPercent": 89,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "602960",
       "title": "Barotrauma",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/c917f7c22de3b18e5ed284f6aa0cba2dd7c77dfc/capsule_616x353_alt_assets_23.jpg",
@@ -37313,9 +37315,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 21,
+      "popularRank": 20,
       "reviewCount": 63800,
       "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "990080",
+      "title": "Hogwarts Legacy",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/3f795a6fba1a710110ad16aa80583ecdf42812f4/capsule_616x353.jpg",
+      "originalPrice": 1599,
+      "discountPrice": 159,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/990080",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 21,
+      "reviewCount": 280332,
+      "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -37330,7 +37349,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 23,
+      "popularRank": 22,
       "reviewCount": 110637,
       "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
@@ -37370,23 +37389,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1172710",
-      "title": "Dune: Awakening",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/22c32925bcab53b5ab3146db5a69176dc87de387/capsule_616x353_alt_assets_10_ukrainian.jpg",
-      "originalPrice": 1149,
-      "discountPrice": 574,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1172710",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 29,
-      "reviewCount": 69941,
-      "reviewPercent": 72,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "1361210",
       "title": "Warhammer 40,000: Darktide",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/23326a5e175da2ed2930699d06bb6ecae2d0964d/capsule_616x353_alt_assets_21.jpg",
@@ -37398,8 +37400,25 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
+      "popularRank": 29,
+      "reviewCount": 111003,
+      "reviewPercent": 72,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "1172710",
+      "title": "Dune: Awakening",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/22c32925bcab53b5ab3146db5a69176dc87de387/capsule_616x353_alt_assets_10_ukrainian.jpg",
+      "originalPrice": 1149,
+      "discountPrice": 574,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1172710",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
       "popularRank": 30,
-      "reviewCount": 110896,
+      "reviewCount": 69941,
       "reviewPercent": 72,
       "reviewLabel": "переважно схвальні"
     },
@@ -37438,23 +37457,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "281990",
-      "title": "Stellaris",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/35a374c1cff7568b1442a9130f5c659b29177768/capsule_616x353_alt_assets_15.jpg",
-      "originalPrice": 1349,
-      "discountPrice": 404,
-      "discountPercent": 70,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/281990",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 34,
-      "reviewCount": 140449,
-      "reviewPercent": 85,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "2958130",
       "title": "Jurassic World Evolution 3",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/616c3965d246dbb92f857c5aa93afdc845fa6fce/capsule_616x353.jpg",
@@ -37466,9 +37468,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 35,
+      "popularRank": 34,
       "reviewCount": 12267,
       "reviewPercent": 93,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "281990",
+      "title": "Stellaris",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/35a374c1cff7568b1442a9130f5c659b29177768/capsule_616x353_alt_assets_15.jpg",
+      "originalPrice": 1349,
+      "discountPrice": 404,
+      "discountPercent": 70,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/281990",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 35,
+      "reviewCount": 140449,
+      "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -38843,24 +38862,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2869680",
-      "title": "theHunter: Call of the Wild™ - Sundarpatan Nepal Hunting Reserve",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2869680/capsule_616x353.jpg",
-      "originalPrice": 265,
-      "discountPrice": 113,
-      "discountPercent": 57,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2869680",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "isDlc": true,
-      "parentAppId": "518790",
-      "reviewCount": 489,
-      "reviewPercent": 71,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "2852190",
       "title": "Monster Hunter Stories 3: Twisted Reflection",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2852190/c5c532b7e5638247d184b4d42259e1c2166ca26c/capsule_616x353.jpg",
@@ -39100,7 +39101,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 67940,
+      "reviewCount": 67941,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -39314,8 +39315,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 179,
-      "reviewPercent": 82,
+      "reviewCount": 198,
+      "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -39768,6 +39769,18 @@
       "isPopular": false
     },
     {
+      "id": "EP0700-PPSA09535_00-JJKCVSX400000000",
+      "title": "Jujutsu Kaisen Cursed Clash",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/0619/b49b3f0db270f54222123cae3dd0fd35a1f3d2fe265bf78c.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA09535_00-JJKCVSX400000000",
+      "originalPrice": 1799,
+      "discountPrice": 287.84,
+      "discountPercent": 84,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP7860-PPSA22484_00-AWAKMGPS500000EU",
       "title": "AWAKEN - Astral Blade",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0515/9241f5ef7e373ada41d352e058faee3279ac9a12afdb6f0c.jpg",
@@ -39811,18 +39824,6 @@
       "originalPrice": 1699,
       "discountPrice": 1019.4,
       "discountPercent": 40,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EP0700-PPSA09535_00-JJKCVSX400000000",
-      "title": "Jujutsu Kaisen Cursed Clash",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/0619/b49b3f0db270f54222123cae3dd0fd35a1f3d2fe265bf78c.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA09535_00-JJKCVSX400000000",
-      "originalPrice": 1799,
-      "discountPrice": 287.84,
-      "discountPercent": 84,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -39924,18 +39925,6 @@
       "isPopular": false
     },
     {
-      "id": "EP0281-PPSA04341_00-8088311817253850",
-      "title": "Avatar The Last Airbender: Quest for Balance",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2718/802aece37ac11795d94f10efbaf81bc680d8e1e2ab3648be.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP0281-PPSA04341_00-8088311817253850",
-      "originalPrice": 1499,
-      "discountPrice": 149.9,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "JP0106-PPSA32802_00-CRIBATTFFF000020",
       "title": "FATAL FRAME II: Crimson Butterfly REMAKE",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/0907/821dc3a00430751c9dede410e6cdb5bc11c708e7b727fb60.jpg",
@@ -39972,6 +39961,18 @@
       "isPopular": false
     },
     {
+      "id": "EP0281-PPSA04341_00-8088311817253850",
+      "title": "Avatar The Last Airbender: Quest for Balance",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2718/802aece37ac11795d94f10efbaf81bc680d8e1e2ab3648be.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP0281-PPSA04341_00-8088311817253850",
+      "originalPrice": 1499,
+      "discountPrice": 149.9,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "UP8448-PPSA34032_00-0232861597218634",
       "title": "JDM: Japanese Drift Master",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0912/f83ec0a4892acb78a2be7434198c028b305833eb3e040bbb.jpg",
@@ -39990,6 +39991,18 @@
       "url": "https://store.playstation.com/uk-ua/product/EP3678-PPSA08027_00-6435071733426753",
       "originalPrice": 999,
       "discountPrice": 399.6,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "EP1302-PPSA15634_00-0412556424625266",
+      "title": "Lost Eidolons",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/2713/29f05137fbca74c5d5f3c1b2754baf2294f86d0401c3acd3.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP1302-PPSA15634_00-0412556424625266",
+      "originalPrice": 1049,
+      "discountPrice": 419.6,
       "discountPercent": 60,
       "currency": "UAH",
       "isDeal": true,
@@ -40027,6 +40040,18 @@
       "originalPrice": 329,
       "discountPrice": 197.4,
       "discountPercent": 40,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "EP1003-PPSA30933_00-PROJECTSYMES0000",
+      "title": "Fallout 76 PS4 & PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1116/2544202c673cb0b1a16aee6dd966bf44df2a79b0c96419a5.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP1003-PPSA30933_00-PROJECTSYMES0000",
+      "originalPrice": 1199,
+      "discountPrice": 239.8,
+      "discountPercent": 80,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -40116,18 +40141,6 @@
       "isPopular": false
     },
     {
-      "id": "EP0822-PPSA31162_00-SUPERMEATBOY3D05",
-      "title": "Super Meat Boy 3D",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0614/9929c55d85e3d52d506d1d168bda29efd8061be8cf913bbc.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP0822-PPSA31162_00-SUPERMEATBOY3D05",
-      "originalPrice": 819,
-      "discountPrice": 532.35,
-      "discountPercent": 35,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "EP0096-PPSA35154_00-HNREMASTERED0000",
       "title": "Hello Neighbor",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1811/e4ac1f4c7e03c7c863c84d91ab8e3a6ac764de5ecd6f74df.jpg",
@@ -40156,18 +40169,6 @@
       "title": "Docked",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/2212/4a508937860ce7d4f20d28a7c27d45a6b568411a34e10aa4.png",
       "url": "https://store.playstation.com/uk-ua/product/EP6853-PPSA22143_00-DOCKEDGAME000000",
-      "originalPrice": 999,
-      "discountPrice": 659.34,
-      "discountPercent": 34,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EP6941-PPSA18725_00-0787994066757704",
-      "title": "Honeycomb: The World Beyond",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0709/4c0f2482b98b3f3c490bd66f84fa332bb3252587c5d62de4.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP6941-PPSA18725_00-0787994066757704",
       "originalPrice": 999,
       "discountPrice": 659.34,
       "discountPercent": 34,
@@ -40344,6 +40345,18 @@
       "popularRank": 19
     },
     {
+      "id": "UP0182-PPSA33626_00-TOYSTORYCOMPLETE",
+      "title": "Disney•Pixar Toy Story 3 Complete Edition",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1114/602cbfd1e9efc17e0f0f7b7f8a3a358149e77d7bf9af7ff5.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/UP0182-PPSA33626_00-TOYSTORYCOMPLETE",
+      "originalPrice": 819,
+      "discountPrice": 819,
+      "currency": "UAH",
+      "isDeal": false,
+      "isPopular": true,
+      "popularRank": 20
+    },
+    {
       "id": "EP4062-PPSA01749_00-METROEXODUS0GEN9",
       "title": "Metro Exodus",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0414/g33sqSWPtRPmejWlhC6hjYoU.png",
@@ -40353,7 +40366,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 20
+      "popularRank": 21
     },
     {
       "id": "UP0913-PPSA38212_00-0877603519890164",
@@ -40365,7 +40378,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 21
+      "popularRank": 22
     },
     {
       "id": "EP9000-PPSA08332_00-GOWRAGNAROK00000",
@@ -40377,7 +40390,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 22
+      "popularRank": 23
     },
     {
       "id": "EP0500-PPSA10147_00-3860245627444048",
@@ -40386,18 +40399,6 @@
       "url": "https://store.playstation.com/uk-ua/product/EP0500-PPSA10147_00-3860245627444048",
       "originalPrice": 649,
       "discountPrice": 649,
-      "currency": "UAH",
-      "isDeal": false,
-      "isPopular": true,
-      "popularRank": 23
-    },
-    {
-      "id": "EP3945-PPSA36060_00-0908843281134182",
-      "title": "Unicorn Academy: Island of Magic",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1714/2756b9a6f3379b3d9d8fe8d5427b7ae4d374950153adc55b.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP3945-PPSA36060_00-0908843281134182",
-      "originalPrice": 1199,
-      "discountPrice": 1199,
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
