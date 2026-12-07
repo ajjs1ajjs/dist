@@ -38,41 +38,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "4993de6bc1b04cbb53745d07",
-      "createdAt": "2026-12-04T13:00:34.240Z",
-      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>Dead by Daylight - Castlevania Chapter</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>187 грн</s> ➡️ <b>93 грн</b>\n👍 Відгуки: <b>83%</b> (676)\n\n#pc #steam #dlc #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103150/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити DLC в Steam",
-              "url": "https://store.steampowered.com/app/3103150"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_dlc_3103150",
-          "entry": {
-            "title": "Dead by Daylight - Castlevania Chapter",
-            "price": 93,
-            "percent": 50,
-            "timestamp": "2026-12-04T13:00:34.240Z",
-            "type": "dlc"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-04T13:00:39.078Z"
-    },
-    {
       "id": "3fcd024ffa4a1f1873b8ca8d",
       "createdAt": "2026-12-04T15:42:33.252Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>shapez 2 - Factory</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>460 грн</s> ➡️ <b>230 грн</b>\n👍 Відгуки: <b>97%</b> (15K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки #хіт",
@@ -2205,6 +2170,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-07T06:00:43.204Z"
+    },
+    {
+      "id": "38d5eee00376cfaffeef2882",
+      "createdAt": "2026-12-07T13:00:36.528Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Green Hell</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>329 грн</s> ➡️ <b>32 грн</b>\n👍 Відгуки: <b>84%</b> (82K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/4a4325781844ab83154dbccdc59e1913cf5facfc/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/815370"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_815370",
+          "entry": {
+            "title": "Green Hell",
+            "price": 32,
+            "percent": 90,
+            "timestamp": "2026-12-07T13:00:36.528Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
