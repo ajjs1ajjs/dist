@@ -2954,6 +2954,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-06T23:00:40.027Z"
+    },
+    {
+      "id": "683013824288bb1c0948469f",
+      "createdAt": "2026-12-07T01:00:34.485Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>theHunter: Call of the Wild™ - Sundarpatan Nepal Hunting Reserve</b>\n🏷️ Знижка: <b>-57%</b>\n💰 Ціна: <s>265 грн</s> ➡️ <b>113 грн</b>\n👍 Відгуки: <b>71%</b> (489)\n\n#pc #steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2869680/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/2869680"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_dlc_2869680",
+          "entry": {
+            "title": "theHunter: Call of the Wild™ - Sundarpatan Nepal Hunting Reserve",
+            "price": 113,
+            "percent": 57,
+            "timestamp": "2026-12-07T01:00:34.485Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
