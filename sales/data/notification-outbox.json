@@ -110,42 +110,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "6deceb2b55bb904e213bd78c",
-      "createdAt": "2026-12-04T22:00:41.111Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Dead Cells</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>329 грн</s> ➡️ <b>164 грн</b>\n👍 Відгуки: <b>97%</b> (158K)\n\n#pc #steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/588650"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_discount_588650",
-          "entry": {
-            "title": "Dead Cells",
-            "price": 164,
-            "percent": 50,
-            "timestamp": "2026-12-04T22:00:41.111Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-04T22:00:46.500Z"
-    },
-    {
       "id": "daa93fc47b5a844990662494",
       "createdAt": "2026-12-04T23:00:37.984Z",
       "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>Tainted Grail: The Fall of Avalon - Sanctuary of Sarras DLC</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>325 грн</s> ➡️ <b>195 грн</b>\n👍 Відгуки: <b>84%</b> (564)\n\n#pc #steam #dlc #знижки",
@@ -2556,6 +2520,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-07T22:00:58.284Z"
+    },
+    {
+      "id": "89b9d3a4b5569deffd93e7d2",
+      "createdAt": "2026-12-07T23:00:35.388Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Drova - Forsaken Kin</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>515 грн</s> ➡️ <b>257 грн</b>\n👍 Відгуки: <b>93%</b> (9.7K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1585180/92ac85d1246a805c8afe0024044583564722330e/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1585180"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_1585180",
+          "entry": {
+            "title": "Drova - Forsaken Kin",
+            "price": 257,
+            "percent": 50,
+            "timestamp": "2026-12-07T23:00:35.388Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "ba04681575692e3ce2dbea46",
+      "createdAt": "2026-12-07T23:00:35.388Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>VOIN</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>395 грн</s> ➡️ <b>256 грн</b>\n👍 Відгуки: <b>94%</b> (3.5K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464530/f0ca9935cd6744f38bdb4e3298b59d10b8e08437/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2464530"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_2464530",
+          "entry": {
+            "title": "VOIN",
+            "price": 256,
+            "percent": 35,
+            "timestamp": "2026-12-07T23:00:35.388Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
