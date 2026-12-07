@@ -2415,6 +2415,108 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-07T20:01:18.805Z"
+    },
+    {
+      "id": "59f4b5f3c99b3e0e977b9745",
+      "createdAt": "2026-12-07T20:33:44.864Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Tiny Bookshop</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>415 грн</s> ➡️ <b>249 грн</b>\n👍 Відгуки: <b>96%</b> (7.4K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2133760/d8eb6441ee24d0d2372beb5f111d46d9fe270723/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2133760"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2133760",
+          "entry": {
+            "title": "Tiny Bookshop",
+            "price": 249,
+            "percent": 40,
+            "timestamp": "2026-12-07T20:33:44.864Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "d0b1e48a8663f40abb43046e",
+      "createdAt": "2026-12-07T20:33:44.864Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Cairn</b>\n🏷️ Знижка: <b>-34%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>396 грн</b>\n👍 Відгуки: <b>94%</b> (22K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/f1b2b5fcc0ac63617d3b2962132e30e6420fe2f0/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1588550"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1588550",
+          "entry": {
+            "title": "Cairn",
+            "price": 396,
+            "percent": 34,
+            "timestamp": "2026-12-07T20:33:44.864Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "166466bbe44d19be0f066c01",
+      "createdAt": "2026-12-07T20:33:44.864Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>REKA</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>415 грн</s> ➡️ <b>269 грн</b>\n👍 Відгуки: <b>85%</b> (4.2K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1737870/b8eaca48a2e333fed0131f5ae6869dbf1787d5b7/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1737870"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1737870",
+          "entry": {
+            "title": "REKA",
+            "price": 269,
+            "percent": 35,
+            "timestamp": "2026-12-07T20:33:44.864Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
