@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-07T07:00:37.604Z",
+  "lastUpdated": "2026-12-07T08:00:31.031Z",
   "sourceUpdates": {
-    "steam": "2026-12-07T07:00:37.604Z",
-    "playstation": "2026-12-07T07:00:37.604Z"
+    "steam": "2026-12-07T08:00:31.031Z",
+    "playstation": "2026-12-07T08:00:31.031Z"
   },
   "priceHistory": {
     "2600": [
@@ -17947,6 +17947,11 @@
       },
       {
         "date": "2026-12-06",
+        "price": 269,
+        "currency": "UAH"
+      },
+      {
+        "date": "2026-12-07",
         "price": 269,
         "currency": "UAH"
       }
@@ -37184,7 +37189,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 4,
+      "popularRank": 5,
       "reviewCount": 242905,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
@@ -37241,23 +37246,6 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "5275590",
-      "title": "Dirt Town",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/6b3fb8889b7b02b2291d818b4983a43496c45fa7/capsule_616x353.jpg?t=1796392453",
-      "originalPrice": 580,
-      "discountPrice": 464,
-      "discountPercent": 20,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/5275590",
-      "isSpecial": false,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 9,
-      "reviewCount": 1238,
-      "reviewPercent": 96,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "3768760",
       "title": "007 First Light",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/5f00c1e26710d38616c7f29bbf39d08c113786d5/capsule_616x353_alt_assets_5.jpg?t=1796125511",
@@ -37269,7 +37257,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 11,
+      "popularRank": 10,
       "reviewCount": 41309,
       "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
@@ -37294,7 +37282,7 @@
     {
       "id": "3357650",
       "title": "PRAGMATA",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/341da3fa5338fad44ae87b2d14edfe6be80ff4c3/capsule_616x353.jpg?t=1791454600",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/341da3fa5338fad44ae87b2d14edfe6be80ff4c3/capsule_616x353.jpg",
       "originalPrice": 1799,
       "discountPrice": 1187,
       "discountPercent": 34,
@@ -37371,7 +37359,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 22,
+      "popularRank": 21,
       "reviewCount": 110637,
       "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
@@ -37388,26 +37376,9 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 23,
+      "popularRank": 24,
       "reviewCount": 66329,
       "reviewPercent": 92,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "602960",
-      "title": "Barotrauma",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/c917f7c22de3b18e5ed284f6aa0cba2dd7c77dfc/capsule_616x353_alt_assets_23.jpg",
-      "originalPrice": 749,
-      "discountPrice": 374,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/602960",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 24,
-      "reviewCount": 63800,
-      "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -37439,10 +37410,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 28,
+      "popularRank": 26,
       "reviewCount": 111003,
       "reviewPercent": 72,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "602960",
+      "title": "Barotrauma",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/c917f7c22de3b18e5ed284f6aa0cba2dd7c77dfc/capsule_616x353_alt_assets_23.jpg",
+      "originalPrice": 749,
+      "discountPrice": 374,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/602960",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 27,
+      "reviewCount": 63800,
+      "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "374320",
@@ -37542,7 +37530,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 36,
-      "reviewCount": 173193,
+      "reviewCount": 173304,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
@@ -37626,22 +37614,6 @@
       "isPopular": false,
       "reviewCount": 56100,
       "reviewPercent": 90,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "552500",
-      "title": "Warhammer: Vermintide 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552500/capsule_616x353.jpg",
-      "originalPrice": 379,
-      "discountPrice": 37,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/552500",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 91321,
-      "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -37789,6 +37761,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "1577120",
+      "title": "The Quarry",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1577120/capsule_616x353.jpg",
+      "originalPrice": 1749,
+      "discountPrice": 174,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1577120",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 17055,
+      "reviewPercent": 83,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "646570",
       "title": "Slay the Spire",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/capsule_616x353.jpg",
@@ -37801,22 +37789,6 @@
       "isFree": false,
       "isPopular": false,
       "reviewCount": 193992,
-      "reviewPercent": 97,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "504230",
-      "title": "Celeste",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/capsule_616x353.jpg",
-      "originalPrice": 389,
-      "discountPrice": 97,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/504230",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 135260,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
     },
@@ -37960,7 +37932,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 33685,
+      "reviewCount": 33689,
       "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
     },
@@ -38575,6 +38547,22 @@
       "reviewCount": 43760,
       "reviewPercent": 71,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "1931770",
+      "title": "Chants of Sennaar",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/capsule_616x353.jpg",
+      "originalPrice": 539,
+      "discountPrice": 269,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1931770",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 32121,
+      "reviewPercent": 98,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "1129580",
@@ -39354,7 +39342,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 2342,
+      "reviewCount": 2365,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -39386,8 +39374,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 205,
-      "reviewPercent": 80,
+      "reviewCount": 206,
+      "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -39548,7 +39536,19 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 10
+      "popularRank": 9
+    },
+    {
+      "id": "EP0102-PPSA01443_00-DMC5SE0000000001",
+      "title": "Devil May Cry 5 Special Edition",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1710/cg4NptGK2ie69Z7HDYA9any2.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP0102-PPSA01443_00-DMC5SE0000000001",
+      "originalPrice": 1199,
+      "discountPrice": 299.75,
+      "discountPercent": 75,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
     },
     {
       "id": "EP0700-PPSA10737_00-LITTLENIGHTMARES",
@@ -39562,18 +39562,6 @@
       "isDeal": true,
       "isPopular": true,
       "popularRank": 14
-    },
-    {
-      "id": "EP0102-PPSA01443_00-DMC5SE0000000001",
-      "title": "Devil May Cry 5 Special Edition",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1710/cg4NptGK2ie69Z7HDYA9any2.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP0102-PPSA01443_00-DMC5SE0000000001",
-      "originalPrice": 1199,
-      "discountPrice": 299.75,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
     },
     {
       "id": "EP5347-PPSA11333_00-HOUSEFLIPPER02EU",
@@ -39696,18 +39684,6 @@
       "isPopular": false
     },
     {
-      "id": "EP5205-PPSA01772_00-TSCUA00000000004",
-      "title": "The Sinking City Remastered",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1715/3bdf99c0f318fb82e9fd5e72a3ecb1d7c0b10fe594651e3d.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP5205-PPSA01772_00-TSCUA00000000004",
-      "originalPrice": 1699,
-      "discountPrice": 254.85,
-      "discountPercent": 85,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "EP4829-PPSA07149_00-TOWSPACERSCHOICE",
       "title": "The Outer Worlds: Spacer’s Choice Edition",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/3117/DlXVNQlhFyuWbQnA9zBHrc8r.jpg",
@@ -39715,6 +39691,18 @@
       "originalPrice": 1599,
       "discountPrice": 399.75,
       "discountPercent": 75,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "EP5205-PPSA01772_00-TSCUA00000000004",
+      "title": "The Sinking City Remastered",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1715/3bdf99c0f318fb82e9fd5e72a3ecb1d7c0b10fe594651e3d.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP5205-PPSA01772_00-TSCUA00000000004",
+      "originalPrice": 1699,
+      "discountPrice": 254.85,
+      "discountPercent": 85,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -39792,6 +39780,18 @@
       "isPopular": false
     },
     {
+      "id": "EP4291-PPSA16357_00-0286411811680806",
+      "title": "Hunt: Showdown 1896",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0715/d6ebe6250c053e0a996959b6244245d7f751a0feeed87b17.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP4291-PPSA16357_00-0286411811680806",
+      "originalPrice": 999,
+      "discountPrice": 399.6,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP0700-PPSA04323_00-JASBRMAINGAME000",
       "title": "JoJo's Bizarre Adventure: All-Star Battle R PS4 & PS5",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202205/1221/oofJultUFjxgeb6cORGlrIVj.jpg",
@@ -39835,18 +39835,6 @@
       "originalPrice": 999,
       "discountPrice": 749.25,
       "discountPercent": 25,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EP4291-PPSA16357_00-0286411811680806",
-      "title": "Hunt: Showdown 1896",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0715/d6ebe6250c053e0a996959b6244245d7f751a0feeed87b17.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP4291-PPSA16357_00-0286411811680806",
-      "originalPrice": 999,
-      "discountPrice": 399.6,
-      "discountPercent": 60,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -39918,6 +39906,18 @@
       "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA26174_00-MAINGAME00000000",
       "originalPrice": 1999,
       "discountPrice": 999.5,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "UP6312-PPSA18653_00-0600728796128379",
+      "title": "Age of Mythology: Retold Standard Edition",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2218/8810bba29484b7321e45edaa75e6e6fbec0bb4dc2072a323.png",
+      "url": "https://store.playstation.com/uk-ua/product/UP6312-PPSA18653_00-0600728796128379",
+      "originalPrice": 999,
+      "discountPrice": 499.5,
       "discountPercent": 50,
       "currency": "UAH",
       "isDeal": true,
@@ -40008,18 +40008,6 @@
       "isPopular": false
     },
     {
-      "id": "UP6312-PPSA18653_00-0600728796128379",
-      "title": "Age of Mythology: Retold Standard Edition",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2218/8810bba29484b7321e45edaa75e6e6fbec0bb4dc2072a323.png",
-      "url": "https://store.playstation.com/uk-ua/product/UP6312-PPSA18653_00-0600728796128379",
-      "originalPrice": 999,
-      "discountPrice": 499.5,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "EP3678-PPSA08027_00-6435071733426753",
       "title": "«Щенячий патруль» — Мегащенки: Порятунок Бухти Пригод",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2713/4cPjJJax9jP6IFu3h73wu0Tp.jpg",
@@ -40080,13 +40068,13 @@
       "isPopular": false
     },
     {
-      "id": "UP8448-PPSA34032_00-0232861597218634",
-      "title": "JDM: Japanese Drift Master",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0912/f83ec0a4892acb78a2be7434198c028b305833eb3e040bbb.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/UP8448-PPSA34032_00-0232861597218634",
-      "originalPrice": 1109,
-      "discountPrice": 443.6,
-      "discountPercent": 60,
+      "id": "UP7742-PPSA29413_00-0632159817352246",
+      "title": "Wobbly Life",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202212/0810/l2VMZjLR9en9orx3nHGCaj8U.png",
+      "url": "https://store.playstation.com/uk-ua/product/UP7742-PPSA29413_00-0632159817352246",
+      "originalPrice": 799,
+      "discountPrice": 519.35,
+      "discountPercent": 35,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -40099,6 +40087,18 @@
       "originalPrice": 1199,
       "discountPrice": 359.7,
       "discountPercent": 70,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "UP8448-PPSA34032_00-0232861597218634",
+      "title": "JDM: Japanese Drift Master",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0912/f83ec0a4892acb78a2be7434198c028b305833eb3e040bbb.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/UP8448-PPSA34032_00-0232861597218634",
+      "originalPrice": 1109,
+      "discountPrice": 443.6,
+      "discountPercent": 60,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -40224,18 +40224,6 @@
       "isPopular": false
     },
     {
-      "id": "UP7742-PPSA29413_00-0632159817352246",
-      "title": "Wobbly Life",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202212/0810/l2VMZjLR9en9orx3nHGCaj8U.png",
-      "url": "https://store.playstation.com/uk-ua/product/UP7742-PPSA29413_00-0632159817352246",
-      "originalPrice": 799,
-      "discountPrice": 519.35,
-      "discountPercent": 35,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "EB2251-PPSA35334_00-0602377351351497",
       "title": "Kamikaze Strike: FPV Drone",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/2812/86170406398f73a97d85f8c061e3531a6d611627ed04da03.jpg",
@@ -40272,18 +40260,6 @@
       "popularRank": 5
     },
     {
-      "id": "EP9000-PPSA01461_00-MARVELSSMMORALES",
-      "title": "Marvel's Spider-Man: Miles Morales PS4 & PS5",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2417/tnCutdREPv6Pa7atqb8MTxGW.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP9000-PPSA01461_00-MARVELSSMMORALES",
-      "originalPrice": 1699,
-      "discountPrice": 1699,
-      "currency": "UAH",
-      "isDeal": false,
-      "isPopular": true,
-      "popularRank": 6
-    },
-    {
       "id": "EP0700-PPSA04609_00-ELDENRING0000000",
       "title": "ELDEN RING PS4 & PS5",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/2214/636522fa4f2f7130c23e833a94774354a6dfb79db469face.jpg",
@@ -40293,7 +40269,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 7
+      "popularRank": 6
     },
     {
       "id": "EP1805-PPSA12544_00-HKSILKSONGPS5000",
@@ -40305,7 +40281,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 8
+      "popularRank": 7
     },
     {
       "id": "UP0002-PPSA34501_00-CODBO1GAME000001",
@@ -40317,7 +40293,19 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 9
+      "popularRank": 8
+    },
+    {
+      "id": "EP9000-PPSA01461_00-MARVELSSMMORALES",
+      "title": "Marvel's Spider-Man: Miles Morales PS4 & PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2417/tnCutdREPv6Pa7atqb8MTxGW.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP9000-PPSA01461_00-MARVELSSMMORALES",
+      "originalPrice": 1699,
+      "discountPrice": 1699,
+      "currency": "UAH",
+      "isDeal": false,
+      "isPopular": true,
+      "popularRank": 10
     },
     {
       "id": "EP5067-PPSA15035_00-BEATSABERFULLPS5",
@@ -40368,30 +40356,6 @@
       "popularRank": 15
     },
     {
-      "id": "EP0102-PPSA04405_00-BH7G000000000001",
-      "title": "RESIDENT EVIL 7 biohazard Gold Edition",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0312/fMM95N2kGZH8ixtUAC0YbtkK.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP0102-PPSA04405_00-BH7G000000000001",
-      "originalPrice": 1199,
-      "discountPrice": 1199,
-      "currency": "UAH",
-      "isDeal": false,
-      "isPopular": true,
-      "popularRank": 16
-    },
-    {
-      "id": "EP0700-PPSA02154_00-LITTLENIGHTS2000",
-      "title": "Little Nightmares II PS4 & PS5",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/1819/dfrjpn091gfufZC1BUERIVuT.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA02154_00-LITTLENIGHTS2000",
-      "originalPrice": 949,
-      "discountPrice": 949,
-      "currency": "UAH",
-      "isDeal": false,
-      "isPopular": true,
-      "popularRank": 17
-    },
-    {
       "id": "EP1018-PPSA01603_00-HOGWARTSLEGACY01",
       "title": "Версія Hogwarts Legacy для PS5",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/3XopdGAJGRy3xNQKnQDvaCRs.png",
@@ -40401,7 +40365,19 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 18
+      "popularRank": 16
+    },
+    {
+      "id": "EP0500-PPSA10147_00-3860245627444048",
+      "title": "Job Simulator PS4 & PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/Oplvg7OvZ6i0XpBxfAQScPNO.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP0500-PPSA10147_00-3860245627444048",
+      "originalPrice": 649,
+      "discountPrice": 649,
+      "currency": "UAH",
+      "isDeal": false,
+      "isPopular": true,
+      "popularRank": 17
     },
     {
       "id": "EP9000-PPSA08332_00-GOWRAGNAROK00000",
@@ -40413,7 +40389,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 19
+      "popularRank": 18
     },
     {
       "id": "UP0182-PPSA33626_00-TOYSTORYCOMPLETE",
@@ -40425,7 +40401,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 20
+      "popularRank": 19
     },
     {
       "id": "EP1672-PPSA10621_00-9137597337715830",
@@ -40437,7 +40413,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 21
+      "popularRank": 20
     },
     {
       "id": "UP0913-PPSA38212_00-0877603519890164",
@@ -40449,7 +40425,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 22
+      "popularRank": 21
     },
     {
       "id": "EP4497-PPSA04027_00-00000000000000N1",
@@ -40461,15 +40437,27 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
+      "popularRank": 22
+    },
+    {
+      "id": "EP0102-PPSA04405_00-BH7G000000000001",
+      "title": "RESIDENT EVIL 7 biohazard Gold Edition",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0312/fMM95N2kGZH8ixtUAC0YbtkK.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP0102-PPSA04405_00-BH7G000000000001",
+      "originalPrice": 1199,
+      "discountPrice": 1199,
+      "currency": "UAH",
+      "isDeal": false,
+      "isPopular": true,
       "popularRank": 23
     },
     {
-      "id": "EP0500-PPSA10147_00-3860245627444048",
-      "title": "Job Simulator PS4 & PS5",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/Oplvg7OvZ6i0XpBxfAQScPNO.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP0500-PPSA10147_00-3860245627444048",
-      "originalPrice": 649,
-      "discountPrice": 649,
+      "id": "EP0700-PPSA02154_00-LITTLENIGHTS2000",
+      "title": "Little Nightmares II PS4 & PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/1819/dfrjpn091gfufZC1BUERIVuT.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA02154_00-LITTLENIGHTS2000",
+      "originalPrice": 949,
+      "discountPrice": 949,
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
