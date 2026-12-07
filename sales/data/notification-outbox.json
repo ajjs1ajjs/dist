@@ -2450,6 +2450,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-07T03:00:47.951Z"
+    },
+    {
+      "id": "d95dae8603b33e18dff4fbcc",
+      "createdAt": "2026-12-07T06:00:35.808Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>theHunter: Call of the Wild™ - Silver Ridge Peaks</b>\n🏷️ Знижка: <b>-55%</b>\n💰 Ціна: <s>187 грн</s> ➡️ <b>84 грн</b>\n👍 Відгуки: <b>73%</b> (833)\n\n#pc #steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1316840/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/1316840"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_dlc_1316840",
+          "entry": {
+            "title": "theHunter: Call of the Wild™ - Silver Ridge Peaks",
+            "price": 84,
+            "percent": 55,
+            "timestamp": "2026-12-07T06:00:35.808Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
