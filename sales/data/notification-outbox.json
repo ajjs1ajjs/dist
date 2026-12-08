@@ -110,41 +110,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "4b5d364829b6eafae0ade5fb",
-      "createdAt": "2026-12-05T15:00:41.541Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Horde of Distraction</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>166 грн</s> ➡️ <b>99 грн</b>\n👍 Відгуки: <b>82%</b> (105)\n\n#pc #steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/2ebaff24745c709bf5960809d4b787511947f66a/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/4167640"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_4167640",
-          "entry": {
-            "title": "Horde of Distraction",
-            "price": 99,
-            "percent": 40,
-            "timestamp": "2026-12-05T15:00:41.541Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-05T15:00:46.025Z"
-    },
-    {
       "id": "3daca3e8dfabcc74373bee74",
       "createdAt": "2026-12-05T16:09:07.059Z",
       "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Menace from the Deep</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>360 грн</s> ➡️ <b>90 грн</b>\n👍 Відгуки: <b>84%</b> (2.5K)\n\n#pc #steam #знижки",
@@ -2483,6 +2448,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-08T15:00:47.985Z"
+    },
+    {
+      "id": "1a063b99b1247fed8b529392",
+      "createdAt": "2026-12-08T16:00:39.487Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Before Your Eyes</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>225 грн</s> ➡️ <b>22 грн</b>\n👍 Відгуки: <b>97%</b> (22K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/45a94800a201f4e36953e2bdc61c18d04620751d/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1082430"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1082430",
+          "entry": {
+            "title": "Before Your Eyes",
+            "price": 22,
+            "percent": 90,
+            "timestamp": "2026-12-08T16:00:39.487Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
