@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-08T10:00:36.370Z",
+  "lastUpdated": "2026-12-08T11:00:33.264Z",
   "sourceUpdates": {
-    "steam": "2026-12-08T10:00:36.370Z",
-    "playstation": "2026-12-08T10:00:36.370Z"
+    "steam": "2026-12-08T11:00:33.264Z",
+    "playstation": "2026-12-08T11:00:33.264Z"
   },
   "priceHistory": {
     "2600": [
@@ -4928,6 +4928,11 @@
     "463530": [
       {
         "date": "2026-12-03",
+        "price": 99,
+        "currency": "UAH"
+      },
+      {
+        "date": "2026-12-08",
         "price": 99,
         "currency": "UAH"
       }
@@ -11047,6 +11052,11 @@
     "1169040": [
       {
         "date": "2026-12-01",
+        "price": 161,
+        "currency": "UAH"
+      },
+      {
+        "date": "2026-12-08",
         "price": 161,
         "currency": "UAH"
       }
@@ -38572,23 +38582,6 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "1091500",
-      "title": "Cyberpunk 2077",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/f5283a1d1a2a44b9b67a861cc2e047859557a872/capsule_616x353_alt_assets_9.jpg?t=1794474878",
-      "originalPrice": 1399,
-      "discountPrice": 419,
-      "discountPercent": 70,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1091500",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 2,
-      "reviewCount": 916925,
-      "reviewPercent": 87,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "3240220",
       "title": "Grand Theft Auto V Enhanced",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
@@ -38600,15 +38593,32 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 3,
-      "reviewCount": 243745,
+      "popularRank": 2,
+      "reviewCount": 244003,
       "reviewPercent": 84,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1091500",
+      "title": "Cyberpunk 2077",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/f5283a1d1a2a44b9b67a861cc2e047859557a872/capsule_616x353_alt_assets_9.jpg?t=1794474878",
+      "originalPrice": 1399,
+      "discountPrice": 419,
+      "discountPercent": 70,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1091500",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 3,
+      "reviewCount": 916925,
+      "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1030300",
       "title": "Hollow Knight: Silksong",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/eb4f42b7595ecf3b9c9131aaadec283158c1019e/capsule_616x353.jpg",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/eb4f42b7595ecf3b9c9131aaadec283158c1019e/capsule_616x353.jpg?t=1776125736",
       "originalPrice": 415,
       "discountPrice": 311,
       "discountPercent": 25,
@@ -38635,7 +38645,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 5,
-      "reviewCount": 381908,
+      "reviewCount": 381930,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -38651,8 +38661,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 7,
-      "reviewCount": 21675,
+      "popularRank": 6,
+      "reviewCount": 21691,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
@@ -38668,26 +38678,9 @@
       "isSpecial": false,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 9,
-      "reviewCount": 9990,
+      "popularRank": 7,
+      "reviewCount": 10014,
       "reviewPercent": 79,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "381210",
-      "title": "Dead by Daylight",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/21fa0ae3a9532f8d7988aa413ee1579a1aa29488/capsule_616x353_alt_assets_11.jpg",
-      "originalPrice": 429,
-      "discountPrice": 171,
-      "discountPercent": 60,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/381210",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 10,
-      "reviewCount": 683339,
-      "reviewPercent": 78,
       "reviewLabel": "переважно схвальні"
     },
     {
@@ -38702,10 +38695,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 11,
+      "popularRank": 10,
       "reviewCount": 511586,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "381210",
+      "title": "Dead by Daylight",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/21fa0ae3a9532f8d7988aa413ee1579a1aa29488/capsule_616x353_alt_assets_11.jpg",
+      "originalPrice": 429,
+      "discountPrice": 171,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/381210",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 11,
+      "reviewCount": 683339,
+      "reviewPercent": 78,
+      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "3764200",
@@ -38787,7 +38797,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 24,
+      "popularRank": 23,
       "reviewCount": 197621,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
@@ -38839,7 +38849,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 31,
-      "reviewCount": 431930,
+      "reviewCount": 431977,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -38878,6 +38888,23 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "221100",
+      "title": "DayZ",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/capsule_616x353.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 539,
+      "discountPercent": 55,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/221100",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 34,
+      "reviewCount": 392110,
+      "reviewPercent": 78,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
       "id": "2958130",
       "title": "Jurassic World Evolution 3",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/616c3965d246dbb92f857c5aa93afdc845fa6fce/capsule_616x353.jpg",
@@ -38889,9 +38916,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 34,
-      "reviewCount": 12303,
+      "popularRank": 35,
+      "reviewCount": 12306,
       "reviewPercent": 93,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "518790",
+      "title": "theHunter: Call of the Wild™",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/0b2ce718a138724b7ce9172c6ed58578aa790002/capsule_616x353_alt_assets_11.jpg",
+      "originalPrice": 415,
+      "discountPrice": 62,
+      "discountPercent": 85,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/518790",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 36,
+      "reviewCount": 173348,
+      "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -38906,44 +38950,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 35,
+      "popularRank": 37,
       "reviewCount": 79643,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "221100",
-      "title": "DayZ",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/capsule_616x353.jpg",
-      "originalPrice": 1199,
-      "discountPrice": 539,
-      "discountPercent": 55,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/221100",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 36,
-      "reviewCount": 392110,
-      "reviewPercent": 78,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "518790",
-      "title": "theHunter: Call of the Wild™",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/0b2ce718a138724b7ce9172c6ed58578aa790002/capsule_616x353_alt_assets_11.jpg",
-      "originalPrice": 415,
-      "discountPrice": 62,
-      "discountPercent": 85,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/518790",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 37,
-      "reviewCount": 173348,
-      "reviewPercent": 89,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1364780",
@@ -38960,6 +38970,23 @@
       "popularRank": 38,
       "reviewCount": 52497,
       "reviewPercent": 80,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "251570",
+      "title": "7 Days to Die",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/capsule_616x353.jpg",
+      "originalPrice": 835,
+      "discountPrice": 459,
+      "discountPercent": 45,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/251570",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 39,
+      "reviewCount": 276760,
+      "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -39013,7 +39040,7 @@
     {
       "id": "552500",
       "title": "Warhammer: Vermintide 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552500/capsule_616x353.jpg",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552500/eecd3c160c7241a6bb4a0dd2b91647d958f17c98/capsule_616x353.jpg",
       "originalPrice": 379,
       "discountPrice": 37,
       "discountPercent": 90,
@@ -39230,7 +39257,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 307725,
+      "reviewCount": 307729,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
     },
@@ -39376,6 +39403,22 @@
       "isPopular": false,
       "reviewCount": 46579,
       "reviewPercent": 86,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "463530",
+      "title": "Empires of the Undergrowth",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/463530/8d001b479eabf42e1da138b6bf7d90a78dd3c078/capsule_616x353.jpg",
+      "originalPrice": 399,
+      "discountPrice": 99,
+      "discountPercent": 75,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/463530",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 18265,
+      "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -39648,7 +39691,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 13734,
+      "reviewCount": 13740,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
     },
@@ -39831,22 +39874,6 @@
       "reviewLabel": "виключно схвальні"
     },
     {
-      "id": "251570",
-      "title": "7 Days to Die",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/capsule_616x353.jpg",
-      "originalPrice": 835,
-      "discountPrice": 459,
-      "discountPercent": 45,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/251570",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 276760,
-      "reviewPercent": 87,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "1129580",
       "title": "Medieval Dynasty",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129580/cbad62b87f298de83fcb877b76b2c70d576f462e/capsule_616x353.jpg",
@@ -40002,7 +40029,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 52002,
+      "reviewCount": 52006,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
@@ -40066,7 +40093,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 240259,
+      "reviewCount": 240266,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
     },
@@ -40100,7 +40127,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 16164,
+      "reviewCount": 16170,
       "reviewPercent": 79,
       "reviewLabel": "переважно схвальні"
     },
@@ -40132,7 +40159,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 7413,
+      "reviewCount": 7415,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
@@ -40153,24 +40180,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1316840",
-      "title": "theHunter: Call of the Wild™ - Silver Ridge Peaks",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1316840/capsule_616x353.jpg",
-      "originalPrice": 187,
-      "discountPrice": 84,
-      "discountPercent": 55,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1316840",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "isDlc": true,
-      "parentAppId": "518790",
-      "reviewCount": 833,
-      "reviewPercent": 73,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "881020",
       "title": "Granblue Fantasy: Relink",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/561059b191bc92de2409a0b6ebde56620ce66043/capsule_616x353.jpg",
@@ -40184,6 +40193,22 @@
       "isPopular": false,
       "reviewCount": 41715,
       "reviewPercent": 89,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1169040",
+      "title": "Necesse",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1169040/60c32da294b9793ffbc1f57b47314ffff0227a68/capsule_616x353_alt_assets_8.jpg",
+      "originalPrice": 249,
+      "discountPrice": 161,
+      "discountPercent": 35,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1169040",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 25059,
+      "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -40214,7 +40239,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 22065,
+      "reviewCount": 22066,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -40353,22 +40378,6 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "1941540",
-      "title": "Mafia: The Old Country",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/480ec5d21e6d63e1b9eedbb32d3bce88c19a0542/capsule_616x353.jpg",
-      "originalPrice": 2699,
-      "discountPrice": 1619,
-      "discountPercent": 40,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1941540",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 21611,
-      "reviewPercent": 71,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "3808690",
       "title": "Pathogenic",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808690/3498151d4f1eb63ee6975e526e4b206685788386/capsule_616x353_alt_assets_2.jpg",
@@ -40428,7 +40437,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 13389,
+      "reviewCount": 13413,
       "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
@@ -40460,7 +40469,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 67972,
+      "reviewCount": 67974,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -40578,22 +40587,6 @@
       "parentAppId": "2054970",
       "reviewCount": 2128,
       "reviewPercent": 89,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "1465460",
-      "title": "Infection Free Zone",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465460/9e6516d1628f51b26e83e5f11cf25108357996d5/capsule_616x353_alt_assets_4.jpg",
-      "originalPrice": 449,
-      "discountPrice": 314,
-      "discountPercent": 30,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1465460",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 17076,
-      "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
     {
