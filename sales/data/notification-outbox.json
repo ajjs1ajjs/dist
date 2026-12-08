@@ -2553,6 +2553,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-08T18:00:48.331Z"
+    },
+    {
+      "id": "2199c293cf48db3d1a47359b",
+      "createdAt": "2026-12-08T19:00:35.082Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Strange Horticulture</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>340 грн</s> ➡️ <b>85 грн</b>\n👍 Відгуки: <b>94%</b> (15K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574580/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1574580"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1574580",
+          "entry": {
+            "title": "Strange Horticulture",
+            "price": 85,
+            "percent": 75,
+            "timestamp": "2026-12-08T19:00:35.082Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
