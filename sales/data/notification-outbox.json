@@ -110,78 +110,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "8d937154b522457bc21ed313",
-      "createdAt": "2026-12-05T02:00:28.446Z",
-      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>Dead Cells: Return to Castlevania</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>225 грн</s> ➡️ <b>135 грн</b>\n👍 Відгуки: <b>86%</b> (884)\n\n#pc #steam #dlc #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101430/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити DLC в Steam",
-              "url": "https://store.steampowered.com/app/2101430"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_dlc_2101430",
-          "entry": {
-            "title": "Dead Cells: Return to Castlevania",
-            "price": 135,
-            "percent": 40,
-            "timestamp": "2026-12-05T02:00:28.446Z",
-            "type": "dlc"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-05T02:00:33.722Z"
-    },
-    {
-      "id": "ee4881c276f0af41f0805e64",
-      "createdAt": "2026-12-05T02:00:28.446Z",
-      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Jujutsu Kaisen Cursed Clash</b>\n🏷️ Знижка: <b>-84%</b>\n💰 Ціна: <s>1 799 грн</s> ➡️ <b>287,84 грн</b>\n\n#ps5 #знижки",
-      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/0619/b49b3f0db270f54222123cae3dd0fd35a1f3d2fe265bf78c.png",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в PS Store",
-              "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA09535_00-JJKCVSX400000000"
-            },
-            {
-              "text": "🌐 PS5 знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "ps_deal_EP0700-PPSA09535_00-JJKCVSX400000000",
-          "entry": {
-            "title": "Jujutsu Kaisen Cursed Clash",
-            "price": 287.84,
-            "percent": 84,
-            "timestamp": "2026-12-05T02:00:28.446Z",
-            "type": "ps_deal"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-05T02:00:38.836Z"
-    },
-    {
       "id": "e178d2ed4980dffb648e4940",
       "createdAt": "2026-12-05T04:00:30.806Z",
       "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Blades &amp; Battles</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>489 грн</s> ➡️ <b>317,85 грн</b>\n\n#ps5 #знижки",
@@ -2520,6 +2448,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-08T00:00:36.673Z"
+    },
+    {
+      "id": "1c59532f287e48800ee76e72",
+      "createdAt": "2026-12-08T02:00:30.506Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Deadzone: Rogue</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>449 грн</s> ➡️ <b>224 грн</b>\n👍 Відгуки: <b>82%</b> (16K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228590/23342d6c9df8ce4b7ba6b08bbec96c438f69ccec/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/3228590"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_3228590",
+          "entry": {
+            "title": "Deadzone: Rogue",
+            "price": 224,
+            "percent": 50,
+            "timestamp": "2026-12-08T02:00:30.506Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
