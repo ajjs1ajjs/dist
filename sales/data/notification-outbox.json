@@ -110,42 +110,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "e178d2ed4980dffb648e4940",
-      "createdAt": "2026-12-05T04:00:30.806Z",
-      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Blades &amp; Battles</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>489 грн</s> ➡️ <b>317,85 грн</b>\n\n#ps5 #знижки",
-      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2923/9441342507d2e6094563b6320cb4cb63aa48a05f1d357c88.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в PS Store",
-              "url": "https://store.playstation.com/uk-ua/product/UP2158-PPSA37844_00-BLADESNBATTLESP5"
-            },
-            {
-              "text": "🌐 PS5 знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "ps_deal_UP2158-PPSA37844_00-BLADESNBATTLESP5",
-          "entry": {
-            "title": "Blades & Battles",
-            "price": 317.85,
-            "percent": 35,
-            "timestamp": "2026-12-05T04:00:30.806Z",
-            "type": "ps_deal"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-05T04:00:35.847Z"
-    },
-    {
       "id": "220badfb4c450689bba32914",
       "createdAt": "2026-12-05T05:00:32.605Z",
       "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>City Game Studio: Your Game Dev Adventure Begins</b>\n🏷️ Знижка: <b>-70%</b>\n💰 Ціна: <s>300 грн</s> ➡️ <b>90 грн</b>\n👍 Відгуки: <b>92%</b> (1.8K)\n\n#pc #steam #знижки",
@@ -2520,6 +2484,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-08T03:00:36.955Z"
+    },
+    {
+      "id": "98d3e974375583717f2b678a",
+      "createdAt": "2026-12-08T04:00:35.070Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Taiko no Tatsujin: Rhythm Festival</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>1 699 грн</s> ➡️ <b>679,6 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1409/7b48ebe0af01a457df6d832ae025cd4a14084e532e27d715.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA16412_00-TAIKORHYTHMFES00"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EP0700-PPSA16412_00-TAIKORHYTHMFES00",
+          "entry": {
+            "title": "Taiko no Tatsujin: Rhythm Festival",
+            "price": 679.6,
+            "percent": 60,
+            "timestamp": "2026-12-08T04:00:35.070Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }

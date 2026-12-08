@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-08T03:00:32.096Z",
+  "lastUpdated": "2026-12-08T04:00:35.070Z",
   "sourceUpdates": {
-    "steam": "2026-12-08T03:00:32.096Z",
-    "playstation": "2026-12-08T03:00:32.096Z"
+    "steam": "2026-12-08T04:00:35.070Z",
+    "playstation": "2026-12-08T04:00:35.070Z"
   },
   "priceHistory": {
     "2600": [
@@ -38494,6 +38494,20 @@
         "price": 949,
         "currency": "UAH"
       }
+    ],
+    "EP0700-PPSA16412_00-TAIKORHYTHMFES00": [
+      {
+        "date": "2026-12-08",
+        "price": 679.6,
+        "currency": "UAH"
+      }
+    ],
+    "EP4492-PPSA38770_00-MAINGAME00000000": [
+      {
+        "date": "2026-12-08",
+        "price": 2199,
+        "currency": "UAH"
+      }
     ]
   },
   "steam": [
@@ -38561,9 +38575,26 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 4,
-      "reviewCount": 9671,
+      "reviewCount": 9862,
       "reviewPercent": 79,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "1030300",
+      "title": "Hollow Knight: Silksong",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/eb4f42b7595ecf3b9c9131aaadec283158c1019e/capsule_616x353.jpg?t=1776125736",
+      "originalPrice": 415,
+      "discountPrice": 311,
+      "discountPercent": 25,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1030300",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 6,
+      "reviewCount": 402644,
+      "reviewPercent": 89,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "2668510",
@@ -38577,26 +38608,9 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 6,
+      "popularRank": 7,
       "reviewCount": 21675,
       "reviewPercent": 92,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "1030300",
-      "title": "Hollow Knight: Silksong",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/eb4f42b7595ecf3b9c9131aaadec283158c1019e/capsule_616x353.jpg",
-      "originalPrice": 415,
-      "discountPrice": 311,
-      "discountPercent": 25,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1030300",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 7,
-      "reviewCount": 402644,
-      "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -38612,7 +38626,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 8,
-      "reviewCount": 381862,
+      "reviewCount": 381902,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -38736,23 +38750,6 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "602960",
-      "title": "Barotrauma",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/c917f7c22de3b18e5ed284f6aa0cba2dd7c77dfc/capsule_616x353_alt_assets_23.jpg",
-      "originalPrice": 749,
-      "discountPrice": 374,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/602960",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 28,
-      "reviewCount": 63889,
-      "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "1643320",
       "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/9a8e16d21fc4e6e15e204fcd14626dabcc77c6a1/capsule_616x353.jpg",
@@ -38764,9 +38761,43 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 29,
+      "popularRank": 28,
       "reviewCount": 110760,
       "reviewPercent": 81,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "602960",
+      "title": "Barotrauma",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/c917f7c22de3b18e5ed284f6aa0cba2dd7c77dfc/capsule_616x353_alt_assets_23.jpg",
+      "originalPrice": 749,
+      "discountPrice": 374,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/602960",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 29,
+      "reviewCount": 63889,
+      "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1217060",
+      "title": "Gunfire Reborn",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/2d7d113f1203d456a8232ad3c916d33fa01e1cce/capsule_616x353.jpg",
+      "originalPrice": 399,
+      "discountPrice": 219,
+      "discountPercent": 45,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1217060",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 30,
+      "reviewCount": 88882,
+      "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -38781,7 +38812,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 30,
+      "popularRank": 31,
       "reviewCount": 45788,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
@@ -38798,7 +38829,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 32,
+      "popularRank": 33,
       "reviewCount": 69979,
       "reviewPercent": 72,
       "reviewLabel": "переважно схвальні"
@@ -38815,7 +38846,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 33,
+      "popularRank": 34,
       "reviewCount": 12292,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
@@ -38832,7 +38863,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 34,
+      "popularRank": 35,
       "reviewCount": 431930,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
@@ -38849,7 +38880,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 36,
+      "popularRank": 37,
       "reviewCount": 173305,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
@@ -38866,7 +38897,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 37,
+      "popularRank": 38,
       "reviewCount": 392110,
       "reviewPercent": 78,
       "reviewLabel": "переважно схвальні"
@@ -39508,7 +39539,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 29908,
+      "reviewCount": 29914,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -39720,7 +39751,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 43801,
+      "reviewCount": 43839,
       "reviewPercent": 71,
       "reviewLabel": "переважно схвальні"
     },
@@ -39803,22 +39834,6 @@
       "reviewCount": 15097,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "1217060",
-      "title": "Gunfire Reborn",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/2d7d113f1203d456a8232ad3c916d33fa01e1cce/capsule_616x353.jpg",
-      "originalPrice": 399,
-      "discountPrice": 219,
-      "discountPercent": 45,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1217060",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 88881,
-      "reviewPercent": 93,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1466060",
@@ -40812,7 +40827,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 8
+      "popularRank": 6
     },
     {
       "id": "EP0102-PPSA01443_00-DMC5SE0000000001",
@@ -40837,7 +40852,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 13
+      "popularRank": 12
     },
     {
       "id": "EP5347-PPSA11333_00-HOUSEFLIPPER02EU",
@@ -40897,7 +40912,8 @@
       "discountPercent": 90,
       "currency": "UAH",
       "isDeal": true,
-      "isPopular": false
+      "isPopular": true,
+      "popularRank": 23
     },
     {
       "id": "EP0700-PPSA06487_00-SMGDARKPICTURESB",
@@ -41032,6 +41048,18 @@
       "isPopular": false
     },
     {
+      "id": "EP0700-PPSA16412_00-TAIKORHYTHMFES00",
+      "title": "Taiko no Tatsujin: Rhythm Festival",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1409/7b48ebe0af01a457df6d832ae025cd4a14084e532e27d715.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA16412_00-TAIKORHYTHMFES00",
+      "originalPrice": 1699,
+      "discountPrice": 679.6,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP0082-PPSA17942_00-DQ7RE00000000000",
       "title": "DRAGON QUEST VII Reimagined",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1808/51cc0a5794fa43b8b092f51a65c8045e6996e6ae5d7636ca.jpg",
@@ -41128,6 +41156,18 @@
       "isPopular": false
     },
     {
+      "id": "EP4361-PPSA15789_00-0000MOONLIGHTER2",
+      "title": "Moonlighter 2: The Endless Vault",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1809/ca478be14617df834eba564184801e0dc3ad2b34181be009.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP4361-PPSA15789_00-0000MOONLIGHTER2",
+      "originalPrice": 999,
+      "discountPrice": 749.25,
+      "discountPercent": 25,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "JP0177-PPSA30223_00-MAINGAME00000000",
       "title": "Yakuza Kiwami 3 & Dark Ties PS4 & PS5",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0506/99fde35056fbe307ce1cd650b62f1f5fcb6e74dfdbc9a47c.jpg",
@@ -41195,18 +41235,6 @@
       "originalPrice": 999,
       "discountPrice": 399.6,
       "discountPercent": 60,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EP4361-PPSA15789_00-0000MOONLIGHTER2",
-      "title": "Moonlighter 2: The Endless Vault",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1809/ca478be14617df834eba564184801e0dc3ad2b34181be009.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP4361-PPSA15789_00-0000MOONLIGHTER2",
-      "originalPrice": 999,
-      "discountPrice": 749.25,
-      "discountPercent": 25,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -41428,6 +41456,18 @@
       "isPopular": false
     },
     {
+      "id": "UB1012-PPSA36530_00-0303301555775968",
+      "title": "OFC - Ultimate Fighting Club",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202411/1215/27c439f14132cb96813e35e5489dc5e832c87cd37277bc4a.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/UB1012-PPSA36530_00-0303301555775968",
+      "originalPrice": 489,
+      "discountPrice": 293.4,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EB0474-PPSA18346_00-0378150337949493",
       "title": "Copycat",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202307/3107/dc6ad23188819eee85d4d488e829f2fa3795935f334ed945.jpg",
@@ -41447,18 +41487,6 @@
       "originalPrice": 489,
       "discountPrice": 342.3,
       "discountPercent": 30,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "UB1012-PPSA36530_00-0303301555775968",
-      "title": "OFC - Ultimate Fighting Club",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202411/1215/27c439f14132cb96813e35e5489dc5e832c87cd37277bc4a.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/UB1012-PPSA36530_00-0303301555775968",
-      "originalPrice": 489,
-      "discountPrice": 293.4,
-      "discountPercent": 40,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -41500,18 +41528,6 @@
       "isPopular": false
     },
     {
-      "id": "EP6941-PPSA18725_00-0787994066757704",
-      "title": "Honeycomb: The World Beyond",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0709/4c0f2482b98b3f3c490bd66f84fa332bb3252587c5d62de4.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP6941-PPSA18725_00-0787994066757704",
-      "originalPrice": 999,
-      "discountPrice": 659.34,
-      "discountPercent": 34,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "EP2333-PPSA02101_00-STRAYSIEE0000000",
       "title": "Stray",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0300/UogbMjgPOJrYBn5QvUmuR7G9.jpg",
@@ -41524,18 +41540,6 @@
       "popularRank": 4
     },
     {
-      "id": "EP1001-PPSA36458_00-MAFIA1DEPS500000",
-      "title": "Mafia: Definitive Edition для PS5®",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zqKtuo708PVfe00zPXlyaixZ.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP1001-PPSA36458_00-MAFIA1DEPS500000",
-      "originalPrice": 1199,
-      "discountPrice": 1199,
-      "currency": "UAH",
-      "isDeal": false,
-      "isPopular": true,
-      "popularRank": 5
-    },
-    {
       "id": "EP0700-PPSA04609_00-ELDENRING0000000",
       "title": "ELDEN RING PS4 & PS5",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/2214/636522fa4f2f7130c23e833a94774354a6dfb79db469face.jpg",
@@ -41545,19 +41549,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 6
-    },
-    {
-      "id": "EP1805-PPSA12544_00-HKSILKSONGPS5000",
-      "title": "Hollow Knight: Silksong",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2503/14c0b1d06ddbaafdac2278c174229e52b7863a2806a2e894.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP1805-PPSA12544_00-HKSILKSONGPS5000",
-      "originalPrice": 649,
-      "discountPrice": 649,
-      "currency": "UAH",
-      "isDeal": false,
-      "isPopular": true,
-      "popularRank": 7
+      "popularRank": 5
     },
     {
       "id": "EP9000-PPSA01461_00-MARVELSSMMORALES",
@@ -41569,7 +41561,19 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 9
+      "popularRank": 7
+    },
+    {
+      "id": "EP1805-PPSA12544_00-HKSILKSONGPS5000",
+      "title": "Hollow Knight: Silksong",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2503/14c0b1d06ddbaafdac2278c174229e52b7863a2806a2e894.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP1805-PPSA12544_00-HKSILKSONGPS5000",
+      "originalPrice": 649,
+      "discountPrice": 649,
+      "currency": "UAH",
+      "isDeal": false,
+      "isPopular": true,
+      "popularRank": 8
     },
     {
       "id": "EP5067-PPSA15035_00-BEATSABERFULLPS5",
@@ -41581,7 +41585,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 10
+      "popularRank": 9
     },
     {
       "id": "UP0002-PPSA34502_00-CODBO2GAME000001",
@@ -41593,7 +41597,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 11
+      "popularRank": 10
     },
     {
       "id": "EP1004-PPSA30523_00-REDEMPTION000001",
@@ -41605,7 +41609,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 12
+      "popularRank": 11
     },
     {
       "id": "EP0500-PPSA10147_00-3860245627444048",
@@ -41617,7 +41621,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 14
+      "popularRank": 13
     },
     {
       "id": "EP9000-PPSA08332_00-GOWRAGNAROK00000",
@@ -41629,19 +41633,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 15
-    },
-    {
-      "id": "EP1672-PPSA10621_00-9137597337715830",
-      "title": "Lies of P",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2308/d946b9bae05aad7d8b289a9bcee0fb9fd215090b85d34540.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP1672-PPSA10621_00-9137597337715830",
-      "originalPrice": 1799,
-      "discountPrice": 1799,
-      "currency": "UAH",
-      "isDeal": false,
-      "isPopular": true,
-      "popularRank": 16
+      "popularRank": 14
     },
     {
       "id": "UP0913-PPSA38212_00-0877603519890164",
@@ -41653,7 +41645,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 17
+      "popularRank": 15
     },
     {
       "id": "EP4497-PPSA04027_00-00000000000000N1",
@@ -41665,7 +41657,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 18
+      "popularRank": 16
     },
     {
       "id": "UP0182-PPSA33626_00-TOYSTORYCOMPLETE",
@@ -41677,7 +41669,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 19
+      "popularRank": 17
     },
     {
       "id": "EP0102-PPSA04405_00-BH7G000000000001",
@@ -41689,7 +41681,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 20
+      "popularRank": 18
     },
     {
       "id": "EP0700-PPSA02154_00-LITTLENIGHTS2000",
@@ -41701,7 +41693,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 21
+      "popularRank": 19
     },
     {
       "id": "EP3945-PPSA36060_00-0908843281134182",
@@ -41713,7 +41705,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 22
+      "popularRank": 20
     },
     {
       "id": "EP9000-PPSA01288_00-SACKBOYADVENTURE",
@@ -41725,7 +41717,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 23
+      "popularRank": 21
     },
     {
       "id": "EP4389-PPSA26050_00-GOTHIC2CLASSICWW",
@@ -41734,6 +41726,18 @@
       "url": "https://store.playstation.com/uk-ua/product/EP4389-PPSA26050_00-GOTHIC2CLASSICWW",
       "originalPrice": 949,
       "discountPrice": 949,
+      "currency": "UAH",
+      "isDeal": false,
+      "isPopular": true,
+      "popularRank": 22
+    },
+    {
+      "id": "EP4492-PPSA38770_00-MAINGAME00000000",
+      "title": "Fate/EXTRA Record PS4 & PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0402/6a849b9a92ba7a82a5a3717ba5da1b420df6ef663a51d1cc.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP4492-PPSA38770_00-MAINGAME00000000",
+      "originalPrice": 2199,
+      "discountPrice": 2199,
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
