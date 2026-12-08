@@ -2448,6 +2448,108 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-08T16:00:44.369Z"
+    },
+    {
+      "id": "e06984729362511dd3bf1744",
+      "createdAt": "2026-12-08T18:00:33.289Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>The Outlast Trials</b>\n🏷️ Знижка: <b>-70%</b>\n💰 Ціна: <s>740 грн</s> ➡️ <b>222 грн</b>\n👍 Відгуки: <b>92%</b> (108K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/9afe0aa92776b8783281844a7089b20c7757f666/capsule_616x353_alt_assets_5.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1304930"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1304930",
+          "entry": {
+            "title": "The Outlast Trials",
+            "price": 222,
+            "percent": 70,
+            "timestamp": "2026-12-08T18:00:33.289Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "1243ae95129b86a0c87956e1",
+      "createdAt": "2026-12-08T18:00:33.289Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Marathon</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>1 149 грн</s> ➡️ <b>574 грн</b>\n👍 Відгуки: <b>82%</b> (47K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/14feee66aaae7536289672601ac176364dd2ffa1/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/3065800"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_3065800",
+          "entry": {
+            "title": "Marathon",
+            "price": 574,
+            "percent": 50,
+            "timestamp": "2026-12-08T18:00:33.289Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "14a502683b5c291726cce76a",
+      "createdAt": "2026-12-08T18:00:33.289Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Hunt: Showdown 1896</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>539 грн</s> ➡️ <b>215 грн</b>\n👍 Відгуки: <b>74%</b> (217K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/19f013e9da04c72fc9a01de29396c82a6a17dda8/capsule_616x353_alt_assets_30.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/594650"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_594650",
+          "entry": {
+            "title": "Hunt: Showdown 1896",
+            "price": 215,
+            "percent": 60,
+            "timestamp": "2026-12-08T18:00:33.289Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
