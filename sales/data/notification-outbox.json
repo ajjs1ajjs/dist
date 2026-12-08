@@ -110,42 +110,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "10b81e6fb502aaf35b278640",
-      "createdAt": "2026-12-05T21:00:29.212Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>House Flipper</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>515 грн</s> ➡️ <b>51 грн</b>\n👍 Відгуки: <b>94%</b> (93K)\n\n#pc #steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/5c54a19cf8850d16656ee1bf329e4be6cf151e7f/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/613100"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_discount_613100",
-          "entry": {
-            "title": "House Flipper",
-            "price": 51,
-            "percent": 90,
-            "timestamp": "2026-12-05T21:00:29.212Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-05T21:00:33.901Z"
-    },
-    {
       "id": "434c260c0b3d511b208b95a6",
       "createdAt": "2026-12-05T22:00:31.994Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Blasphemous</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>419 грн</s> ➡️ <b>41 грн</b>\n👍 Відгуки: <b>90%</b> (56K)\n\n#pc #steam #знижки #хіт",
@@ -2483,6 +2447,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-08T20:00:39.786Z"
+    },
+    {
+      "id": "ee9dd370f2ffc5da1b1b607a",
+      "createdAt": "2026-12-08T21:00:36.088Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>KINGDOM HEARTS -HD 1.5+2.5 ReMIX-</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>1 199 грн</s> ➡️ <b>719 грн</b>\n👍 Відгуки: <b>86%</b> (12K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552430/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2552430"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_2552430",
+          "entry": {
+            "title": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
+            "price": 719,
+            "percent": 40,
+            "timestamp": "2026-12-08T21:00:36.088Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
