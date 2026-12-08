@@ -2447,6 +2447,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-08T21:00:41.146Z"
+    },
+    {
+      "id": "9a385861beb164f462432e2a",
+      "createdAt": "2026-12-08T23:00:44.305Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>We Happy Few</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>1 330 грн</s> ➡️ <b>332 грн</b>\n👍 Відгуки: <b>76%</b> (11K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/320240/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/320240"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_320240",
+          "entry": {
+            "title": "We Happy Few",
+            "price": 332,
+            "percent": 75,
+            "timestamp": "2026-12-08T23:00:44.305Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
