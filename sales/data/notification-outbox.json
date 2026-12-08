@@ -2484,6 +2484,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-08T02:00:35.914Z"
+    },
+    {
+      "id": "8843d1aed9d52211b2d13f20",
+      "createdAt": "2026-12-08T03:00:32.096Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Strange Antiquities</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>375 грн</s> ➡️ <b>225 грн</b>\n👍 Відгуки: <b>95%</b> (3.4K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/b905bf4f7877643b3dbdd97935b12adbff91136f/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2885870"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_2885870",
+          "entry": {
+            "title": "Strange Antiquities",
+            "price": 225,
+            "percent": 40,
+            "timestamp": "2026-12-08T03:00:32.096Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }

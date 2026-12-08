@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-08T02:00:30.506Z",
+  "lastUpdated": "2026-12-08T03:00:32.096Z",
   "sourceUpdates": {
-    "steam": "2026-12-08T02:00:30.506Z",
-    "playstation": "2026-12-08T02:00:30.506Z"
+    "steam": "2026-12-08T03:00:32.096Z",
+    "playstation": "2026-12-08T03:00:32.096Z"
   },
   "priceHistory": {
     "2600": [
@@ -25802,6 +25802,13 @@
         "currency": "UAH"
       }
     ],
+    "2885870": [
+      {
+        "date": "2026-12-08",
+        "price": 225,
+        "currency": "UAH"
+      }
+    ],
     "2891710": [
       {
         "date": "2026-11-17",
@@ -34760,6 +34767,11 @@
         "date": "2026-11-28",
         "price": 1999,
         "currency": "UAH"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 1999,
+        "currency": "UAH"
       }
     ],
     "EP9000-PPSA08332_00-GOWRAGNAROK00000": [
@@ -38251,6 +38263,11 @@
         "date": "2026-12-07",
         "price": 659.34,
         "currency": "UAH"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 659.34,
+        "currency": "UAH"
       }
     ],
     "EP0082-PPSA26353_00-0228219070712437": [
@@ -38346,6 +38363,11 @@
       },
       {
         "date": "2026-12-07",
+        "price": 659.34,
+        "currency": "UAH"
+      },
+      {
+        "date": "2026-12-08",
         "price": 659.34,
         "currency": "UAH"
       }
@@ -38465,6 +38487,13 @@
         "price": 293.4,
         "currency": "UAH"
       }
+    ],
+    "EP4389-PPSA26050_00-GOTHIC2CLASSICWW": [
+      {
+        "date": "2026-12-08",
+        "price": 949,
+        "currency": "UAH"
+      }
     ]
   },
   "steam": [
@@ -38514,7 +38543,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 4,
+      "popularRank": 3,
       "reviewCount": 243745,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
@@ -38554,6 +38583,23 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "1030300",
+      "title": "Hollow Knight: Silksong",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/eb4f42b7595ecf3b9c9131aaadec283158c1019e/capsule_616x353.jpg",
+      "originalPrice": 415,
+      "discountPrice": 311,
+      "discountPercent": 25,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1030300",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 7,
+      "reviewCount": 402644,
+      "reviewPercent": 89,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "108600",
       "title": "Project Zomboid",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/capsule_616x353.jpg?t=1794338497",
@@ -38582,44 +38628,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 9,
+      "popularRank": 11,
       "reviewCount": 683351,
       "reviewPercent": 78,
       "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "5275590",
-      "title": "Dirt Town",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/6b3fb8889b7b02b2291d818b4983a43496c45fa7/capsule_616x353.jpg?t=1796392453",
-      "originalPrice": 580,
-      "discountPrice": 464,
-      "discountPercent": 20,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/5275590",
-      "isSpecial": false,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 9,
-      "reviewCount": 1557,
-      "reviewPercent": 96,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "1030300",
-      "title": "Hollow Knight: Silksong",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/eb4f42b7595ecf3b9c9131aaadec283158c1019e/capsule_616x353.jpg",
-      "originalPrice": 415,
-      "discountPrice": 311,
-      "discountPercent": 25,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1030300",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 10,
-      "reviewCount": 402644,
-      "reviewPercent": 89,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "3764200",
@@ -38650,7 +38662,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 13,
+      "popularRank": 14,
       "reviewCount": 20215,
       "reviewPercent": 79,
       "reviewLabel": "переважно схвальні"
@@ -38667,7 +38679,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 18,
+      "popularRank": 15,
       "reviewCount": 511586,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
@@ -38684,7 +38696,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 22,
+      "popularRank": 21,
       "reviewCount": 37584,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
@@ -38871,7 +38883,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 40,
+      "popularRank": 39,
       "reviewCount": 66439,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
@@ -39804,7 +39816,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 88876,
+      "reviewCount": 88881,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
@@ -39937,6 +39949,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "3645890",
+      "title": "GONE Fishing",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645890/9fcea1bd663efb37cccf34367f1691788c5e9a80/capsule_616x353_alt_assets_0.jpg",
+      "originalPrice": 179,
+      "discountPrice": 89,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3645890",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 3768,
+      "reviewPercent": 90,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "1621690",
       "title": "Core Keeper",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/6c48cd5936a869e796c0cf817f3851f327131d21/capsule_616x353.jpg",
@@ -40001,6 +40029,24 @@
       "reviewLabel": "переважно схвальні"
     },
     {
+      "id": "2383430",
+      "title": "theHunter: Call of the Wild™ - Emerald Coast Australia",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2383430/capsule_616x353.jpg",
+      "originalPrice": 187,
+      "discountPrice": 84,
+      "discountPercent": 55,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2383430",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "isDlc": true,
+      "parentAppId": "518790",
+      "reviewCount": 524,
+      "reviewPercent": 88,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "526870",
       "title": "Satisfactory",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/290c413f4075e43a5d2e106dcbbaa036b3271621/capsule_616x353.jpg",
@@ -40012,7 +40058,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 240257,
+      "reviewCount": 240259,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
     },
@@ -40181,6 +40227,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "2885870",
+      "title": "Strange Antiquities",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/b905bf4f7877643b3dbdd97935b12adbff91136f/capsule_616x353.jpg",
+      "originalPrice": 375,
+      "discountPrice": 225,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2885870",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 3446,
+      "reviewPercent": 95,
+      "reviewLabel": "виключно схвальні"
+    },
+    {
       "id": "2417610",
       "title": "METAL GEAR SOLID Δ: SNAKE EATER",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2417610/9038732c9ed1efe365d102b1eb7d239f345ec791/capsule_616x353.jpg",
@@ -40329,22 +40391,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2464530",
-      "title": "VOIN",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464530/f0ca9935cd6744f38bdb4e3298b59d10b8e08437/capsule_616x353.jpg",
-      "originalPrice": 395,
-      "discountPrice": 256,
-      "discountPercent": 35,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2464530",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 3500,
-      "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "3419520",
       "title": "Quarantine Zone: The Last Check",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419520/59120334365887e287f0534492a23789c8fc557e/capsule_616x353_alt_assets_2.jpg",
@@ -40372,8 +40418,24 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 67955,
+      "reviewCount": 67960,
       "reviewPercent": 80,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "2464530",
+      "title": "VOIN",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464530/f0ca9935cd6744f38bdb4e3298b59d10b8e08437/capsule_616x353.jpg",
+      "originalPrice": 395,
+      "discountPrice": 256,
+      "discountPercent": 35,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2464530",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 3507,
+      "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -40388,7 +40450,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 20703,
+      "reviewCount": 20705,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -40559,22 +40621,6 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "1602000",
-      "title": "Hotel Architect",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602000/b60aa032bee824e16650ec6f83c9a4c213becc28/capsule_616x353_alt_assets_10.jpg",
-      "originalPrice": 620,
-      "discountPrice": 434,
-      "discountPercent": 30,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1602000",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 2365,
-      "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "3345950",
       "title": "Capote",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3345950/a4824fe1a0692b87dd486e85ce8ba687690d8b55/capsule_616x353_alt_assets_0.jpg",
@@ -40605,22 +40651,6 @@
       "reviewCount": 3178,
       "reviewPercent": 76,
       "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "4167640",
-      "title": "Horde of Distraction",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/2ebaff24745c709bf5960809d4b787511947f66a/capsule_616x353.jpg",
-      "originalPrice": 166,
-      "discountPrice": 99,
-      "discountPercent": 40,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/4167640",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 247,
-      "reviewPercent": 80,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1634040",
@@ -40782,7 +40812,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 9
+      "popularRank": 8
     },
     {
       "id": "EP0102-PPSA01443_00-DMC5SE0000000001",
@@ -40807,7 +40837,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 14
+      "popularRank": 13
     },
     {
       "id": "EP5347-PPSA11333_00-HOUSEFLIPPER02EU",
@@ -41122,18 +41152,6 @@
       "isPopular": false
     },
     {
-      "id": "EP4108-PPSA10278_00-APPZEROMOL000000",
-      "title": "PROJECT ZERO: Mask of the Lunar Eclipse (PS4 & PS5)",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202301/2406/dMDxb6opGxJGyirnlBZUtVNk.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP4108-PPSA10278_00-APPZEROMOL000000",
-      "originalPrice": 1699,
-      "discountPrice": 1019.4,
-      "discountPercent": 40,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "JP0128-PPSA32236_00-TOKYOXTREMERACER",
       "title": "Tokyo Xtreme Racer",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2405/b990e046baede9369a82d38b573443b1755a36b903ae9aa8.jpg",
@@ -41362,13 +41380,13 @@
       "isPopular": false
     },
     {
-      "id": "EP1302-PPSA15634_00-0412556424625266",
-      "title": "Lost Eidolons",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/2713/29f05137fbca74c5d5f3c1b2754baf2294f86d0401c3acd3.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP1302-PPSA15634_00-0412556424625266",
-      "originalPrice": 1049,
-      "discountPrice": 419.6,
-      "discountPercent": 60,
+      "id": "EP1003-PPSA30933_00-PROJECTSYMES0000",
+      "title": "Fallout 76 PS4 & PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1116/2544202c673cb0b1a16aee6dd966bf44df2a79b0c96419a5.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP1003-PPSA30933_00-PROJECTSYMES0000",
+      "originalPrice": 1199,
+      "discountPrice": 239.8,
+      "discountPercent": 80,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -41381,18 +41399,6 @@
       "originalPrice": 999,
       "discountPrice": 299.7,
       "discountPercent": 70,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EP1003-PPSA30933_00-PROJECTSYMES0000",
-      "title": "Fallout 76 PS4 & PS5",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1116/2544202c673cb0b1a16aee6dd966bf44df2a79b0c96419a5.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP1003-PPSA30933_00-PROJECTSYMES0000",
-      "originalPrice": 1199,
-      "discountPrice": 239.8,
-      "discountPercent": 80,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -41482,6 +41488,30 @@
       "isPopular": false
     },
     {
+      "id": "EP6853-PPSA22143_00-DOCKEDGAME000000",
+      "title": "Docked",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/2212/4a508937860ce7d4f20d28a7c27d45a6b568411a34e10aa4.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP6853-PPSA22143_00-DOCKEDGAME000000",
+      "originalPrice": 999,
+      "discountPrice": 659.34,
+      "discountPercent": 34,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "EP6941-PPSA18725_00-0787994066757704",
+      "title": "Honeycomb: The World Beyond",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0709/4c0f2482b98b3f3c490bd66f84fa332bb3252587c5d62de4.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP6941-PPSA18725_00-0787994066757704",
+      "originalPrice": 999,
+      "discountPrice": 659.34,
+      "discountPercent": 34,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP2333-PPSA02101_00-STRAYSIEE0000000",
       "title": "Stray",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0300/UogbMjgPOJrYBn5QvUmuR7G9.jpg",
@@ -41530,18 +41560,6 @@
       "popularRank": 7
     },
     {
-      "id": "UP0002-PPSA34501_00-CODBO1GAME000001",
-      "title": "Call of Duty®: Black Ops",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2618/0ac06ee1d52d1220f48459830eee7c6ae74006a302352731.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/UP0002-PPSA34501_00-CODBO1GAME000001",
-      "originalPrice": 1699,
-      "discountPrice": 1699,
-      "currency": "UAH",
-      "isDeal": false,
-      "isPopular": true,
-      "popularRank": 8
-    },
-    {
       "id": "EP9000-PPSA01461_00-MARVELSSMMORALES",
       "title": "Marvel's Spider-Man: Miles Morales PS4 & PS5",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2417/tnCutdREPv6Pa7atqb8MTxGW.png",
@@ -41551,7 +41569,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 10
+      "popularRank": 9
     },
     {
       "id": "EP5067-PPSA15035_00-BEATSABERFULLPS5",
@@ -41563,7 +41581,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 11
+      "popularRank": 10
     },
     {
       "id": "UP0002-PPSA34502_00-CODBO2GAME000001",
@@ -41575,7 +41593,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 12
+      "popularRank": 11
     },
     {
       "id": "EP1004-PPSA30523_00-REDEMPTION000001",
@@ -41587,19 +41605,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 13
-    },
-    {
-      "id": "EP0634-PPSA04677_00-9725862811759774",
-      "title": "Five Nights at Freddy's: Security Breach",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202112/0804/PAw2w50vib1r42swjSZrxaCd.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP0634-PPSA04677_00-9725862811759774",
-      "originalPrice": 1399,
-      "discountPrice": 1399,
-      "currency": "UAH",
-      "isDeal": false,
-      "isPopular": true,
-      "popularRank": 15
+      "popularRank": 12
     },
     {
       "id": "EP0500-PPSA10147_00-3860245627444048",
@@ -41611,7 +41617,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 16
+      "popularRank": 14
     },
     {
       "id": "EP9000-PPSA08332_00-GOWRAGNAROK00000",
@@ -41623,7 +41629,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 17
+      "popularRank": 15
     },
     {
       "id": "EP1672-PPSA10621_00-9137597337715830",
@@ -41635,7 +41641,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 18
+      "popularRank": 16
     },
     {
       "id": "UP0913-PPSA38212_00-0877603519890164",
@@ -41647,7 +41653,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 19
+      "popularRank": 17
     },
     {
       "id": "EP4497-PPSA04027_00-00000000000000N1",
@@ -41659,7 +41665,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 20
+      "popularRank": 18
     },
     {
       "id": "UP0182-PPSA33626_00-TOYSTORYCOMPLETE",
@@ -41671,7 +41677,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 21
+      "popularRank": 19
     },
     {
       "id": "EP0102-PPSA04405_00-BH7G000000000001",
@@ -41683,7 +41689,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 22
+      "popularRank": 20
     },
     {
       "id": "EP0700-PPSA02154_00-LITTLENIGHTS2000",
@@ -41695,7 +41701,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 23
+      "popularRank": 21
     },
     {
       "id": "EP3945-PPSA36060_00-0908843281134182",
@@ -41704,6 +41710,30 @@
       "url": "https://store.playstation.com/uk-ua/product/EP3945-PPSA36060_00-0908843281134182",
       "originalPrice": 1199,
       "discountPrice": 1199,
+      "currency": "UAH",
+      "isDeal": false,
+      "isPopular": true,
+      "popularRank": 22
+    },
+    {
+      "id": "EP9000-PPSA01288_00-SACKBOYADVENTURE",
+      "title": "Sackboy: A Big Adventure PS4 & PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1614/e3XoU7P20Mvu3RJy7LGv5Q2p.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP9000-PPSA01288_00-SACKBOYADVENTURE",
+      "originalPrice": 1999,
+      "discountPrice": 1999,
+      "currency": "UAH",
+      "isDeal": false,
+      "isPopular": true,
+      "popularRank": 23
+    },
+    {
+      "id": "EP4389-PPSA26050_00-GOTHIC2CLASSICWW",
+      "title": "Gothic II Complete Classic",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1810/f62b4706316e435ef6ec8abc0476be8545706a669fee85a7.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP4389-PPSA26050_00-GOTHIC2CLASSICWW",
+      "originalPrice": 949,
+      "discountPrice": 949,
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
