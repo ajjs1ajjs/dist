@@ -110,41 +110,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "cdb161ea1053fdb33d0ea28a",
-      "createdAt": "2026-12-05T10:00:31.204Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Infection Free Zone</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>449 грн</s> ➡️ <b>314 грн</b>\n👍 Відгуки: <b>80%</b> (17K)\n\n#pc #steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465460/9e6516d1628f51b26e83e5f11cf25108357996d5/capsule_616x353_alt_assets_4.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/1465460"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_1465460",
-          "entry": {
-            "title": "Infection Free Zone",
-            "price": 314,
-            "percent": 30,
-            "timestamp": "2026-12-05T10:00:31.204Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-05T10:00:36.446Z"
-    },
-    {
       "id": "9baa4464e258a3bbfed5d902",
       "createdAt": "2026-12-05T14:00:31.314Z",
       "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>OxyRail</b>\n🏷️ Знижка: <b>-34%</b>\n💰 Ціна: <s>325 грн</s> ➡️ <b>214 грн</b>\n👍 Відгуки: <b>81%</b> (1.3K)\n\n#pc #steam #знижки",
@@ -2413,6 +2378,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-08T05:00:38.504Z"
+    },
+    {
+      "id": "f087089ec9ba3eb7fb3483a9",
+      "createdAt": "2026-12-08T10:00:36.370Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>WRC 9 FIA World Rally Championship</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>429 грн</s> ➡️ <b>42 грн</b>\n👍 Відгуки: <b>77%</b> (3.9K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1267540"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1267540",
+          "entry": {
+            "title": "WRC 9 FIA World Rally Championship",
+            "price": 42,
+            "percent": 90,
+            "timestamp": "2026-12-08T10:00:36.370Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
