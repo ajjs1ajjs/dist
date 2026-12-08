@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-08T14:00:32.754Z",
+  "lastUpdated": "2026-12-08T15:00:36.845Z",
   "sourceUpdates": {
-    "steam": "2026-12-08T14:00:32.754Z",
-    "playstation": "2026-12-08T14:00:32.754Z"
+    "steam": "2026-12-08T15:00:36.845Z",
+    "playstation": "2026-12-08T15:00:36.845Z"
   },
   "priceHistory": {
     "2600": [
@@ -14694,6 +14694,13 @@
         "currency": "UAH"
       }
     ],
+    "1462810": [
+      {
+        "date": "2026-12-08",
+        "price": 99,
+        "currency": "UAH"
+      }
+    ],
     "1465460": [
       {
         "date": "2026-12-05",
@@ -15641,6 +15648,11 @@
       },
       {
         "date": "2026-12-07",
+        "price": 392,
+        "currency": "UAH"
+      },
+      {
+        "date": "2026-12-08",
         "price": 392,
         "currency": "UAH"
       }
@@ -20822,6 +20834,13 @@
       {
         "date": "2026-11-30",
         "price": 803,
+        "currency": "UAH"
+      }
+    ],
+    "2186680": [
+      {
+        "date": "2026-12-08",
+        "price": 199,
         "currency": "UAH"
       }
     ],
@@ -38608,9 +38627,9 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 1,
-      "reviewCount": 366,
+      "reviewCount": 1066,
       "reviewPercent": 95,
-      "reviewLabel": "дуже схвальні"
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "3240220",
@@ -38658,7 +38677,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 3,
+      "popularRank": 4,
       "reviewCount": 381941,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
@@ -38681,23 +38700,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2958130",
-      "title": "Jurassic World Evolution 3",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/da2df598d115267835fa1a272ef657c4b90e5e8d/capsule_616x353_alt_assets_1.jpg",
-      "originalPrice": 1450,
-      "discountPrice": 725,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2958130",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 6,
-      "reviewCount": 12306,
-      "reviewPercent": 93,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "2668510",
       "title": "Red Dead Redemption",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/8f73dc378141e642d00e40484adde709e0ad33cb/capsule_616x353.jpg?t=1781132266",
@@ -38709,9 +38711,43 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 7,
+      "popularRank": 6,
       "reviewCount": 21691,
       "reviewPercent": 92,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "2958130",
+      "title": "Jurassic World Evolution 3",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/da2df598d115267835fa1a272ef657c4b90e5e8d/capsule_616x353_alt_assets_1.jpg",
+      "originalPrice": 1450,
+      "discountPrice": 725,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2958130",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 8,
+      "reviewCount": 12311,
+      "reviewPercent": 93,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "518790",
+      "title": "theHunter: Call of the Wild™",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/c5010d5fa1cd767d259cdb0674d6a83353da233e/capsule_616x353_alt_assets_12.jpg",
+      "originalPrice": 415,
+      "discountPrice": 62,
+      "discountPercent": 85,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/518790",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 9,
+      "reviewCount": 173356,
+      "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -38726,27 +38762,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 10,
+      "popularRank": 11,
       "reviewCount": 511586,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "518790",
-      "title": "theHunter: Call of the Wild™",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/c5010d5fa1cd767d259cdb0674d6a83353da233e/capsule_616x353_alt_assets_12.jpg",
-      "originalPrice": 415,
-      "discountPrice": 62,
-      "discountPercent": 85,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/518790",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 12,
-      "reviewCount": 173356,
-      "reviewPercent": 89,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "381210",
@@ -38777,7 +38796,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 15,
+      "popularRank": 14,
       "reviewCount": 88889,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
@@ -38862,7 +38881,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 27,
+      "popularRank": 28,
       "reviewCount": 110783,
       "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
@@ -38885,6 +38904,23 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "2399420",
+      "title": "Le Mans Ultimate",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399420/eefeee37cce081143c54630d2b29879499eba20e/capsule_616x353.jpg",
+      "originalPrice": 1450,
+      "discountPrice": 797,
+      "discountPercent": 45,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2399420",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 31,
+      "reviewCount": 16177,
+      "reviewPercent": 79,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
       "id": "1623730",
       "title": "Palworld",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/00d734574d232ce830d00f870f01dc44afd06b8b/capsule_616x353.jpg",
@@ -38896,7 +38932,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 33,
+      "popularRank": 34,
       "reviewCount": 431977,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
@@ -38913,27 +38949,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 34,
+      "popularRank": 35,
       "reviewCount": 69979,
       "reviewPercent": 72,
       "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "602960",
-      "title": "Barotrauma",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/c917f7c22de3b18e5ed284f6aa0cba2dd7c77dfc/capsule_616x353_alt_assets_23.jpg",
-      "originalPrice": 749,
-      "discountPrice": 374,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/602960",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 35,
-      "reviewCount": 63889,
-      "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "251570",
@@ -38953,6 +38972,23 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "602960",
+      "title": "Barotrauma",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/c917f7c22de3b18e5ed284f6aa0cba2dd7c77dfc/capsule_616x353_alt_assets_23.jpg",
+      "originalPrice": 749,
+      "discountPrice": 374,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/602960",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 37,
+      "reviewCount": 63920,
+      "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "221100",
       "title": "DayZ",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/capsule_616x353.jpg",
@@ -38964,7 +39000,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 37,
+      "popularRank": 38,
       "reviewCount": 392110,
       "reviewPercent": 78,
       "reviewLabel": "переважно схвальні"
@@ -38981,7 +39017,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 38,
+      "popularRank": 39,
       "reviewCount": 52497,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
@@ -39078,7 +39114,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 82001,
+      "reviewCount": 82042,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
     },
@@ -39206,7 +39242,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 93021,
+      "reviewCount": 93026,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
     },
@@ -39350,7 +39386,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 79643,
+      "reviewCount": 79666,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
     },
@@ -39403,6 +39439,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "1462810",
+      "title": "WRC 10 FIA World Rally Championship",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462810/capsule_616x353.jpg",
+      "originalPrice": 999,
+      "discountPrice": 99,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1462810",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 2880,
+      "reviewPercent": 74,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
       "id": "493520",
       "title": "GTFO",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493520/1f73e0a96f592c76f7140cce484901cc0baf5eca/capsule_616x353.jpg",
@@ -39416,6 +39468,22 @@
       "isPopular": false,
       "reviewCount": 46579,
       "reviewPercent": 86,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "2186680",
+      "title": "Warhammer 40,000: Rogue Trader",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/517fe4b419448b147b755b19519d47a8e513607f/capsule_616x353.jpg",
+      "originalPrice": 799,
+      "discountPrice": 199,
+      "discountPercent": 75,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2186680",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 35561,
+      "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -39446,7 +39514,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 17764,
+      "reviewCount": 17806,
       "reviewPercent": 91,
       "reviewLabel": "дуже схвальні"
     },
@@ -39638,7 +39706,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 29917,
+      "reviewCount": 29920,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -39723,22 +39791,6 @@
       "reviewCount": 157954,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "312520",
-      "title": "Rain World",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312520/dd842b4664f2ff196084980f4022c0c861930e7e/capsule_616x353.jpg",
-      "originalPrice": 489,
-      "discountPrice": 220,
-      "discountPercent": 55,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/312520",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 48450,
-      "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "2091330",
@@ -39850,7 +39902,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 70887,
+      "reviewCount": 70889,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
@@ -39930,7 +39982,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 15097,
+      "reviewCount": 15103,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
     },
@@ -39946,7 +39998,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 35091,
+      "reviewCount": 35097,
       "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
@@ -40127,22 +40179,6 @@
       "reviewCount": 22969,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "2399420",
-      "title": "Le Mans Ultimate",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399420/eefeee37cce081143c54630d2b29879499eba20e/capsule_616x353.jpg",
-      "originalPrice": 1450,
-      "discountPrice": 797,
-      "discountPercent": 45,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2399420",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 16176,
-      "reviewPercent": 79,
-      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "690830",
@@ -40446,7 +40482,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 67974,
+      "reviewCount": 67981,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -40462,7 +40498,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 3507,
+      "reviewCount": 3512,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
@@ -40512,6 +40548,22 @@
       "isPopular": false,
       "reviewCount": 2122,
       "reviewPercent": 83,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1594320",
+      "title": "Captain of Industry",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/fa45f6e27fa1a01f35f62e7a624051378490c313/capsule_616x353.jpg",
+      "originalPrice": 560,
+      "discountPrice": 392,
+      "discountPercent": 30,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1594320",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 11461,
+      "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -40647,22 +40699,6 @@
       "reviewCount": 3820,
       "reviewPercent": 78,
       "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "1602000",
-      "title": "Hotel Architect",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602000/b60aa032bee824e16650ec6f83c9a4c213becc28/capsule_616x353_alt_assets_10.jpg",
-      "originalPrice": 620,
-      "discountPrice": 434,
-      "discountPercent": 30,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1602000",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 2365,
-      "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "2353060",
