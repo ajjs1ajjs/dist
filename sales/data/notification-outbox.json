@@ -2520,6 +2520,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-08T04:00:40.048Z"
+    },
+    {
+      "id": "eaf8930d358a648ff01c3bc5",
+      "createdAt": "2026-12-08T05:00:29.690Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>The Mortuary Assistant</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>329 грн</s> ➡️ <b>164 грн</b>\n👍 Відгуки: <b>92%</b> (7.4K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295920/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1295920"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_1295920",
+          "entry": {
+            "title": "The Mortuary Assistant",
+            "price": 164,
+            "percent": 50,
+            "timestamp": "2026-12-08T05:00:29.690Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "b9c2d5a39b72c3936ce33279",
+      "createdAt": "2026-12-08T05:00:29.690Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>FRONT MISSION 3: Remake</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>1 109 грн</s> ➡️ <b>665,4 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/0912/e3752299899abda3465522a67139b8f6f894f247b5884468.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP3948-PPSA30599_00-0725921863315265"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EP3948-PPSA30599_00-0725921863315265",
+          "entry": {
+            "title": "FRONT MISSION 3: Remake",
+            "price": 665.4,
+            "percent": 40,
+            "timestamp": "2026-12-08T05:00:29.690Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
