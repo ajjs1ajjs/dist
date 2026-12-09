@@ -2939,6 +2939,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-09T22:08:59.701Z"
+    },
+    {
+      "id": "f1316a5af3a8cf61a43f549d",
+      "createdAt": "2026-12-09T23:00:33.585Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>Poppy Playtime - Chapter 5</b>\n🏷️ Знижка: <b>-25%</b>\n💰 Ціна: <s>429 грн</s> ➡️ <b>321 грн</b>\n👍 Відгуки: <b>80%</b> (8.4K)\n\n#pc #steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4100940/d4f4792907508dd65da0df821257e1e06740d44e/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/4100940"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_dlc_4100940",
+          "entry": {
+            "title": "Poppy Playtime - Chapter 5",
+            "price": 321,
+            "percent": 25,
+            "timestamp": "2026-12-09T23:00:33.585Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
