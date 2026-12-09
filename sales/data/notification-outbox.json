@@ -2447,6 +2447,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-09T02:00:43.201Z"
+    },
+    {
+      "id": "8f58e4b12f2921d1545f1be3",
+      "createdAt": "2026-12-09T03:00:28.556Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Senren＊Banka</b>\n🏷️ Знижка: <b>-49%</b>\n💰 Ціна: <s>429 грн</s> ➡️ <b>218 грн</b>\n👍 Відгуки: <b>98%</b> (34K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144400/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1144400"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_1144400",
+          "entry": {
+            "title": "Senren＊Banka",
+            "price": 218,
+            "percent": 49,
+            "timestamp": "2026-12-09T03:00:28.556Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
