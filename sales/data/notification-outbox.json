@@ -2164,6 +2164,244 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-09T13:00:39.283Z"
+    },
+    {
+      "id": "3d9c8fe3a4d6d4f4434dafc9",
+      "createdAt": "2026-12-09T17:00:32.447Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Resident Evil 4 (2005)</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>649 грн</s> ➡️ <b>162 грн</b>\n👍 Відгуки: <b>94%</b> (80K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/254700"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_254700",
+          "entry": {
+            "title": "Resident Evil 4 (2005)",
+            "price": 162,
+            "percent": 75,
+            "timestamp": "2026-12-09T17:00:32.447Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "fea4ea411f1bd7cfe23ef294",
+      "createdAt": "2026-12-09T17:00:32.447Z",
+      "text": "⭐ <b>НОВИНКА КАТАЛОГУ PS PLUS EXTRA (PS5)!</b>\n\n🎮 <b>Astro Bot</b>\n📅 December 2026\n⭐ Доступно у підписці PS Plus Extra\n<i>Join Astro in a brand-new, supersized space adventure. The PS5 mothership has been wrecked, leaving Astro and the bot crew scattered all over the gal…</i>\n\n#ps5 #psplus #extra",
+      "photoUrl": "https://blog.playstation.com/tachyon/2026/12/4a982bfbdf936406e63590b72d1091563c3872f2.jpeg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🎮 Відкрити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/search/Astro%20Bot"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_extra_astro-bot",
+          "entry": {
+            "title": "Astro Bot",
+            "price": 0,
+            "percent": 0,
+            "timestamp": "2026-12-09T17:00:32.447Z",
+            "type": "ps_extra"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "f017e79cc1cf7d0d80933717",
+      "createdAt": "2026-12-09T17:00:32.447Z",
+      "text": "⭐ <b>НОВИНКА КАТАЛОГУ PS PLUS EXTRA (PS5)!</b>\n\n🎮 <b>Dynasty Warriors: Origins</b>\n📅 December 2026\n⭐ Доступно у підписці PS Plus Extra\n<i>A nameless hero conquers the turbulent Three Kingdoms alongside legendary figures in the latest entry in the Dynasty Warriors series. Play through a…</i>\n\n#ps5 #psplus #extra",
+      "photoUrl": "https://blog.playstation.com/tachyon/2026/12/dcdbe44eb034de4f8ef0064e5fb9ae046d7b427d.jpeg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🎮 Відкрити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/search/Dynasty%20Warriors%3A%20Origins"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_extra_dynasty-warriors-origins",
+          "entry": {
+            "title": "Dynasty Warriors: Origins",
+            "price": 0,
+            "percent": 0,
+            "timestamp": "2026-12-09T17:00:32.447Z",
+            "type": "ps_extra"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "796065419495ae2316b896dc",
+      "createdAt": "2026-12-09T17:00:32.447Z",
+      "text": "⭐ <b>НОВИНКА КАТАЛОГУ PS PLUS EXTRA (PS5)!</b>\n\n🎮 <b>LEGO Party!</b>\n📅 December 2026\n⭐ Доступно у підписці PS Plus Extra\n<i>LEGO Party! is a 4-player party game that’s built different! Bring your friends and enjoy the mayhem in couch multiplayer or with cross-platform onli…</i>\n\n#ps5 #psplus #extra",
+      "photoUrl": "https://blog.playstation.com/tachyon/2026/12/ea90df38d02dc5acc94f6b960f726716b5329e6a.jpeg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🎮 Відкрити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/search/LEGO%20Party!"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_extra_lego-party",
+          "entry": {
+            "title": "LEGO Party!",
+            "price": 0,
+            "percent": 0,
+            "timestamp": "2026-12-09T17:00:32.447Z",
+            "type": "ps_extra"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "bedf32e92167b838e05206d7",
+      "createdAt": "2026-12-09T17:00:32.447Z",
+      "text": "⭐ <b>НОВИНКА КАТАЛОГУ PS PLUS EXTRA (PS5)!</b>\n\n🎮 <b>Marvel Cosmic Invasion</b>\n📅 December 2026\n⭐ Доступно у підписці PS Plus Extra\n<i>After an unprecedented attack is launched across the galaxy, all life hangs in the balance.</i>\n\n#ps5 #psplus #extra",
+      "photoUrl": "https://blog.playstation.com/tachyon/2026/12/d41ae8fcc4f0044ee850b87255fdab143f4ef34c.jpeg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🎮 Відкрити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/search/Marvel%20Cosmic%20Invasion"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_extra_marvel-cosmic-invasion",
+          "entry": {
+            "title": "Marvel Cosmic Invasion",
+            "price": 0,
+            "percent": 0,
+            "timestamp": "2026-12-09T17:00:32.447Z",
+            "type": "ps_extra"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "b62505533a703c2294fdad6b",
+      "createdAt": "2026-12-09T17:00:32.447Z",
+      "text": "⭐ <b>НОВИНКА КАТАЛОГУ PS PLUS EXTRA (PS5)!</b>\n\n🎮 <b>The Alters</b>\n📅 December 2026\n⭐ Доступно у підписці PS Plus Extra\n<i>The Alters is an ambitious sci-fi survival game with a unique twist. You play as Jan Dolski, the lone survivor of a crash-landed expedition on a host…</i>\n\n#ps5 #psplus #extra",
+      "photoUrl": "https://blog.playstation.com/tachyon/2026/12/294605cf0dcdb942f09bf7030177a115ce89b957.jpeg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🎮 Відкрити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/search/The%20Alters"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_extra_the-alters",
+          "entry": {
+            "title": "The Alters",
+            "price": 0,
+            "percent": 0,
+            "timestamp": "2026-12-09T17:00:32.447Z",
+            "type": "ps_extra"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "e9b89c2b67cb1cae6370c5db",
+      "createdAt": "2026-12-09T17:00:32.447Z",
+      "text": "⭐ <b>НОВИНКА КАТАЛОГУ PS PLUS EXTRA (PS5)!</b>\n\n🎮 <b>Tales of the Shire: A The Lord of The Rings Game</b>\n📅 December 2026\n⭐ Доступно у підписці PS Plus Extra\n<i>Create your own Hobbit as you set forth in Bywater. Though not yet established as an official village in Hobbiton, play a part in helping the quaint…</i>\n\n#ps5 #psplus #extra",
+      "photoUrl": "https://blog.playstation.com/tachyon/2026/12/b3a3805a63ee6968297c32e4ecfb9c9249735985.jpeg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🎮 Відкрити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/search/Tales%20of%20the%20Shire%3A%20A%20The%20Lord%20of%20The%20Rings%20Game"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_extra_tales-of-the-shire-a-the-lord-of-the-rings-game",
+          "entry": {
+            "title": "Tales of the Shire: A The Lord of The Rings Game",
+            "price": 0,
+            "percent": 0,
+            "timestamp": "2026-12-09T17:00:32.447Z",
+            "type": "ps_extra"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
