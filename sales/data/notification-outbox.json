@@ -147,41 +147,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "24631c939e347fcc96d7a223",
-      "createdAt": "2026-12-06T17:00:35.651Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Castlevania: Lords of Shadow 2</b>\n🏷️ Знижка: <b>-80%</b>\n💰 Ціна: <s>479 грн</s> ➡️ <b>95 грн</b>\n👍 Відгуки: <b>84%</b> (4.9K)\n\n#pc #steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239250/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/239250"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_239250",
-          "entry": {
-            "title": "Castlevania: Lords of Shadow 2",
-            "price": 95,
-            "percent": 80,
-            "timestamp": "2026-12-06T17:00:35.651Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-06T17:00:40.788Z"
-    },
-    {
       "id": "d66bc0ac0483c982deff12e0",
       "createdAt": "2026-12-06T20:00:33.555Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Buckshot Roulette</b>\n🏷️ Знижка: <b>-51%</b>\n💰 Ціна: <s>59 грн</s> ➡️ <b>29 грн</b>\n👍 Відгуки: <b>95%</b> (114K)\n\n#pc #steam #знижки #хіт",
@@ -2409,6 +2374,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-09T17:01:07.800Z"
+    },
+    {
+      "id": "529fc0560df9726f62089a39",
+      "createdAt": "2026-12-09T18:00:33.729Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Resident Evil</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>649 грн</s> ➡️ <b>162 грн</b>\n👍 Відгуки: <b>92%</b> (28K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/304240"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_304240",
+          "entry": {
+            "title": "Resident Evil",
+            "price": 162,
+            "percent": 75,
+            "timestamp": "2026-12-09T18:00:33.729Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "d41ccae612f56a62c66569ac",
+      "createdAt": "2026-12-09T18:00:33.729Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>STAR WARS: Galactic Racer™</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>1 854 грн</s> ➡️ <b>1 297 грн</b>\n👍 Відгуки: <b>87%</b> (9.3K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/bdd1adf45b0afc6b0ca99227520e208d453430cf/capsule_616x353_alt_assets_0.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/4078430"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_4078430",
+          "entry": {
+            "title": "STAR WARS: Galactic Racer™",
+            "price": 1297,
+            "percent": 30,
+            "timestamp": "2026-12-09T18:00:33.729Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
