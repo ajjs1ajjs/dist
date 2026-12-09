@@ -2903,6 +2903,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-09T22:00:55.502Z"
+    },
+    {
+      "id": "065d9ad98a71b7089617eb76",
+      "createdAt": "2026-12-09T22:08:54.662Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>The Riftbreaker</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>150 грн</b>\n👍 Відгуки: <b>90%</b> (22K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780310/911de42966618e21ec3f43276f5fd9cce9e87d99/capsule_616x353_alt_assets_7.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/780310"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_780310",
+          "entry": {
+            "title": "The Riftbreaker",
+            "price": 150,
+            "percent": 75,
+            "timestamp": "2026-12-09T22:08:54.662Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
