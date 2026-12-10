@@ -3710,6 +3710,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-10T16:00:43.946Z"
+    },
+    {
+      "id": "2b0aa2398b4b5b06b0f0341c",
+      "createdAt": "2026-12-10T18:00:30.536Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Golf With Your Friends</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>229 грн</s> ➡️ <b>22 грн</b>\n👍 Відгуки: <b>88%</b> (51K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431240/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/431240"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_431240",
+          "entry": {
+            "title": "Golf With Your Friends",
+            "price": 22,
+            "percent": 90,
+            "timestamp": "2026-12-10T18:00:30.536Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "d7e66ee1693ec3b29fa29b40",
+      "createdAt": "2026-12-10T18:00:30.536Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Mount &amp; Blade II: Bannerlord</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>849 грн</s> ➡️ <b>339 грн</b>\n👍 Відгуки: <b>87%</b> (235K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/261550"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_261550",
+          "entry": {
+            "title": "Mount & Blade II: Bannerlord",
+            "price": 339,
+            "percent": 60,
+            "timestamp": "2026-12-10T18:00:30.536Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
