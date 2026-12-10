@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-10T20:00:40.842Z",
+  "lastUpdated": "2026-12-10T21:00:33.967Z",
   "sourceUpdates": {
-    "steam": "2026-12-10T20:00:40.842Z",
-    "playstation": "2026-12-10T20:00:40.842Z"
+    "steam": "2026-12-10T21:00:33.967Z",
+    "playstation": "2026-12-10T21:00:33.967Z"
   },
   "priceHistory": {
     "2600": [
@@ -133,6 +133,13 @@
       {
         "date": "2026-11-20",
         "price": 424,
+        "currency": "UAH"
+      }
+    ],
+    "8850": [
+      {
+        "date": "2026-12-10",
+        "price": 29,
         "currency": "UAH"
       }
     ],
@@ -2705,6 +2712,13 @@
       {
         "date": "2026-12-03",
         "price": 52,
+        "currency": "UAH"
+      }
+    ],
+    "289650": [
+      {
+        "date": "2026-12-10",
+        "price": 114,
         "currency": "UAH"
       }
     ],
@@ -20267,6 +20281,13 @@
         "currency": "UAH"
       }
     ],
+    "1984270": [
+      {
+        "date": "2026-12-10",
+        "price": 999,
+        "currency": "UAH"
+      }
+    ],
     "1985810": [
       {
         "date": "2026-11-17",
@@ -27059,6 +27080,13 @@
         "currency": "UAH"
       }
     ],
+    "2828020": [
+      {
+        "date": "2026-12-10",
+        "price": 599,
+        "currency": "UAH"
+      }
+    ],
     "2830030": [
       {
         "date": "2026-11-14",
@@ -28528,6 +28556,13 @@
       {
         "date": "2026-11-16",
         "price": 139,
+        "currency": "UAH"
+      }
+    ],
+    "3035570": [
+      {
+        "date": "2026-12-10",
+        "price": 326,
         "currency": "UAH"
       }
     ],
@@ -41568,7 +41603,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 3,
-      "reviewCount": 167843,
+      "reviewCount": 167864,
       "reviewPercent": 79,
       "reviewLabel": "переважно схвальні"
     },
@@ -41585,7 +41620,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 3,
-      "reviewCount": 20072,
+      "reviewCount": 21496,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -41607,20 +41642,37 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "108600",
-      "title": "Project Zomboid",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/capsule_616x353.jpg?t=1794338497",
-      "originalPrice": 530,
-      "discountPrice": 318,
-      "discountPercent": 40,
+      "id": "2828020",
+      "title": "Citystate Metropolis",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/096712a11dc4bfe1dd600242f0b640813d6ad1bf/capsule_616x353.jpg?t=1796920160",
+      "originalPrice": 599,
+      "discountPrice": 599,
+      "discountPercent": 0,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/108600",
+      "url": "https://store.steampowered.com/app/2828020",
+      "isSpecial": false,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 7,
+      "reviewCount": 114,
+      "reviewPercent": 86,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "3065800",
+      "title": "Marathon",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/428cf02ab41c1fb89ff3cb1d4fd20df5f7bb8fda/capsule_616x353.jpg",
+      "originalPrice": 1149,
+      "discountPrice": 574,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3065800",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
       "popularRank": 8,
-      "reviewCount": 382320,
-      "reviewPercent": 94,
+      "reviewCount": 47382,
+      "reviewPercent": 82,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -41641,20 +41693,20 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "3065800",
-      "title": "Marathon",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/428cf02ab41c1fb89ff3cb1d4fd20df5f7bb8fda/capsule_616x353.jpg",
-      "originalPrice": 1149,
-      "discountPrice": 574,
-      "discountPercent": 50,
+      "id": "108600",
+      "title": "Project Zomboid",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/capsule_616x353.jpg?t=1794338497",
+      "originalPrice": 530,
+      "discountPrice": 318,
+      "discountPercent": 40,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3065800",
+      "url": "https://store.steampowered.com/app/108600",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
       "popularRank": 9,
-      "reviewCount": 47382,
-      "reviewPercent": 82,
+      "reviewCount": 382320,
+      "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -41670,7 +41722,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 10,
-      "reviewCount": 2333,
+      "reviewCount": 2344,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
@@ -41686,26 +41738,9 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 12,
+      "popularRank": 11,
       "reviewCount": 35661,
       "reviewPercent": 87,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "1030300",
-      "title": "Hollow Knight: Silksong",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/eb4f42b7595ecf3b9c9131aaadec283158c1019e/capsule_616x353.jpg",
-      "originalPrice": 415,
-      "discountPrice": 311,
-      "discountPercent": 25,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1030300",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 13,
-      "reviewCount": 403869,
-      "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -41720,10 +41755,44 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 14,
-      "reviewCount": 120160,
+      "popularRank": 13,
+      "reviewCount": 120200,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "1030300",
+      "title": "Hollow Knight: Silksong",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/eb4f42b7595ecf3b9c9131aaadec283158c1019e/capsule_616x353.jpg",
+      "originalPrice": 415,
+      "discountPrice": 311,
+      "discountPercent": 25,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1030300",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 14,
+      "reviewCount": 403869,
+      "reviewPercent": 89,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "252490",
+      "title": "Rust",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/c05e66e166b0fc5fc2a06711d7bfa1b4cb2f45f6/capsule_616x353.jpg",
+      "originalPrice": 890,
+      "discountPrice": 445,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/252490",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 15,
+      "reviewCount": 1188508,
+      "reviewPercent": 86,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "3008130",
@@ -41737,7 +41806,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 15,
+      "popularRank": 16,
       "reviewCount": 62500,
       "reviewPercent": 86,
       "reviewLabel": "дуже схвальні"
@@ -41754,26 +41823,9 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 16,
+      "popularRank": 17,
       "reviewCount": 41746,
       "reviewPercent": 90,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "252490",
-      "title": "Rust",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/c05e66e166b0fc5fc2a06711d7bfa1b4cb2f45f6/capsule_616x353.jpg",
-      "originalPrice": 890,
-      "discountPrice": 445,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/252490",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 17,
-      "reviewCount": 1188508,
-      "reviewPercent": 86,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -41789,7 +41841,24 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 18,
-      "reviewCount": 21751,
+      "reviewCount": 21776,
+      "reviewPercent": 92,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "996580",
+      "title": "Spyro™ Reignited Trilogy",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/capsule_616x353.jpg?t=1781038162",
+      "originalPrice": 1699,
+      "discountPrice": 169,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/996580",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 19,
+      "reviewCount": 14371,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
@@ -41805,7 +41874,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 20,
+      "popularRank": 22,
       "reviewCount": 12376,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
@@ -41822,7 +41891,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 21,
+      "popularRank": 24,
       "reviewCount": 173521,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
@@ -41839,44 +41908,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 23,
+      "popularRank": 26,
       "reviewCount": 70978,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "1527950",
-      "title": "Wartales",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/e348c29c95a8c7785d7785915a34547b41adb839/capsule_616x353_alt_assets_11.jpg",
-      "originalPrice": 628,
-      "discountPrice": 175,
-      "discountPercent": 72,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1527950",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 25,
-      "reviewCount": 32842,
-      "reviewPercent": 85,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "594650",
-      "title": "Hunt: Showdown 1896",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/19f013e9da04c72fc9a01de29396c82a6a17dda8/capsule_616x353_alt_assets_30.jpg",
-      "originalPrice": 539,
-      "discountPrice": 215,
-      "discountPercent": 60,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/594650",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 27,
-      "reviewCount": 216938,
-      "reviewPercent": 74,
-      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "367520",
@@ -41896,6 +41931,40 @@
       "reviewLabel": "виключно схвальні"
     },
     {
+      "id": "594650",
+      "title": "Hunt: Showdown 1896",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/19f013e9da04c72fc9a01de29396c82a6a17dda8/capsule_616x353_alt_assets_30.jpg",
+      "originalPrice": 539,
+      "discountPrice": 215,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/594650",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 29,
+      "reviewCount": 216938,
+      "reviewPercent": 74,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "1527950",
+      "title": "Wartales",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/e348c29c95a8c7785d7785915a34547b41adb839/capsule_616x353_alt_assets_11.jpg",
+      "originalPrice": 628,
+      "discountPrice": 175,
+      "discountPercent": 72,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1527950",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 30,
+      "reviewCount": 32842,
+      "reviewPercent": 85,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "1304930",
       "title": "The Outlast Trials",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/9afe0aa92776b8783281844a7089b20c7757f666/capsule_616x353_alt_assets_5.jpg",
@@ -41907,8 +41976,42 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 29,
+      "popularRank": 32,
       "reviewCount": 107781,
+      "reviewPercent": 92,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "2208920",
+      "title": "Assassin's Creed Valhalla",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_616x353.jpg",
+      "originalPrice": 915,
+      "discountPrice": 91,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2208920",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 33,
+      "reviewCount": 42542,
+      "reviewPercent": 70,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "361420",
+      "title": "ASTRONEER",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/4b8222a2811a517ba750e0515a1f3c15f2945223/capsule_616x353.jpg?t=1796921950",
+      "originalPrice": 600,
+      "discountPrice": 60,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/361420",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 34,
+      "reviewCount": 119745,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
@@ -41924,9 +42027,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 32,
+      "popularRank": 35,
       "reviewCount": 324810,
       "reviewPercent": 84,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "2288340",
+      "title": "ACE COMBAT 8: WINGS OF THEVE",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/3bd993fa9f94ebd60c1b05dd61a4315cde829830/capsule_616x353.jpg",
+      "originalPrice": 1999,
+      "discountPrice": 1399,
+      "discountPercent": 30,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2288340",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 36,
+      "reviewCount": 25456,
+      "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -41941,27 +42061,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 33,
+      "popularRank": 37,
       "reviewCount": 79722,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "4078430",
-      "title": "STAR WARS: Galactic Racer™",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/bdd1adf45b0afc6b0ca99227520e208d453430cf/capsule_616x353_alt_assets_0.jpg",
-      "originalPrice": 1854,
-      "discountPrice": 1297,
-      "discountPercent": 30,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/4078430",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 36,
-      "reviewCount": 9278,
-      "reviewPercent": 87,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "2050650",
@@ -41975,7 +42078,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 38,
+      "popularRank": 39,
       "reviewCount": 197831,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
@@ -41992,7 +42095,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 39,
+      "popularRank": 40,
       "reviewCount": 110844,
       "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
@@ -42012,22 +42115,6 @@
       "reviewCount": 378764,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "361420",
-      "title": "ASTRONEER",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/4b8222a2811a517ba750e0515a1f3c15f2945223/capsule_616x353.jpg",
-      "originalPrice": 600,
-      "discountPrice": 60,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/361420",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 119745,
-      "reviewPercent": 92,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "613100",
@@ -42073,7 +42160,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 61958,
+      "reviewCount": 61970,
       "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
@@ -42089,7 +42176,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 315686,
+      "reviewCount": 315696,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
@@ -42110,22 +42197,6 @@
       "reviewLabel": "виключно схвальні"
     },
     {
-      "id": "433340",
-      "title": "Slime Rancher",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/capsule_616x353.jpg",
-      "originalPrice": 399,
-      "discountPrice": 79,
-      "discountPercent": 80,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/433340",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 141451,
-      "reviewPercent": 98,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "1282100",
       "title": "REMNANT II®",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/capsule_616x353.jpg",
@@ -42142,22 +42213,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "996580",
-      "title": "Spyro™ Reignited Trilogy",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/capsule_616x353.jpg?t=1781038162",
-      "originalPrice": 1699,
-      "discountPrice": 169,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/996580",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 14371,
-      "reviewPercent": 92,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "582160",
       "title": "Assassin's Creed® Origins",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582160/capsule_616x353.jpg",
@@ -42171,6 +42226,22 @@
       "isPopular": false,
       "reviewCount": 121386,
       "reviewPercent": 85,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "8850",
+      "title": "BioShock® 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/capsule_616x353.jpg",
+      "originalPrice": 289,
+      "discountPrice": 29,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/8850",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 11555,
+      "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -42204,22 +42275,6 @@
       "reviewCount": 194117,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "2208920",
-      "title": "Assassin's Creed Valhalla",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_616x353.jpg",
-      "originalPrice": 915,
-      "discountPrice": 91,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2208920",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 42542,
-      "reviewPercent": 70,
-      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "1092790",
@@ -42430,6 +42485,22 @@
       "reviewLabel": "виключно схвальні"
     },
     {
+      "id": "2073250",
+      "title": "Rift of the NecroDancer",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073250/a34f0fc2cf69f88d7f4f3d97c872cc6e49c5a730/capsule_616x353_alt_assets_15.jpg",
+      "originalPrice": 415,
+      "discountPrice": 83,
+      "discountPercent": 80,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2073250",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 6367,
+      "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "21690",
       "title": "Resident Evil 5",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/capsule_616x353.jpg",
@@ -42526,6 +42597,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "289650",
+      "title": "Assassin's Creed® Unity",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289650/capsule_616x353.jpg",
+      "originalPrice": 459,
+      "discountPrice": 114,
+      "discountPercent": 75,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/289650",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 80301,
+      "reviewPercent": 77,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
       "id": "359320",
       "title": "Elite Dangerous",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359320/capsule_616x353.jpg",
@@ -42540,22 +42627,6 @@
       "reviewCount": 83318,
       "reviewPercent": 76,
       "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "1096530",
-      "title": "Solasta: Crown of the Magister",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096530/6ffcfa1c834ce810d16e71af12f90ea10b9f7a2f/capsule_616x353.jpg",
-      "originalPrice": 600,
-      "discountPrice": 150,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1096530",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 20099,
-      "reviewPercent": 86,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "221040",
@@ -42754,22 +42825,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2272250",
-      "title": "Forgive Me Father 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272250/capsule_616x353.jpg",
-      "originalPrice": 530,
-      "discountPrice": 132,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2272250",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 1585,
-      "reviewPercent": 81,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "2688950",
       "title": "Planet Coaster 2",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/893cd3f2d35de95b2620864474a8d1e4e9f33e43/capsule_616x353_alt_assets_5.jpg",
@@ -42781,8 +42836,24 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 13757,
+      "reviewCount": 13758,
       "reviewPercent": 74,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "3035570",
+      "title": "Assassin's Creed Mirage",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3035570/15583e1c0a34e5858cffed256ef8d3b372374d9d/capsule_616x353.jpg",
+      "originalPrice": 1089,
+      "discountPrice": 326,
+      "discountPercent": 70,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3035570",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 12256,
+      "reviewPercent": 75,
       "reviewLabel": "переважно схвальні"
     },
     {
@@ -42916,22 +42987,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2138720",
-      "title": "REMATCH",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138720/fafb8208ecb35de4409a884bb76a0fd3263932c5/capsule_616x353.jpg",
-      "originalPrice": 680,
-      "discountPrice": 272,
-      "discountPercent": 60,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2138720",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 43921,
-      "reviewPercent": 71,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "1888160",
       "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/capsule_616x353.jpg",
@@ -42975,7 +43030,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 276849,
+      "reviewCount": 276850,
       "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
@@ -43092,6 +43147,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "1984270",
+      "title": "Digimon Story Time Stranger",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/86a9e0f67df177da7f74a01ad51a086c1b9ae3e0/capsule_616x353.jpg",
+      "originalPrice": 1999,
+      "discountPrice": 999,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1984270",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 16280,
+      "reviewPercent": 89,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "3241660",
       "title": "R.E.P.O.",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/cfdf923008ab562b6cef6cec0e008e6965a98565/capsule_616x353_alt_assets_3.jpg",
@@ -43183,7 +43254,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 79135,
+      "reviewCount": 79140,
       "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
     },
@@ -43215,7 +43286,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 689554,
+      "reviewCount": 689559,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -43231,7 +43302,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 432040,
+      "reviewCount": 432108,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -43263,7 +43334,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 240330,
+      "reviewCount": 240365,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
     },
@@ -43409,7 +43480,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 142956,
+      "reviewCount": 142966,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
@@ -43498,22 +43569,6 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "3556750",
-      "title": "Warhammer 40,000: Dawn of War - Definitive Edition",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3556750/407acf5d4854463d73d969b2ec29ff37cc6aa705/capsule_616x353.jpg",
-      "originalPrice": 579,
-      "discountPrice": 376,
-      "discountPercent": 35,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3556750",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 13029,
-      "reviewPercent": 86,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "2124120",
       "title": "SULFUR",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124120/add4189f7072b5de676de00e9876c94c8e04807b/capsule_616x353_alt_assets_10.jpg",
@@ -43562,22 +43617,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2288340",
-      "title": "ACE COMBAT 8: WINGS OF THEVE",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/3bd993fa9f94ebd60c1b05dd61a4315cde829830/capsule_616x353.jpg",
-      "originalPrice": 1999,
-      "discountPrice": 1399,
-      "discountPercent": 30,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2288340",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 25456,
-      "reviewPercent": 88,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "2103140",
       "title": "Magicraft",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103140/58ec3f11485f5f1116676a4bc0462e980ec131b1/capsule_616x353.jpg",
@@ -43589,7 +43628,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 15351,
+      "reviewCount": 15353,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
@@ -43705,6 +43744,22 @@
       "isPopular": false,
       "reviewCount": 11259,
       "reviewPercent": 86,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "4078430",
+      "title": "STAR WARS: Galactic Racer™",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/bdd1adf45b0afc6b0ca99227520e208d453430cf/capsule_616x353_alt_assets_0.jpg",
+      "originalPrice": 1854,
+      "discountPrice": 1297,
+      "discountPercent": 30,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/4078430",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 9278,
+      "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -44917,13 +44972,6 @@
     }
   ],
   "notifiedHistory": {
-    "steam_discount_227300": {
-      "title": "Euro Truck Simulator 2",
-      "price": 100,
-      "percent": 75,
-      "timestamp": "2026-11-10T21:00:33.380Z",
-      "type": "discount"
-    },
     "steam_discount_266410": {
       "title": "iRacing",
       "price": 103,
