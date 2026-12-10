@@ -3675,6 +3675,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-10T15:00:35.327Z"
+    },
+    {
+      "id": "119452f1e1b0627efffbc3ac",
+      "createdAt": "2026-12-10T16:00:37.210Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>How to Fish</b>\n🏷️ Знижка: <b>-38%</b>\n💰 Ціна: <s>159 грн</s> ➡️ <b>98 грн</b>\n👍 Відгуки: <b>95%</b> (102K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/c5ccd85d2910a21019adb2581011ac186741d030/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/4001890"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_4001890",
+          "entry": {
+            "title": "How to Fish",
+            "price": 98,
+            "percent": 38,
+            "timestamp": "2026-12-10T16:00:37.210Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
