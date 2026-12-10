@@ -147,41 +147,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "d95dae8603b33e18dff4fbcc",
-      "createdAt": "2026-12-07T06:00:35.808Z",
-      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>theHunter: Call of the Wild™ - Silver Ridge Peaks</b>\n🏷️ Знижка: <b>-55%</b>\n💰 Ціна: <s>187 грн</s> ➡️ <b>84 грн</b>\n👍 Відгуки: <b>73%</b> (833)\n\n#pc #steam #dlc #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1316840/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити DLC в Steam",
-              "url": "https://store.steampowered.com/app/1316840"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_dlc_1316840",
-          "entry": {
-            "title": "theHunter: Call of the Wild™ - Silver Ridge Peaks",
-            "price": 84,
-            "percent": 55,
-            "timestamp": "2026-12-07T06:00:35.808Z",
-            "type": "dlc"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-07T06:00:43.204Z"
-    },
-    {
       "id": "38d5eee00376cfaffeef2882",
       "createdAt": "2026-12-07T13:00:36.528Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Green Hell</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>329 грн</s> ➡️ <b>32 грн</b>\n👍 Відгуки: <b>84%</b> (82K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки #хіт",
@@ -2975,6 +2940,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-10T03:00:35.545Z"
+    },
+    {
+      "id": "fa69519e2d8f832060d3ffb8",
+      "createdAt": "2026-12-10T06:00:36.365Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Mini Motorways</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>169 грн</s> ➡️ <b>118 грн</b>\n👍 Відгуки: <b>96%</b> (24K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127500/659e88e7d97fa65fa00c3da4c5b0cf3f86d7d1f0/capsule_616x353_alt_assets_5.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1127500"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1127500",
+          "entry": {
+            "title": "Mini Motorways",
+            "price": 118,
+            "percent": 30,
+            "timestamp": "2026-12-10T06:00:36.365Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
