@@ -2975,6 +2975,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-10T06:00:41.061Z"
+    },
+    {
+      "id": "513378aaa8507a3733637819",
+      "createdAt": "2026-12-10T07:00:28.288Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Forgive Me Father 2</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>530 грн</s> ➡️ <b>132 грн</b>\n👍 Відгуки: <b>81%</b> (1.6K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272250/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2272250"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2272250",
+          "entry": {
+            "title": "Forgive Me Father 2",
+            "price": 132,
+            "percent": 75,
+            "timestamp": "2026-12-10T07:00:28.288Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
