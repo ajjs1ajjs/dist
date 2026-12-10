@@ -147,42 +147,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "8ca5cf8b5247a50e121c7508",
-      "createdAt": "2026-12-07T02:00:33.855Z",
-      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Lost Eidolons</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>1 049 грн</s> ➡️ <b>419,6 грн</b>\n\n#ps5 #знижки",
-      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/2713/29f05137fbca74c5d5f3c1b2754baf2294f86d0401c3acd3.png",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в PS Store",
-              "url": "https://store.playstation.com/uk-ua/product/EP1302-PPSA15634_00-0412556424625266"
-            },
-            {
-              "text": "🌐 PS5 знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "ps_deal_EP1302-PPSA15634_00-0412556424625266",
-          "entry": {
-            "title": "Lost Eidolons",
-            "price": 419.6,
-            "percent": 60,
-            "timestamp": "2026-12-07T02:00:33.855Z",
-            "type": "ps_deal"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-07T02:00:38.115Z"
-    },
-    {
       "id": "bb97fa2b54302435b616d378",
       "createdAt": "2026-12-07T03:00:37.496Z",
       "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Tokyo Xtreme Racer</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>1 699 грн</s> ➡️ <b>1 019,4 грн</b>\n\n#ps5 #знижки",
@@ -3047,6 +3011,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-10T02:00:36.496Z"
+    },
+    {
+      "id": "ea888a943cbbc6f2bec8b3ad",
+      "createdAt": "2026-12-10T03:00:29.611Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>东方夜雀食堂 - Touhou Mystia&#39;s Izakaya</b>\n🏷️ Знижка: <b>-48%</b>\n💰 Ціна: <s>247 грн</s> ➡️ <b>128 грн</b>\n👍 Відгуки: <b>98%</b> (30K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584090/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1584090"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_1584090",
+          "entry": {
+            "title": "东方夜雀食堂 - Touhou Mystia's Izakaya",
+            "price": 128,
+            "percent": 48,
+            "timestamp": "2026-12-10T03:00:29.611Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
