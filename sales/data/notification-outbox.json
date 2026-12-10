@@ -3150,6 +3150,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-10T11:00:41.456Z"
+    },
+    {
+      "id": "ad9297b9aed2fa1bc2ebaf4e",
+      "createdAt": "2026-12-10T12:00:44.023Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>Dying Light: The Following</b>\n🏷️ Знижка: <b>-80%</b>\n💰 Ціна: <s>229 грн</s> ➡️ <b>45 грн</b>\n👍 Відгуки: <b>78%</b> (4.9K)\n\n#pc #steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/325724/54f879f10d7c2c553228aa38c098df215b7820f6/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/325724"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_dlc_325724",
+          "entry": {
+            "title": "Dying Light: The Following",
+            "price": 45,
+            "percent": 80,
+            "timestamp": "2026-12-10T12:00:44.023Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "fcf6fa4f8a3dbb8f320cda3c",
+      "createdAt": "2026-12-10T12:00:44.023Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>ASTRO BOT</b>\n🏷️ Знижка: <b>-29%</b>\n💰 Ціна: <s>1 999 грн</s> ➡️ <b>1 419,29 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/80ecf657918558eeef8da3ee4cef326e4517d34e6c69d950.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP9000-PPSA21567_00-0000000000000000"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_EP9000-PPSA21567_00-0000000000000000",
+          "entry": {
+            "title": "ASTRO BOT",
+            "price": 1419.29,
+            "percent": 29,
+            "timestamp": "2026-12-10T12:00:44.023Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
