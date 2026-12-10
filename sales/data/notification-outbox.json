@@ -147,42 +147,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "683013824288bb1c0948469f",
-      "createdAt": "2026-12-07T01:00:34.485Z",
-      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>theHunter: Call of the Wild™ - Sundarpatan Nepal Hunting Reserve</b>\n🏷️ Знижка: <b>-57%</b>\n💰 Ціна: <s>265 грн</s> ➡️ <b>113 грн</b>\n👍 Відгуки: <b>71%</b> (489)\n\n#pc #steam #dlc #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2869680/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити DLC в Steam",
-              "url": "https://store.steampowered.com/app/2869680"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_dlc_2869680",
-          "entry": {
-            "title": "theHunter: Call of the Wild™ - Sundarpatan Nepal Hunting Reserve",
-            "price": 113,
-            "percent": 57,
-            "timestamp": "2026-12-07T01:00:34.485Z",
-            "type": "dlc"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-07T01:00:40.786Z"
-    },
-    {
       "id": "8ca5cf8b5247a50e121c7508",
       "createdAt": "2026-12-07T02:00:33.855Z",
       "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Lost Eidolons</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>1 049 грн</s> ➡️ <b>419,6 грн</b>\n\n#ps5 #знижки",
@@ -3047,6 +3011,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-10T00:00:44.956Z"
+    },
+    {
+      "id": "72a76adc3d7dcb5d9c2140df",
+      "createdAt": "2026-12-10T02:00:30.947Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Screamer</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>1 699 грн</s> ➡️ <b>679 грн</b>\n👍 Відгуки: <b>80%</b> (1.2K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814990/84886d75ecbd36e4cc5be2140dce0182f5b274b4/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2814990"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_2814990",
+          "entry": {
+            "title": "Screamer",
+            "price": 679,
+            "percent": 60,
+            "timestamp": "2026-12-10T02:00:30.947Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
