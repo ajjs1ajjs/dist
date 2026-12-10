@@ -3080,6 +3080,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-10T09:00:41.664Z"
+    },
+    {
+      "id": "0e1d159b6abe821fd7e19b65",
+      "createdAt": "2026-12-10T11:00:31.911Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Touhou Danmaku Kagura Phantasia Lost</b>\n🏷️ Знижка: <b>-70%</b>\n💰 Ціна: <s>415 грн</s> ➡️ <b>124 грн</b>\n👍 Відгуки: <b>82%</b> (2.3K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2190220/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2190220"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2190220",
+          "entry": {
+            "title": "Touhou Danmaku Kagura Phantasia Lost",
+            "price": 124,
+            "percent": 70,
+            "timestamp": "2026-12-10T11:00:31.911Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "62f4376ff63f81b3fbf2a051",
+      "createdAt": "2026-12-10T11:00:31.911Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Fantasy Maiden Wars - DREAM OF THE STRAY DREAMER -</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>700 грн</s> ➡️ <b>490 грн</b>\n👍 Відгуки: <b>98%</b> (692)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3575980/85203b3447d733bbfe8efd21d9dad0a04f91bbd0/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/3575980"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_3575980",
+          "entry": {
+            "title": "Fantasy Maiden Wars - DREAM OF THE STRAY DREAMER -",
+            "price": 490,
+            "percent": 30,
+            "timestamp": "2026-12-10T11:00:31.911Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
