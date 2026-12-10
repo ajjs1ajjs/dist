@@ -3010,6 +3010,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-10T07:00:32.783Z"
+    },
+    {
+      "id": "e17af050a0f639c2874fef6d",
+      "createdAt": "2026-12-10T09:00:32.204Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Lake</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>279 грн</s> ➡️ <b>69 грн</b>\n👍 Відгуки: <b>87%</b> (4.6K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118240/4e8c7e341ecf5ee1f58464786cd96c827d74f1ca/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1118240"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1118240",
+          "entry": {
+            "title": "Lake",
+            "price": 69,
+            "percent": 75,
+            "timestamp": "2026-12-10T09:00:32.204Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "aa1c334eea1c77f109dc780f",
+      "createdAt": "2026-12-10T09:00:32.204Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Magicraft</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>340 грн</s> ➡️ <b>238 грн</b>\n👍 Відгуки: <b>92%</b> (15K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103140/58ec3f11485f5f1116676a4bc0462e980ec131b1/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2103140"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2103140",
+          "entry": {
+            "title": "Magicraft",
+            "price": 238,
+            "percent": 30,
+            "timestamp": "2026-12-10T09:00:32.204Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
