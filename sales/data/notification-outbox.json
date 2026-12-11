@@ -4463,6 +4463,108 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-11T08:00:36.942Z"
+    },
+    {
+      "id": "97b88966b344799c48281418",
+      "createdAt": "2026-12-11T09:00:32.551Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Overcooked</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>259 грн</s> ➡️ <b>25 грн</b>\n👍 Відгуки: <b>89%</b> (14K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/448510/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/448510"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_448510",
+          "entry": {
+            "title": "Overcooked",
+            "price": 25,
+            "percent": 90,
+            "timestamp": "2026-12-11T09:00:32.551Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "2ffccc6767b39ea271ab6dac",
+      "createdAt": "2026-12-11T09:00:32.551Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Remnant: From the Ashes</b>\n🏷️ Знижка: <b>-80%</b>\n💰 Ціна: <s>479 грн</s> ➡️ <b>95 грн</b>\n👍 Відгуки: <b>84%</b> (48K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617290/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/617290"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_617290",
+          "entry": {
+            "title": "Remnant: From the Ashes",
+            "price": 95,
+            "percent": 80,
+            "timestamp": "2026-12-11T09:00:32.551Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "c3b56ab42dd7b45910095c87",
+      "createdAt": "2026-12-11T09:00:32.551Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Assassin&#39;s Creed® Revelations</b>\n🏷️ Знижка: <b>-70%</b>\n💰 Ціна: <s>225 грн</s> ➡️ <b>67 грн</b>\n👍 Відгуки: <b>83%</b> (20K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/201870/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/201870"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_201870",
+          "entry": {
+            "title": "Assassin's Creed® Revelations",
+            "price": 67,
+            "percent": 70,
+            "timestamp": "2026-12-11T09:00:32.551Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
