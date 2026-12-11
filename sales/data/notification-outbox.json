@@ -4393,6 +4393,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-11T06:00:42.363Z"
+    },
+    {
+      "id": "031570485a94d1d5f36b1e4d",
+      "createdAt": "2026-12-11T07:00:29.986Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Assassin’s Creed® Brotherhood</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>360 грн</s> ➡️ <b>90 грн</b>\n👍 Відгуки: <b>87%</b> (26K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/48190/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/48190"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_48190",
+          "entry": {
+            "title": "Assassin’s Creed® Brotherhood",
+            "price": 90,
+            "percent": 75,
+            "timestamp": "2026-12-11T07:00:29.986Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
