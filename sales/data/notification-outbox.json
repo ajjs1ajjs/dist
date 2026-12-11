@@ -4358,6 +4358,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-11T04:00:44.174Z"
+    },
+    {
+      "id": "9456ad4d6164c2e397ba852e",
+      "createdAt": "2026-12-11T06:00:36.949Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Assassin&#39;s Creed 2</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>150 грн</s> ➡️ <b>37 грн</b>\n👍 Відгуки: <b>89%</b> (59K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/33230/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/33230"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_33230",
+          "entry": {
+            "title": "Assassin's Creed 2",
+            "price": 37,
+            "percent": 75,
+            "timestamp": "2026-12-11T06:00:36.949Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
