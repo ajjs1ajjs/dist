@@ -4533,6 +4533,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-11T09:00:46.327Z"
+    },
+    {
+      "id": "9e978bfaa5dcd8ce86ec0087",
+      "createdAt": "2026-12-11T12:00:34.790Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Tokyo Xtreme Racer</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>1 299 грн</s> ➡️ <b>779 грн</b>\n👍 Відгуки: <b>93%</b> (16K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2634950/76019dedc6d44fcf77f59fe57db6415c0c8daf46/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2634950"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2634950",
+          "entry": {
+            "title": "Tokyo Xtreme Racer",
+            "price": 779,
+            "percent": 40,
+            "timestamp": "2026-12-11T12:00:34.790Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
