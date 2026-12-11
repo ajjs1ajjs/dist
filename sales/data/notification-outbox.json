@@ -147,41 +147,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "1a063b99b1247fed8b529392",
-      "createdAt": "2026-12-08T16:00:39.487Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Before Your Eyes</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>225 грн</s> ➡️ <b>22 грн</b>\n👍 Відгуки: <b>97%</b> (22K)\n\n#pc #steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/45a94800a201f4e36953e2bdc61c18d04620751d/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/1082430"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_1082430",
-          "entry": {
-            "title": "Before Your Eyes",
-            "price": 22,
-            "percent": 90,
-            "timestamp": "2026-12-08T16:00:39.487Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-08T16:00:44.369Z"
-    },
-    {
       "id": "e06984729362511dd3bf1744",
       "createdAt": "2026-12-08T18:00:33.289Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>The Outlast Trials</b>\n🏷️ Знижка: <b>-70%</b>\n💰 Ціна: <s>740 грн</s> ➡️ <b>222 грн</b>\n👍 Відгуки: <b>92%</b> (108K)\n\n#pc #steam #знижки #хіт",
@@ -4498,6 +4463,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-11T15:00:38.211Z"
+    },
+    {
+      "id": "8cdb2d7a1a7792ded0ab32a8",
+      "createdAt": "2026-12-11T17:00:34.387Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Tales of ARISE</b>\n🏷️ Знижка: <b>-72%</b>\n💰 Ціна: <s>1 499 грн</s> ➡️ <b>419 грн</b>\n👍 Відгуки: <b>86%</b> (28K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/427fe8211832dd31917d0d5e0b14d1c16c6e8892/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/740130"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_740130",
+          "entry": {
+            "title": "Tales of ARISE",
+            "price": 419,
+            "percent": 72,
+            "timestamp": "2026-12-11T17:00:34.387Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "d29a627ad4a83a77055d1c35",
+      "createdAt": "2026-12-11T17:00:34.387Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Tomb Raider IV-VI Remastered</b>\n🏷️ Знижка: <b>-80%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>120 грн</b>\n👍 Відгуки: <b>89%</b> (1.6K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525380/16602aaa2a47e941bf6d8b3e152dae2231356679/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2525380"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2525380",
+          "entry": {
+            "title": "Tomb Raider IV-VI Remastered",
+            "price": 120,
+            "percent": 80,
+            "timestamp": "2026-12-11T17:00:34.387Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
