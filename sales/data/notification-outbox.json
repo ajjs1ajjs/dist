@@ -147,42 +147,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "1c59532f287e48800ee76e72",
-      "createdAt": "2026-12-08T02:00:30.506Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Deadzone: Rogue</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>449 грн</s> ➡️ <b>224 грн</b>\n👍 Відгуки: <b>82%</b> (16K)\n\n#pc #steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228590/23342d6c9df8ce4b7ba6b08bbec96c438f69ccec/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/3228590"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_discount_3228590",
-          "entry": {
-            "title": "Deadzone: Rogue",
-            "price": 224,
-            "percent": 50,
-            "timestamp": "2026-12-08T02:00:30.506Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-08T02:00:35.914Z"
-    },
-    {
       "id": "8843d1aed9d52211b2d13f20",
       "createdAt": "2026-12-08T03:00:32.096Z",
       "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Strange Antiquities</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>375 грн</s> ➡️ <b>225 грн</b>\n👍 Відгуки: <b>95%</b> (3.4K)\n\n#pc #steam #знижки",
@@ -4394,6 +4358,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-11T02:00:38.686Z"
+    },
+    {
+      "id": "2b5c12c309a789245355f8cb",
+      "createdAt": "2026-12-11T03:00:30.181Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>JoJo&#39;s Bizarre Adventure: All-Star Battle R</b>\n🏷️ Знижка: <b>-80%</b>\n💰 Ціна: <s>1 499 грн</s> ➡️ <b>299 грн</b>\n👍 Відгуки: <b>91%</b> (15K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372110/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1372110"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_1372110",
+          "entry": {
+            "title": "JoJo's Bizarre Adventure: All-Star Battle R",
+            "price": 299,
+            "percent": 80,
+            "timestamp": "2026-12-11T03:00:30.181Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "03d992094d9ea9fb0ee4838e",
+      "createdAt": "2026-12-11T03:00:30.181Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Big Walk</b>\n🏷️ Знижка: <b>-25%</b>\n💰 Ціна: <s>449 грн</s> ➡️ <b>336 грн</b>\n👍 Відгуки: <b>95%</b> (55K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/fdcb59d7679058d65e9d5200ef696ffa6070c9a2/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1478500"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_1478500",
+          "entry": {
+            "title": "Big Walk",
+            "price": 336,
+            "percent": 25,
+            "timestamp": "2026-12-11T03:00:30.181Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
