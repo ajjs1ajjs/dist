@@ -4463,6 +4463,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-11T18:00:39.588Z"
+    },
+    {
+      "id": "8416205ff031c1a5fb5f33ac",
+      "createdAt": "2026-12-11T19:00:33.353Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Wreckfest 2</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>700 грн</s> ➡️ <b>490 грн</b>\n👍 Відгуки: <b>73%</b> (5.9K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203190/d3619711e0496f622e0eb42cc5941cf6e56c7647/capsule_616x353_alt_assets_10.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1203190"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1203190",
+          "entry": {
+            "title": "Wreckfest 2",
+            "price": 490,
+            "percent": 30,
+            "timestamp": "2026-12-11T19:00:33.353Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
