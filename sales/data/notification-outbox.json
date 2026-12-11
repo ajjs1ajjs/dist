@@ -4428,6 +4428,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-11T07:00:34.936Z"
+    },
+    {
+      "id": "f3d307b0270607c9408593dc",
+      "createdAt": "2026-12-11T08:00:32.579Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>SUPER ROBOT WARS Y</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>1 799 грн</s> ➡️ <b>899 грн</b>\n👍 Відгуки: <b>82%</b> (2.2K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1909950/d03646f8e22b1477abdc7ad0c18beb6101c50f9a/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1909950"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1909950",
+          "entry": {
+            "title": "SUPER ROBOT WARS Y",
+            "price": 899,
+            "percent": 50,
+            "timestamp": "2026-12-11T08:00:32.579Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
