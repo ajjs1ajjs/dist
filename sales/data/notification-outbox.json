@@ -147,41 +147,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "fcc51068328782382b62ad4c",
-      "createdAt": "2026-12-08T14:00:32.754Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Teardown</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>649 грн</s> ➡️ <b>324 грн</b>\n👍 Відгуки: <b>95%</b> (130K)\n\n#pc #steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/c9d32f2722591c3bce40145f8a780d25caf5a043/capsule_616x353_alt_assets_8.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/1167630"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_1167630",
-          "entry": {
-            "title": "Teardown",
-            "price": 324,
-            "percent": 50,
-            "timestamp": "2026-12-08T14:00:32.754Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-08T14:00:38.391Z"
-    },
-    {
       "id": "3110e028ec763121e55650f2",
       "createdAt": "2026-12-08T15:00:36.845Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Warhammer 40,000: Rogue Trader</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>799 грн</s> ➡️ <b>199 грн</b>\n👍 Відгуки: <b>87%</b> (36K)\n\n#pc #steam #знижки #хіт",
@@ -4568,6 +4533,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-11T12:00:39.941Z"
+    },
+    {
+      "id": "b26e25d9f43e4c16426a13eb",
+      "createdAt": "2026-12-11T15:00:33.207Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>Summer Memories+ - Expansion DLC</b>\n🏷️ Знижка: <b>-36%</b>\n💰 Ціна: <s>169 грн</s> ➡️ <b>109 грн</b>\n👍 Відгуки: <b>72%</b> (988)\n\n#pc #steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1390150/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/1390150"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_dlc_1390150",
+          "entry": {
+            "title": "Summer Memories+ - Expansion DLC",
+            "price": 109,
+            "percent": 36,
+            "timestamp": "2026-12-11T15:00:33.207Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
