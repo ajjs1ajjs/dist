@@ -147,42 +147,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "ee9dd370f2ffc5da1b1b607a",
-      "createdAt": "2026-12-08T21:00:36.088Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>KINGDOM HEARTS -HD 1.5+2.5 ReMIX-</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>1 199 грн</s> ➡️ <b>719 грн</b>\n👍 Відгуки: <b>86%</b> (12K)\n\n#pc #steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552430/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/2552430"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_discount_2552430",
-          "entry": {
-            "title": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
-            "price": 719,
-            "percent": 40,
-            "timestamp": "2026-12-08T21:00:36.088Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-08T21:00:41.146Z"
-    },
-    {
       "id": "9a385861beb164f462432e2a",
       "createdAt": "2026-12-08T23:00:44.305Z",
       "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>We Happy Few</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>1 330 грн</s> ➡️ <b>332 грн</b>\n👍 Відгуки: <b>76%</b> (11K)\n\n#pc #steam #знижки",
@@ -4463,6 +4427,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-11T20:00:34.379Z"
+    },
+    {
+      "id": "1e10ac74b4b5cda8c186c4aa",
+      "createdAt": "2026-12-11T22:00:36.276Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Ravenfield</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>375 грн</s> ➡️ <b>150 грн</b>\n👍 Відгуки: <b>96%</b> (77K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/636480/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/636480"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_636480",
+          "entry": {
+            "title": "Ravenfield",
+            "price": 150,
+            "percent": 60,
+            "timestamp": "2026-12-11T22:00:36.276Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "65fc808367c3946ef08d6b35",
+      "createdAt": "2026-12-11T22:00:36.276Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Quickdrive</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>240 грн</s> ➡️ <b>168 грн</b>\n👍 Відгуки: <b>95%</b> (102)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/becadcc0ec6b231e110ac36000c0063c1b5a14fe/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/5643690"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_5643690",
+          "entry": {
+            "title": "Quickdrive",
+            "price": 168,
+            "percent": 30,
+            "timestamp": "2026-12-11T22:00:36.276Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
