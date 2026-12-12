@@ -4643,6 +4643,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-12T04:00:35.375Z"
+    },
+    {
+      "id": "7cde8fa85a8e60f069a314c8",
+      "createdAt": "2026-12-12T05:00:32.927Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>METRO 2033 Redux</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>649 грн</s> ➡️ <b>64,9 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0908/130f7c69f03b470735edd4c3ce1d3f1a4888009700d6b8d9.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP4062-PPSA38292_00-METRO2033R0PS5WW"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EP4062-PPSA38292_00-METRO2033R0PS5WW",
+          "entry": {
+            "title": "METRO 2033 Redux",
+            "price": 64.9,
+            "percent": 90,
+            "timestamp": "2026-12-12T05:00:32.927Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
