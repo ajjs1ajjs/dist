@@ -147,78 +147,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "c8630c8d54df7b6a8aecb75d",
-      "createdAt": "2026-12-09T02:00:38.641Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Ancestors: The Humankind Odyssey</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>899 грн</s> ➡️ <b>449 грн</b>\n👍 Відгуки: <b>81%</b> (9.9K)\n\n#pc #steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/536270"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_discount_536270",
-          "entry": {
-            "title": "Ancestors: The Humankind Odyssey",
-            "price": 449,
-            "percent": 50,
-            "timestamp": "2026-12-09T02:00:38.641Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-09T02:00:43.201Z"
-    },
-    {
-      "id": "8f58e4b12f2921d1545f1be3",
-      "createdAt": "2026-12-09T03:00:28.556Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Senren＊Banka</b>\n🏷️ Знижка: <b>-49%</b>\n💰 Ціна: <s>429 грн</s> ➡️ <b>218 грн</b>\n👍 Відгуки: <b>98%</b> (34K)\n\n#pc #steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144400/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/1144400"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_discount_1144400",
-          "entry": {
-            "title": "Senren＊Banka",
-            "price": 218,
-            "percent": 49,
-            "timestamp": "2026-12-09T03:00:28.556Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-09T03:00:33.988Z"
-    },
-    {
       "id": "54b90f766dda3e131744a896",
       "createdAt": "2026-12-09T13:00:32.930Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>The King is Watching</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>299 грн</s> ➡️ <b>149 грн</b>\n👍 Відгуки: <b>88%</b> (9.5K)\n\n#pc #steam #знижки #хіт",
@@ -4643,6 +4571,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-12T02:00:36.078Z"
+    },
+    {
+      "id": "38c371cfc691235d5dd8746c",
+      "createdAt": "2026-12-12T03:00:35.180Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Dragon&#39;s Dogma 2</b>\n🏷️ Знижка: <b>-25%</b>\n💰 Ціна: <s>1 349 грн</s> ➡️ <b>1 011,75 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0502/12dabb58b4695750dc0b2dae2ef962ce7d2a50433c7d9518.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP0102-PPSA09664_00-DD2GAME000000000"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EP0102-PPSA09664_00-DD2GAME000000000",
+          "entry": {
+            "title": "Dragon's Dogma 2",
+            "price": 1011.75,
+            "percent": 25,
+            "timestamp": "2026-12-12T03:00:35.180Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
