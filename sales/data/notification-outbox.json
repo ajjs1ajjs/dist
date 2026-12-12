@@ -4784,6 +4784,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-12T06:00:45.980Z"
+    },
+    {
+      "id": "c3d329e0c2c1c7ab7b6dbd4e",
+      "createdAt": "2026-12-12T08:00:34.008Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Metro Exodus: Gold Edition</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>1 199 грн</s> ➡️ <b>119,9 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0414/jphJwSUZ47ay08p8WWS3JKrG.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP4062-PPSA01749_00-522MEEGOLDEDGEN9"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_EP4062-PPSA01749_00-522MEEGOLDEDGEN9",
+          "entry": {
+            "title": "Metro Exodus: Gold Edition",
+            "price": 119.9,
+            "percent": 90,
+            "timestamp": "2026-12-12T08:00:34.008Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
