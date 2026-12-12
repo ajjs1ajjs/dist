@@ -4607,6 +4607,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-12T03:00:39.920Z"
+    },
+    {
+      "id": "f89fd3db3d4b07e0ca82bfba",
+      "createdAt": "2026-12-12T04:00:29.710Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Monster Hunter Stories 3: Twisted Reflection</b>\n🏷️ Знижка: <b>-45%</b>\n💰 Ціна: <s>1 999 грн</s> ➡️ <b>1 099,45 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1005/2acbc865412f011d40932b09a2280d8c32726bc009d2a81e.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/JP0102-PPSA26873_00-FULLGAME00000001"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_JP0102-PPSA26873_00-FULLGAME00000001",
+          "entry": {
+            "title": "Monster Hunter Stories 3: Twisted Reflection",
+            "price": 1099.45,
+            "percent": 45,
+            "timestamp": "2026-12-12T04:00:29.710Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
