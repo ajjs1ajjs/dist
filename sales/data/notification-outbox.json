@@ -4607,6 +4607,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-12T01:00:47.518Z"
+    },
+    {
+      "id": "ece0fd8b1e86a41dedaf00c7",
+      "createdAt": "2026-12-12T02:00:28.199Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Persona 3 Reload для PS4 і PS5</b>\n🏷️ Знижка: <b>-65%</b>\n💰 Ціна: <s>1 799 грн</s> ➡️ <b>629,65 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2605/19353f11f85964dd2be8eae4564a0e78b011a81824d9b4a9.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP0177-PPSA10873_00-APPLICATION00000"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EP0177-PPSA10873_00-APPLICATION00000",
+          "entry": {
+            "title": "Persona 3 Reload для PS4 і PS5",
+            "price": 629.65,
+            "percent": 65,
+            "timestamp": "2026-12-12T02:00:28.199Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
