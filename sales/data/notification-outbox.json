@@ -4679,6 +4679,108 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-12T05:00:36.981Z"
+    },
+    {
+      "id": "bbe45660fbbc99b1950aa487",
+      "createdAt": "2026-12-12T06:00:31.822Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>I Am Jesus Christ</b>\n🏷️ Знижка: <b>-65%</b>\n💰 Ціна: <s>529 грн</s> ➡️ <b>210 грн</b>\n👍 Відгуки: <b>88%</b> (1.7K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1198970/db31b3157ce149a2083d00990d5e53c4b06a41a7/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1198970"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1198970",
+          "entry": {
+            "title": "I Am Jesus Christ",
+            "price": 210,
+            "percent": 65,
+            "timestamp": "2026-12-12T06:00:31.822Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "ffbdf3584a13c8d87de2856b",
+      "createdAt": "2026-12-12T06:00:31.822Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Denshattack!</b>\n🏷️ Знижка: <b>-25%</b>\n💰 Ціна: <s>499 грн</s> ➡️ <b>374,25 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0608/5ea6660c36bc232dd6ce07ba85251ee185e7205834d45405.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/UP2660-PPSA29952_00-SIEESIEADSHA0000"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_UP2660-PPSA29952_00-SIEESIEADSHA0000",
+          "entry": {
+            "title": "Denshattack!",
+            "price": 374.25,
+            "percent": 25,
+            "timestamp": "2026-12-12T06:00:31.822Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "14a6d0b344d9b6d8d2414f85",
+      "createdAt": "2026-12-12T06:00:31.822Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>METRO Last Light Redux</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>649 грн</s> ➡️ <b>64,9 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0908/d872be0f870ded7849f6d8eda04c2077f4bc9450d956e6e5.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP4062-PPSA38240_00-METROLLR000PS5WW"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_EP4062-PPSA38240_00-METROLLR000PS5WW",
+          "entry": {
+            "title": "METRO Last Light Redux",
+            "price": 64.9,
+            "percent": 90,
+            "timestamp": "2026-12-12T06:00:31.822Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
