@@ -3688,6 +3688,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-13T06:00:34.092Z"
+    },
+    {
+      "id": "c4b42c9201e7d66bf8729328",
+      "createdAt": "2026-12-13T08:00:29.541Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>DEATH STRANDING 2: ON THE BEACH</b>\n🏷️ Знижка: <b>-38%</b>\n💰 Ціна: <s>2 199 грн</s> ➡️ <b>1 363,38 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/0316/b185e1dc1fd590949ec81e38a0a1269a8285968fa5009c96.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/JP9000-PPSA02015_00-DS2OTB0000000001"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_JP9000-PPSA02015_00-DS2OTB0000000001",
+          "entry": {
+            "title": "DEATH STRANDING 2: ON THE BEACH",
+            "price": 1363.38,
+            "percent": 38,
+            "timestamp": "2026-12-13T08:00:29.541Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "a20b08a9f5268e8761427d2b",
+      "createdAt": "2026-12-13T08:00:29.541Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>MLB® The Show™ 26</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>1 499 грн</s> ➡️ <b>599,6 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/0816/be451eb46738960efe73af7728b000e39865ffe88ebd500e.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/UP9000-PPSA30630_00-MLBTHESHOW26SHIP"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_UP9000-PPSA30630_00-MLBTHESHOW26SHIP",
+          "entry": {
+            "title": "MLB® The Show™ 26",
+            "price": 599.6,
+            "percent": 60,
+            "timestamp": "2026-12-13T08:00:29.541Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
