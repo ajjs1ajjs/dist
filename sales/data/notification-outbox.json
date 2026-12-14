@@ -1135,6 +1135,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-14T14:00:36.558Z"
+    },
+    {
+      "id": "1c30066e0198cb62d441d67e",
+      "createdAt": "2026-12-14T17:00:34.001Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Amnesia: The Bunker</b>\n🏷️ Знижка: <b>-80%</b>\n💰 Ціна: <s>515 грн</s> ➡️ <b>103 грн</b>\n👍 Відгуки: <b>93%</b> (11K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/36685b5309cd0f6324c1073c79627bf08c4a580d/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1944430"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1944430",
+          "entry": {
+            "title": "Amnesia: The Bunker",
+            "price": 103,
+            "percent": 80,
+            "timestamp": "2026-12-14T17:00:34.001Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
