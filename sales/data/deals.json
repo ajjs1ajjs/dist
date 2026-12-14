@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-14T01:00:30.470Z",
+  "lastUpdated": "2026-12-14T02:00:35.596Z",
   "sourceUpdates": {
-    "steam": "2026-12-14T01:00:30.470Z",
-    "playstation": "2026-12-14T01:00:30.470Z"
+    "steam": "2026-12-14T02:00:35.596Z",
+    "playstation": "2026-12-14T02:00:35.596Z"
   },
   "priceHistory": {
     "2600": [
@@ -20280,6 +20280,13 @@
         "currency": "UAH"
       }
     ],
+    "1721110": [
+      {
+        "date": "2026-12-14",
+        "price": 257,
+        "currency": "UAH"
+      }
+    ],
     "1737870": [
       {
         "date": "2026-12-07",
@@ -27632,6 +27639,11 @@
       },
       {
         "date": "2026-12-12",
+        "price": 600,
+        "currency": "UAH"
+      },
+      {
+        "date": "2026-12-14",
         "price": 600,
         "currency": "UAH"
       }
@@ -46684,19 +46696,19 @@
       "reviewLabel": "виключно схвальні"
     },
     {
-      "id": "5275590",
-      "title": "Dirt Town",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/6b3fb8889b7b02b2291d818b4983a43496c45fa7/capsule_616x353.jpg?t=1796392453",
-      "originalPrice": 580,
-      "discountPrice": 464,
-      "discountPercent": 20,
+      "id": "4150720",
+      "title": "PUKEY GODDESS SHOT TRICK",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/3ca56a2811ea278b3ffd429d8b45bc8ab3933e53/capsule_616x353.jpg?t=1796777147",
+      "originalPrice": 89,
+      "discountPrice": 89,
+      "discountPercent": 0,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/5275590",
+      "url": "https://store.steampowered.com/app/4150720",
       "isSpecial": false,
       "isFree": false,
       "isPopular": true,
       "popularRank": 7,
-      "reviewCount": 3287,
+      "reviewCount": 37664,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -46718,19 +46730,19 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "4150720",
-      "title": "PUKEY GODDESS SHOT TRICK",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/3ca56a2811ea278b3ffd429d8b45bc8ab3933e53/capsule_616x353.jpg?t=1796777147",
-      "originalPrice": 89,
-      "discountPrice": 89,
-      "discountPercent": 0,
+      "id": "5275590",
+      "title": "Dirt Town",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/6b3fb8889b7b02b2291d818b4983a43496c45fa7/capsule_616x353.jpg?t=1796392453",
+      "originalPrice": 580,
+      "discountPrice": 464,
+      "discountPercent": 20,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/4150720",
+      "url": "https://store.steampowered.com/app/5275590",
       "isSpecial": false,
       "isFree": false,
       "isPopular": true,
       "popularRank": 8,
-      "reviewCount": 37664,
+      "reviewCount": 3287,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -46854,23 +46866,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "252490",
-      "title": "Rust",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/c05e66e166b0fc5fc2a06711d7bfa1b4cb2f45f6/capsule_616x353.jpg",
-      "originalPrice": 890,
-      "discountPrice": 445,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/252490",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 15,
-      "reviewCount": 1188508,
-      "reviewPercent": 86,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "534380",
       "title": "Dying Light 2 Stay Human: Reloaded Edition",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/bb99b9529e0585181f0c09fa6b9eff324dba0675/capsule_616x353.jpg",
@@ -46882,10 +46877,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 16,
-      "reviewCount": 168165,
+      "popularRank": 15,
+      "reviewCount": 168177,
       "reviewPercent": 79,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "252490",
+      "title": "Rust",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/c05e66e166b0fc5fc2a06711d7bfa1b4cb2f45f6/capsule_616x353.jpg",
+      "originalPrice": 890,
+      "discountPrice": 445,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/252490",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 16,
+      "reviewCount": 1188508,
+      "reviewPercent": 86,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "8870",
@@ -46973,23 +46985,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "3768760",
-      "title": "007 First Light",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/aad446acbf1a98a8454c0477e67b3b1e663c4f90/capsule_616x353_alt_assets_6.jpg?t=1796919836",
-      "originalPrice": 1849,
-      "discountPrice": 924,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3768760",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 23,
-      "reviewCount": 41812,
-      "reviewPercent": 90,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "261550",
       "title": "Mount & Blade II: Bannerlord",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/capsule_616x353.jpg",
@@ -47001,9 +46996,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 24,
+      "popularRank": 23,
       "reviewCount": 234726,
       "reviewPercent": 87,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "3768760",
+      "title": "007 First Light",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/aad446acbf1a98a8454c0477e67b3b1e663c4f90/capsule_616x353_alt_assets_6.jpg?t=1796919836",
+      "originalPrice": 1849,
+      "discountPrice": 924,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3768760",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 24,
+      "reviewCount": 41812,
+      "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -47058,23 +47070,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2668510",
-      "title": "Red Dead Redemption",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/8f73dc378141e642d00e40484adde709e0ad33cb/capsule_616x353.jpg",
-      "originalPrice": 2199,
-      "discountPrice": 879,
-      "discountPercent": 60,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2668510",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 29,
-      "reviewCount": 21776,
-      "reviewPercent": 92,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "1623730",
       "title": "Palworld",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/00d734574d232ce830d00f870f01dc44afd06b8b/capsule_616x353.jpg",
@@ -47086,9 +47081,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 30,
+      "popularRank": 29,
       "reviewCount": 432401,
       "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "2668510",
+      "title": "Red Dead Redemption",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/8f73dc378141e642d00e40484adde709e0ad33cb/capsule_616x353.jpg",
+      "originalPrice": 2199,
+      "discountPrice": 879,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2668510",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 30,
+      "reviewCount": 21776,
+      "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -47103,7 +47115,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 32,
+      "popularRank": 31,
       "reviewCount": 47439,
       "reviewPercent": 82,
       "reviewLabel": "дуже схвальні"
@@ -47120,7 +47132,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 33,
+      "popularRank": 32,
       "reviewCount": 513000,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
@@ -47143,23 +47155,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2050650",
-      "title": "Resident Evil 4",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/capsule_616x353.jpg",
-      "originalPrice": 1200,
-      "discountPrice": 300,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2050650",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 36,
-      "reviewCount": 197831,
-      "reviewPercent": 97,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "3159330",
       "title": "Assassin’s Creed Shadows",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/2d5536f7e9f72d7844c59c5dc1416f7b756d3ad4/capsule_616x353.jpg",
@@ -47171,10 +47166,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 37,
+      "popularRank": 36,
       "reviewCount": 36503,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "2050650",
+      "title": "Resident Evil 4",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/capsule_616x353.jpg",
+      "originalPrice": 1200,
+      "discountPrice": 300,
+      "discountPercent": 75,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2050650",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 37,
+      "reviewCount": 197831,
+      "reviewPercent": 97,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "3008130",
@@ -47188,27 +47200,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 38,
+      "popularRank": 39,
       "reviewCount": 62522,
       "reviewPercent": 86,
       "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "3357650",
-      "title": "PRAGMATA",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/341da3fa5338fad44ae87b2d14edfe6be80ff4c3/capsule_616x353.jpg",
-      "originalPrice": 1799,
-      "discountPrice": 1187,
-      "discountPercent": 34,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3357650",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 39,
-      "reviewCount": 37689,
-      "reviewPercent": 96,
-      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "239140",
@@ -47481,22 +47476,6 @@
       "reviewCount": 137003,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "489630",
-      "title": "Warhammer 40,000: Gladius - Relics of War",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489630/4fc9436d4653812a46fb21ece814d3c280726b5c/capsule_616x353.jpg",
-      "originalPrice": 740,
-      "discountPrice": 74,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/489630",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 8233,
-      "reviewPercent": 82,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "582010",
@@ -47830,7 +47809,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 35144,
+      "reviewCount": 35145,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
@@ -48209,22 +48188,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1989270",
-      "title": "Slay the Princess — The Pristine Cut",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1989270/ae30578e3367ffa8778da1b8609e11b8ef220dbd/capsule_616x353.jpg",
-      "originalPrice": 349,
-      "discountPrice": 174,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1989270",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 33903,
-      "reviewPercent": 96,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "251570",
       "title": "7 Days to Die",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/capsule_616x353.jpg",
@@ -48321,6 +48284,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "2527390",
+      "title": "Dead Rising Deluxe Remaster",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527390/capsule_616x353.jpg",
+      "originalPrice": 1500,
+      "discountPrice": 600,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2527390",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 3016,
+      "reviewPercent": 80,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "1657630",
       "title": "Slime Rancher 2",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/465c937863aa44e44ad903a89f23e7b508041546/capsule_616x353.jpg",
@@ -48348,7 +48327,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 52552,
+      "reviewCount": 52612,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -48428,7 +48407,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 19153,
+      "reviewCount": 19187,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
@@ -48478,6 +48457,22 @@
       "isPopular": false,
       "reviewCount": 689610,
       "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1721110",
+      "title": "Abyssus",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721110/86f350fdd3b936906fe26534d734cf299fca7eb4/capsule_616x353_alt_assets_3.jpg",
+      "originalPrice": 515,
+      "discountPrice": 257,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1721110",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 5234,
+      "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -48577,6 +48572,22 @@
       "reviewLabel": "виключно схвальні"
     },
     {
+      "id": "3357650",
+      "title": "PRAGMATA",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/341da3fa5338fad44ae87b2d14edfe6be80ff4c3/capsule_616x353.jpg",
+      "originalPrice": 1799,
+      "discountPrice": 1187,
+      "discountPercent": 34,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3357650",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 37689,
+      "reviewPercent": 96,
+      "reviewLabel": "виключно схвальні"
+    },
+    {
       "id": "2914150",
       "title": "Yunyun Syndrome!? Rhythm Psychosis",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2914150/b1c32284124f2c3b968ade703704d18ce1476100/capsule_616x353.jpg",
@@ -48670,24 +48681,6 @@
       "isPopular": false,
       "reviewCount": 22134,
       "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "2561450",
-      "title": "DREDGE - The Iron Rig",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561450/65615d958c4cfac1ec700079dd302c65e15658fd/capsule_616x353.jpg",
-      "originalPrice": 300,
-      "discountPrice": 150,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2561450",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "isDlc": true,
-      "parentAppId": "1562430",
-      "reviewCount": 761,
-      "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -48902,7 +48895,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 15629,
+      "reviewCount": 15643,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -48954,24 +48947,6 @@
       "parentAppId": "1721470",
       "reviewCount": 8367,
       "reviewPercent": 80,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "1634040",
-      "title": "Dead by Daylight - Resident Evil Chapter",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1634040/capsule_616x353.jpg",
-      "originalPrice": 276,
-      "discountPrice": 193,
-      "discountPercent": 30,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1634040",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "isDlc": true,
-      "parentAppId": "381210",
-      "reviewCount": 1566,
-      "reviewPercent": 82,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -49038,7 +49013,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 132,
+      "reviewCount": 133,
       "reviewPercent": 75,
       "reviewLabel": "переважно схвальні"
     }
@@ -49380,6 +49355,18 @@
       "isPopular": false
     },
     {
+      "id": "EP0177-PPSA10873_00-APPLICATION00000",
+      "title": "Persona 3 Reload для PS4 і PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2605/19353f11f85964dd2be8eae4564a0e78b011a81824d9b4a9.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP0177-PPSA10873_00-APPLICATION00000",
+      "originalPrice": 1799,
+      "discountPrice": 629.65,
+      "discountPercent": 65,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP4062-PPSA01749_00-522MEEGOLDEDGEN9",
       "title": "Metro Exodus: Gold Edition",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0414/jphJwSUZ47ay08p8WWS3JKrG.png",
@@ -49440,18 +49427,6 @@
       "isPopular": false
     },
     {
-      "id": "EP0177-PPSA10873_00-APPLICATION00000",
-      "title": "Persona 3 Reload для PS4 і PS5",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2605/19353f11f85964dd2be8eae4564a0e78b011a81824d9b4a9.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP0177-PPSA10873_00-APPLICATION00000",
-      "originalPrice": 1799,
-      "discountPrice": 629.65,
-      "discountPercent": 65,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "EP5205-PPSA01772_00-TSCUA00000000004",
       "title": "The Sinking City Remastered",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1715/3bdf99c0f318fb82e9fd5e72a3ecb1d7c0b10fe594651e3d.jpg",
@@ -49483,18 +49458,6 @@
       "originalPrice": 999,
       "discountPrice": 249.75,
       "discountPercent": 75,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EP0700-PPSA09535_00-JJKCVSX400000000",
-      "title": "Jujutsu Kaisen Cursed Clash",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/0619/b49b3f0db270f54222123cae3dd0fd35a1f3d2fe265bf78c.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA09535_00-JJKCVSX400000000",
-      "originalPrice": 1799,
-      "discountPrice": 287.84,
-      "discountPercent": 84,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -49603,6 +49566,18 @@
       "originalPrice": 1199,
       "discountPrice": 299.75,
       "discountPercent": 75,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "EP0700-PPSA09535_00-JJKCVSX400000000",
+      "title": "Jujutsu Kaisen Cursed Clash",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/0619/b49b3f0db270f54222123cae3dd0fd35a1f3d2fe265bf78c.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA09535_00-JJKCVSX400000000",
+      "originalPrice": 1799,
+      "discountPrice": 287.84,
+      "discountPercent": 84,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
