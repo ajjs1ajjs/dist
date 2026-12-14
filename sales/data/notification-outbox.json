@@ -1136,6 +1136,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-14T21:00:45.647Z"
+    },
+    {
+      "id": "e894ac3116c65c54dd30a934",
+      "createdAt": "2026-12-14T22:00:32.807Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Car Mechanic Simulator 2021</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>515 грн</s> ➡️ <b>51 грн</b>\n👍 Відгуки: <b>95%</b> (38K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190000/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1190000"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_1190000",
+          "entry": {
+            "title": "Car Mechanic Simulator 2021",
+            "price": 51,
+            "percent": 90,
+            "timestamp": "2026-12-14T22:00:32.807Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
