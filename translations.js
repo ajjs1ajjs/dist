@@ -3,9 +3,9 @@
 window.SITE_I18N = {
   uk: {
     /* --- meta --- */
-    'meta.site.title': 'DIST Ecosystem — 21 продукт для Linux, Windows і Web',
-    'meta.site.desc': 'Проєктування й супровід інфраструктури та системного софту: backup, моніторинг, self-hosted сервіси, десктоп на Rust/Tauri. Каталог із 21 продукту DIST, кейси, послуги.',
-    'meta.hub.title': 'DIST — канал релізів: 21 продукт, ігри та PWA',
+    'meta.site.title': 'DIST Ecosystem — 22 продукти для Linux, Windows і Web',
+    'meta.site.desc': 'Проєктування й супровід інфраструктури та системного софту: backup, моніторинг, self-hosted сервіси, десктоп на Rust/Tauri. Каталог із 22 продуктів DIST, кейси, послуги.',
+    'meta.hub.title': 'DIST — канал релізів: 22 продукти, ігри та PWA',
     'meta.hub.desc': 'Публічний хаб інсталяторів і PWA: BCK, KubeLens, PyMon, RDM, MyGit, Uptime Monitor, NetScope, Vilno VPN та інші. SHA-256, Minisign, zero-telemetry.',
     'skip': 'Перейти до контенту',
     'modal.close': 'Закрити',
@@ -31,18 +31,18 @@ window.SITE_I18N = {
     'nav.m.home': 'Головна',
 
     /* --- hero (site) --- */
-    'hero.badge': 'DIST ecosystem · 21 продукт · zero-telemetry',
+    'hero.badge': 'DIST ecosystem · 22 продукти · zero-telemetry',
     'hero.h1a': 'Інфраструктура, яка',
     'hero.h1b': 'не ламається',
-    'hero.sub': 'Проєктую й супроводжую backup, моніторинг, self-hosted сервіси та десктоп-застосунки. DIST — власна екосистема з 21 продукту для Linux, Windows і Web.',
+    'hero.sub': 'Проєктую й супроводжую backup, моніторинг, self-hosted сервіси та десктоп-застосунки. DIST — власна екосистема з 22 продуктів для Linux, Windows і Web.',
     'hero.cta1': 'Дивитись продукти ↓',
     'hero.cta2': 'Обговорити задачу',
     'hero.note': 'Оплата через Monobank · ключ надходить на email після підтвердження.',
     'hero.frame': 'kubelens · live',
     'hero.tabsAria': 'Прев’ю продуктів',
-    'hero.float.b': '21 продукт у каталозі',
+    'hero.float.b': '22 продукти у каталозі',
     'hero.float.s': 'SHA-256 · Minisign · zero-telemetry',
-    'hero.stat1b': '21', 'hero.stat1': 'продукт у каталозі',
+    'hero.stat1b': '22', 'hero.stat1': 'продукти у каталозі',
     'hero.stat2b': '4', 'hero.stat2': 'платформи: Linux / Win / macOS / Web',
     'hero.stat3b': '100%', 'hero.stat3': 'SHA-256 та Minisign',
     'hero.stat4b': '0%', 'hero.stat4': 'телеметрії й трекерів',
@@ -57,7 +57,7 @@ window.SITE_I18N = {
     'hub.note': 'Ліцензія Paid після оплати · SHA-256 для бінарників · Minisign / Ed25519 для десктопу',
 
     /* --- products --- */
-    'prod.eyebrow': '01 / Каталог · 21 продукт',
+    'prod.eyebrow': '01 / Каталог · 22 продукти',
     'prod.title': 'Продукти DIST',
     'prod.sub': 'Кожен продукт — з реальним скріном інтерфейсу, ціною та актуальним релізом. Фільтруйте за платформою або шукайте за назвою.',
     'prod.filterAria': 'Фільтр продуктів',
@@ -245,7 +245,7 @@ window.SITE_I18N = {
     'hub.sec.4.desc': 'PWA працюють офлайн через Service Workers. Дані — лише локально, без сторонніх серверів.',
     'hub.mat.eyebrow': '03 / Сумісність',
     'hub.mat.title': 'Зведена таблиця продуктів',
-    'hub.mat.sub': '21 продукт · гортайте → на мобільному',
+    'hub.mat.sub': '22 продукти · гортайте → на мобільному',
     'hub.mat.th.product': 'Продукт',
     'hub.mat.th.platform': 'Платформа',
     'hub.mat.th.delivery': 'Поставка',
@@ -279,6 +279,7 @@ window.SITE_I18N = {
     'hub.mat.update.netscope': 'In-App · Ed25519',
     'hub.mat.update.vilno': 'In-App · Minisign',
     'hub.mat.update.slovakia': 'GitHub Releases',
+    'hub.mat.update.english-b2': 'In-App · GitHub Releases',
 
     /* --- footer --- */
     'footer.tagline': 'DIST Ecosystem · Інфраструктура, десктоп і веб',
@@ -322,6 +323,12 @@ window.SITE_I18N = {
     'p.slovakia.tag2': '111 лекцій',
     'p.slovakia.sub': 'Словацька з нуля до вільного спілкування (B2)',
     'p.slovakia.desc': '111 лекцій, 467 сторінок, 1463 вбудовані аудіозаписи (PCM 22050 Гц). Працює офлайн в Adobe Reader. Безкоштовно.',
+    'p.english-b2.cat': 'Курс · Windows / PDF / Anki',
+    'p.english-b2.tag1': '11 модулів',
+    'p.english-b2.tag2': '583 вправи',
+    'p.english-b2.dlShort': 'Скачати EXE (11 МБ) ↗',
+    'p.english-b2.sub': 'Англійська до рівня B2 за 12 тижнів (PDF + HTML + Anki)',
+    'p.english-b2.desc': '11 модулів, 583 вправи із самоперевіркою, PDF-зошит 115 стор., 242 картки Anki та портативний Windows-застосунок. Офлайн і безкоштовно.',
     'p.games.sub': '3D endless runner зі зміною смуг, щитами та енергобрамами',
     'p.games.desc': 'Ведіть робота Sentinel трасою, пролітайте крізь енергобрами, збирайте кристали, щити й магніти.',
     'p.games.alt': 'GravityShift — 3D endless runner у браузері',
@@ -361,9 +368,9 @@ window.SITE_I18N = {
 
   en: {
     /* --- meta --- */
-    'meta.site.title': 'DIST Ecosystem — 21 products for Linux, Windows & Web',
-    'meta.site.desc': 'Infrastructure and systems software: backup, monitoring, self-hosted services, Rust/Tauri desktop. DIST catalog of 21 products, cases, services.',
-    'meta.hub.title': 'DIST — release channel: 21 products, games and PWAs',
+    'meta.site.title': 'DIST Ecosystem — 22 products for Linux, Windows & Web',
+    'meta.site.desc': 'Infrastructure and systems software: backup, monitoring, self-hosted services, Rust/Tauri desktop. DIST catalog of 22 products, cases, services.',
+    'meta.hub.title': 'DIST — release channel: 22 products, games and PWAs',
     'meta.hub.desc': 'Public hub of installers and PWAs: BCK, KubeLens, PyMon, RDM, MyGit, Uptime Monitor, NetScope, Vilno VPN and more. SHA-256, Minisign, zero-telemetry.',
     'skip': 'Skip to content',
     'modal.close': 'Close',
@@ -389,18 +396,18 @@ window.SITE_I18N = {
     'nav.m.home': 'Home',
 
     /* --- hero (site) --- */
-    'hero.badge': 'DIST ecosystem · 21 products · zero-telemetry',
+    'hero.badge': 'DIST ecosystem · 22 products · zero-telemetry',
     'hero.h1a': 'Infrastructure that',
     'hero.h1b': 'never breaks',
-    'hero.sub': 'I design and operate backups, monitoring, self-hosted services and desktop apps. DIST is my own ecosystem of 21 products for Linux, Windows and the Web.',
+    'hero.sub': 'I design and operate backups, monitoring, self-hosted services and desktop apps. DIST is my own ecosystem of 22 products for Linux, Windows and the Web.',
     'hero.cta1': 'Browse products ↓',
     'hero.cta2': 'Discuss a project',
     'hero.note': 'Pay via Monobank · the key arrives by email after confirmation.',
     'hero.frame': 'kubelens · live',
     'hero.tabsAria': 'Product previews',
-    'hero.float.b': '21 products in the catalog',
+    'hero.float.b': '22 products in the catalog',
     'hero.float.s': 'SHA-256 · Minisign · zero-telemetry',
-    'hero.stat1b': '21', 'hero.stat1': 'products in the catalog',
+    'hero.stat1b': '22', 'hero.stat1': 'products in the catalog',
     'hero.stat2b': '4', 'hero.stat2': 'platforms: Linux / Win / macOS / Web',
     'hero.stat3b': '100%', 'hero.stat3': 'SHA-256 & Minisign',
     'hero.stat4b': '0%', 'hero.stat4': 'telemetry & trackers',
@@ -415,7 +422,7 @@ window.SITE_I18N = {
     'hub.note': 'Paid license after payment · SHA-256 for binaries · Minisign / Ed25519 for desktop',
 
     /* --- products --- */
-    'prod.eyebrow': '01 / Catalog · 21 products',
+    'prod.eyebrow': '01 / Catalog · 22 products',
     'prod.title': 'DIST products',
     'prod.sub': 'Every product comes with a real UI screenshot, a price and its current release. Filter by platform or search by name.',
     'prod.filterAria': 'Product filter',
@@ -603,7 +610,7 @@ window.SITE_I18N = {
     'hub.sec.4.desc': 'PWAs work offline via Service Workers. Data stays local, with no third-party servers.',
     'hub.mat.eyebrow': '03 / Compatibility',
     'hub.mat.title': 'Product matrix',
-    'hub.mat.sub': '21 products · scroll → on mobile',
+    'hub.mat.sub': '22 products · scroll → on mobile',
     'hub.mat.th.product': 'Product',
     'hub.mat.th.platform': 'Platform',
     'hub.mat.th.delivery': 'Delivery',
@@ -637,6 +644,7 @@ window.SITE_I18N = {
     'hub.mat.update.netscope': 'In-app · Ed25519',
     'hub.mat.update.vilno': 'In-app · Minisign',
     'hub.mat.update.slovakia': 'GitHub Releases',
+    'hub.mat.update.english-b2': 'In-App · GitHub Releases',
 
     /* --- footer --- */
     'footer.tagline': 'DIST Ecosystem · Infrastructure, desktop & web',
@@ -680,6 +688,12 @@ window.SITE_I18N = {
     'p.slovakia.tag2': '111 lessons',
     'p.slovakia.sub': 'Slovak from zero to B2 fluency',
     'p.slovakia.desc': '111 lessons, 467 pages, 1463 embedded audio tracks (PCM 22050 Hz). Works offline in Adobe Reader. Free.',
+    'p.english-b2.cat': 'Course · Windows / PDF / Anki',
+    'p.english-b2.tag1': '11 modules',
+    'p.english-b2.tag2': '583 exercises',
+    'p.english-b2.dlShort': 'Download EXE (11 MB) ↗',
+    'p.english-b2.sub': 'English to B2 in 12 weeks (PDF + HTML + Anki)',
+    'p.english-b2.desc': '11 modules, 583 self-checking exercises, 115-page PDF workbook, 242 Anki cards and a portable Windows app. Offline & free.',
     'p.games.sub': '3D endless runner with lane switching, shields and energy gates',
     'p.games.desc': 'Guide the Sentinel robot down the track, fly through energy gates and collect crystals, shields and magnets.',
     'p.games.alt': 'GravityShift — browser 3D endless runner',
