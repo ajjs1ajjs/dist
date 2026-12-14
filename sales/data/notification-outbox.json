@@ -1100,6 +1100,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-14T20:00:33.538Z"
+    },
+    {
+      "id": "c3d9e17dafe853ed0c933c21",
+      "createdAt": "2026-12-14T21:00:39.888Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>The Alters</b>\n🏷️ Знижка: <b>-55%</b>\n💰 Ціна: <s>700 грн</s> ➡️ <b>315 грн</b>\n👍 Відгуки: <b>90%</b> (16K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601570/c1ee6fb09b986221acbebc3f8b09b2f863cfa449/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1601570"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_1601570",
+          "entry": {
+            "title": "The Alters",
+            "price": 315,
+            "percent": 55,
+            "timestamp": "2026-12-14T21:00:39.888Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
