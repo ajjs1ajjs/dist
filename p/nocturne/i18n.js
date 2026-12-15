@@ -4,6 +4,7 @@ Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-nocturne.title": "Nocturne — Zero-flash темний режим для Chrome та Chromium",
     "meta.p-nocturne.desc": "Nocturne — швидке браузерне розширення (Manifest V3) для Chrome, Edge, Brave, Opera та Vivaldi, яке вмикає комфортний темний режим на будь-яких сайтах без сліпучих білих спалахів під час завантаження (Zero-Flash) та без гальмування важких SPA-додатків на кшталт YouTube, Notion, Google Docs чи…",
+    "p.name": "Nocturne",
     "p.cat": "Web · Chrome MV3",
     "p.badgeLine": "DIST ecosystem · Web · Chrome MV3",
     "pd.eyebrow.about": "01 / Опис",
@@ -48,6 +49,7 @@ Object.assign(window.SITE_I18N, {
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-nocturne.title": "Nocturne — Zero-flash perceptual dark mode for Chrome & Chromium",
     "meta.p-nocturne.desc": "Nocturne is a fast Manifest V3 browser extension for Chrome, Edge, Brave, Opera and Vivaldi that enables comfortable dark mode across the web with zero white flash on page load and smooth performance on heavy SPAs like YouTube, Notion, Google Docs and Google Sheets. Its 3-tier hybrid engine detects…",
+    "p.name": "Nocturne",
     "p.cat": "Web · Chrome MV3",
     "p.badgeLine": "DIST ecosystem · Web · Chrome MV3",
     "pd.eyebrow.about": "01 / Overview",

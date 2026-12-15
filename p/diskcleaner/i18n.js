@@ -4,6 +4,7 @@ Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-diskcleaner.title": "DiskCleaner — Портативний очищувач диска C: — один .exe без встановлення",
     "meta.p-diskcleaner.desc": "DiskCleaner — портативна програма для чистки диска C: на Windows. Один .exe без встановлення: темне вікно, галочки з розмірами, кнопка очистки з підтвердженням і шукач великих папок. Прибирає тимчасові файли, кеші Windows, браузерів і NVIDIA, логи, дев-кеші та кошик. Пункти з позначкою «потрібен…",
+    "p.name": "DiskCleaner",
     "p.cat": "Windows · Portable",
     "p.badgeLine": "DIST ecosystem · Windows · Portable",
     "p.diskcleaner.sub": "Портативний очищувач диска C: — один .exe без встановлення",
@@ -44,6 +45,7 @@ Object.assign(window.SITE_I18N, {
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-diskcleaner.title": "DiskCleaner — Portable C: drive cleaner — a single .exe with no installation",
     "meta.p-diskcleaner.desc": "DiskCleaner is a portable cleaner for the C: drive on Windows. One .exe, no installation: a dark window with checkboxes and sizes, a delete button with confirmation and a large-folder finder. It clears temporary files, caches from Windows, browsers and NVIDIA, logs, dev caches and the recycle bin.…",
+    "p.name": "DiskCleaner",
     "p.cat": "Windows · Portable",
     "p.badgeLine": "DIST ecosystem · Windows · Portable",
     "p.diskcleaner.sub": "Portable C: drive cleaner — a single .exe with no installation",

@@ -4,6 +4,7 @@ Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-wings-archipelago.title": "Крила архіпелагу — 3D-гра про острівну авіацію, доставку вантажів та порятунок у шторм",
     "meta.p-wings-archipelago.desc": "«Крила архіпелагу» (Wings of the Archipelago) — 3D-аркада про пілота малої авіації на Godot 4.7.2. Після руйнівного буревію відновлюйте сполучення між островами: перевозьте вантажі, скидайте пошту з парашутом, ловіть висхідні потоки й рятуйте людей у шторм. Гра містить 3 регіони, 12 основних…",
+    "p.name": "Крила архіпелагу",
     "p.cat": "Windows x64 · Godot",
     "p.badgeLine": "DIST ecosystem · Windows x64 · Godot",
     "p.wings-archipelago.sub": "3D-гра про острівну авіацію, доставку вантажів та порятунок у шторм",
@@ -43,6 +44,7 @@ Object.assign(window.SITE_I18N, {
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-wings-archipelago.title": "Wings of the Archipelago — 3D island flight-delivery and storm rescue game",
     "meta.p-wings-archipelago.desc": "Wings of the Archipelago (Крила архіпелагу) is a free 3D island flight-delivery and rescue game built with Godot 4.7.2. Restore air links after a storm: haul cargo, drop mail by parachute, ride thermal updrafts and rescue crews in rough seas. The campaign features 3 regions, 12 main islands, 18…",
+    "p.name": "Wings of the Archipelago",
     "p.cat": "Windows x64 · Godot",
     "p.badgeLine": "DIST ecosystem · Windows x64 · Godot",
     "p.wings-archipelago.sub": "3D island flight-delivery and storm rescue game",

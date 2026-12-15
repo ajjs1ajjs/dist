@@ -4,6 +4,7 @@ Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-gigaball.title": "Gigaball — 3D-спортивна аркада 5 на 5 із ботами та мережевим хостом на ПК",
     "meta.p-gigaball.desc": "Гігам’яч (Gigaball) — безкоштовна 3D-спортивна аркада на сонячній іграшковій арені: дві команди по 5 гравців, матчі по 8 хвилин, біг, стрибки, ривки, удари по бортах, повітряні комбінації, паси та анімований суддя. У браузері доступний миттєвий матч із 9 ботами без інсталяції. Портативна версія для…",
+    "p.name": "Gigaball",
     "p.cat": "Browser · Windows · itch.io",
     "p.badgeLine": "DIST ecosystem · Browser · Windows · itch.io",
     "p.gigaball.sub": "3D-спортивна аркада 5 на 5 із ботами та мережевим хостом на ПК",
@@ -42,6 +43,7 @@ Object.assign(window.SITE_I18N, {
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-gigaball.title": "Gigaball — 5v5 3D toy-arena sports arcade with bots and player-hosted PC multiplayer",
     "meta.p-gigaball.desc": "Gigaball is a free 3D sports arcade set in a sunny toy stadium: two teams of five, eight-minute matches, running, jumping, dashing, bank shots, aerial strikes, passing and an animated toy referee. Play solo with 9 bots directly in your browser with nothing to install, or download the Windows x64…",
+    "p.name": "Gigaball",
     "p.cat": "Browser · Windows · itch.io",
     "p.badgeLine": "DIST ecosystem · Browser · Windows · itch.io",
     "p.gigaball.sub": "5v5 3D toy-arena sports arcade with bots and player-hosted PC multiplayer",

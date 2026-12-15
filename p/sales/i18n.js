@@ -4,6 +4,7 @@ Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-sales.title": "Game Sales Radar — Радар знижок Steam і PC Game Pass з миттєвими сповіщеннями в Telegram",
     "meta.p-sales.desc": "Game Sales Radar — персональний радар знижок і безкоштовних ігор. Він автоматично збирає актуальні пропозиції Steam: роздачі, гарячі знижки від 25% і топи продажів, а також каталог PC Game Pass — нові добавлення та найпопулярніші ігри. Усе це публікується на сайті й у Telegram-каналі, тож…",
+    "p.name": "Game Sales Radar",
     "p.cat": "Web · PWA · Telegram",
     "p.badgeLine": "DIST ecosystem · Web · PWA · Telegram",
     "p.sales.sub": "Радар знижок Steam і PC Game Pass з миттєвими сповіщеннями в Telegram",
@@ -47,6 +48,7 @@ Object.assign(window.SITE_I18N, {
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-sales.title": "Game Sales Radar — Steam and PC Game Pass deals radar with instant Telegram alerts",
     "meta.p-sales.desc": "Game Sales Radar is a personal radar for discounts and free games. It automatically collects current Steam offers — giveaways, hot deals from 25% off and top sellers — plus the PC Game Pass catalog with newly added and most popular titles. Everything is published to the website and a Telegram…",
+    "p.name": "Game Sales Radar",
     "p.cat": "Web · PWA · Telegram",
     "p.badgeLine": "DIST ecosystem · Web · PWA · Telegram",
     "p.sales.sub": "Steam and PC Game Pass deals radar with instant Telegram alerts",

@@ -72,7 +72,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css?v=4559f44dfa">
+  <link rel="stylesheet" href="../../styles.css?v=6d3dd26474">
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
 </head>
 <body data-page="p-nocturne">
@@ -85,6 +85,7 @@
         <a href="../../#products" data-i18n="nav.products">Продукти</a>
         <a href="../../#security" data-i18n="nav.security">Безпека</a>
         <a href="../../#matrix" data-i18n="nav.matrix">Таблиця</a>
+        <a href="../../#services" data-i18n="nav.services">Послуги</a>
         <div class="lang" role="group" aria-label="Мова сайту" data-i18n-attr="aria-label:nav.langAria">
           <button type="button" class="active" data-lang="uk" aria-pressed="true">UA</button>
           <button type="button" data-lang="en" aria-pressed="false">EN</button>
@@ -104,6 +105,7 @@
       <a href="../../#products" data-i18n="nav.products">Продукти</a>
       <a href="../../#security" data-i18n="nav.security">Безпека</a>
       <a href="../../#matrix" data-i18n="nav.matrix">Таблиця</a>
+      <a href="../../#services" data-i18n="nav.services">Послуги</a>
       <a href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="nav.contact">Написати</a>
     </div>
   </header>
@@ -112,13 +114,13 @@
     <nav class="wrap crumbs" aria-label="Навігаційний ланцюжок" data-i18n-attr="aria-label:pd.crumbsAria">
       <a href="../../#products" data-i18n="pd.crumbs">Продукти</a>
       <span aria-hidden="true">›</span>
-      <span class="crumbs-cur">Nocturne</span>
+      <span class="crumbs-cur" data-i18n="p.name">Nocturne</span>
     </nav>
 
     <section class="wrap prod-hero">
       <div class="prod-hero-copy">
         <p class="badge-line" data-i18n="p.badgeLine">DIST ecosystem · Web · Chrome MV3</p>
-        <h1>Nocturne <span class="ver" data-latest-ver="nocturne-v">v0.2.0</span></h1>
+        <h1><span data-i18n="p.name">Nocturne</span> <span class="ver" data-latest-ver="nocturne-v">v0.2.0</span></h1>
         <p class="prod-sub" data-i18n="p.nocturne.sub">Zero-flash темний режим для Chrome та Chromium</p>
         <div class="tags"><span>Chrome MV3</span><span>Zero-Flash</span><span>OKLab</span><span>Lifetime</span></div>
         <div class="prod-buy">
@@ -135,8 +137,8 @@
       <div class="prod-hero-shot">
         <div class="frame">
           <span class="frame-bar"><i></i><i></i><i></i><em data-i18n="p.nocturne.shots.0.cap">Nocturne — миттєвий темний режим без білих спалахів і мінімалістичний попап</em></span>
-          <button class="prod-shot-btn" type="button" data-shot="../../shots/nocturne.png" data-shot-alt="Nocturne — миттєвий темний режим без білих спалахів і мінімалістичний попап" aria-label="Nocturne — миттєвий темний режим без білих спалахів і мінімалістичний попап">
-            <img src="../../shots/nocturne.png" alt="Nocturne — миттєвий темний режим без білих спалахів і мінімалістичний попап" width="1200" height="760" loading="eager" fetchpriority="high" decoding="async">
+          <button class="prod-shot-btn" type="button" data-shot="../../shots/nocturne.png" data-shot-alt="Nocturne — миттєвий темний режим без білих спалахів і мінімалістичний попап" aria-label="Nocturne — миттєвий темний режим без білих спалахів і мінімалістичний попап" data-i18n-attr="aria-label:p.nocturne.shots.0.cap|data-shot-alt:p.nocturne.shots.0.cap">
+            <img src="../../shots/nocturne.png" alt="Nocturne — миттєвий темний режим без білих спалахів і мінімалістичний попап" data-i18n-attr="alt:p.nocturne.shots.0.cap" width="1200" height="760" loading="eager" fetchpriority="high" decoding="async">
           </button>
         </div>
       </div>
@@ -279,8 +281,9 @@
 
 <footer class="footer">
     <div class="wrap footer-in">
-      <p><span data-i18n="footer.tagline">DIST Ecosystem · Інфраструктура, десктоп і веб</span> · <span data-i18n="footer.note">Чистий HTML/CSS/JS · без cookies · cookieless-аналітика</span> · <span data-i18n="footer.rights">© {year} · Всі права захищені</span></p>
+      <p><span data-i18n="footer.tagline">DIST Ecosystem · Ярослав Андрейчук · Інфраструктура, десктоп і веб</span> · <span data-i18n="footer.note">Чистий HTML/CSS/JS · без трекерів і cookies</span> · <span data-i18n="footer.rights">© {year} · Всі права захищені</span></p>
       <nav aria-label="Футер" data-i18n-attr="aria-label:footer.navAria">
+        <a href="https://freelancehunt.com/freelancer/kuberk8s.html" target="_blank" rel="noopener">Freelancehunt</a>
         <a href="https://github.com/ajjs1ajjs/dist" target="_blank" rel="noopener">GitHub</a>
         <a href="https://t.me/+380979454941" target="_blank" rel="noopener">Telegram</a>
         <a href="mailto:yaroslav.andreichuk@gmail.com">Email</a>
@@ -306,7 +309,7 @@
       </div>
       <div class="buy-steps">
         <div class="buy-step"><b data-i18n="buy.step1.t">1 · Встановіть програму</b><p data-i18n="buy.step1.d">Завантажте й встановіть програму. Ліцензія не потрібна для встановлення.</p></div>
-        <div class="buy-step"><b data-i18n="buy.step2.t">2 · Оплата</b><p data-i18n="buy.step2.d">Натисніть суму — відкриється банка Monobank. У коментарі вкажіть email і назву програми, наприклад: user@example.com Vilno VPN.</p></div>
+        <div class="buy-step"><b data-i18n="buy.step2.t">2 · Оплата</b><p id="buyStep2Desc" data-i18n="buy.step2.d" data-i18n-name="BCK">Натисніть суму — відкриється банка Monobank. У коментарі вкажіть email і назву програми, наприклад: user@example.com BCK.</p></div>
         <div class="buy-step"><b data-i18n="buy.step3.t">3 · Активація</b><p data-i18n="buy.step3.d">Після підтвердження платежу ключ надійде на email автоматично (зазвичай до 5 хвилин). Введіть його в програмі.</p></div>
       </div>
       <div class="modal-actions">
@@ -326,12 +329,9 @@
 
   <div class="toast" id="toast" role="status"></div>
 
-<script src="../../translations.js?v=4559f44dfa" defer></script>
-  <script src="./i18n.js?v=1ee31c83c6" defer></script>
-  <script src="../../app.js?v=4559f44dfa" defer></script>
-  <!-- Cloudflare Web Analytics -->
-  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a63bf4492b974ab09254d26723c9ef"}'></script>
-  <!-- End Cloudflare Web Analytics -->
+<script src="../../translations.js?v=6d3dd26474" defer></script>
+  <script src="./i18n.js?v=34b9d6fc95" defer></script>
+  <script src="../../app.js?v=6d3dd26474" defer></script>
 
 </body>
 </html>

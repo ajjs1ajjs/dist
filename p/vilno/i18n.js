@@ -4,6 +4,7 @@ Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-vilno.title": "Vilno VPN — VPN-клієнт для Windows на OpenVPN і VPN Gate",
     "meta.p-vilno.desc": "Vilno VPN — настільний VPN-клієнт для Windows: завантажує каталог публічних серверів VPN Gate, перевіряє профілі та керує OpenVPN Community через Windows Interactive Service. Для підключення потрібна активна ліцензія: ключ вводиться в налаштуваннях і зберігається в Windows Credential Manager.…",
+    "p.name": "Vilno VPN",
     "p.cat": "Windows 10/11 · x64",
     "p.badgeLine": "DIST ecosystem · Windows 10/11 · x64",
     "p.vilno.sub": "VPN-клієнт для Windows на OpenVPN і VPN Gate",
@@ -45,6 +46,7 @@ Object.assign(window.SITE_I18N, {
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-vilno.title": "Vilno VPN — Windows VPN client powered by OpenVPN and VPN Gate",
     "meta.p-vilno.desc": "Vilno VPN is a Windows desktop VPN client: it downloads the public VPN Gate server catalog, validates profiles and controls OpenVPN Community through the Windows Interactive Service. An active license is required to connect: the key is entered in Settings and stored in Windows Credential Manager.…",
+    "p.name": "Vilno VPN",
     "p.cat": "Windows 10/11 · x64",
     "p.badgeLine": "DIST ecosystem · Windows 10/11 · x64",
     "p.vilno.sub": "Windows VPN client powered by OpenVPN and VPN Gate",

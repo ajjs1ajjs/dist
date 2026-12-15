@@ -4,6 +4,7 @@ Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-svitlo-if.title": "Світло ІФ — Telegram-бот графіків відключень світла в Івано-Франківську",
     "meta.p-svitlo-if.desc": "Світло ІФ (@svitloifif_bot) — швидкий Telegram-бот для моніторингу графіків погодинних відключень електроенергії в Івано-Франківську та області за офіційним API АТ «Прикарпаттяобленерго» (черги 1.1–6.2). Бот рендерить чіткі HD-картки (1620×1013 px) із 48-сегментним таймлайном на сьогодні й завтра…",
+    "p.name": "Світло ІФ",
     "p.cat": "Telegram · Node.js",
     "p.badgeLine": "DIST ecosystem · Telegram · Node.js",
     "p.svitlo-if.sub": "Telegram-бот графіків відключень світла в Івано-Франківську",
@@ -42,6 +43,7 @@ Object.assign(window.SITE_I18N, {
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-svitlo-if.title": "Svitlo IF — Telegram bot for power outage schedules in Ivano-Frankivsk",
     "meta.p-svitlo-if.desc": "Svitlo IF (@svitloifif_bot) is a fast Telegram bot tracking planned power outage schedules in Ivano-Frankivsk and the region via the official Prykarpattiaoblenergo API (queues 1.1–6.2). The bot renders crisp HD schedule cards (1620×1013 px) with a 48-slot timeline for today and tomorrow, resolves…",
+    "p.name": "Svitlo IF",
     "p.cat": "Telegram · Node.js",
     "p.badgeLine": "DIST ecosystem · Telegram · Node.js",
     "p.svitlo-if.sub": "Telegram bot for power outage schedules in Ivano-Frankivsk",

@@ -4,6 +4,7 @@ Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-uptime.title": "Uptime Monitor — Моніторинг доступності, підмереж і SSL — алерти та SLA-звіти",
     "meta.p-uptime.desc": "Uptime Monitor — Go-сервер моніторингу сайтів, сервісів, підмереж і строків дії SSL-сертифікатів. Перевірки HTTP/HTTPS, TCP, Ping, DNS, SSL, якості каналу та підмереж працюють за власними інтервалами. Історія перевірок зберігається 30 днів за замовчуванням; інциденти й поточний стан видно в…",
+    "p.name": "Uptime Monitor",
     "p.cat": "Debian/Ubuntu · multiarch",
     "p.badgeLine": "DIST ecosystem · Debian/Ubuntu · multiarch",
     "p.uptime.sub": "Моніторинг доступності, підмереж і SSL — алерти та SLA-звіти",
@@ -45,6 +46,7 @@ Object.assign(window.SITE_I18N, {
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-uptime.title": "Uptime Monitor — Uptime, subnet and SSL monitoring — alerts and SLA reports",
     "meta.p-uptime.desc": "Uptime Monitor is a Go server that monitors sites, services, subnets and SSL certificate expiry. HTTP/HTTPS, TCP, Ping, DNS, SSL, link-quality and subnet checks run at their own intervals. Raw check history is retained for 30 days by default; the dashboard shows current state and incidents.…",
+    "p.name": "Uptime Monitor",
     "p.cat": "Debian/Ubuntu · multiarch",
     "p.badgeLine": "DIST ecosystem · Debian/Ubuntu · multiarch",
     "p.uptime.sub": "Uptime, subnet and SSL monitoring — alerts and SLA reports",

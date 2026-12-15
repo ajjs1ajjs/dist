@@ -4,6 +4,7 @@ Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-bck.title": "BCK — Enterprise Backup & Disaster Recovery — альтернатива Veeam",
     "meta.p-bck.desc": "BCK Enterprise — система резервного копіювання та аварійного відновлення для сучасної інфраструктури, написана повністю на Rust. Один стек закриває весь шлях даних: потоковий сканер, чанкінг XXH3, дедуплікація SHA-256, стиснення LZ4/Zstd і шифрування AES-256-GCM або ChaCha20-Poly1305 — з керуванням…",
+    "p.name": "BCK",
     "p.cat": "Ubuntu 24–26 · x86_64",
     "p.badgeLine": "DIST ecosystem · Ubuntu 24–26 · x86_64",
     "p.bck.sub": "Enterprise Backup & Disaster Recovery — альтернатива Veeam",
@@ -45,6 +46,7 @@ Object.assign(window.SITE_I18N, {
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-bck.title": "BCK — Enterprise Backup & Disaster Recovery — a Veeam alternative",
     "meta.p-bck.desc": "BCK Enterprise is a backup and disaster recovery system for modern infrastructure, written entirely in Rust. One stack covers the whole data path — streaming scanner, XXH3 chunking, SHA-256 deduplication, LZ4/Zstd compression and AES-256-GCM or ChaCha20-Poly1305 encryption — managed from a web…",
+    "p.name": "BCK",
     "p.cat": "Ubuntu 24–26 · x86_64",
     "p.badgeLine": "DIST ecosystem · Ubuntu 24–26 · x86_64",
     "p.bck.sub": "Enterprise Backup & Disaster Recovery — a Veeam alternative",

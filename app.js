@@ -110,7 +110,7 @@
     updateResultCount();
     updateFilterCountLabels();
 
-    $$('.buy b').forEach((el) => {
+    $$('.buy b, .matrix .m-price').forEach((el) => {
       el.textContent = el.textContent
         .replace(/₴\/(?:міс|mo)/g, `₴/${t('buy.moSuffix')}`)
         .replace(/₴\/(?:рік|yr)/g, `₴/${t('buy.yrSuffix')}`)
@@ -122,6 +122,11 @@
       const yearLink = $('#buyYearLink');
       const subEl = buyModal.querySelector?.('.modal-sub');
       const monthSpan = $('#buyMonthLink')?.querySelector?.('span');
+      const step2Desc = $('#buyStep2Desc');
+      if (step2Desc && buyModal.dataset.name) {
+        step2Desc.dataset.i18nName = buyModal.dataset.name;
+        step2Desc.textContent = interpolate(t('buy.step2.d'), step2Desc);
+      }
       if (buyModal.dataset.once) {
         $('#buyMonth').textContent = `${fmtPrice(buyModal.dataset.once)} · ${t('buy.onceSuffix')}`;
         if (monthSpan) monthSpan.textContent = t('buy.once');
@@ -413,10 +418,16 @@
     const once = b.dataset.once || '';
     const month = b.dataset.month || '';
     const year = b.dataset.year || '';
+    modal.dataset.name = name;
     modal.dataset.once = once;
     modal.dataset.month = month;
     modal.dataset.year = year;
     $('#buyName').textContent = name;
+    const step2Desc = $('#buyStep2Desc');
+    if (step2Desc) {
+      step2Desc.dataset.i18nName = name || 'BCK';
+      step2Desc.textContent = interpolate(t('buy.step2.d'), step2Desc);
+    }
     const monthLink = $('#buyMonthLink');
     const yearLink = $('#buyYearLink');
     const subEl = modal.querySelector?.('.modal-sub');
@@ -555,8 +566,8 @@
     if (currentLang === 'en') u.searchParams.set('lang', 'en');
     const url = u.toString();
     const text = currentLang === 'en'
-      ? 'DIST Ecosystem · 21 products, cases, services'
-      : 'DIST Ecosystem · 21 продукт, кейси, послуги';
+      ? 'DIST Ecosystem · 25 projects, cases, services'
+      : 'DIST Ecosystem · 25 проєктів, кейси, послуги';
     if (kind === 'copy') {
       try { await navigator.clipboard.writeText(url); toast(t('toast.linkCopied')); } catch { toast(url); }
       return;

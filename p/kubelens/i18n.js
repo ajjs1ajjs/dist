@@ -4,6 +4,7 @@ Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-kubelens.title": "KubeLens — Kubernetes desktop IDE: ворклоади, логи, метрики, Helm і топологія в одному легкому застосунку",
     "meta.p-kubelens.desc": "KubeLens — настільний Kubernetes IDE для розробників і платформних інженерів, яким потрібен чіткий локальний робочий процес без важкої браузерної панелі керування. Застосунок побудований на Tauri 2, читає ресурси кластера через Kubernetes watch API й оновлює дані в реальному часі. Без акаунта й…",
+    "p.name": "KubeLens",
     "p.cat": "Windows 10/11 (x64) · macOS (Apple Silicon)",
     "p.badgeLine": "DIST ecosystem · Windows 10/11 (x64) · macOS (Apple Silicon)",
     "p.kubelens.sub": "Kubernetes desktop IDE: ворклоади, логи, метрики, Helm і топологія в одному легкому застосунку",
@@ -46,6 +47,7 @@ Object.assign(window.SITE_I18N, {
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-kubelens.title": "KubeLens — Kubernetes desktop IDE: workloads, logs, metrics, Helm and topology in one lightweight app",
     "meta.p-kubelens.desc": "KubeLens is a desktop Kubernetes IDE for developers and platform engineers who want a clear local workflow instead of a heavy browser-based control plane. Built on Tauri 2, it reads cluster resources through the Kubernetes watch API and keeps the view up to date in real time. No account, no…",
+    "p.name": "KubeLens",
     "p.cat": "Windows 10/11 (x64) · macOS (Apple Silicon)",
     "p.badgeLine": "DIST ecosystem · Windows 10/11 (x64) · macOS (Apple Silicon)",
     "p.kubelens.sub": "Kubernetes desktop IDE: workloads, logs, metrics, Helm and topology in one lightweight app",

@@ -4,6 +4,7 @@ Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-wpods.title": "WPods — Функції AirPods на Windows 11 без Test Mode + фікс MediaTek MT7921",
     "meta.p-wpods.desc": "WPods — безкоштовна open-source утиліта для Windows 11, яка додає повноцінну підтримку AirPods: спливаюче вікно заряду навушників і кейса, виявлення в вусі, перемикання режимів шумопоглинання (ANC / Прозорість / Адаптивний), режим низької затримки для ігор і стереозвук навіть при ввімкненому…",
+    "p.name": "WPods",
     "p.cat": "Windows 11 · x64",
     "p.badgeLine": "DIST ecosystem · Windows 11 · x64",
     "p.wpods.sub": "Функції AirPods на Windows 11 без Test Mode + фікс MediaTek MT7921",
@@ -43,6 +44,7 @@ Object.assign(window.SITE_I18N, {
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-wpods.title": "WPods — AirPods features on Windows 11 without Test Mode + MediaTek MT7921 fix",
     "meta.p-wpods.desc": "WPods is a free, open-source Windows 11 utility that brings full AirPods features to your PC: nearby battery popup for earbuds and case, ear detection, noise control modes (ANC / Transparency / Adaptive), low-latency mode and stereo A2DP sound even while the mic is active. This fork (v0.3.4) adds…",
+    "p.name": "WPods",
     "p.cat": "Windows 11 · x64",
     "p.badgeLine": "DIST ecosystem · Windows 11 · x64",
     "p.wpods.sub": "AirPods features on Windows 11 without Test Mode + MediaTek MT7921 fix",

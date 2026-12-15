@@ -4,6 +4,7 @@ Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-five-dates-till-dawn.title": "П'ять побачень до світанку — Українська HTML5 візуальна новела",
     "meta.p-five-dates-till-dawn.desc": "«П'ять побачень до світанку» (Five Dates Till Dawn) — українська браузерна візуальна новела на Phaser 4 та inkjs: нічна зміна в Кривому Броді (23:00–06:00), п'ять побачень, 20 підозрілих деталей і 4 кінцівки.",
+    "p.name": "П'ять побачень до світанку",
     "p.cat": "Browser · HTML5",
     "p.badgeLine": "DIST ecosystem · Browser · HTML5 · Phaser 4",
     "p.five-dates-till-dawn.sub": "Українська браузерна візуальна новела з пошуком деталей (23:00 — 06:00)",
@@ -27,6 +28,8 @@ Object.assign(window.SITE_I18N, {
     "p.five-dates-till-dawn.feat.5": "Локальне збереження прогресу в браузері без реєстрації та телеметрії",
     "p.five-dates-till-dawn.stack.0.g": "Рушій і сцена",
     "p.five-dates-till-dawn.stack.1.g": "Сюжет і діалоги",
+    "p.five-dates-till-dawn.stack.1.tag1": "20 деталей",
+    "p.five-dates-till-dawn.stack.1.tag2": "4 кінцівки",
     "p.five-dates-till-dawn.stack.2.g": "Звук",
     "p.five-dates-till-dawn.stack.3.g": "Публікація",
     "p.five-dates-till-dawn.reqs.0": "Сучасний браузер (Chrome, Firefox, Edge, Safari)",
@@ -43,6 +46,7 @@ Object.assign(window.SITE_I18N, {
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-five-dates-till-dawn.title": "Five Dates Till Dawn — Ukrainian HTML5 visual novel",
     "meta.p-five-dates-till-dawn.desc": "Five Dates Till Dawn is a Ukrainian browser visual novel built with Phaser 4 and inkjs: a night shift in Kryvyi Brid (23:00–06:00), five dates, 20 suspicious details and 4 endings.",
+    "p.name": "Five Dates Till Dawn",
     "p.cat": "Browser · HTML5",
     "p.badgeLine": "DIST ecosystem · Browser · HTML5 · Phaser 4",
     "p.five-dates-till-dawn.sub": "Ukrainian browser visual novel with anomaly hunting (23:00 — 06:00)",
@@ -66,6 +70,8 @@ Object.assign(window.SITE_I18N, {
     "p.five-dates-till-dawn.feat.5": "Local browser save storage with zero accounts and zero telemetry",
     "p.five-dates-till-dawn.stack.0.g": "Engine & Scene",
     "p.five-dates-till-dawn.stack.1.g": "Narrative",
+    "p.five-dates-till-dawn.stack.1.tag1": "20 clues",
+    "p.five-dates-till-dawn.stack.1.tag2": "4 endings",
     "p.five-dates-till-dawn.stack.2.g": "Audio",
     "p.five-dates-till-dawn.stack.3.g": "Hosting",
     "p.five-dates-till-dawn.reqs.0": "Modern browser (Chrome, Firefox, Edge, Safari)",

@@ -4,6 +4,7 @@ Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-english-b2.title": "English B2 — Англійська від Upper-Intermediate до впевненого B2 за 12 тижнів",
     "meta.p-english-b2.desc": "Самодостатній 12-тижневий курс загальної англійської для самостійного навчання: від Upper-Intermediate до впевненого рівня B2 (CEFR). Один набір контенту збирається у три формати — PDF-зошит на 115 сторінок, інтерактивний HTML-курс і колоду Anki на 242 картки, а локальний Windows-застосунок…",
+    "p.name": "English B2",
     "p.cat": "Курс · Windows / PDF / Anki",
     "p.badgeLine": "DIST ecosystem · Курс · Windows / PDF / Anki",
     "pd.eyebrow.about": "01 / Опис",
@@ -48,6 +49,7 @@ Object.assign(window.SITE_I18N, {
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-english-b2.title": "English B2 — Self-study English from Upper-Intermediate to confident B2 in 12 weeks",
     "meta.p-english-b2.desc": "A self-contained 12-week general English course for independent learners moving from Upper-Intermediate to confident CEFR B2. One source of content builds into a 115-page PDF workbook, an interactive HTML course and a 242-card Anki deck — unified inside a single local Windows desktop window.…",
+    "p.name": "English B2",
     "p.cat": "Course · Windows / PDF / Anki",
     "p.badgeLine": "DIST ecosystem · Course · Windows / PDF / Anki",
     "pd.eyebrow.about": "01 / Overview",

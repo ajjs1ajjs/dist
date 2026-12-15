@@ -4,6 +4,7 @@ Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-rdm.title": "RDM Manager — Remote Connection Manager — SSH, RDP і SFTP з шифрованим сейфом облікових даних",
     "meta.p-rdm.desc": "RDM Manager — легкий менеджер віддалених підключень, побудований на Tauri v2, Rust, React і SQLite. Він тримає SSH-сервери, вбудовані RDP-сесії та SFTP в одному вікні з вкладками, а логіни, паролі й ключі — у зашифрованому сейфі. У базі даних немає жодного пароля у відкритому вигляді. SSH-термінал…",
+    "p.name": "RDM Manager",
     "p.cat": "Windows 10/11 (x64) · macOS (Apple Silicon)",
     "p.badgeLine": "DIST ecosystem · Windows 10/11 (x64) · macOS (Apple Silicon)",
     "p.rdm.sub": "Remote Connection Manager — SSH, RDP і SFTP з шифрованим сейфом облікових даних",
@@ -47,6 +48,7 @@ Object.assign(window.SITE_I18N, {
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-rdm.title": "RDM Manager — Remote connection manager — SSH, RDP and SFTP with an encrypted credential vault",
     "meta.p-rdm.desc": "RDM Manager is a lightweight remote connection manager built on Tauri v2, Rust, React and SQLite. It keeps SSH servers, embedded RDP sessions and SFTP in one tabbed window, with logins, passwords and keys in an encrypted vault. The database stores no password in clear text. The SSH terminal runs on…",
+    "p.name": "RDM Manager",
     "p.cat": "Windows 10/11 (x64) · macOS (Apple Silicon)",
     "p.badgeLine": "DIST ecosystem · Windows 10/11 (x64) · macOS (Apple Silicon)",
     "p.rdm.sub": "Remote connection manager — SSH, RDP and SFTP with an encrypted credential vault",

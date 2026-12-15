@@ -4,6 +4,7 @@ Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-netscope.title": "NetScope Enterprise — Карта топології корпоративної мережі — офлайн, без встановлення",
     "meta.p-netscope.desc": "NetScope Enterprise — портативний десктоп-застосунок для Windows, який картографує корпоративну інфраструктуру: кілька доменів Active Directory, VPN-тунелі, сайти, підмережі, контролери домену та сервери. Уся програма — нативний автономний exe: Chromium WebEngine, Vis-Network, Tailwind та іконки…",
+    "p.name": "NetScope Enterprise",
     "p.cat": "Windows 10/11 (x64) · macOS (Apple Silicon)",
     "p.badgeLine": "DIST ecosystem · Windows 10/11 (x64) · macOS (Apple Silicon)",
     "p.netscope.sub": "Карта топології корпоративної мережі — офлайн, без встановлення",
@@ -45,6 +46,7 @@ Object.assign(window.SITE_I18N, {
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-netscope.title": "NetScope Enterprise — Corporate network topology mapping — offline, no installation",
     "meta.p-netscope.desc": "NetScope Enterprise is a portable Windows desktop app that maps corporate infrastructure: multiple Active Directory domains, VPN tunnels, sites, subnets, domain controllers and servers. The whole app is a native standalone executable — Chromium WebEngine, Vis-Network, Tailwind and icons are bundled…",
+    "p.name": "NetScope Enterprise",
     "p.cat": "Windows 10/11 (x64) · macOS (Apple Silicon)",
     "p.badgeLine": "DIST ecosystem · Windows 10/11 (x64) · macOS (Apple Silicon)",
     "p.netscope.sub": "Corporate network topology mapping — offline, no installation",
