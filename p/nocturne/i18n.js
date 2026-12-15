@@ -39,9 +39,10 @@ Object.assign(window.SITE_I18N, {
     "p.nocturne.reqs.2": "Довічна ліцензія (разово 250 ₴) — активується ключем із email після оплати в Monobank",
     "p.nocturne.reqs.3": "Уся обробка стилів відбувається локально в браузері без збору історії чи даних сторінок",
     "p.nocturne.shots.0.cap": "Nocturne — миттєвий темний режим без білих спалахів і мінімалістичний попап",
-    "p.nocturne.links.0": "релізи ↗",
-    "p.nocturne.links.1": "інструкція встановлення ↗",
-    "p.nocturne.links.2": "політика приватності",
+    "p.nocturne.links.0": "Chrome Web Store ↗",
+    "p.nocturne.links.1": "релізи ↗",
+    "p.nocturne.links.2": "інструкція встановлення ↗",
+    "p.nocturne.links.3": "політика приватності",
     "p.nocturne.install.note": "Завантажте Nocturne-v0.1.0.zip, розпакуйте та додайте в chrome://extensions → Load unpacked"
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
@@ -82,9 +83,10 @@ Object.assign(window.SITE_I18N, {
     "p.nocturne.reqs.2": "Lifetime license (250 UAH one-time) activated by key sent after Monobank payment",
     "p.nocturne.reqs.3": "All stylesheet processing runs locally in your browser with zero browsing telemetry",
     "p.nocturne.shots.0.cap": "Nocturne — zero-flash dark mode showcase and minimalist popup UI",
-    "p.nocturne.links.0": "releases ↗",
-    "p.nocturne.links.1": "install guide ↗",
-    "p.nocturne.links.2": "privacy policy",
+    "p.nocturne.links.0": "Chrome Web Store ↗",
+    "p.nocturne.links.1": "releases ↗",
+    "p.nocturne.links.2": "install guide ↗",
+    "p.nocturne.links.3": "privacy policy",
     "p.nocturne.install.note": "Download Nocturne-v0.1.0.zip, extract it, and load via chrome://extensions → Load unpacked"
   })
 });
