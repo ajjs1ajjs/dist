@@ -2,42 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "d4ae10f4da591f6f35aefefe",
-      "createdAt": "2026-12-12T21:00:30.035Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Call to Arms: Panzer Elite</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>150 грн</b>\n👍 Відгуки: <b>70%</b> (2.2K)\n\n#pc #steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343070/c4d7ec61b2b480396c3046a3e399b80f4ae6ca0a/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/1343070"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_discount_1343070",
-          "entry": {
-            "title": "Call to Arms: Panzer Elite",
-            "price": 150,
-            "percent": 75,
-            "timestamp": "2026-12-12T21:00:30.035Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-12T21:00:34.689Z"
-    },
-    {
       "id": "04811200e2961eb6c78057df",
       "createdAt": "2026-12-13T06:00:29.076Z",
       "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Ratchet &amp; Clank: Rift Apart</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>2 299 грн</s> ➡️ <b>1 149,5 грн</b>\n\n#ps5 #знижки",
@@ -1171,6 +1135,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-15T15:00:48.164Z"
+    },
+    {
+      "id": "05b2c854e7a9523e81af931f",
+      "createdAt": "2026-12-15T21:00:33.965Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>OneShot</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>225 грн</s> ➡️ <b>90 грн</b>\n👍 Відгуки: <b>98%</b> (60K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/420530/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/420530"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_420530",
+          "entry": {
+            "title": "OneShot",
+            "price": 90,
+            "percent": 60,
+            "timestamp": "2026-12-15T21:00:33.965Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
