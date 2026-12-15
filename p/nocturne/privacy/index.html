@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Privacy Policy — Nocturne Smart Dark Mode · DIST</title>
+  <meta name="description" content="Privacy Policy for Nocturne Smart Dark Mode Chrome extension: 100% local style processing, zero browsing telemetry, HTTPS-only license verification.">
+  <meta name="theme-color" content="#0c0c0e">
+  <link rel="canonical" href="https://andreichuk.dev/p/nocturne/privacy/">
+  <link rel="stylesheet" href="../../../styles.css">
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body data-page="p-nocturne-privacy">
+  <main class="wrap" style="padding: 48px 20px; max-width: 820px;">
+    <p><a href="../" class="btn btn-sm">← Back to Nocturne</a></p>
+    <h1 style="margin-top: 20px;">Privacy Policy — Nocturne Smart Dark Mode</h1>
+    <p style="opacity: 0.75; margin: 8px 0 28px;">Author: Yaroslav Andreichuk · Effective date: 2026-12-15 · Contact: <a href="mailto:yaroslav.andreichuk@gmail.com">yaroslav.andreichuk@gmail.com</a></p>
+
+    <section style="display: grid; gap: 20px; line-height: 1.65;">
+      <div>
+        <h2>1. Zero Browsing Data Collection</h2>
+        <p>Nocturne processes website stylesheets, CSS variables, and colors <strong>100% locally</strong> inside your browser. The extension does not collect, log, sell, or transmit your browsing history, visited URLs, page contents, DOM data, keystrokes, or personal information.</p>
+      </div>
+
+      <div>
+        <h2>2. Permissions Usage</h2>
+        <ul style="padding-left: 20px; display: grid; gap: 8px;">
+          <li><strong><code>&lt;all_urls&gt;</code> (Host permissions):</strong> Used exclusively to inject dark theme stylesheets at <code>document_start</code> before first paint (preventing white flashes) and adapt page colors locally.</li>
+          <li><strong><code>storage</code>:</strong> Stores your chosen theme palette, brightness/contrast/warmth adjustments, per-site rules, local CSS cache (in <code>chrome.storage.local</code>), and license activation state.</li>
+          <li><strong><code>alarms</code>:</strong> Evaluates your configured dark mode schedule (custom time window or offline sunrise/sunset math) periodically in the background.</li>
+          <li><strong><code>activeTab</code>:</strong> Reads the hostname of the currently active tab when opening the popup and activates the user-initiated Element Picker on that tab.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>3. License Verification</h2>
+        <p>Nocturne is distributed with a one-time lifetime license (250 UAH). Only when you click <em>Activate License</em> (and during periodic background license revalidation), the extension sends your entered license key (or email and password), the product name (<code>Nocturne</code>), and a randomly generated anonymous installation UUID over HTTPS to <code>https://license-api.yaroslav-andreichuk.workers.dev/api/license/verify</code>. No website URLs, browsing history, or page data are ever sent.</p>
+      </div>
+
+      <div>
+        <h2>4. Third-Party Services &amp; Analytics</h2>
+        <p>Nocturne contains no third-party advertising SDKs, no tracking pixels, no analytics scripts, and no remote code execution.</p>
+      </div>
+
+      <div>
+        <h2>5. Політика конфіденційності (UA)</h2>
+        <p>Розширення Nocturne обробляє стилі та кольори вебсторінок <strong>повністю локально</strong> у вашому браузері. Історія переглядів, URL-адреси, вміст сторінок і персональні дані не збираються та не передаються на сторонні сервери. Для активації ліцензії передається лише введений вами ключ (або email/пароль), назва продукту <code>Nocturne</code> та випадковий анонімний ідентифікатор встановлення на HTTPS-сервер ліцензування.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

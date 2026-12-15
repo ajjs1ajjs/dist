@@ -41,6 +41,7 @@ Object.assign(window.SITE_I18N, {
     "p.nocturne.shots.0.cap": "Nocturne — миттєвий темний режим без білих спалахів і мінімалістичний попап",
     "p.nocturne.links.0": "релізи ↗",
     "p.nocturne.links.1": "інструкція встановлення ↗",
+    "p.nocturne.links.2": "політика приватності",
     "p.nocturne.install.note": "Завантажте Nocturne-v0.1.0.zip, розпакуйте та додайте в chrome://extensions → Load unpacked"
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
@@ -83,6 +84,7 @@ Object.assign(window.SITE_I18N, {
     "p.nocturne.shots.0.cap": "Nocturne — zero-flash dark mode showcase and minimalist popup UI",
     "p.nocturne.links.0": "releases ↗",
     "p.nocturne.links.1": "install guide ↗",
+    "p.nocturne.links.2": "privacy policy",
     "p.nocturne.install.note": "Download Nocturne-v0.1.0.zip, extract it, and load via chrome://extensions → Load unpacked"
   })
 });
