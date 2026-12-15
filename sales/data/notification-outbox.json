@@ -1136,6 +1136,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-15T11:00:41.551Z"
+    },
+    {
+      "id": "aacbaa9940b9835a13eb0d27",
+      "createdAt": "2026-12-15T15:00:42.772Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Demon Lord: Just a Block</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>305 грн</s> ➡️ <b>213 грн</b>\n👍 Відгуки: <b>96%</b> (2.3K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3720420/3b5bfdad6c2db3d7df4cfb0f7d155d8f2aa9fbaf/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/3720420"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_3720420",
+          "entry": {
+            "title": "Demon Lord: Just a Block",
+            "price": 213,
+            "percent": 30,
+            "timestamp": "2026-12-15T15:00:42.772Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
