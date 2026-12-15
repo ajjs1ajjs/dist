@@ -1066,6 +1066,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-15T09:00:37.463Z"
+    },
+    {
+      "id": "ac5c1277471e0acd3eca6cc7",
+      "createdAt": "2026-12-15T10:00:40.415Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>TEKKEN 7</b>\n🏷️ Знижка: <b>-85%</b>\n💰 Ціна: <s>540 грн</s> ➡️ <b>81 грн</b>\n👍 Відгуки: <b>83%</b> (68K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/389730"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_389730",
+          "entry": {
+            "title": "TEKKEN 7",
+            "price": 81,
+            "percent": 85,
+            "timestamp": "2026-12-15T10:00:40.415Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
