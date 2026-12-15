@@ -1172,6 +1172,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-15T02:00:47.005Z"
+    },
+    {
+      "id": "088e0280fd88a54e316c262c",
+      "createdAt": "2026-12-15T03:00:28.392Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>House Flipper Remastered Collection</b>\n🏷️ Знижка: <b>-57%</b>\n💰 Ціна: <s>1 320 грн</s> ➡️ <b>601 грн</b>\n👍 Відгуки: <b>74%</b> (1.2K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/07d46025bc0c50e774d69d5636726ec65b0ad65d/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/3710840"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_3710840",
+          "entry": {
+            "title": "House Flipper Remastered Collection",
+            "price": 601,
+            "percent": 57,
+            "timestamp": "2026-12-15T03:00:28.392Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
