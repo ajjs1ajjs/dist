@@ -1031,6 +1031,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-15T05:00:51.225Z"
+    },
+    {
+      "id": "203838db0b92ed1c6e235400",
+      "createdAt": "2026-12-15T07:00:40.031Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Lost Castle 2</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>375 грн</s> ➡️ <b>262 грн</b>\n👍 Відгуки: <b>79%</b> (12K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445690/c997ab54596aa12b45c7bdbcb76df5cf45cf6129/capsule_616x353_alt_assets_2.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2445690"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2445690",
+          "entry": {
+            "title": "Lost Castle 2",
+            "price": 262,
+            "percent": 30,
+            "timestamp": "2026-12-15T07:00:40.031Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
