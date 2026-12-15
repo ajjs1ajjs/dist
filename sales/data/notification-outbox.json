@@ -2,41 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "c3d329e0c2c1c7ab7b6dbd4e",
-      "createdAt": "2026-12-12T08:00:34.008Z",
-      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Metro Exodus: Gold Edition</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>1 199 грн</s> ➡️ <b>119,9 грн</b>\n\n#ps5 #знижки",
-      "photoUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0414/jphJwSUZ47ay08p8WWS3JKrG.png",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в PS Store",
-              "url": "https://store.playstation.com/uk-ua/product/EP4062-PPSA01749_00-522MEEGOLDEDGEN9"
-            },
-            {
-              "text": "🌐 PS5 знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "ps_deal_EP4062-PPSA01749_00-522MEEGOLDEDGEN9",
-          "entry": {
-            "title": "Metro Exodus: Gold Edition",
-            "price": 119.9,
-            "percent": 90,
-            "timestamp": "2026-12-12T08:00:34.008Z",
-            "type": "ps_deal"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-12T08:00:39.749Z"
-    },
-    {
       "id": "d4ae10f4da591f6f35aefefe",
       "createdAt": "2026-12-12T21:00:30.035Z",
       "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Call to Arms: Panzer Elite</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>150 грн</b>\n👍 Відгуки: <b>70%</b> (2.2K)\n\n#pc #steam #знижки",
@@ -1066,6 +1031,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-15T07:00:45.301Z"
+    },
+    {
+      "id": "c35f8bcfd053484a9e2be6f3",
+      "createdAt": "2026-12-15T09:00:33.575Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>CODE VEIN</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>999 грн</s> ➡️ <b>99 грн</b>\n👍 Відгуки: <b>83%</b> (47K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678960/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/678960"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_678960",
+          "entry": {
+            "title": "CODE VEIN",
+            "price": 99,
+            "percent": 90,
+            "timestamp": "2026-12-15T09:00:33.575Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
