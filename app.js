@@ -113,13 +113,27 @@
     $$('.buy b').forEach((el) => {
       el.textContent = el.textContent
         .replace(/₴\/(?:міс|mo)/g, `₴/${t('buy.moSuffix')}`)
-        .replace(/₴\/(?:рік|yr)/g, `₴/${t('buy.yrSuffix')}`);
+        .replace(/₴\/(?:рік|yr)/g, `₴/${t('buy.yrSuffix')}`)
+        .replace(/₴ · (?:разово|once)/g, `₴ · ${t('buy.onceSuffix')}`);
     });
 
     const buyModal = $('#buyModal');
     if (buyModal?.open) {
-      $('#buyMonth').textContent = `${fmtPrice(buyModal.dataset.month)} / ${t('buy.moSuffix')}`;
-      $('#buyYear').textContent = `${fmtPrice(buyModal.dataset.year)} / ${t('buy.yrSuffix')}`;
+      const yearLink = $('#buyYearLink');
+      const subEl = buyModal.querySelector?.('.modal-sub');
+      const monthSpan = $('#buyMonthLink')?.querySelector?.('span');
+      if (buyModal.dataset.once) {
+        $('#buyMonth').textContent = `${fmtPrice(buyModal.dataset.once)} · ${t('buy.onceSuffix')}`;
+        if (monthSpan) monthSpan.textContent = t('buy.once');
+        if (subEl) subEl.textContent = t('buy.subOnce');
+        if (yearLink) yearLink.hidden = true;
+      } else {
+        $('#buyMonth').textContent = `${fmtPrice(buyModal.dataset.month)} / ${t('buy.moSuffix')}`;
+        $('#buyYear').textContent = `${fmtPrice(buyModal.dataset.year)} / ${t('buy.yrSuffix')}`;
+        if (monthSpan) monthSpan.textContent = t('buy.month');
+        if (subEl) subEl.textContent = t('buy.sub');
+        if (yearLink) yearLink.hidden = false;
+      }
     }
   }
 
@@ -229,7 +243,7 @@
   const cards = [...(productGrid?.querySelectorAll('.card') || [])];
   const priority = (card) => {
     const paid = card.querySelector('[data-buy]');
-    if (paid) return 1000 + Number(paid.dataset.month || 0);
+    if (paid) return 1000 + Number(paid.dataset.once || paid.dataset.month || 0);
     const cats = (card.dataset.cat || '').split(/\s+/);
     if (cats.includes('sites')) return 2;
     return cats.includes('games') ? 1 : 0;
@@ -396,24 +410,44 @@
     const modal = $('#buyModal');
     if (!modal) return;
     const name = b.dataset.name || '';
+    const once = b.dataset.once || '';
     const month = b.dataset.month || '';
     const year = b.dataset.year || '';
+    modal.dataset.once = once;
     modal.dataset.month = month;
     modal.dataset.year = year;
     $('#buyName').textContent = name;
-    $('#buyMonth').textContent = `${fmtPrice(month)} / ${t('buy.moSuffix')}`;
-    $('#buyYear').textContent = `${fmtPrice(year)} / ${t('buy.yrSuffix')}`;
-    // Клік на суму → банка Monobank із підставленою сумою (?amount=)
     const monthLink = $('#buyMonthLink');
     const yearLink = $('#buyYearLink');
-    if (monthLink) monthLink.href = month ? `${MONO_JAR}?amount=${month}` : MONO_JAR;
-    if (yearLink) yearLink.href = year ? `${MONO_JAR}?amount=${year}` : MONO_JAR;
+    const subEl = modal.querySelector?.('.modal-sub');
+    const monthSpan = monthLink?.querySelector?.('span');
+    if (once) {
+      $('#buyMonth').textContent = `${fmtPrice(once)} · ${t('buy.onceSuffix') || 'разово'}`;
+      if (monthSpan) monthSpan.textContent = t('buy.once') || 'разовий платіж';
+      if (subEl) subEl.textContent = t('buy.subOnce') || 'Оформлення довічної ліцензії за 3 кроки.';
+      if (monthLink) monthLink.href = `${MONO_JAR}?amount=${once}`;
+      if (yearLink) yearLink.hidden = true;
+    } else {
+      $('#buyMonth').textContent = `${fmtPrice(month)} / ${t('buy.moSuffix')}`;
+      $('#buyYear').textContent = `${fmtPrice(year)} / ${t('buy.yrSuffix')}`;
+      if (monthSpan) monthSpan.textContent = t('buy.month') || 'за місяць';
+      if (subEl) subEl.textContent = t('buy.sub') || 'Оформлення підписки за 3 кроки.';
+      if (monthLink) monthLink.href = month ? `${MONO_JAR}?amount=${month}` : MONO_JAR;
+      if (yearLink) {
+        yearLink.hidden = false;
+        yearLink.href = year ? `${MONO_JAR}?amount=${year}` : MONO_JAR;
+      }
+    }
     const mail = $('#buyEmail');
     if (mail) {
       const subj = (currentLang === 'en' ? 'License — ' : 'Ліцензія — ') + name;
-      const body = (currentLang === 'en'
-        ? `Hello! I want to buy a license for ${name}.\nPlan: monthly/yearly.\n`
-        : `Вітаю! Хочу придбати ліцензію на ${name}.\nПлан: місяць / рік.\n`);
+      const body = once
+        ? (currentLang === 'en'
+            ? `Hello! I want to buy a lifetime license for ${name} (250 UAH).\n`
+            : `Вітаю! Хочу придбати довічну ліцензію на ${name} (250 грн разово).\n`)
+        : (currentLang === 'en'
+            ? `Hello! I want to buy a license for ${name}.\nPlan: monthly/yearly.\n`
+            : `Вітаю! Хочу придбати ліцензію на ${name}.\nПлан: місяць / рік.\n`);
       mail.href = 'mailto:yaroslav.andreichuk@gmail.com?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
     }
     openModal('buyModal');
