@@ -2,42 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "256b5ab51174e6c4bce7efc9",
-      "createdAt": "2026-12-13T21:00:28.950Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>MELTY BLOOD: TYPE LUMINA</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>579 грн</s> ➡️ <b>57 грн</b>\n👍 Відгуки: <b>88%</b> (9.3K)\n\n#pc #steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/94b0c2cfcde2dd909402501eb16d954981f20dc8/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/1372280"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_discount_1372280",
-          "entry": {
-            "title": "MELTY BLOOD: TYPE LUMINA",
-            "price": 57,
-            "percent": 90,
-            "timestamp": "2026-12-13T21:00:28.950Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-13T21:00:34.931Z"
-    },
-    {
       "id": "f221038a31c51dd47f7601e6",
       "createdAt": "2026-12-14T02:00:35.596Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Abyssus</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>515 грн</s> ➡️ <b>257 грн</b>\n👍 Відгуки: <b>84%</b> (5.2K)\n\n#pc #steam #знижки #хіт",
@@ -1032,6 +996,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-16T07:00:50.180Z"
+    },
+    {
+      "id": "3e0653d7d719acd1eb8d8f33",
+      "createdAt": "2026-12-16T21:00:33.406Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>IL-2 Sturmovik: Battle of Stalingrad</b>\n🏷️ Знижка: <b>-85%</b>\n💰 Ціна: <s>925 грн</s> ➡️ <b>138 грн</b>\n👍 Відгуки: <b>79%</b> (8.9K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/307960"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_307960",
+          "entry": {
+            "title": "IL-2 Sturmovik: Battle of Stalingrad",
+            "price": 138,
+            "percent": 85,
+            "timestamp": "2026-12-16T21:00:33.406Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "59cf7c23ae482f59b5621355",
+      "createdAt": "2026-12-16T21:00:33.406Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Apollo Justice: Ace Attorney Trilogy</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>1 699 грн</s> ➡️ <b>849 грн</b>\n👍 Відгуки: <b>88%</b> (3.4K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187220/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2187220"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_2187220",
+          "entry": {
+            "title": "Apollo Justice: Ace Attorney Trilogy",
+            "price": 849,
+            "percent": 50,
+            "timestamp": "2026-12-16T21:00:33.406Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
