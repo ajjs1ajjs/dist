@@ -17,7 +17,7 @@ Zero-flash, перцепційний темний режим для Chrome, Edge
 Get-FileHash .\Nocturne-v0.2.0.zip -Algorithm SHA256
 ```
 
-Порівняйте хеш із файлом `SHA256SUMS.txt` у релізі (`84af00e1f01cf55e7ee8f19f4e9547389f03144576248e4e2c9f3e81b918ab07`).
+Порівняйте хеш із файлом `SHA256SUMS.txt` у релізі (`a610962714f722772e51d98b52fde57e5ca897b5109810d0956285417a57f607`).
 
 ## Встановлення в Chrome / Chromium
 
