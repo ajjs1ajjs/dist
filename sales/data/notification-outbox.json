@@ -1172,6 +1172,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-16T01:00:52.035Z"
+    },
+    {
+      "id": "6da105bf9846f282527dacac",
+      "createdAt": "2026-12-16T07:00:40.432Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>PROJECT ZERO: MAIDEN OF BLACK WATER PS4 &amp; PS5</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>1 399 грн</s> ➡️ <b>839,4 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202109/0808/hZsCFAObZxKuZCAMD0664Dbo.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP4108-PPSA04333_00-APPFOCUS00000000"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_EP4108-PPSA04333_00-APPFOCUS00000000",
+          "entry": {
+            "title": "PROJECT ZERO: MAIDEN OF BLACK WATER PS4 & PS5",
+            "price": 839.4,
+            "percent": 40,
+            "timestamp": "2026-12-16T07:00:40.432Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "8badec46140b872f6b58e09e",
+      "createdAt": "2026-12-16T07:00:40.432Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>VALKYRIE ELYSIUM PS4&amp;PS5</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>1 999 грн</s> ➡️ <b>799,6 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/0411/XY23y5yq9i2BxxLNqpyl7H5t.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP0082-PPSA07275_00-VEPS5EP000000001"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_EP0082-PPSA07275_00-VEPS5EP000000001",
+          "entry": {
+            "title": "VALKYRIE ELYSIUM PS4&PS5",
+            "price": 799.6,
+            "percent": 60,
+            "timestamp": "2026-12-16T07:00:40.432Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
