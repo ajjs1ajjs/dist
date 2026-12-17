@@ -1140,6 +1140,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-17T05:00:42.682Z"
+    },
+    {
+      "id": "79fa58ffd1a832fc0ff4d6e6",
+      "createdAt": "2026-12-17T13:59:59.486Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Mega Man Star Force Legacy Collection</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>1 399 грн</s> ➡️ <b>839 грн</b>\n👍 Відгуки: <b>96%</b> (749)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3500390/8a5baa09d9f22bc63fea849a7349d16130c41d52/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/3500390"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_3500390",
+          "entry": {
+            "title": "Mega Man Star Force Legacy Collection",
+            "price": 839,
+            "percent": 40,
+            "timestamp": "2026-12-17T13:59:59.486Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "6f2f6f334e819a6594ffff1a",
+      "createdAt": "2026-12-17T13:59:59.486Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Depersonalization</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>415 грн</s> ➡️ <b>290 грн</b>\n👍 Відгуки: <b>92%</b> (6.1K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477070/2f6a9ef7858f04db785b3a9fe8306dd565d578cb/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1477070"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1477070",
+          "entry": {
+            "title": "Depersonalization",
+            "price": 290,
+            "percent": 30,
+            "timestamp": "2026-12-17T13:59:59.486Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
