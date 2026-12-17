@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-17T01:00:42.240Z",
+  "lastUpdated": "2026-12-17T02:00:34.447Z",
   "sourceUpdates": {
-    "steam": "2026-12-17T01:00:42.240Z",
-    "playstation": "2026-12-17T01:00:42.240Z"
+    "steam": "2026-12-17T02:00:34.447Z",
+    "playstation": "2026-12-17T02:00:34.447Z"
   },
   "priceHistory": {
     "2600": [
@@ -28107,6 +28107,11 @@
         "date": "2026-12-16",
         "price": 839,
         "currency": "UAH"
+      },
+      {
+        "date": "2026-12-17",
+        "price": 839,
+        "currency": "UAH"
       }
     ],
     "2404880": [
@@ -36855,6 +36860,11 @@
       },
       {
         "date": "2026-12-16",
+        "price": 138,
+        "currency": "UAH"
+      },
+      {
+        "date": "2026-12-17",
         "price": 138,
         "currency": "UAH"
       }
@@ -50388,26 +50398,16 @@
         "price": 719.6,
         "currency": "UAH"
       }
+    ],
+    "EP4382-PPSA22844_00-KARMADARKWORLD00": [
+      {
+        "date": "2026-12-17",
+        "price": 439.45,
+        "currency": "UAH"
+      }
     ]
   },
   "steam": [
-    {
-      "id": "3764200",
-      "title": "Resident Evil Requiem",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1779840172",
-      "originalPrice": 1999,
-      "discountPrice": 1139,
-      "discountPercent": 43,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3764200",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 2,
-      "reviewCount": 120868,
-      "reviewPercent": 96,
-      "reviewLabel": "виключно схвальні"
-    },
     {
       "id": "381210",
       "title": "Dead by Daylight",
@@ -50420,10 +50420,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 3,
+      "popularRank": 2,
       "reviewCount": 682584,
       "reviewPercent": 78,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "3764200",
+      "title": "Resident Evil Requiem",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1779840172",
+      "originalPrice": 1999,
+      "discountPrice": 1139,
+      "discountPercent": 43,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3764200",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 3,
+      "reviewCount": 120868,
+      "reviewPercent": 96,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "5246700",
@@ -50528,23 +50545,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "3156770",
-      "title": "Witchfire",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/8889ff200d38801631d89de4f2bb2bfa18c130be/capsule_616x353.jpg?t=1796999425",
-      "originalPrice": 740,
-      "discountPrice": 740,
-      "discountPercent": 0,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3156770",
-      "isSpecial": false,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 8,
-      "reviewCount": 18196,
-      "reviewPercent": 91,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "534380",
       "title": "Dying Light 2 Stay Human: Reloaded Edition",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/bb99b9529e0585181f0c09fa6b9eff324dba0675/capsule_616x353.jpg",
@@ -50579,6 +50579,23 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "3156770",
+      "title": "Witchfire",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/8889ff200d38801631d89de4f2bb2bfa18c130be/capsule_616x353.jpg?t=1796999425",
+      "originalPrice": 740,
+      "discountPrice": 740,
+      "discountPercent": 0,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3156770",
+      "isSpecial": false,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 10,
+      "reviewCount": 18196,
+      "reviewPercent": 91,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "1149460",
       "title": "ICARUS",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/948f601041a519520c966ba0d5d43a6559ef1a59/capsule_616x353.jpg?t=1796853765",
@@ -50607,27 +50624,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 13,
+      "popularRank": 15,
       "reviewCount": 42879,
       "reviewPercent": 70,
       "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "261550",
-      "title": "Mount & Blade II: Bannerlord",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/capsule_616x353.jpg",
-      "originalPrice": 849,
-      "discountPrice": 339,
-      "discountPercent": 60,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/261550",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 16,
-      "reviewCount": 234999,
-      "reviewPercent": 87,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1478500",
@@ -50641,9 +50641,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 17,
+      "popularRank": 16,
       "reviewCount": 58275,
       "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "261550",
+      "title": "Mount & Blade II: Bannerlord",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/capsule_616x353.jpg",
+      "originalPrice": 849,
+      "discountPrice": 339,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/261550",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 17,
+      "reviewCount": 235002,
+      "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -50717,7 +50734,7 @@
     {
       "id": "2668510",
       "title": "Red Dead Redemption",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/8f73dc378141e642d00e40484adde709e0ad33cb/capsule_616x353.jpg",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/8f73dc378141e642d00e40484adde709e0ad33cb/capsule_616x353.jpg?t=1781132266",
       "originalPrice": 2199,
       "discountPrice": 879,
       "discountPercent": 60,
@@ -50777,7 +50794,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 25,
+      "popularRank": 26,
       "reviewCount": 62689,
       "reviewPercent": 86,
       "reviewLabel": "дуже схвальні"
@@ -50794,7 +50811,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 26,
+      "popularRank": 27,
       "reviewCount": 35986,
       "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
@@ -50811,7 +50828,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 27,
+      "popularRank": 28,
       "reviewCount": 30275,
       "reviewPercent": 82,
       "reviewLabel": "дуже схвальні"
@@ -50828,7 +50845,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 28,
+      "popularRank": 29,
       "reviewCount": 111181,
       "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
@@ -50845,7 +50862,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 29,
+      "popularRank": 30,
       "reviewCount": 108371,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
@@ -50862,7 +50879,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 30,
+      "popularRank": 31,
       "reviewCount": 110462,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
@@ -50879,7 +50896,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 31,
+      "popularRank": 32,
       "reviewCount": 14548,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
@@ -50896,7 +50913,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 32,
+      "popularRank": 36,
       "reviewCount": 12528,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
@@ -50916,23 +50933,6 @@
       "popularRank": 38,
       "reviewCount": 52654,
       "reviewPercent": 80,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "1190970",
-      "title": "House Flipper 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190970/a21c39496d6abc69cba4fd9ad78ab489b3f3b115/capsule_616x353.jpg",
-      "originalPrice": 992,
-      "discountPrice": 317,
-      "discountPercent": 69,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1190970",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 39,
-      "reviewCount": 17405,
-      "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -51674,6 +51674,22 @@
       "reviewLabel": "переважно схвальні"
     },
     {
+      "id": "1190970",
+      "title": "House Flipper 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190970/a21c39496d6abc69cba4fd9ad78ab489b3f3b115/capsule_616x353.jpg",
+      "originalPrice": 992,
+      "discountPrice": 317,
+      "discountPercent": 69,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1190970",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 17405,
+      "reviewPercent": 87,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "418370",
       "title": "Resident Evil 7 Biohazard",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/capsule_616x353.jpg",
@@ -51977,7 +51993,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 277018,
+      "reviewCount": 277019,
       "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
@@ -52201,7 +52217,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 240705,
+      "reviewCount": 240711,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
     },
@@ -52302,6 +52318,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "2401970",
+      "title": "Ace Attorney Investigations Collection",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2401970/capsule_616x353.jpg",
+      "originalPrice": 1399,
+      "discountPrice": 839,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2401970",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 3575,
+      "reviewPercent": 96,
+      "reviewLabel": "виключно схвальні"
+    },
+    {
       "id": "2852190",
       "title": "Monster Hunter Stories 3: Twisted Reflection",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2852190/c5c532b7e5638247d184b4d42259e1c2166ca26c/capsule_616x353.jpg",
@@ -52368,6 +52400,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "3844970",
+      "title": "Burglin' Gnomes",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/b779b481bdcfbd0fe04bdab741be885d1d13ed14/capsule_616x353.jpg",
+      "originalPrice": 230,
+      "discountPrice": 138,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3844970",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 6365,
+      "reviewPercent": 83,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "3808690",
       "title": "Pathogenic",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808690/3498151d4f1eb63ee6975e526e4b206685788386/capsule_616x353_alt_assets_2.jpg",
@@ -52411,7 +52459,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 68126,
+      "reviewCount": 68127,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -52443,7 +52491,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 18080,
+      "reviewCount": 18081,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -52459,7 +52507,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 35314,
+      "reviewCount": 35315,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -52577,7 +52625,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 15704,
+      "reviewCount": 15706,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -52663,8 +52711,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 300,
-      "reviewPercent": 95,
+      "reviewCount": 304,
+      "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -52706,18 +52754,6 @@
   ],
   "playstation": [
     {
-      "id": "EB0236-PPSA28336_00-STALKER2UA000000",
-      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0416/c4a1aa9f0a9712bfda430eb5bab5e8865092b4e641d1a0b7.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EB0236-PPSA28336_00-STALKER2UA000000",
-      "originalPrice": 1799,
-      "discountPrice": 1079.4,
-      "discountPercent": 40,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "EP0102-PPSA31246_00-REREQUIEM0000000",
       "title": "Resident Evil Requiem",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/b81237beba7daab8ebfb032d9260497ca14c9689ce2931d9.jpg",
@@ -52725,6 +52761,18 @@
       "originalPrice": 2199,
       "discountPrice": 1099.5,
       "discountPercent": 50,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "EB0236-PPSA28336_00-STALKER2UA000000",
+      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0416/c4a1aa9f0a9712bfda430eb5bab5e8865092b4e641d1a0b7.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EB0236-PPSA28336_00-STALKER2UA000000",
+      "originalPrice": 1799,
+      "discountPrice": 1079.4,
+      "discountPercent": 40,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -53325,6 +53373,18 @@
       "isPopular": false
     },
     {
+      "id": "EP7436-PPSA13903_00-0876001597388667",
+      "title": "Walkabout Mini Golf",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/0820/ee818f4a4b41694ee66e3ffe2c4dd75d3f86ccda74ae6a1e.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP7436-PPSA13903_00-0876001597388667",
+      "originalPrice": 819,
+      "discountPrice": 491.4,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "UP0781-PPSA36585_00-0855472689709905",
       "title": "Bellwright",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2019/4c7e4242bb1b3a3103409bce8a8bf32edcac38f11ea8dbc8.png",
@@ -53368,6 +53428,18 @@
       "originalPrice": 1199,
       "discountPrice": 359.7,
       "discountPercent": 70,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "UP4735-PPSA22924_00-BYESWEETCAROLE00",
+      "title": "Bye Sweet Carole",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/2816/cec91150633138120c888f5dc1426ecc5f4ac30fe5ae713d.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/UP4735-PPSA22924_00-BYESWEETCAROLE00",
+      "originalPrice": 799,
+      "discountPrice": 479.4,
+      "discountPercent": 40,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -53433,13 +53505,13 @@
       "isPopular": false
     },
     {
-      "id": "EP7436-PPSA13903_00-0876001597388667",
-      "title": "Walkabout Mini Golf",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/0820/ee818f4a4b41694ee66e3ffe2c4dd75d3f86ccda74ae6a1e.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP7436-PPSA13903_00-0876001597388667",
-      "originalPrice": 819,
-      "discountPrice": 491.4,
-      "discountPercent": 40,
+      "id": "EP4382-PPSA22844_00-KARMADARKWORLD00",
+      "title": "KARMA: The Dark World",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202404/1916/d9db02394b788549ba834d58e1b2e86f973d5f1259616670.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP4382-PPSA22844_00-KARMADARKWORLD00",
+      "originalPrice": 799,
+      "discountPrice": 439.45,
+      "discountPercent": 45,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -53452,18 +53524,6 @@
       "originalPrice": 1999,
       "discountPrice": 1299.35,
       "discountPercent": 35,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "UP4735-PPSA22924_00-BYESWEETCAROLE00",
-      "title": "Bye Sweet Carole",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/2816/cec91150633138120c888f5dc1426ecc5f4ac30fe5ae713d.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/UP4735-PPSA22924_00-BYESWEETCAROLE00",
-      "originalPrice": 799,
-      "discountPrice": 479.4,
-      "discountPercent": 40,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -53802,76 +53862,6 @@
       "price": 719,
       "percent": 40,
       "timestamp": "2026-12-04T19:00:33.714Z",
-      "type": "discount"
-    },
-    "steam_discount_2254740": {
-      "title": "Persona 5 Tactica",
-      "price": 569,
-      "percent": 70,
-      "timestamp": "2026-11-17T02:00:31.586Z",
-      "type": "discount"
-    },
-    "steam_discount_1105510": {
-      "title": "Yakuza 5 Remastered",
-      "price": 249,
-      "percent": 50,
-      "timestamp": "2026-11-17T02:00:31.586Z",
-      "type": "discount"
-    },
-    "steam_discount_4447640": {
-      "title": "Warframe: комплект «Тіньопис»",
-      "price": 199,
-      "percent": 50,
-      "timestamp": "2026-11-17T02:00:31.586Z",
-      "type": "discount"
-    },
-    "steam_discount_213610": {
-      "title": "Sonic Adventure 2",
-      "price": 84,
-      "percent": 50,
-      "timestamp": "2026-11-17T02:00:31.586Z",
-      "type": "discount"
-    },
-    "steam_discount_2205850": {
-      "title": "Dwarves: Glory, Death and Loot",
-      "price": 195,
-      "percent": 40,
-      "timestamp": "2026-11-17T02:00:31.586Z",
-      "type": "discount"
-    },
-    "steam_discount_2185060": {
-      "title": "Two Point Museum",
-      "price": 803,
-      "percent": 38,
-      "timestamp": "2026-11-17T02:00:31.586Z",
-      "type": "discount"
-    },
-    "steam_discount_3934270": {
-      "title": "How Many Dudes?",
-      "price": 217,
-      "percent": 35,
-      "timestamp": "2026-11-17T02:00:31.586Z",
-      "type": "discount"
-    },
-    "steam_discount_3972320": {
-      "title": "Loot Loop",
-      "price": 84,
-      "percent": 35,
-      "timestamp": "2026-11-17T02:00:31.586Z",
-      "type": "discount"
-    },
-    "steam_discount_3450960": {
-      "title": "Total War: WARHAMMER III - Aislinn – Tides of Torment",
-      "price": 200,
-      "percent": 33,
-      "timestamp": "2026-11-17T02:00:31.586Z",
-      "type": "discount"
-    },
-    "steam_discount_3450980": {
-      "title": "Total War: WARHAMMER III - Dechala – Tides of Torment",
-      "price": 200,
-      "percent": 33,
-      "timestamp": "2026-11-17T02:00:31.586Z",
       "type": "discount"
     },
     "steam_discount_893180": {
