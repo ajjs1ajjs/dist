@@ -1210,6 +1210,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-17T14:00:42.192Z"
+    },
+    {
+      "id": "809055bcbaa2ace3143ca288",
+      "createdAt": "2026-12-17T17:00:32.793Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Secret Neighbor: Hello Neighbor Multiplayer</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>169 грн</s> ➡️ <b>17 грн</b>\n👍 Відгуки: <b>86%</b> (15K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859570/e36ec0035c5e7854522559509f917a7ae3bb00f8/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/859570"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_859570",
+          "entry": {
+            "title": "Secret Neighbor: Hello Neighbor Multiplayer",
+            "price": 17,
+            "percent": 90,
+            "timestamp": "2026-12-17T17:00:32.793Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
