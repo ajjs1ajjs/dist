@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-17T10:00:40.868Z",
+  "lastUpdated": "2026-12-17T11:00:33.471Z",
   "sourceUpdates": {
-    "steam": "2026-12-17T10:00:40.868Z",
-    "playstation": "2026-12-17T10:00:40.868Z"
+    "steam": "2026-12-17T11:00:33.471Z",
+    "playstation": "2026-12-17T11:00:33.471Z"
   },
   "priceHistory": {
     "2600": [
@@ -31016,6 +31016,11 @@
         "date": "2026-12-16",
         "price": 359,
         "currency": "UAH"
+      },
+      {
+        "date": "2026-12-17",
+        "price": 359,
+        "currency": "UAH"
       }
     ],
     "2688950": [
@@ -50509,7 +50514,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 3,
-      "reviewCount": 2439,
+      "reviewCount": 2490,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -50565,23 +50570,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "3065800",
-      "title": "Marathon",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/428cf02ab41c1fb89ff3cb1d4fd20df5f7bb8fda/capsule_616x353.jpg?t=1797357696",
-      "originalPrice": 1149,
-      "discountPrice": 574,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3065800",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 8,
-      "reviewCount": 48120,
-      "reviewPercent": 82,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "534380",
       "title": "Dying Light 2 Stay Human: Reloaded Edition",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/bb99b9529e0585181f0c09fa6b9eff324dba0675/capsule_616x353.jpg",
@@ -50593,10 +50581,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 9,
-      "reviewCount": 168487,
+      "popularRank": 8,
+      "reviewCount": 168504,
       "reviewPercent": 79,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "3065800",
+      "title": "Marathon",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/428cf02ab41c1fb89ff3cb1d4fd20df5f7bb8fda/capsule_616x353.jpg?t=1797357696",
+      "originalPrice": 1149,
+      "discountPrice": 574,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3065800",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 9,
+      "reviewCount": 48120,
+      "reviewPercent": 82,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "252490",
@@ -50650,23 +50655,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2208920",
-      "title": "Assassin's Creed Valhalla",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_616x353.jpg",
-      "originalPrice": 915,
-      "discountPrice": 91,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2208920",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 14,
-      "reviewCount": 42879,
-      "reviewPercent": 70,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "1478500",
       "title": "Big Walk",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/fdcb59d7679058d65e9d5200ef696ffa6070c9a2/capsule_616x353.jpg",
@@ -50678,9 +50666,43 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 15,
+      "popularRank": 14,
       "reviewCount": 58275,
       "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "2208920",
+      "title": "Assassin's Creed Valhalla",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_616x353.jpg",
+      "originalPrice": 915,
+      "discountPrice": 91,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2208920",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 15,
+      "reviewCount": 42879,
+      "reviewPercent": 70,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "1364780",
+      "title": "Street Fighter™ 6",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/a98f033cbda5b71dbd8db735808aaf232cf587dd/capsule_616x353_alt_assets_21.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 599,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1364780",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 16,
+      "reviewCount": 52660,
+      "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -50695,27 +50717,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 16,
+      "popularRank": 17,
       "reviewCount": 120341,
       "reviewPercent": 91,
       "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "3357650",
-      "title": "PRAGMATA",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/341da3fa5338fad44ae87b2d14edfe6be80ff4c3/capsule_616x353.jpg?t=1791454600",
-      "originalPrice": 1799,
-      "discountPrice": 1187,
-      "discountPercent": 34,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3357650",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 18,
-      "reviewCount": 38001,
-      "reviewPercent": 96,
-      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "2050650",
@@ -50729,7 +50734,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 19,
+      "popularRank": 18,
       "reviewCount": 198777,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
@@ -50737,7 +50742,7 @@
     {
       "id": "1623730",
       "title": "Palworld",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/c7db8cafc3678e0b64bdcfb9cb257997a51db11f/capsule_616x353_alt_assets_4.jpg",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/c7db8cafc3678e0b64bdcfb9cb257997a51db11f/capsule_616x353_alt_assets_4.jpg?t=1797307552",
       "originalPrice": 600,
       "discountPrice": 420,
       "discountPercent": 30,
@@ -50746,8 +50751,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 20,
-      "reviewCount": 432918,
+      "popularRank": 19,
+      "reviewCount": 432951,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -50769,21 +50774,21 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1364780",
-      "title": "Street Fighter™ 6",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/a98f033cbda5b71dbd8db735808aaf232cf587dd/capsule_616x353_alt_assets_21.jpg",
-      "originalPrice": 1199,
-      "discountPrice": 599,
-      "discountPercent": 50,
+      "id": "3357650",
+      "title": "PRAGMATA",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/341da3fa5338fad44ae87b2d14edfe6be80ff4c3/capsule_616x353.jpg",
+      "originalPrice": 1799,
+      "discountPrice": 1187,
+      "discountPercent": 34,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1364780",
+      "url": "https://store.steampowered.com/app/3357650",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
       "popularRank": 22,
-      "reviewCount": 52660,
-      "reviewPercent": 80,
-      "reviewLabel": "дуже схвальні"
+      "reviewCount": 38001,
+      "reviewPercent": 96,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "2668510",
@@ -50866,8 +50871,8 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 29,
-      "reviewCount": 297,
-      "reviewPercent": 94,
+      "reviewCount": 323,
+      "reviewPercent": 95,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -50916,25 +50921,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 32,
+      "popularRank": 33,
       "reviewCount": 12535,
-      "reviewPercent": 93,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "8870",
-      "title": "BioShock Infinite: Legacy Edition",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/1416ed7e21bc081e8a83889eccdbe723b2602847/capsule_616x353_alt_assets_0_ukrainian.jpg",
-      "originalPrice": 289,
-      "discountPrice": 101,
-      "discountPercent": 65,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/8870",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 35,
-      "reviewCount": 110462,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
@@ -50950,9 +50938,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 36,
+      "popularRank": 35,
       "reviewCount": 14555,
       "reviewPercent": 92,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "8870",
+      "title": "BioShock Infinite: Legacy Edition",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/1416ed7e21bc081e8a83889eccdbe723b2602847/capsule_616x353_alt_assets_0_ukrainian.jpg",
+      "originalPrice": 289,
+      "discountPrice": 101,
+      "discountPercent": 65,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/8870",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 36,
+      "reviewCount": 110462,
+      "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -50968,7 +50973,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 40,
-      "reviewCount": 102916,
+      "reviewCount": 102952,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -51016,7 +51021,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 38042,
+      "reviewCount": 38049,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -51032,24 +51037,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 56409,
+      "reviewCount": 56416,
       "reviewPercent": 90,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "431240",
-      "title": "Golf With Your Friends",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431240/capsule_616x353.jpg",
-      "originalPrice": 229,
-      "discountPrice": 22,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/431240",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 51438,
-      "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -51400,7 +51389,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 112592,
+      "reviewCount": 112593,
       "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
@@ -51706,7 +51695,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 17411,
+      "reviewCount": 17414,
       "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
@@ -51852,7 +51841,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 217171,
+      "reviewCount": 217174,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
     },
@@ -52158,7 +52147,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 21525,
+      "reviewCount": 21527,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
     },
@@ -52270,7 +52259,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 29509,
+      "reviewCount": 29514,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
@@ -52350,7 +52339,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 143322,
+      "reviewCount": 143327,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
@@ -52480,7 +52469,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 68139,
+      "reviewCount": 68148,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -52517,6 +52506,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "2686630",
+      "title": "Voyagers of Nera",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686630/570a969462424dafbe24c425f74fb110e5587650/capsule_616x353_alt_assets_7.jpg",
+      "originalPrice": 599,
+      "discountPrice": 359,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2686630",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 2182,
+      "reviewPercent": 83,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "1374490",
       "title": "RuneScape: Dragonwilds",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374490/ec0faa625571880e374cbb53bb5fcd76b5c450a7/capsule_616x353_alt_assets_5.jpg",
@@ -52528,7 +52533,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 35315,
+      "reviewCount": 35328,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -52646,7 +52651,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 15706,
+      "reviewCount": 15709,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -53895,13 +53900,6 @@
       "price": 719,
       "percent": 40,
       "timestamp": "2026-12-04T19:00:33.714Z",
-      "type": "discount"
-    },
-    "steam_discount_3840230": {
-      "title": "Adorable Adventures",
-      "price": 357,
-      "percent": 45,
-      "timestamp": "2026-11-17T10:00:42.993Z",
       "type": "discount"
     },
     "steam_discount_1937780": {
