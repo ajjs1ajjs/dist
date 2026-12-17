@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-17T08:00:49.476Z",
+  "lastUpdated": "2026-12-17T09:00:30.629Z",
   "sourceUpdates": {
-    "steam": "2026-12-17T08:00:49.476Z",
-    "playstation": "2026-12-17T08:00:49.476Z"
+    "steam": "2026-12-17T09:00:30.629Z",
+    "playstation": "2026-12-17T09:00:30.629Z"
   },
   "priceHistory": {
     "2600": [
@@ -29493,6 +29493,11 @@
         "date": "2026-12-14",
         "price": 600,
         "currency": "UAH"
+      },
+      {
+        "date": "2026-12-17",
+        "price": 600,
+        "currency": "UAH"
       }
     ],
     "2531310": [
@@ -37898,6 +37903,11 @@
       },
       {
         "date": "2026-12-16",
+        "price": 89,
+        "currency": "UAH"
+      },
+      {
+        "date": "2026-12-17",
         "price": 89,
         "currency": "UAH"
       }
@@ -50453,23 +50463,6 @@
   },
   "steam": [
     {
-      "id": "3764200",
-      "title": "Resident Evil Requiem",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1779840172",
-      "originalPrice": 1999,
-      "discountPrice": 1139,
-      "discountPercent": 43,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3764200",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 1,
-      "reviewCount": 120903,
-      "reviewPercent": 96,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "3240220",
       "title": "Grand Theft Auto V Enhanced",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
@@ -50481,10 +50474,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 2,
+      "popularRank": 1,
       "reviewCount": 246611,
       "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "3764200",
+      "title": "Resident Evil Requiem",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1779840172",
+      "originalPrice": 1999,
+      "discountPrice": 1139,
+      "discountPercent": 43,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3764200",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 2,
+      "reviewCount": 120903,
+      "reviewPercent": 96,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "381210",
@@ -50532,26 +50542,9 @@
       "isSpecial": false,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 5,
+      "popularRank": 6,
       "reviewCount": 2325,
       "reviewPercent": 80,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "3065800",
-      "title": "Marathon",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/428cf02ab41c1fb89ff3cb1d4fd20df5f7bb8fda/capsule_616x353.jpg?t=1797357696",
-      "originalPrice": 1149,
-      "discountPrice": 574,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3065800",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 7,
-      "reviewCount": 48120,
-      "reviewPercent": 82,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -50566,9 +50559,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 8,
+      "popularRank": 7,
       "reviewCount": 67933,
       "reviewPercent": 91,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "3065800",
+      "title": "Marathon",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/428cf02ab41c1fb89ff3cb1d4fd20df5f7bb8fda/capsule_616x353.jpg?t=1797357696",
+      "originalPrice": 1149,
+      "discountPrice": 574,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3065800",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 8,
+      "reviewCount": 48120,
+      "reviewPercent": 82,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -50589,6 +50599,23 @@
       "reviewLabel": "переважно схвальні"
     },
     {
+      "id": "4150720",
+      "title": "PUKEY GODDESS SHOT TRICK",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/3ca56a2811ea278b3ffd429d8b45bc8ab3933e53/capsule_616x353.jpg?t=1796777147",
+      "originalPrice": 89,
+      "discountPrice": 89,
+      "discountPercent": 0,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/4150720",
+      "isSpecial": false,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 10,
+      "reviewCount": 45433,
+      "reviewPercent": 95,
+      "reviewLabel": "виключно схвальні"
+    },
+    {
       "id": "252490",
       "title": "Rust",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/c05e66e166b0fc5fc2a06711d7bfa1b4cb2f45f6/capsule_616x353.jpg",
@@ -50601,7 +50628,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 11,
-      "reviewCount": 1189826,
+      "reviewCount": 1189862,
       "reviewPercent": 86,
       "reviewLabel": "дуже схвальні"
     },
@@ -50710,7 +50737,7 @@
     {
       "id": "3357650",
       "title": "PRAGMATA",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/341da3fa5338fad44ae87b2d14edfe6be80ff4c3/capsule_616x353.jpg",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/341da3fa5338fad44ae87b2d14edfe6be80ff4c3/capsule_616x353.jpg?t=1791454600",
       "originalPrice": 1799,
       "discountPrice": 1187,
       "discountPercent": 34,
@@ -50719,7 +50746,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 18,
+      "popularRank": 19,
       "reviewCount": 38001,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
@@ -50753,7 +50780,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 22,
+      "popularRank": 21,
       "reviewCount": 47557,
       "reviewPercent": 82,
       "reviewLabel": "дуже схвальні"
@@ -50761,7 +50788,7 @@
     {
       "id": "2668510",
       "title": "Red Dead Redemption",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/8f73dc378141e642d00e40484adde709e0ad33cb/capsule_616x353.jpg?t=1781132266",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/8f73dc378141e642d00e40484adde709e0ad33cb/capsule_616x353.jpg",
       "originalPrice": 2199,
       "discountPrice": 879,
       "discountPercent": 60,
@@ -50776,6 +50803,23 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "1364780",
+      "title": "Street Fighter™ 6",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/a98f033cbda5b71dbd8db735808aaf232cf587dd/capsule_616x353_alt_assets_21.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 599,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1364780",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 24,
+      "reviewCount": 52660,
+      "reviewPercent": 80,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "3008130",
       "title": "Dying Light: The Beast",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/119bb29dc3f137faade1948edb0a67df75f03718/capsule_616x353.jpg",
@@ -50787,26 +50831,9 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 25,
+      "popularRank": 26,
       "reviewCount": 62689,
       "reviewPercent": 86,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "3216520",
-      "title": "Sandcastle",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/94079517914b5664a085f39f0eea1b635995937a/capsule_616x353.jpg",
-      "originalPrice": 240,
-      "discountPrice": 168,
-      "discountPercent": 30,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3216520",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 26,
-      "reviewCount": 297,
-      "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -50827,37 +50854,20 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1304930",
-      "title": "The Outlast Trials",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/9afe0aa92776b8783281844a7089b20c7757f666/capsule_616x353_alt_assets_5.jpg",
-      "originalPrice": 740,
-      "discountPrice": 222,
-      "discountPercent": 70,
+      "id": "3216520",
+      "title": "Sandcastle",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/94079517914b5664a085f39f0eea1b635995937a/capsule_616x353.jpg",
+      "originalPrice": 240,
+      "discountPrice": 168,
+      "discountPercent": 30,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1304930",
+      "url": "https://store.steampowered.com/app/3216520",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
       "popularRank": 28,
-      "reviewCount": 108371,
-      "reviewPercent": 92,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "2186680",
-      "title": "Warhammer 40,000: Rogue Trader",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/517fe4b419448b147b755b19519d47a8e513607f/capsule_616x353.jpg",
-      "originalPrice": 799,
-      "discountPrice": 199,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2186680",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 29,
-      "reviewCount": 35986,
-      "reviewPercent": 87,
+      "reviewCount": 297,
+      "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -50872,26 +50882,43 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 30,
+      "popularRank": 29,
       "reviewCount": 111191,
       "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1364780",
-      "title": "Street Fighter™ 6",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/a98f033cbda5b71dbd8db735808aaf232cf587dd/capsule_616x353_alt_assets_21.jpg",
-      "originalPrice": 1199,
-      "discountPrice": 599,
-      "discountPercent": 50,
+      "id": "2186680",
+      "title": "Warhammer 40,000: Rogue Trader",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/517fe4b419448b147b755b19519d47a8e513607f/capsule_616x353.jpg",
+      "originalPrice": 799,
+      "discountPrice": 199,
+      "discountPercent": 75,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1364780",
+      "url": "https://store.steampowered.com/app/2186680",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 30,
+      "reviewCount": 35986,
+      "reviewPercent": 87,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1304930",
+      "title": "The Outlast Trials",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/9afe0aa92776b8783281844a7089b20c7757f666/capsule_616x353_alt_assets_5.jpg",
+      "originalPrice": 740,
+      "discountPrice": 222,
+      "discountPercent": 70,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1304930",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
       "popularRank": 31,
-      "reviewCount": 52660,
-      "reviewPercent": 80,
+      "reviewCount": 108371,
+      "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -50906,7 +50933,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 32,
+      "popularRank": 33,
       "reviewCount": 110462,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
@@ -50923,7 +50950,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 35,
+      "popularRank": 34,
       "reviewCount": 12528,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
@@ -51299,22 +51326,6 @@
       "reviewLabel": "виключно схвальні"
     },
     {
-      "id": "686810",
-      "title": "Hell Let Loose",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686810/7affacddcb00d43fc5b629e60ca0b01f1ef40127/capsule_616x353_alt_assets_7.jpg",
-      "originalPrice": 1449,
-      "discountPrice": 289,
-      "discountPercent": 80,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/686810",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 100533,
-      "reviewPercent": 83,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "1446780",
       "title": "MONSTER HUNTER RISE",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/capsule_616x353.jpg",
@@ -51390,7 +51401,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 112584,
+      "reviewCount": 112590,
       "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
@@ -51842,7 +51853,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 217170,
+      "reviewCount": 217171,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
     },
@@ -51924,7 +51935,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 130167,
+      "reviewCount": 130176,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -52105,6 +52116,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "2527390",
+      "title": "Dead Rising Deluxe Remaster",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527390/capsule_616x353.jpg",
+      "originalPrice": 1500,
+      "discountPrice": 600,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2527390",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 3034,
+      "reviewPercent": 80,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "1657630",
       "title": "Slime Rancher 2",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/465c937863aa44e44ad903a89f23e7b508041546/capsule_616x353.jpg",
@@ -52260,7 +52287,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 29505,
+      "reviewCount": 29509,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
@@ -52470,7 +52497,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 68138,
+      "reviewCount": 68139,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -52602,7 +52629,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 4815,
+      "reviewCount": 4816,
       "reviewPercent": 91,
       "reviewLabel": "дуже схвальні"
     },
@@ -53096,6 +53123,18 @@
       "isPopular": false
     },
     {
+      "id": "EP4291-PPSA16357_00-0286411811680806",
+      "title": "Hunt: Showdown 1896",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0713/8c71f395b5ed832ba32fe6231bddfc97ab11c7384fddc5f1.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP4291-PPSA16357_00-0286411811680806",
+      "originalPrice": 999,
+      "discountPrice": 399.6,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP3717-PPSA07485_00-PROJECTWINGMAN0E",
       "title": "Project Wingman: Frontline 59",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1515/e2db873bdc2547515a944a818e8ebe382f0d2f9f2ee16e61.png",
@@ -53127,18 +53166,6 @@
       "originalPrice": 1399,
       "discountPrice": 699.5,
       "discountPercent": 50,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "UP8448-PPSA34032_00-0232861597218634",
-      "title": "JDM: Japanese Drift Master",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0912/f83ec0a4892acb78a2be7434198c028b305833eb3e040bbb.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/UP8448-PPSA34032_00-0232861597218634",
-      "originalPrice": 1109,
-      "discountPrice": 443.6,
-      "discountPercent": 60,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -53216,18 +53243,6 @@
       "isPopular": false
     },
     {
-      "id": "EP4291-PPSA16357_00-0286411811680806",
-      "title": "Hunt: Showdown 1896",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0713/8c71f395b5ed832ba32fe6231bddfc97ab11c7384fddc5f1.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP4291-PPSA16357_00-0286411811680806",
-      "originalPrice": 999,
-      "discountPrice": 399.6,
-      "discountPercent": 60,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
       "id": "EP4108-PPSA10278_00-APPZEROMOL000000",
       "title": "PROJECT ZERO: Mask of the Lunar Eclipse (PS4 & PS5)",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202301/2406/dMDxb6opGxJGyirnlBZUtVNk.png",
@@ -53247,6 +53262,18 @@
       "originalPrice": 1699,
       "discountPrice": 1019.4,
       "discountPercent": 40,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "UP8448-PPSA34032_00-0232861597218634",
+      "title": "JDM: Japanese Drift Master",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0912/f83ec0a4892acb78a2be7434198c028b305833eb3e040bbb.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/UP8448-PPSA34032_00-0232861597218634",
+      "originalPrice": 1109,
+      "discountPrice": 443.6,
+      "discountPercent": 60,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
