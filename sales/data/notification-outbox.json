@@ -1068,6 +1068,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-16T21:00:42.033Z"
+    },
+    {
+      "id": "c7c1d187089a80a069fd0781",
+      "createdAt": "2026-12-17T01:00:42.240Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>OCTOPATH TRAVELER II PS4＆PS5</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>1 799 грн</s> ➡️ <b>719,6 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/3005/71h0GsGzaJteaHHuyCEQY1pK.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP0082-PPSA09809_00-OCTOPATH2PS5E000"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EP0082-PPSA09809_00-OCTOPATH2PS5E000",
+          "entry": {
+            "title": "OCTOPATH TRAVELER II PS4＆PS5",
+            "price": 719.6,
+            "percent": 60,
+            "timestamp": "2026-12-17T01:00:42.240Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }

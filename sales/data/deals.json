@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-17T00:00:29.856Z",
+  "lastUpdated": "2026-12-17T01:00:42.240Z",
   "sourceUpdates": {
-    "steam": "2026-12-17T00:00:29.856Z",
-    "playstation": "2026-12-17T00:00:29.856Z"
+    "steam": "2026-12-17T01:00:42.240Z",
+    "playstation": "2026-12-17T01:00:42.240Z"
   },
   "priceHistory": {
     "2600": [
@@ -10084,6 +10084,11 @@
       },
       {
         "date": "2026-12-16",
+        "price": 419,
+        "currency": "UAH"
+      },
+      {
+        "date": "2026-12-17",
         "price": 419,
         "currency": "UAH"
       }
@@ -50376,9 +50381,33 @@
         "price": 799.6,
         "currency": "UAH"
       }
+    ],
+    "EP0082-PPSA09809_00-OCTOPATH2PS5E000": [
+      {
+        "date": "2026-12-17",
+        "price": 719.6,
+        "currency": "UAH"
+      }
     ]
   },
   "steam": [
+    {
+      "id": "3764200",
+      "title": "Resident Evil Requiem",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1779840172",
+      "originalPrice": 1999,
+      "discountPrice": 1139,
+      "discountPercent": 43,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3764200",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 2,
+      "reviewCount": 120868,
+      "reviewPercent": 96,
+      "reviewLabel": "виключно схвальні"
+    },
     {
       "id": "381210",
       "title": "Dead by Daylight",
@@ -50392,7 +50421,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 3,
-      "reviewCount": 682597,
+      "reviewCount": 682584,
       "reviewPercent": 78,
       "reviewLabel": "переважно схвальні"
     },
@@ -50414,23 +50443,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "3764200",
-      "title": "Resident Evil Requiem",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1779840172",
-      "originalPrice": 1999,
-      "discountPrice": 1139,
-      "discountPercent": 43,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3764200",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 4,
-      "reviewCount": 120851,
-      "reviewPercent": 96,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "3240220",
       "title": "Grand Theft Auto V Enhanced",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
@@ -50443,7 +50455,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 5,
-      "reviewCount": 246609,
+      "reviewCount": 246611,
       "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
     },
@@ -50465,20 +50477,20 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "3156770",
-      "title": "Witchfire",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/8889ff200d38801631d89de4f2bb2bfa18c130be/capsule_616x353.jpg?t=1796999425",
-      "originalPrice": 740,
-      "discountPrice": 518,
-      "discountPercent": 30,
+      "id": "3065800",
+      "title": "Marathon",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/428cf02ab41c1fb89ff3cb1d4fd20df5f7bb8fda/capsule_616x353.jpg?t=1797357696",
+      "originalPrice": 1149,
+      "discountPrice": 574,
+      "discountPercent": 50,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3156770",
+      "url": "https://store.steampowered.com/app/3065800",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
       "popularRank": 7,
-      "reviewCount": 18182,
-      "reviewPercent": 91,
+      "reviewCount": 48083,
+      "reviewPercent": 82,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -50494,26 +50506,9 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 7,
-      "reviewCount": 3983,
+      "reviewCount": 4041,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "3065800",
-      "title": "Marathon",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/428cf02ab41c1fb89ff3cb1d4fd20df5f7bb8fda/capsule_616x353.jpg?t=1797357696",
-      "originalPrice": 1149,
-      "discountPrice": 574,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3065800",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 8,
-      "reviewCount": 48063,
-      "reviewPercent": 82,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1888160",
@@ -50527,8 +50522,25 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 9,
-      "reviewCount": 67922,
+      "popularRank": 8,
+      "reviewCount": 67933,
+      "reviewPercent": 91,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "3156770",
+      "title": "Witchfire",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/8889ff200d38801631d89de4f2bb2bfa18c130be/capsule_616x353.jpg?t=1796999425",
+      "originalPrice": 740,
+      "discountPrice": 740,
+      "discountPercent": 0,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3156770",
+      "isSpecial": false,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 8,
+      "reviewCount": 18196,
       "reviewPercent": 91,
       "reviewLabel": "дуже схвальні"
     },
@@ -50544,10 +50556,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 10,
-      "reviewCount": 168455,
+      "popularRank": 9,
+      "reviewCount": 168463,
       "reviewPercent": 79,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "252490",
+      "title": "Rust",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/c05e66e166b0fc5fc2a06711d7bfa1b4cb2f45f6/capsule_616x353.jpg",
+      "originalPrice": 890,
+      "discountPrice": 445,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/252490",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 10,
+      "reviewCount": 1189826,
+      "reviewPercent": 86,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1149460",
@@ -50567,23 +50596,6 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "252490",
-      "title": "Rust",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/c05e66e166b0fc5fc2a06711d7bfa1b4cb2f45f6/capsule_616x353.jpg",
-      "originalPrice": 890,
-      "discountPrice": 445,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/252490",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 12,
-      "reviewCount": 1189826,
-      "reviewPercent": 86,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "2208920",
       "title": "Assassin's Creed Valhalla",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_616x353.jpg",
@@ -50595,8 +50607,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 14,
-      "reviewCount": 42874,
+      "popularRank": 13,
+      "reviewCount": 42879,
       "reviewPercent": 70,
       "reviewLabel": "переважно схвальні"
     },
@@ -50612,7 +50624,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 17,
+      "popularRank": 16,
       "reviewCount": 234999,
       "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
@@ -50629,8 +50641,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 18,
-      "reviewCount": 58245,
+      "popularRank": 17,
+      "reviewCount": 58275,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -50646,7 +50658,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 19,
+      "popularRank": 18,
       "reviewCount": 120310,
       "reviewPercent": 91,
       "reviewLabel": "дуже схвальні"
@@ -50663,44 +50675,10 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 20,
-      "reviewCount": 432892,
+      "popularRank": 19,
+      "reviewCount": 432901,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "2668510",
-      "title": "Red Dead Redemption",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/8f73dc378141e642d00e40484adde709e0ad33cb/capsule_616x353.jpg",
-      "originalPrice": 2199,
-      "discountPrice": 879,
-      "discountPercent": 60,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2668510",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 21,
-      "reviewCount": 21988,
-      "reviewPercent": 92,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "2050650",
-      "title": "Resident Evil 4",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/capsule_616x353.jpg",
-      "originalPrice": 1200,
-      "discountPrice": 300,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2050650",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 22,
-      "reviewCount": 198751,
-      "reviewPercent": 97,
-      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "3357650",
@@ -50714,10 +50692,44 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 23,
-      "reviewCount": 37989,
+      "popularRank": 20,
+      "reviewCount": 38001,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "2050650",
+      "title": "Resident Evil 4",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/capsule_616x353.jpg",
+      "originalPrice": 1200,
+      "discountPrice": 300,
+      "discountPercent": 75,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2050650",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 21,
+      "reviewCount": 198777,
+      "reviewPercent": 97,
+      "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "2668510",
+      "title": "Red Dead Redemption",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/8f73dc378141e642d00e40484adde709e0ad33cb/capsule_616x353.jpg",
+      "originalPrice": 2199,
+      "discountPrice": 879,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2668510",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 22,
+      "reviewCount": 22000,
+      "reviewPercent": 92,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1282100",
@@ -50731,8 +50743,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 24,
-      "reviewCount": 47545,
+      "popularRank": 23,
+      "reviewCount": 47557,
       "reviewPercent": 82,
       "reviewLabel": "дуже схвальні"
     },
@@ -50748,8 +50760,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 25,
-      "reviewCount": 253,
+      "popularRank": 24,
+      "reviewCount": 285,
       "reviewPercent": 95,
       "reviewLabel": "дуже схвальні"
     },
@@ -50765,8 +50777,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 26,
-      "reviewCount": 62680,
+      "popularRank": 25,
+      "reviewCount": 62689,
       "reviewPercent": 86,
       "reviewLabel": "дуже схвальні"
     },
@@ -50782,9 +50794,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 27,
-      "reviewCount": 35982,
+      "popularRank": 26,
+      "reviewCount": 35986,
       "reviewPercent": 87,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "3751950",
+      "title": "Assassin's Creed Black Flag Resynced",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751950/caf2c6ef32bdbfaca877f917cea1076a4f0a520e/capsule_616x353.jpg",
+      "originalPrice": 1799,
+      "discountPrice": 1349,
+      "discountPercent": 25,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3751950",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 27,
+      "reviewCount": 30275,
+      "reviewPercent": 82,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -50800,42 +50829,8 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 28,
-      "reviewCount": 111180,
+      "reviewCount": 111181,
       "reviewPercent": 81,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "3751950",
-      "title": "Assassin's Creed Black Flag Resynced",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751950/caf2c6ef32bdbfaca877f917cea1076a4f0a520e/capsule_616x353.jpg",
-      "originalPrice": 1799,
-      "discountPrice": 1349,
-      "discountPercent": 25,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3751950",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 29,
-      "reviewCount": 30271,
-      "reviewPercent": 82,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "2958130",
-      "title": "Jurassic World Evolution 3",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/da2df598d115267835fa1a272ef657c4b90e5e8d/capsule_616x353_alt_assets_1.jpg",
-      "originalPrice": 1450,
-      "discountPrice": 725,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2958130",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 30,
-      "reviewCount": 12525,
-      "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -50850,8 +50845,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 31,
-      "reviewCount": 108351,
+      "popularRank": 29,
+      "reviewCount": 108371,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
@@ -50867,8 +50862,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 32,
-      "reviewCount": 110459,
+      "popularRank": 30,
+      "reviewCount": 110462,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
@@ -50884,26 +50879,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 33,
-      "reviewCount": 14540,
+      "popularRank": 31,
+      "reviewCount": 14548,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1190970",
-      "title": "House Flipper 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190970/a21c39496d6abc69cba4fd9ad78ab489b3f3b115/capsule_616x353.jpg",
-      "originalPrice": 992,
-      "discountPrice": 317,
-      "discountPercent": 69,
+      "id": "2958130",
+      "title": "Jurassic World Evolution 3",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/da2df598d115267835fa1a272ef657c4b90e5e8d/capsule_616x353_alt_assets_1.jpg",
+      "originalPrice": 1450,
+      "discountPrice": 725,
+      "discountPercent": 50,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1190970",
+      "url": "https://store.steampowered.com/app/2958130",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 38,
-      "reviewCount": 17401,
-      "reviewPercent": 87,
+      "popularRank": 32,
+      "reviewCount": 12528,
+      "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -50918,9 +50913,26 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 40,
-      "reviewCount": 52651,
+      "popularRank": 38,
+      "reviewCount": 52654,
       "reviewPercent": 80,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1190970",
+      "title": "House Flipper 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190970/a21c39496d6abc69cba4fd9ad78ab489b3f3b115/capsule_616x353.jpg",
+      "originalPrice": 992,
+      "discountPrice": 317,
+      "discountPercent": 69,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1190970",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 39,
+      "reviewCount": 17405,
+      "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -50935,7 +50947,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 379358,
+      "reviewCount": 379369,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -50951,7 +50963,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 93171,
+      "reviewCount": 93174,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -50967,7 +50979,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 38040,
+      "reviewCount": 38041,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -50983,7 +50995,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 56403,
+      "reviewCount": 56409,
       "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
     },
@@ -50999,7 +51011,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 82299,
+      "reviewCount": 82307,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
     },
@@ -51015,7 +51027,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 51428,
+      "reviewCount": 51438,
       "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
@@ -51031,7 +51043,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 316264,
+      "reviewCount": 316287,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
@@ -51047,7 +51059,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 46737,
+      "reviewCount": 46741,
       "reviewPercent": 83,
       "reviewLabel": "дуже схвальні"
     },
@@ -51063,7 +51075,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 162821,
+      "reviewCount": 162833,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
     },
@@ -51127,7 +51139,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 11582,
+      "reviewCount": 11585,
       "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
@@ -51143,7 +51155,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 174868,
+      "reviewCount": 174873,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
@@ -51159,7 +51171,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 53856,
+      "reviewCount": 53859,
       "reviewPercent": 86,
       "reviewLabel": "дуже схвальні"
     },
@@ -51175,7 +51187,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 9298,
+      "reviewCount": 9300,
       "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
@@ -51207,7 +51219,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 194292,
+      "reviewCount": 194298,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
     },
@@ -51223,7 +51235,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 137428,
+      "reviewCount": 137439,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
@@ -51239,7 +51251,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 320534,
+      "reviewCount": 320539,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
@@ -51255,7 +51267,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 93269,
+      "reviewCount": 93276,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
     },
@@ -51271,7 +51283,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 110757,
+      "reviewCount": 110768,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -51303,7 +51315,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 82371,
+      "reviewCount": 82377,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
     },
@@ -51319,7 +51331,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 308038,
+      "reviewCount": 308047,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
     },
@@ -51335,7 +51347,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 25406,
+      "reviewCount": 25410,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
@@ -51367,7 +51379,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 112576,
+      "reviewCount": 112584,
       "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
@@ -51399,7 +51411,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 81930,
+      "reviewCount": 81931,
       "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
     },
@@ -51415,7 +51427,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 36510,
+      "reviewCount": 36513,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
     },
@@ -51431,7 +51443,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 15298,
+      "reviewCount": 15304,
       "reviewPercent": 91,
       "reviewLabel": "дуже схвальні"
     },
@@ -51447,7 +51459,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 45877,
+      "reviewCount": 45879,
       "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
     },
@@ -51479,7 +51491,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 6421,
+      "reviewCount": 6424,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
@@ -51495,7 +51507,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 50456,
+      "reviewCount": 50467,
       "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
@@ -51511,7 +51523,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 46638,
+      "reviewCount": 46637,
       "reviewPercent": 86,
       "reviewLabel": "дуже схвальні"
     },
@@ -51527,7 +51539,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 80406,
+      "reviewCount": 80412,
       "reviewPercent": 77,
       "reviewLabel": "переважно схвальні"
     },
@@ -51559,7 +51571,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 31673,
+      "reviewCount": 31674,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -51575,7 +51587,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 35146,
+      "reviewCount": 35147,
       "reviewPercent": 79,
       "reviewLabel": "переважно схвальні"
     },
@@ -51591,7 +51603,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 6871,
+      "reviewCount": 6872,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
@@ -51607,8 +51619,24 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 32944,
+      "reviewCount": 32947,
       "reviewPercent": 85,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "740130",
+      "title": "Tales of ARISE",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740130/427fe8211832dd31917d0d5e0b14d1c16c6e8892/capsule_616x353.jpg",
+      "originalPrice": 1499,
+      "discountPrice": 419,
+      "discountPercent": 72,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/740130",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 27822,
+      "reviewPercent": 86,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -51623,7 +51651,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 55693,
+      "reviewCount": 55700,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -51657,7 +51685,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 90807,
+      "reviewCount": 90818,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -51673,7 +51701,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 60533,
+      "reviewCount": 60545,
       "reviewPercent": 98,
       "reviewLabel": "виключно схвальні"
     },
@@ -51689,7 +51717,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 49123,
+      "reviewCount": 49130,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -51705,7 +51733,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 72717,
+      "reviewCount": 72722,
       "reviewPercent": 91,
       "reviewLabel": "дуже схвальні"
     },
@@ -51755,7 +51783,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 12307,
+      "reviewCount": 12312,
       "reviewPercent": 75,
       "reviewLabel": "переважно схвальні"
     },
@@ -51771,7 +51799,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 217154,
+      "reviewCount": 217163,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
     },
@@ -51821,7 +51849,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 99617,
+      "reviewCount": 99619,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
     },
@@ -51837,7 +51865,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 114397,
+      "reviewCount": 114420,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -51853,7 +51881,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 130146,
+      "reviewCount": 130167,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -51869,7 +51897,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 71194,
+      "reviewCount": 71211,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
@@ -51885,7 +51913,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 36557,
+      "reviewCount": 36555,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
     },
@@ -51901,7 +51929,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 44063,
+      "reviewCount": 44064,
       "reviewPercent": 71,
       "reviewLabel": "переважно схвальні"
     },
@@ -51917,7 +51945,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 16146,
+      "reviewCount": 16147,
       "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
     },
@@ -51933,7 +51961,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 34029,
+      "reviewCount": 34031,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
@@ -51981,7 +52009,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 48355,
+      "reviewCount": 48356,
       "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
@@ -51997,7 +52025,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 89030,
+      "reviewCount": 89033,
       "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
@@ -52029,7 +52057,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 35226,
+      "reviewCount": 35239,
       "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
@@ -52045,7 +52073,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 44981,
+      "reviewCount": 44984,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -52061,7 +52089,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 16319,
+      "reviewCount": 16321,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
@@ -52077,7 +52105,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 21516,
+      "reviewCount": 21523,
       "reviewPercent": 74,
       "reviewLabel": "переважно схвальні"
     },
@@ -52093,7 +52121,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 360493,
+      "reviewCount": 360531,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
@@ -52109,7 +52137,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 102890,
+      "reviewCount": 102916,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
     },
@@ -52125,7 +52153,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 19274,
+      "reviewCount": 19286,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
@@ -52141,7 +52169,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 79382,
+      "reviewCount": 79386,
       "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
     },
@@ -52173,7 +52201,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 240699,
+      "reviewCount": 240705,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні"
     },
@@ -52189,7 +52217,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 29502,
+      "reviewCount": 29504,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
@@ -52221,7 +52249,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 2360,
+      "reviewCount": 2364,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
     },
@@ -52253,7 +52281,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 11616,
+      "reviewCount": 11620,
       "reviewPercent": 86,
       "reviewLabel": "дуже схвальні"
     },
@@ -52269,7 +52297,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 143294,
+      "reviewCount": 143311,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
@@ -52285,7 +52313,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 6210,
+      "reviewCount": 6211,
       "reviewPercent": 78,
       "reviewLabel": "переважно схвальні"
     },
@@ -52301,7 +52329,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 22257,
+      "reviewCount": 22264,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -52335,7 +52363,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 66772,
+      "reviewCount": 66788,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
@@ -52351,7 +52379,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 6391,
+      "reviewCount": 6397,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -52367,24 +52395,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 3081,
+      "reviewCount": 3082,
       "reviewPercent": 87,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "3556750",
-      "title": "Warhammer 40,000: Dawn of War - Definitive Edition",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3556750/407acf5d4854463d73d969b2ec29ff37cc6aa705/capsule_616x353.jpg",
-      "originalPrice": 579,
-      "discountPrice": 376,
-      "discountPercent": 35,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3556750",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 13087,
-      "reviewPercent": 86,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -52415,7 +52427,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 20885,
+      "reviewCount": 20888,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -52431,7 +52443,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 18079,
+      "reviewCount": 18080,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -52447,7 +52459,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 35311,
+      "reviewCount": 35314,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -52481,7 +52493,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 9466,
+      "reviewCount": 9470,
       "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
@@ -52515,7 +52527,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 4813,
+      "reviewCount": 4815,
       "reviewPercent": 91,
       "reviewLabel": "дуже схвальні"
     },
@@ -52565,7 +52577,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 15701,
+      "reviewCount": 15704,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -52581,7 +52593,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 11686,
+      "reviewCount": 11687,
       "reviewPercent": 79,
       "reviewLabel": "переважно схвальні"
     },
@@ -52599,7 +52611,7 @@
       "isPopular": false,
       "isDlc": true,
       "parentAppId": "1721470",
-      "reviewCount": 8382,
+      "reviewCount": 8383,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -52651,7 +52663,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 299,
+      "reviewCount": 300,
       "reviewPercent": 95,
       "reviewLabel": "дуже схвальні"
     },
@@ -52817,6 +52829,19 @@
       "isPopular": false
     },
     {
+      "id": "EP0102-PPSA01557_00-VILLAGEFULLGAMEX",
+      "title": "Resident Evil Village PS4 & PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202101/0812/QDaRpXJyMxLjNvrNbpTgXf41.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP0102-PPSA01557_00-VILLAGEFULLGAMEX",
+      "originalPrice": 1199,
+      "discountPrice": 299.75,
+      "discountPercent": 75,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": true,
+      "popularRank": 12
+    },
+    {
       "id": "EP0102-PPSA04401_00-BH70000000000001",
       "title": "RESIDENT EVIL 7 biohazard",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0311/OKlhgrr8OazNMlGQWhkMkfrb.png",
@@ -52827,7 +52852,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 12
+      "popularRank": 13
     },
     {
       "id": "EP0102-PPSA03953_00-BH3ROFF000000001",
@@ -52840,20 +52865,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 13
-    },
-    {
-      "id": "EP0102-PPSA01557_00-VILLAGEFULLGAMEX",
-      "title": "Resident Evil Village PS4 & PS5",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202101/0812/QDaRpXJyMxLjNvrNbpTgXf41.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP0102-PPSA01557_00-VILLAGEFULLGAMEX",
-      "originalPrice": 1199,
-      "discountPrice": 299.75,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": true,
-      "popularRank": 15
+      "popularRank": 14
     },
     {
       "id": "EP4062-PPSA03099_00-DI2MAINSIEEPS500",
@@ -52977,6 +52989,18 @@
       "isPopular": false
     },
     {
+      "id": "JP0177-PPSA30223_00-MAINGAME00000000",
+      "title": "Yakuza Kiwami 3 & Dark Ties PS4 & PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0506/99fde35056fbe307ce1cd650b62f1f5fcb6e74dfdbc9a47c.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/JP0177-PPSA30223_00-MAINGAME00000000",
+      "originalPrice": 2299,
+      "discountPrice": 919.6,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP4064-PPSA08206_00-1007908867100773",
       "title": "Moving Out 2",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202303/1614/9a78d8368cfddd29fb078af4a295088c18bf3b52327c1df1.jpg",
@@ -52996,18 +53020,6 @@
       "originalPrice": 1199,
       "discountPrice": 299.75,
       "discountPercent": 75,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "JP0177-PPSA30223_00-MAINGAME00000000",
-      "title": "Yakuza Kiwami 3 & Dark Ties PS4 & PS5",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0506/99fde35056fbe307ce1cd650b62f1f5fcb6e74dfdbc9a47c.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/JP0177-PPSA30223_00-MAINGAME00000000",
-      "originalPrice": 2299,
-      "discountPrice": 919.6,
-      "discountPercent": 60,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -53337,6 +53349,18 @@
       "isPopular": false
     },
     {
+      "id": "EP0082-PPSA09809_00-OCTOPATH2PS5E000",
+      "title": "OCTOPATH TRAVELER II PS4＆PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/3005/71h0GsGzaJteaHHuyCEQY1pK.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP0082-PPSA09809_00-OCTOPATH2PS5E000",
+      "originalPrice": 1799,
+      "discountPrice": 719.6,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP3678-PPSA05728_00-MLPBASEGAME00001",
       "title": "MY LITTLE PONY: пригода в Мейртайм-Бей",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0512/XfSivVeQpRJi5Inxlxvd5NjI.jpg",
@@ -53440,18 +53464,6 @@
       "originalPrice": 799,
       "discountPrice": 479.4,
       "discountPercent": 40,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EP4064-PPSA07582_00-9476789458723104",
-      "title": "Ship of Fools",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/2514/814da4c16620bdf5fbc2079b0e0669f18d6215e073ec3bda.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP4064-PPSA07582_00-9476789458723104",
-      "originalPrice": 699,
-      "discountPrice": 174.75,
-      "discountPercent": 75,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -53562,7 +53574,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 14
+      "popularRank": 15
     },
     {
       "id": "EP4062-PPSA38292_00-METRO2033R0PS5WW",
@@ -53785,144 +53797,11 @@
       "timestamp": "2026-12-04T15:42:33.252Z",
       "type": "discount"
     },
-    "steam_discount_2361770": {
-      "title": "SHINOBI: Art of Vengeance",
-      "price": 599,
-      "percent": 50,
-      "timestamp": "2026-11-17T00:00:30.656Z",
-      "type": "discount"
-    },
-    "steam_discount_244850": {
-      "title": "Space Engineers",
-      "price": 422,
-      "percent": 50,
-      "timestamp": "2026-11-17T00:00:30.656Z",
-      "type": "discount"
-    },
-    "steam_discount_1113000": {
-      "title": "Persona 4 Golden",
-      "price": 324,
-      "percent": 50,
-      "timestamp": "2026-11-17T00:00:30.656Z",
-      "type": "discount"
-    },
-    "steam_discount_3717340": {
-      "title": "Yakuza Kiwami 2",
-      "price": 324,
-      "percent": 50,
-      "timestamp": "2026-11-17T00:00:30.656Z",
-      "type": "discount"
-    },
-    "steam_discount_3691330": {
-      "title": "Call to Arms - Gates of Hell: Finest Hour",
-      "price": 300,
-      "percent": 50,
-      "timestamp": "2026-11-17T00:00:30.656Z",
-      "type": "discount"
-    },
-    "steam_discount_3580160": {
-      "title": "Ambrosia Sky",
-      "price": 265,
-      "percent": 50,
-      "timestamp": "2026-11-17T00:00:30.656Z",
-      "type": "discount"
-    },
-    "steam_discount_1388590": {
-      "title": "Yakuza 6: The Song of Life",
-      "price": 249,
-      "percent": 50,
-      "timestamp": "2026-11-17T00:00:30.656Z",
-      "type": "discount"
-    },
-    "steam_discount_1824060": {
-      "title": "Total War: WARHAMMER III - Champions of Chaos",
-      "price": 175,
-      "percent": 50,
-      "timestamp": "2026-11-17T00:00:30.656Z",
-      "type": "discount"
-    },
-    "steam_discount_669330": {
-      "title": "Mechabellum",
-      "price": 162,
-      "percent": 50,
-      "timestamp": "2026-11-17T00:00:30.656Z",
-      "type": "discount"
-    },
-    "steam_discount_1569580": {
-      "title": "Blue Prince",
-      "price": 323,
-      "percent": 46,
-      "timestamp": "2026-11-17T00:00:30.656Z",
-      "type": "discount"
-    },
-    "steam_discount_1649080": {
-      "title": "Two Point Campus",
-      "price": 142,
-      "percent": 85,
-      "timestamp": "2026-11-17T01:00:37.570Z",
-      "type": "discount"
-    },
-    "steam_discount_1288320": {
-      "title": "Way of the Hunter",
-      "price": 124,
-      "percent": 75,
-      "timestamp": "2026-11-17T01:00:37.570Z",
-      "type": "discount"
-    },
-    "steam_discount_1602010": {
-      "title": "Persona 4 Arena Ultimax",
-      "price": 299,
-      "percent": 70,
-      "timestamp": "2026-11-17T01:00:37.570Z",
-      "type": "discount"
-    },
-    "steam_discount_1809700": {
-      "title": "Persona 3 Portable",
-      "price": 324,
-      "percent": 50,
-      "timestamp": "2026-11-17T01:00:37.570Z",
-      "type": "discount"
-    },
     "steam_discount_1479730": {
       "title": "Commandos: Origins",
       "price": 719,
       "percent": 40,
       "timestamp": "2026-12-04T19:00:33.714Z",
-      "type": "discount"
-    },
-    "steam_discount_2486820": {
-      "title": "Sonic Racing: CrossWorlds",
-      "price": 809,
-      "percent": 40,
-      "timestamp": "2026-11-17T01:00:37.570Z",
-      "type": "discount"
-    },
-    "steam_discount_2928600": {
-      "title": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
-      "price": 809,
-      "percent": 40,
-      "timestamp": "2026-11-17T01:00:37.570Z",
-      "type": "discount"
-    },
-    "steam_discount_4157990": {
-      "title": "Warframe: повна колекція «Давній мир»",
-      "price": 510,
-      "percent": 40,
-      "timestamp": "2026-11-17T01:00:37.570Z",
-      "type": "discount"
-    },
-    "steam_discount_3368610": {
-      "title": "Kingdom Come: Deliverance II Legacy of the Forge",
-      "price": 223,
-      "percent": 40,
-      "timestamp": "2026-11-17T01:00:37.570Z",
-      "type": "discount"
-    },
-    "steam_discount_3368620": {
-      "title": "Kingdom Come: Deliverance II Mysteria Ecclesiae",
-      "price": 223,
-      "percent": 40,
-      "timestamp": "2026-11-17T01:00:37.570Z",
       "type": "discount"
     },
     "steam_discount_2254740": {
