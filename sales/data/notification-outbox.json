@@ -1732,8 +1732,9 @@
           }
         }
       ],
-      "status": "pending",
-      "attempts": 0
+      "status": "sending",
+      "attempts": 1,
+      "claimedAt": "2026-12-17T20:01:38.384Z"
     },
     {
       "id": "e9623221aa95d22cf73a0018",
