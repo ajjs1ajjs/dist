@@ -15,7 +15,7 @@
 shasum -a 256 MacScrean-1.0.0.dmg
 ```
 
-Очікуваний хеш (`SHA256SUMS.txt`): `7e010fbfe02a41f4c57df1e9eb688ee30f469d24d580a2dd33763c94b181bd58`
+Очікуваний хеш (`SHA256SUMS.txt`): `c3d622c16c7056a35dcc635aaf0d4ee5626a3b02c3c7ce77ebcf78c3d37f3fca`
 
 ## Встановлення на macOS (збірка без сертифіката Apple)
 
