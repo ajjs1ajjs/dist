@@ -3248,6 +3248,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-18T04:00:49.316Z"
+    },
+    {
+      "id": "9cbdb4a445a3c90270084570",
+      "createdAt": "2026-12-18T05:00:39.006Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>A Way Out</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>799 грн</s> ➡️ <b>79 грн</b>\n👍 Відгуки: <b>87%</b> (80K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222700/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1222700"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_1222700",
+          "entry": {
+            "title": "A Way Out",
+            "price": 79,
+            "percent": 90,
+            "timestamp": "2026-12-18T05:00:39.006Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "08b92cc5504262b10f30c63e",
+      "createdAt": "2026-12-18T05:00:39.006Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Subnautica</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>799 грн</s> ➡️ <b>199 грн</b>\n👍 Відгуки: <b>97%</b> (346K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/264710"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_264710",
+          "entry": {
+            "title": "Subnautica",
+            "price": 199,
+            "percent": 75,
+            "timestamp": "2026-12-18T05:00:39.006Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
