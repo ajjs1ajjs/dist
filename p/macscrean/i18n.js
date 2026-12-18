@@ -1,9 +1,9 @@
-/* MacScrean — рядки сторінки продукту (uk/en). */
+/* MacScrean — рядки сторінки продукту (uk/en). Генерується: scripts/build-product-pages.mjs */
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-macscrean.title": "MacScrean — Швидкі скріншоти для macOS у 2 клавіші (⌥ S)",
-    "meta.p-macscrean.desc": "MacScrean — легка нативна програма для скріншотів на macOS (SwiftUI + AppKit + ScreenCaptureKit) із керуванням двома клавішами: Option + S відкриває єдиний заморожений оверлей для кількох Retina-моніторів, де можна клікнути по вікну, виділити область або натиснути 2×/Enter для всього екрана.",
+    "meta.p-macscrean.desc": "MacScrean — легка нативна програма для скріншотів на macOS (SwiftUI + AppKit + ScreenCaptureKit) із керуванням двома клавішами: Option + S відкриває єдиний заморожений оверлей для кількох Retina-моніторів, де можна клікнути по вікну, виділити область або натиснути 2×/Enter для всього екрана.…",
     "p.name": "MacScrean",
     "p.cat": "macOS · Apple Silicon",
     "p.badgeLine": "DIST ecosystem · macOS · Apple Silicon",
@@ -12,17 +12,16 @@ Object.assign(window.SITE_I18N, {
     "pd.eyebrow.feat": "03 / Можливості",
     "pd.eyebrow.stack": "04 / Стек",
     "pd.eyebrow.install": "05 / Встановлення",
-    "pd.facts.license.sub": "250 ₴/міс · 2500 ₴/рік",
     "p.macscrean.sub": "Швидкі скріншоти для macOS у 2 клавіші (⌥ S)",
     "p.macscrean.intro.0": "MacScrean — легка нативна програма для скріншотів на macOS (SwiftUI + AppKit + ScreenCaptureKit) із керуванням двома клавішами: Option + S відкриває єдиний заморожений оверлей для кількох Retina-моніторів, де можна клікнути по вікну, виділити область або натиснути 2×/Enter для всього екрана.",
     "p.macscrean.intro.1": "Всередині є лупа з HEX-піпеткою (клавіша C), плаваюче прев'ю з drag & drop у Telegram/Slack/Finder, редактор анотацій (стрілка, рамка, маркер, блюр, текст, обрізка), офлайн OCR через Apple Vision (UK/EN) та пін поверх усіх вікон. 7 днів безкоштовно; далі — 250 ₴/міс або 2500 ₴/рік.",
     "p.macscrean.how.0.t": "Завантажте MacScrean-1.0.0.dmg",
-    "p.macscrean.how.1.t": "Зніміть карантин macOS (1 команда)",
-    "p.macscrean.how.2.t": "Натисніть ⌥ S (7 днів безкоштовно)",
-    "p.macscrean.how.3.t": "Оплата 250 ₴/міс або 2500 ₴/рік",
     "p.macscrean.how.0.d": "Скачайте DMG із релізів macscrean-v*, перевірте SHA-256 і перетягніть MacScrean.app у Applications.",
+    "p.macscrean.how.1.t": "Зніміть карантин macOS (1 команда)",
     "p.macscrean.how.1.d": "Збірка підписана ad-hoc без сертифіката Apple — один раз виконайте: xattr -cr /Applications/MacScrean.app і надайте дозвіл Запис екрана.",
+    "p.macscrean.how.2.t": "Натисніть ⌥ S (7 днів безкоштовно)",
     "p.macscrean.how.2.d": "Клік — вікно, тягнення — область, 2× клік / Enter — весь екран, C — копіювати HEX. Прев'ю одразу копіюється в буфер.",
+    "p.macscrean.how.3.t": "Оплата 250 ₴/міс або 2500 ₴/рік",
     "p.macscrean.how.3.d": "У коментарі до платежу Monobank вкажіть email та слово MacScrean — ключ надійде на пошту автоматично.",
     "p.macscrean.feat.0": "Запуск однією комбінацією з 2 клавіш (⌥ S за замовчуванням, перепризначається в налаштуваннях)",
     "p.macscrean.feat.1": "Заморожений оверлей для кількох Retina-моніторів: вікно, область, весь екран",
@@ -41,13 +40,13 @@ Object.assign(window.SITE_I18N, {
     "p.macscrean.reqs.2": "7 днів безкоштовного тріалу, далі 250 ₴/міс або 2500 ₴/рік через Monobank",
     "p.macscrean.reqs.3": "Локальна обробка скріншотів і OCR без жодної телеметрії",
     "p.macscrean.shots.0.cap": "MacScrean — скріншоти для macOS у 2 клавіші (⌥ S)",
-    "p.macscrean.links.1": "релізи ↗",
-    "p.macscrean.links.2": "інструкція встановлення ↗",
-    "p.macscrean.install.note": "Встановлення без сертифіката Apple: перетягніть у Applications та виконайте: xattr -cr /Applications/MacScrean.app"
-}),
+    "p.macscrean.links.0": "релізи ↗",
+    "p.macscrean.links.1": "інструкція встановлення ↗",
+    "p.macscrean.install.note": "Після перенесення MacScrean.app у Applications виконайте один раз: xattr -cr /Applications/MacScrean.app"
+  }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-macscrean.title": "MacScrean — Fast 2-key screenshot utility for macOS (⌥ S)",
-    "meta.p-macscrean.desc": "MacScrean is a lightweight native macOS screenshot app (SwiftUI + AppKit + ScreenCaptureKit) controlled by two keys: press Option + S to open a frozen multi-monitor Retina overlay where you can click a window, drag a region, or double-click/Enter for full screen.",
+    "meta.p-macscrean.desc": "MacScrean is a lightweight native macOS screenshot app (SwiftUI + AppKit + ScreenCaptureKit) controlled by two keys: press Option + S to open a frozen multi-monitor Retina overlay where you can click a window, drag a region, or double-click/Enter for full screen. Includes a pixel loupe with HEX…",
     "p.name": "MacScrean",
     "p.cat": "macOS · Apple Silicon",
     "p.badgeLine": "DIST ecosystem · macOS · Apple Silicon",
@@ -56,17 +55,16 @@ Object.assign(window.SITE_I18N, {
     "pd.eyebrow.feat": "03 / Features",
     "pd.eyebrow.stack": "04 / Stack",
     "pd.eyebrow.install": "05 / Install",
-    "pd.facts.license.sub": "250 UAH/mo · 2500 UAH/yr",
     "p.macscrean.sub": "Fast 2-key screenshot utility for macOS (⌥ S)",
     "p.macscrean.intro.0": "MacScrean is a lightweight native macOS screenshot app (SwiftUI + AppKit + ScreenCaptureKit) controlled by two keys: press Option + S to open a frozen multi-monitor Retina overlay where you can click a window, drag a region, or double-click/Enter for full screen.",
     "p.macscrean.intro.1": "Includes a pixel loupe with HEX color picker (press C), floating preview with drag & drop into Telegram/Slack/Finder, annotation editor (arrow, frame, highlighter, blur, text, crop), offline Apple Vision OCR (UK/EN), and pin-on-top windows. 7-day free trial; then 250 UAH/mo or 2500 UAH/yr.",
     "p.macscrean.how.0.t": "Download MacScrean-1.0.0.dmg",
-    "p.macscrean.how.1.t": "Remove macOS quarantine (1 command)",
-    "p.macscrean.how.2.t": "Press ⌥ S (7-day free trial)",
-    "p.macscrean.how.3.t": "Subscribe: 250 UAH/mo or 2500 UAH/yr",
     "p.macscrean.how.0.d": "Grab the DMG from macscrean-v* releases, verify SHA-256, and drag MacScrean.app to Applications.",
+    "p.macscrean.how.1.t": "Remove macOS quarantine (1 command)",
     "p.macscrean.how.1.d": "Ad-hoc signed without an Apple Developer ID — run once: xattr -cr /Applications/MacScrean.app and grant Screen Recording permission.",
+    "p.macscrean.how.2.t": "Press ⌥ S (7-day free trial)",
     "p.macscrean.how.2.d": "Click a window, drag an area, 2× click / Enter for full screen, press C to copy HEX. Instant clipboard copy included.",
+    "p.macscrean.how.3.t": "Subscribe: 250 UAH/mo or 2500 UAH/yr",
     "p.macscrean.how.3.d": "Include your email and the word MacScrean in your Monobank payment comment — your key arrives automatically.",
     "p.macscrean.feat.0": "Single 2-key global shortcut (⌥ S by default, customizable in Settings)",
     "p.macscrean.feat.1": "Frozen multi-monitor Retina overlay: window, region, full screen",
@@ -85,8 +83,8 @@ Object.assign(window.SITE_I18N, {
     "p.macscrean.reqs.2": "7-day free trial; then 250 UAH/mo or 2500 UAH/yr via Monobank",
     "p.macscrean.reqs.3": "All capture & OCR processing stays local with zero telemetry",
     "p.macscrean.shots.0.cap": "MacScrean — fast 2-key screenshot utility for macOS (⌥ S)",
-    "p.macscrean.links.1": "releases ↗",
-    "p.macscrean.links.2": "install guide ↗",
-    "p.macscrean.install.note": "Unsigned build: drag to Applications and run once: xattr -cr /Applications/MacScrean.app"
-})
+    "p.macscrean.links.0": "releases ↗",
+    "p.macscrean.links.1": "install guide ↗",
+    "p.macscrean.install.note": "After dragging MacScrean.app to Applications, run once: xattr -cr /Applications/MacScrean.app"
+  })
 });
