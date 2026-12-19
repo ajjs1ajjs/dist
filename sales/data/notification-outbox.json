@@ -3950,6 +3950,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-19T20:00:58.204Z"
+    },
+    {
+      "id": "7da1f0265b929ec9b8f67244",
+      "createdAt": "2026-12-19T23:00:41.560Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>РЕЖИСЕРСЬКА ВЕРСІЯ Ghost of Tsushima</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>1 699 грн</s> ➡️ <b>849 грн</b>\n👍 Відгуки: <b>93%</b> (68K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2215430"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_2215430",
+          "entry": {
+            "title": "РЕЖИСЕРСЬКА ВЕРСІЯ Ghost of Tsushima",
+            "price": 849,
+            "percent": 50,
+            "timestamp": "2026-12-19T23:00:41.560Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "e95f03a8461c48e3342bab32",
+      "createdAt": "2026-12-19T23:00:41.560Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>The Last of Us™ Part I</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>1 699 грн</s> ➡️ <b>849 грн</b>\n👍 Відгуки: <b>85%</b> (69K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1888930"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_1888930",
+          "entry": {
+            "title": "The Last of Us™ Part I",
+            "price": 849,
+            "percent": 50,
+            "timestamp": "2026-12-19T23:00:41.560Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
