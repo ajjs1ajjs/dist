@@ -3707,6 +3707,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-19T01:00:39.816Z"
+    },
+    {
+      "id": "88114a06043fc32bc4e302c2",
+      "createdAt": "2026-12-19T06:00:33.981Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>The Legend of Heroes: Trails into Reverie</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>1 799 грн</s> ➡️ <b>899,5 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/0322/2b209ff21782b1194dfeeef1e272f4ae408754c539695f8b.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP1063-PPSA11308_00-HAJIMARINOKISEKI"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_EP1063-PPSA11308_00-HAJIMARINOKISEKI",
+          "entry": {
+            "title": "The Legend of Heroes: Trails into Reverie",
+            "price": 899.5,
+            "percent": 50,
+            "timestamp": "2026-12-19T06:00:33.981Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
