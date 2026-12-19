@@ -3707,6 +3707,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-18T23:00:40.448Z"
+    },
+    {
+      "id": "12c7db7f45c428d794b90035",
+      "createdAt": "2026-12-19T01:00:34.486Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Tabletop Simulator</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>415 грн</s> ➡️ <b>207 грн</b>\n👍 Відгуки: <b>88%</b> (51K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/7fcc3151611eb2ec42c60ec723a50c6817b68532/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/286160"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_286160",
+          "entry": {
+            "title": "Tabletop Simulator",
+            "price": 207,
+            "percent": 50,
+            "timestamp": "2026-12-19T01:00:34.486Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
