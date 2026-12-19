@@ -3707,6 +3707,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-19T07:00:59.385Z"
+    },
+    {
+      "id": "8d9e1535119a8724e7691f53",
+      "createdAt": "2026-12-19T08:00:37.378Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Rise of the Tomb Raider™</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>550 грн</s> ➡️ <b>55 грн</b>\n👍 Відгуки: <b>94%</b> (130K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391220/c5862643ac1f22e9d26bbebf330fa7488fd07b03/capsule_616x353_alt_assets_0.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/391220"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_391220",
+          "entry": {
+            "title": "Rise of the Tomb Raider™",
+            "price": 55,
+            "percent": 90,
+            "timestamp": "2026-12-19T08:00:37.378Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
