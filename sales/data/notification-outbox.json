@@ -3742,6 +3742,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-19T08:00:42.753Z"
+    },
+    {
+      "id": "8ca9bea0cfead4848ffe3de4",
+      "createdAt": "2026-12-19T15:00:48.656Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Gamble With Your Friends</b>\n🏷️ Знижка: <b>-39%</b>\n💰 Ціна: <s>187 грн</s> ➡️ <b>115 грн</b>\n👍 Відгуки: <b>91%</b> (29K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3892270/78a9deef0ef784825518781a668724e219099d1f/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/3892270"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_3892270",
+          "entry": {
+            "title": "Gamble With Your Friends",
+            "price": 115,
+            "percent": 39,
+            "timestamp": "2026-12-19T15:00:48.656Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
