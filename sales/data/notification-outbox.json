@@ -2,42 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "4906a8ac0f01bef4d33d7991",
-      "createdAt": "2026-12-17T05:00:37.799Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Sun Haven</b>\n🏷️ Знижка: <b>-70%</b>\n💰 Ціна: <s>515 грн</s> ➡️ <b>154 грн</b>\n👍 Відгуки: <b>79%</b> (22K)\n\n#pc #steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432860/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/1432860"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_discount_1432860",
-          "entry": {
-            "title": "Sun Haven",
-            "price": 154,
-            "percent": 70,
-            "timestamp": "2026-12-17T05:00:37.799Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-17T05:00:42.682Z"
-    },
-    {
       "id": "79fa58ffd1a832fc0ff4d6e6",
       "createdAt": "2026-12-17T13:59:59.486Z",
       "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Mega Man Star Force Legacy Collection</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>1 399 грн</s> ➡️ <b>839 грн</b>\n👍 Відгуки: <b>96%</b> (749)\n\n#pc #steam #знижки",
@@ -4130,6 +4094,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-20T01:00:59.770Z"
+    },
+    {
+      "id": "48348a4e30121d83171f6337",
+      "createdAt": "2026-12-20T05:00:56.971Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>LOLLIPOP CHAINSAW RePOP</b>\n🏷️ Знижка: <b>-45%</b>\n💰 Ціна: <s>1 349 грн</s> ➡️ <b>741,95 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0911/2dfe535acdccdc993ac33e309ebb0fdf5778c214e5cb87ad.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/JP7907-PPSA21837_00-LOLLIPCHAINREPOP"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_JP7907-PPSA21837_00-LOLLIPCHAINREPOP",
+          "entry": {
+            "title": "LOLLIPOP CHAINSAW RePOP",
+            "price": 741.95,
+            "percent": 45,
+            "timestamp": "2026-12-20T05:00:56.971Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
