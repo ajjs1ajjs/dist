@@ -2,42 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "c7c1d187089a80a069fd0781",
-      "createdAt": "2026-12-17T01:00:42.240Z",
-      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>OCTOPATH TRAVELER II PS4＆PS5</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>1 799 грн</s> ➡️ <b>719,6 грн</b>\n\n#ps5 #знижки",
-      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/3005/71h0GsGzaJteaHHuyCEQY1pK.png",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в PS Store",
-              "url": "https://store.playstation.com/uk-ua/product/EP0082-PPSA09809_00-OCTOPATH2PS5E000"
-            },
-            {
-              "text": "🌐 PS5 знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "ps_deal_EP0082-PPSA09809_00-OCTOPATH2PS5E000",
-          "entry": {
-            "title": "OCTOPATH TRAVELER II PS4＆PS5",
-            "price": 719.6,
-            "percent": 60,
-            "timestamp": "2026-12-17T01:00:42.240Z",
-            "type": "ps_deal"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-17T01:00:47.774Z"
-    },
-    {
       "id": "709ae32cae92bb666c7b4ea4",
       "createdAt": "2026-12-17T02:00:34.447Z",
       "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>KARMA: The Dark World</b>\n🏷️ Знижка: <b>-45%</b>\n💰 Ціна: <s>799 грн</s> ➡️ <b>439,45 грн</b>\n\n#ps5 #знижки",
@@ -4130,6 +4094,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-20T00:00:48.464Z"
+    },
+    {
+      "id": "1639559090744302f937a22c",
+      "createdAt": "2026-12-20T01:00:50.679Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>HELLDIVERS™ 2</b>\n🏷️ Знижка: <b>-25%</b>\n💰 Ціна: <s>1 199 грн</s> ➡️ <b>899 грн</b>\n👍 Відгуки: <b>73%</b> (863K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/af30ddf125c4997404088a90af8a20def2ecfb57/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/553850"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_553850",
+          "entry": {
+            "title": "HELLDIVERS™ 2",
+            "price": 899,
+            "percent": 25,
+            "timestamp": "2026-12-20T01:00:50.679Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "6417d6166787d8f99344f3fb",
+      "createdAt": "2026-12-20T01:00:50.679Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>The Last of Us™ Part II Remastered</b>\n🏷️ Знижка: <b>-33%</b>\n💰 Ціна: <s>1 499 грн</s> ➡️ <b>1 004 грн</b>\n👍 Відгуки: <b>90%</b> (38K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/94b5d8b3165a6fe592e406054b08a2dd24e2f848/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2531310"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_2531310",
+          "entry": {
+            "title": "The Last of Us™ Part II Remastered",
+            "price": 1004,
+            "percent": 33,
+            "timestamp": "2026-12-20T01:00:50.679Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
