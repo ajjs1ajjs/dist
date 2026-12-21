@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-21T04:00:49.175Z",
+  "lastUpdated": "2026-12-21T05:00:46.414Z",
   "sourceUpdates": {
-    "steam": "2026-12-21T04:00:49.175Z",
-    "playstation": "2026-12-21T04:00:49.175Z"
+    "steam": "2026-12-21T05:00:46.414Z",
+    "playstation": "2026-12-21T05:00:46.414Z"
   },
   "priceHistory": {
     "550": [
@@ -10357,6 +10357,11 @@
       },
       {
         "date": "2026-12-20",
+        "price": 45,
+        "currency": "UAH"
+      },
+      {
+        "date": "2026-12-21",
         "price": 45,
         "currency": "UAH"
       }
@@ -46915,6 +46920,11 @@
         "date": "2026-11-30",
         "price": 1499.5,
         "currency": "UAH"
+      },
+      {
+        "date": "2026-12-21",
+        "price": 989.67,
+        "currency": "UAH"
       }
     ],
     "EP1018-PPSA01865_00-LEGOSWTSS0000000": [
@@ -56966,6 +56976,13 @@
         "price": 831.75,
         "currency": "UAH"
       }
+    ],
+    "HP3768-PPSA26016_00-GABBYBASEGAME000": [
+      {
+        "date": "2026-12-21",
+        "price": 539.55,
+        "currency": "UAH"
+      }
     ]
   },
   "steam": [
@@ -57090,6 +57107,23 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "5246700",
+      "title": "Defilade",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/b9250f297021c48f6e31aba010b69d2ac990e30a/capsule_616x353.jpg?t=1797346593",
+      "originalPrice": 447,
+      "discountPrice": 447,
+      "discountPercent": 0,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/5246700",
+      "isSpecial": false,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 8,
+      "reviewCount": 5116,
+      "reviewPercent": 80,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "2483190",
       "title": "Forza Horizon 6",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/0ad3d6fca1aed5dd7bc8a4e133d65a19eabb5668/capsule_616x353_alt_assets_7.jpg",
@@ -57122,23 +57156,6 @@
       "reviewCount": 862843,
       "reviewPercent": 73,
       "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "5246700",
-      "title": "Defilade",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/b9250f297021c48f6e31aba010b69d2ac990e30a/capsule_616x353.jpg?t=1797346593",
-      "originalPrice": 447,
-      "discountPrice": 447,
-      "discountPercent": 0,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/5246700",
-      "isSpecial": false,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 10,
-      "reviewCount": 5116,
-      "reviewPercent": 80,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1144200",
@@ -57237,7 +57254,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 17,
+      "popularRank": 18,
       "reviewCount": 26672,
       "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
@@ -57322,8 +57339,8 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 25,
-      "reviewCount": 121325,
+      "popularRank": 24,
+      "reviewCount": 121330,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
@@ -57362,23 +57379,6 @@
       "reviewLabel": "виключно схвальні"
     },
     {
-      "id": "534380",
-      "title": "Dying Light 2 Stay Human: Reloaded Edition",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/bb99b9529e0585181f0c09fa6b9eff324dba0675/capsule_616x353.jpg",
-      "originalPrice": 1599,
-      "discountPrice": 159,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/534380",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 28,
-      "reviewCount": 169004,
-      "reviewPercent": 79,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "1326470",
       "title": "Sons Of The Forest",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/capsule_616x353.jpg",
@@ -57390,10 +57390,27 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 30,
+      "popularRank": 28,
       "reviewCount": 291396,
       "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "534380",
+      "title": "Dying Light 2 Stay Human: Reloaded Edition",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/bb99b9529e0585181f0c09fa6b9eff324dba0675/capsule_616x353.jpg",
+      "originalPrice": 1599,
+      "discountPrice": 159,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/534380",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 29,
+      "reviewCount": 169004,
+      "reviewPercent": 79,
+      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "1172710",
@@ -57475,7 +57492,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 39,
+      "popularRank": 40,
       "reviewCount": 33954,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
@@ -57495,22 +57512,6 @@
       "reviewCount": 238045,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "218620",
-      "title": "PAYDAY 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/65271e110f4e3d3b96e1e1de3b1d893ef13bb996/capsule_616x353_alt_assets_2.jpg",
-      "originalPrice": 194,
-      "discountPrice": 19,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/218620",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 447630,
-      "reviewPercent": 89,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "433340",
@@ -57657,6 +57658,22 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "1222700",
+      "title": "A Way Out",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222700/capsule_616x353.jpg",
+      "originalPrice": 799,
+      "discountPrice": 79,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1222700",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 79640,
+      "reviewPercent": 87,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "1336490",
       "title": "Against the Storm",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/b1a59a2fe46cf25d8b49c188a6f03febe654be4a/capsule_616x353.jpg",
@@ -57734,6 +57751,22 @@
       "isPopular": false,
       "reviewCount": 30275,
       "reviewPercent": 89,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "641990",
+      "title": "The Escapists 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/641990/capsule_616x353.jpg",
+      "originalPrice": 450,
+      "discountPrice": 45,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/641990",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 26920,
+      "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -58747,22 +58780,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "3159330",
-      "title": "Assassin’s Creed Shadows",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/2d5536f7e9f72d7844c59c5dc1416f7b756d3ad4/capsule_616x353.jpg",
-      "originalPrice": 1999,
-      "discountPrice": 799,
-      "discountPercent": 60,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3159330",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "reviewCount": 36564,
-      "reviewPercent": 74,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "2215430",
       "title": "РЕЖИСЕРСЬКА ВЕРСІЯ Ghost of Tsushima",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/capsule_616x353.jpg",
@@ -58904,7 +58921,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 12651,
+      "reviewCount": 12659,
       "reviewPercent": 77,
       "reviewLabel": "переважно схвальні"
     },
@@ -59116,24 +59133,6 @@
       "isPopular": false,
       "reviewCount": 384152,
       "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "1607890",
-      "title": "Risk of Rain 2: Survivors of the Void",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607890/capsule_616x353.jpg",
-      "originalPrice": 209,
-      "discountPrice": 104,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1607890",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "isDlc": true,
-      "parentAppId": "632360",
-      "reviewCount": 5456,
-      "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -59361,6 +59360,24 @@
       "reviewCount": 10399,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "2004210",
+      "title": "Euro Truck Simulator 2 - West Balkans",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2004210/9a42942fefba39ae9e94746564e0def22020fc5f/capsule_616x353.jpg",
+      "originalPrice": 370,
+      "discountPrice": 185,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2004210",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "isDlc": true,
+      "parentAppId": "227300",
+      "reviewCount": 1794,
+      "reviewPercent": 85,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "3357650",
@@ -60016,6 +60033,19 @@
       "isPopular": false
     },
     {
+      "id": "EP0700-PPSA05143_00-LITTLENIGHTS3000",
+      "title": "Little Nightmares III",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1514/ebfe813e3041afe8865ba1bd0b7e7a721fd3f4ff0cade07d.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA05143_00-LITTLENIGHTS3000",
+      "originalPrice": 1199,
+      "discountPrice": 599.5,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": true,
+      "popularRank": 4
+    },
+    {
       "id": "UP0006-PPSA18054_00-BRUNOSTANDGAME00",
       "title": "STAR WARS Zero Company™",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2110/4f4312547fbd2cdbdba9f972d011630132f1d7122d7e32a5.jpg",
@@ -60023,6 +60053,18 @@
       "originalPrice": 2199,
       "discountPrice": 1473.33,
       "discountPercent": 33,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "EP2601-PPSA24605_00-0538909601464686",
+      "title": "Arma Reforger",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202411/0514/fdbe9d116caf348f0a90e30f607f19e4808fd0c084773b01.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP2601-PPSA24605_00-0538909601464686",
+      "originalPrice": 1399,
+      "discountPrice": 979.3,
+      "discountPercent": 30,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -60092,19 +60134,6 @@
       "popularRank": 8
     },
     {
-      "id": "EP0700-PPSA05143_00-LITTLENIGHTS3000",
-      "title": "Little Nightmares III",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1514/ebfe813e3041afe8865ba1bd0b7e7a721fd3f4ff0cade07d.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA05143_00-LITTLENIGHTS3000",
-      "originalPrice": 1199,
-      "discountPrice": 599.5,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": true,
-      "popularRank": 9
-    },
-    {
       "id": "EP0700-PPSA10594_00-TEKKEN8000000000",
       "title": "TEKKEN 8",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0312/1a7c7392295e02a8fa688fdadde8e75799526881f990ad2a.jpg",
@@ -60127,7 +60156,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 11
+      "popularRank": 10
     },
     {
       "id": "UP1001-PPSA35889_00-NBA2K27000000000",
@@ -60137,18 +60166,6 @@
       "originalPrice": 3499,
       "discountPrice": 1399.6,
       "discountPercent": 60,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EP2601-PPSA24605_00-0538909601464686",
-      "title": "Arma Reforger",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202411/0514/fdbe9d116caf348f0a90e30f607f19e4808fd0c084773b01.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP2601-PPSA24605_00-0538909601464686",
-      "originalPrice": 1399,
-      "discountPrice": 979.3,
-      "discountPercent": 30,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -60164,7 +60181,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 12
+      "popularRank": 11
     },
     {
       "id": "HP6545-PPSA23226_00-GAME000000000000",
@@ -60189,7 +60206,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 14
+      "popularRank": 13
     },
     {
       "id": "UP6312-PPSA17525_00-0219247498273183",
@@ -60252,6 +60269,31 @@
       "isPopular": false
     },
     {
+      "id": "EP4415-PPSA24616_00-RUSTCONSOLEBASE5",
+      "title": "Rust Console Edition (PlayStation®5)",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0811/9eed6dd6a3d0b23a6feaa86a30dba0dec338635234a716f6.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP4415-PPSA24616_00-RUSTCONSOLEBASE5",
+      "originalPrice": 1699,
+      "discountPrice": 849.5,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "EP4062-PPSA03099_00-DI2MAINSIEEPS500",
+      "title": "Dead Island 2",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/IEo9RDMLk0ZBQWhbZMN5lV2p.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP4062-PPSA03099_00-DI2MAINSIEEPS500",
+      "originalPrice": 1499,
+      "discountPrice": 149.9,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": true,
+      "popularRank": 14
+    },
+    {
       "id": "UP0002-PPSA34501_00-CODBO1GAME000001",
       "title": "Call of Duty®: Black Ops",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2618/0ac06ee1d52d1220f48459830eee7c6ae74006a302352731.jpg",
@@ -60265,25 +60307,12 @@
       "popularRank": 15
     },
     {
-      "id": "EP4062-PPSA03099_00-DI2MAINSIEEPS500",
-      "title": "Dead Island 2",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/IEo9RDMLk0ZBQWhbZMN5lV2p.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP4062-PPSA03099_00-DI2MAINSIEEPS500",
-      "originalPrice": 1499,
-      "discountPrice": 149.9,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": true,
-      "popularRank": 16
-    },
-    {
-      "id": "EP4415-PPSA24616_00-RUSTCONSOLEBASE5",
-      "title": "Rust Console Edition (PlayStation®5)",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0811/9eed6dd6a3d0b23a6feaa86a30dba0dec338635234a716f6.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP4415-PPSA24616_00-RUSTCONSOLEBASE5",
-      "originalPrice": 1699,
-      "discountPrice": 849.5,
+      "id": "EP2911-PPSA24003_00-DLTHEBEASTP5EU00",
+      "title": "Dying Light: The Beast",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/f3c497a18b43538dbe678db6f995901a7198f3c8c57097fd.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP2911-PPSA24003_00-DLTHEBEASTP5EU00",
+      "originalPrice": 1999,
+      "discountPrice": 999.5,
       "discountPercent": 50,
       "currency": "UAH",
       "isDeal": true,
@@ -60302,13 +60331,13 @@
       "isPopular": false
     },
     {
-      "id": "UP2430-PPSA26578_00-PLYXFUMIMOUSEPS5",
-      "title": "Приватний детектив МАУС",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0206/32616f34754da2041a8c2ef6902f65e2c94e963f2a3f7e5b.png",
-      "url": "https://store.playstation.com/uk-ua/product/UP2430-PPSA26578_00-PLYXFUMIMOUSEPS5",
-      "originalPrice": 949,
-      "discountPrice": 711.75,
-      "discountPercent": 25,
+      "id": "EP0700-PPSA31228_00-LITTLENIGHTSVR01",
+      "title": "Little Nightmares VR: Altered Echoes",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2709/92549462f108683e242ab4021ab90c130cc533707b44831c.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA31228_00-LITTLENIGHTSVR01",
+      "originalPrice": 999,
+      "discountPrice": 499.5,
+      "discountPercent": 50,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -60375,6 +60404,18 @@
       "isPopular": false
     },
     {
+      "id": "UP1001-PPSA01494_00-000000000000OAK2",
+      "title": "Borderlands®4",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0210/214ca4b5cdbf9198e587396e71714b9147e669bbdaf07b0d.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/UP1001-PPSA01494_00-000000000000OAK2",
+      "originalPrice": 2999,
+      "discountPrice": 989.67,
+      "discountPercent": 67,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP5347-PPSA11333_00-HOUSEFLIPPER02EU",
       "title": "House Flipper 2",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0410/bea516ec138602d31862e19cd1b5a7fc86425f4c5568847f.jpg",
@@ -60435,13 +60476,13 @@
       "isPopular": false
     },
     {
-      "id": "EP0700-PPSA31228_00-LITTLENIGHTSVR01",
-      "title": "Little Nightmares VR: Altered Echoes",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2709/92549462f108683e242ab4021ab90c130cc533707b44831c.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA31228_00-LITTLENIGHTSVR01",
-      "originalPrice": 999,
-      "discountPrice": 499.5,
-      "discountPercent": 50,
+      "id": "UP2430-PPSA26578_00-PLYXFUMIMOUSEPS5",
+      "title": "Приватний детектив МАУС",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0206/32616f34754da2041a8c2ef6902f65e2c94e963f2a3f7e5b.png",
+      "url": "https://store.playstation.com/uk-ua/product/UP2430-PPSA26578_00-PLYXFUMIMOUSEPS5",
+      "originalPrice": 949,
+      "discountPrice": 711.75,
+      "discountPercent": 25,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -60469,19 +60510,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 19
-    },
-    {
-      "id": "EP2911-PPSA24003_00-DLTHEBEASTP5EU00",
-      "title": "Dying Light: The Beast",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/f3c497a18b43538dbe678db6f995901a7198f3c8c57097fd.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP2911-PPSA24003_00-DLTHEBEASTP5EU00",
-      "originalPrice": 1999,
-      "discountPrice": 999.5,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
+      "popularRank": 18
     },
     {
       "id": "EP4062-PPSA02874_00-SRTTRPS5SIEE0000",
@@ -60494,7 +60523,7 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 20
+      "popularRank": 19
     },
     {
       "id": "UP0102-PPSA07862_00-MHWILDSSTANDARD0",
@@ -60531,7 +60560,20 @@
       "currency": "UAH",
       "isDeal": true,
       "isPopular": true,
-      "popularRank": 21
+      "popularRank": 20
+    },
+    {
+      "id": "HP3768-PPSA26016_00-GABBYBASEGAME000",
+      "title": "DreamWorks «Ляльковий будиночок Ґеббі: час веселощів»",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/0414/72d4a79d5864602be884c9bc4719d8e5f6e1a1108d0443bf.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/HP3768-PPSA26016_00-GABBYBASEGAME000",
+      "originalPrice": 1199,
+      "discountPrice": 539.55,
+      "discountPercent": 55,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": true,
+      "popularRank": 22
     },
     {
       "id": "EP1004-PPSA30523_00-REDEMPTION000001",
@@ -60559,30 +60601,6 @@
       "isPopular": false
     },
     {
-      "id": "UP6322-PPSA18605_00-0342498734252743",
-      "title": "Ready or Not",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0914/263dd759a82791236ec990ec3e0930b9dbd5cca948b25c75.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/UP6322-PPSA18605_00-0342498734252743",
-      "originalPrice": 1499,
-      "discountPrice": 1049.3,
-      "discountPercent": 30,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "EP0002-PPSA02050_00-CODCWTHEGAME0001",
-      "title": "Call of Duty®: Black Ops Cold War - набір 'Два покоління' для PS4™ та PS5®",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/1200/QsgOeKSwiREmIfS63uLks5kT.png",
-      "url": "https://store.playstation.com/uk-ua/product/EP0002-PPSA02050_00-CODCWTHEGAME0001",
-      "originalPrice": 2449,
-      "discountPrice": 2449,
-      "currency": "UAH",
-      "isDeal": false,
-      "isPopular": true,
-      "popularRank": 4
-    },
-    {
       "id": "EP5067-PPSA15035_00-BEATSABERFULLPS5",
       "title": "Beat Saber",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/1422/e8b74cae2e5815adae0720a7a60ee3091e835677a754a3ac.png",
@@ -60592,7 +60610,7 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 10
+      "popularRank": 9
     },
     {
       "id": "EP1001-PPSA36865_00-MAFIA3DEPS500000",
@@ -60604,19 +60622,19 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 13
+      "popularRank": 12
     },
     {
-      "id": "EP0002-PPSA02433_00-CB4THEGAME000001",
-      "title": "Crash Bandicoot™ 4: It’s About Time",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202102/2418/KCAVdtaQZGg2niu8lz5vmB1D.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP0002-PPSA02433_00-CB4THEGAME000001",
-      "originalPrice": 1999,
-      "discountPrice": 1999,
+      "id": "EP0002-PPSA02050_00-CODCWTHEGAME0001",
+      "title": "Call of Duty®: Black Ops Cold War - набір 'Два покоління' для PS4™ та PS5®",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/1200/QsgOeKSwiREmIfS63uLks5kT.png",
+      "url": "https://store.playstation.com/uk-ua/product/EP0002-PPSA02050_00-CODCWTHEGAME0001",
+      "originalPrice": 2449,
+      "discountPrice": 2449,
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 18
+      "popularRank": 16
     },
     {
       "id": "EP9000-PPSA01461_00-MARVELSSMMORALES",
@@ -60628,18 +60646,17 @@
       "currency": "UAH",
       "isDeal": false,
       "isPopular": true,
-      "popularRank": 22
+      "popularRank": 21
     },
     {
-      "id": "EP0700-PPSA25381_00-ERSL000000000000",
-      "title": "ELDEN RING NIGHTREIGN",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/3008/55f2c80ec223a44fd4670a8815b9fd8e6bdcd2ddd0c72192.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/EP0700-PPSA25381_00-ERSL000000000000",
-      "originalPrice": 1199,
-      "discountPrice": 839.3,
-      "discountPercent": 30,
+      "id": "EP0002-PPSA02433_00-CB4THEGAME000001",
+      "title": "Crash Bandicoot™ 4: It’s About Time",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202102/2418/KCAVdtaQZGg2niu8lz5vmB1D.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/EP0002-PPSA02433_00-CB4THEGAME000001",
+      "originalPrice": 1999,
+      "discountPrice": 1999,
       "currency": "UAH",
-      "isDeal": true,
+      "isDeal": false,
       "isPopular": true,
       "popularRank": 24
     },
@@ -60808,13 +60825,6 @@
       "price": 839,
       "percent": 40,
       "timestamp": "2026-12-03T18:00:36.632Z",
-      "type": "discount"
-    },
-    "steam_discount_302670": {
-      "title": "Call to Arms",
-      "price": 32,
-      "percent": 90,
-      "timestamp": "2026-11-21T05:00:29.961Z",
       "type": "discount"
     },
     "steam_discount_631510": {
