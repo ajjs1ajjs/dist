@@ -4,11 +4,15 @@ import pino from 'pino';
 import { fileURLToPath } from 'node:url';
 import { RateLimiter } from './rate-limiter';
 import {
+  chooseGamePassSnapshot,
+  chooseGeForceNowSnapshot,
   choosePlayStationSnapshot,
   chooseSteamSnapshot,
   filterQualitySteamGames,
   isValidSteamSearchPage,
   partitionMegaSteamDeals,
+  planGamePassNotifications,
+  planGeForceNowNotifications,
   planPlayStationNotifications,
   resolveCatalogTimestamps,
   selectSteamNotifications,
@@ -16,6 +20,8 @@ import {
 } from './collector-core';
 import type { SteamMetadata } from './collector-core';
 import { fetchPlayStationGames } from './playstation';
+import { fetchGamePassGames } from './gamepass';
+import { fetchGeForceNowGames } from './geforcenow';
 import { writeJsonAtomically } from './persistence';
 import {
   buildTelegramBatches,
@@ -28,7 +34,7 @@ import {
   pruneDelivered, recordDeliveryOutcome,
 } from './outbox';
 import type { NotificationOutbox, OutboxReceipt } from './outbox';
-import type { SteamGame, PlayStationGame, DealsData, NotifiedItem } from './types';
+import type { SteamGame, PlayStationGame, GamePassGame, GeForceNowGame, DealsData, NotifiedItem } from './types';
 import { formatPrice, formatReviewCount, escapeHtml, isObservedLowestPrice } from './format';
 
 const runId = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
@@ -74,6 +80,16 @@ const CONFIG = {
     historyRetentionMs: 120 * 24 * 60 * 60 * 1000,
     tgMaxDealsPerRun: 7,
   },
+  gamepass: {
+    historyRetentionMs: 120 * 24 * 60 * 60 * 1000,
+    tgMaxNewPerRun: 8,
+    tgMaxPopularPerRun: 5,
+  },
+  geforcenow: {
+    maxPosts: 4,
+    historyRetentionMs: 120 * 24 * 60 * 60 * 1000,
+    tgMaxNewPerRun: 10,
+  },
 } as const;
 
 const DEALS_DIR = CONFIG.dealsDir;
@@ -101,6 +117,12 @@ const steamLimiter = new RateLimiter(60);
 
 // PlayStation Store GraphQL + PS Blog RSS: ~4 запити на ран.
 const psLimiter = new RateLimiter(20);
+
+// PC Game Pass (catalog.gamepass.com + displaycatalog): ~6 запитів на ран.
+const gamepassLimiter = new RateLimiter(30);
+
+// GeForce NOW (NVIDIA Blog RSS + опційні Xbox-зображення): ~3 запити на ран.
+const gfnLimiter = new RateLimiter(20);
 
 export async function fetchWithRetry(url: string, options?: RequestInit, retries = 3, delay = 2000, timeoutMs = 30000): Promise<Response> {
   for (let i = 0; i < retries; i++) {
@@ -872,7 +894,7 @@ export async function loadNotifiedHistory(
 }
 
 async function runPrepare() {
-  logger.info('Starting deals fetcher script (PC Steam + PlayStation 5)...');
+  logger.info('Starting deals fetcher script (PC Steam + PlayStation 5 + PC Game Pass + GeForce NOW)...');
 
   // Load previous deals for comparison.
   const coerceOldData = (parsed: unknown): DealsData => {
@@ -888,6 +910,8 @@ async function runPrepare() {
       ? {
           steam: typeof rawUpdates.steam === 'string' ? rawUpdates.steam : undefined,
           playstation: typeof rawUpdates.playstation === 'string' ? rawUpdates.playstation : undefined,
+          gamepass: typeof rawUpdates.gamepass === 'string' ? rawUpdates.gamepass : undefined,
+          geforcenow: typeof rawUpdates.geforcenow === 'string' ? rawUpdates.geforcenow : undefined,
         }
       : undefined;
     return {
@@ -896,11 +920,13 @@ async function runPrepare() {
       priceHistory: p.priceHistory as DealsData['priceHistory'],
       steam: Array.isArray(p.steam) ? (p.steam as DealsData['steam']) : [],
       playstation: Array.isArray(p.playstation) ? (p.playstation as PlayStationGame[]) : [],
+      gamepass: Array.isArray(p.gamepass) ? (p.gamepass as GamePassGame[]) : [],
+      geforcenow: Array.isArray(p.geforcenow) ? (p.geforcenow as GeForceNowGame[]) : [],
       notifiedHistory: {},
     };
   };
 
-  let oldData: DealsData = { lastUpdated: '', steam: [], playstation: [], notifiedHistory: {} };
+  let oldData: DealsData = { lastUpdated: '', steam: [], playstation: [], gamepass: [], geforcenow: [], notifiedHistory: {} };
   if (fs.existsSync(DEALS_PATH)) {
     try {
       oldData = coerceOldData(JSON.parse(fs.readFileSync(DEALS_PATH, 'utf-8')));
@@ -943,7 +969,10 @@ async function runPrepare() {
     const notifiedTime = new Date(value.timestamp).getTime();
     const isLongRetention =
       key.startsWith('ps_essential_') ||
-      key.startsWith('ps_extra_');
+      key.startsWith('ps_extra_') ||
+      key.startsWith('gp_new_') ||
+      key.startsWith('gp_popular_') ||
+      key.startsWith('gfn_new_');
     const maxAgeMs = isLongRetention ? CONFIG.playstation.historyRetentionMs : CONFIG.historyRetentionMs;
     if (Number.isNaN(notifiedTime) || notifiedTime < now.getTime() - maxAgeMs) {
       delete notifiedHistory[key];
@@ -991,6 +1020,53 @@ async function runPrepare() {
   }
   const playstation = psSnapshot.games;
   const playstationUpdated = !psSnapshot.usedPrevious && freshPlayStation.length > 0;
+
+  // Fetch PC Game Pass (230 UAH/month tier: recently added + most popular)
+  let freshGamePass: GamePassGame[] = [];
+  let gamepassFetchSuccess = false;
+  try {
+    freshGamePass = await fetchGamePassGames(
+      (url, options) => fetchWithRetry(url, options, CONFIG.fetchRetries, CONFIG.fetchRetryDelayMs, CONFIG.fetchTimeoutMs),
+      gamepassLimiter,
+    );
+    gamepassFetchSuccess = true;
+    logger.info({ count: freshGamePass.length }, 'pc game pass catalog fetched');
+  } catch (err) {
+    logger.error({ err: err instanceof Error ? err.message : String(err) }, 'pc game pass fetch failed');
+  }
+  const gpSnapshot = chooseGamePassSnapshot(freshGamePass, oldData.gamepass ?? [], gamepassFetchSuccess);
+  if (gpSnapshot.usedPrevious) {
+    logger.warn(
+      { fetchSucceeded: gamepassFetchSuccess, freshCount: freshGamePass.length, keptCount: oldData.gamepass?.length ?? 0 },
+      'keeping previous PC Game Pass snapshot',
+    );
+  }
+  const gamepass = gpSnapshot.games;
+  const gamepassUpdated = !gpSnapshot.usedPrevious && freshGamePass.length > 0;
+
+  // Fetch GeForce NOW weekly new arrivals (NVIDIA blog GFN Thursday RSS)
+  let freshGeForceNow: GeForceNowGame[] = [];
+  let geforcenowFetchSuccess = false;
+  try {
+    freshGeForceNow = await fetchGeForceNowGames(
+      (url, options) => fetchWithRetry(url, options, CONFIG.fetchRetries, CONFIG.fetchRetryDelayMs, CONFIG.fetchTimeoutMs),
+      gfnLimiter,
+      { maxPosts: CONFIG.geforcenow.maxPosts },
+    );
+    geforcenowFetchSuccess = true;
+    logger.info({ count: freshGeForceNow.length }, 'geforce now arrivals fetched');
+  } catch (err) {
+    logger.error({ err: err instanceof Error ? err.message : String(err) }, 'geforce now fetch failed');
+  }
+  const gfnSnapshot = chooseGeForceNowSnapshot(freshGeForceNow, oldData.geforcenow ?? [], geforcenowFetchSuccess);
+  if (gfnSnapshot.usedPrevious) {
+    logger.warn(
+      { fetchSucceeded: geforcenowFetchSuccess, freshCount: freshGeForceNow.length, keptCount: oldData.geforcenow?.length ?? 0 },
+      'keeping previous GeForce NOW snapshot',
+    );
+  }
+  const geforcenow = gfnSnapshot.games;
+  const geforcenowUpdated = !gfnSnapshot.usedPrevious && freshGeForceNow.length > 0;
 
   // Update 90-day price history (Steam + PS5) before notifications so lowest-price badges are current.
   const priceHistory = updatePriceHistory(
@@ -1056,10 +1132,58 @@ async function runPrepare() {
     maxDealsPerRun: CONFIG.playstation.tgMaxDealsPerRun,
   });
 
+  // PC Game Pass (baseline-guarded first run)
+  const hasGpNewHistory = Object.keys(notifiedHistory).some((key) => key.startsWith('gp_new_'));
+  const hasGpPopularHistory = Object.keys(notifiedHistory).some((key) => key.startsWith('gp_popular_'));
+  if (!hasGpNewHistory && gamepassUpdated) {
+    for (const game of freshGamePass) {
+      if (game.isNew && !notifiedHistory[`gp_new_${game.id}`]) {
+        markNotified(`gp_new_${game.id}`, {
+          title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'gp_new',
+        });
+      }
+    }
+  }
+  if (!hasGpPopularHistory && gamepassUpdated) {
+    for (const game of freshGamePass) {
+      if (game.isPopular && !notifiedHistory[`gp_popular_${game.id}`]) {
+        markNotified(`gp_popular_${game.id}`, {
+          title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'gp_popular',
+        });
+      }
+    }
+  }
+  const { newGames: rawGpNewGames, popularGames: rawGpPopularGames } = planGamePassNotifications(
+    freshGamePass,
+    notifiedHistory,
+    queuedKeys,
+  );
+  const newGpGames = rawGpNewGames.slice(0, CONFIG.gamepass.tgMaxNewPerRun);
+  const newGpPopularGames = rawGpPopularGames.slice(0, CONFIG.gamepass.tgMaxPopularPerRun);
+
+  // GeForce NOW (baseline-guarded first run)
+  const hasGfnHistory = Object.keys(notifiedHistory).some((key) => key.startsWith('gfn_new_'));
+  if (!hasGfnHistory && geforcenowUpdated) {
+    for (const game of freshGeForceNow) {
+      const key = `gfn_new_${game.id}`;
+      if (!notifiedHistory[key]) {
+        markNotified(key, {
+          title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'gfn_new',
+        });
+      }
+    }
+  }
+  const newGfnGames = planGeForceNowNotifications(freshGeForceNow, notifiedHistory, queuedKeys).slice(
+    0,
+    CONFIG.geforcenow.tgMaxNewPerRun,
+  );
+
   logger.info(
     `Detected: ${newSteamFreeGames.length} free Steam, ${newSteamMegaDeals.length} mega + ${newSteamDigestDeals.length} Steam deals, ` +
     `${newSteamDlcDeals.length} Steam DLC (total ${freshSteam.length}), ` +
-    `${newPsEssentialGames.length} PS+ Essential, ${newPsExtraGames.length} PS+ Extra, ${newPsDeals.length} PS5 deals (${playstation.length}).`,
+    `${newPsEssentialGames.length} PS+ Essential, ${newPsExtraGames.length} PS+ Extra, ${newPsDeals.length} PS5 deals (${playstation.length}), ` +
+    `${newGpGames.length} GP new, ${newGpPopularGames.length} GP popular (${gamepass.length}), ` +
+    `${newGfnGames.length} GFN new (${geforcenow.length}).`,
   );
 
   async function saveHistory() {
@@ -1075,6 +1199,8 @@ async function runPrepare() {
   const gameTitle = (name: string) => `<b>${escapeHtml(truncateText(name, 140))}</b>`;
   const pcSiteUrl = `${CONFIG.siteUrl}#/?platform=pc`;
   const psSiteUrl = `${CONFIG.siteUrl}#/?platform=ps5`;
+  const gpSiteUrl = `${CONFIG.siteUrl}#/?platform=gamepass`;
+  const gfnSiteUrl = `${CONFIG.siteUrl}#/?platform=geforcenow`;
   const siteButtonRow = (label = '🌐 Всі знижки на сайті', url: string = CONFIG.siteUrl): TelegramReplyMarkup => ({
     inline_keyboard: [[{ text: label, url }]],
   });
@@ -1306,12 +1432,94 @@ async function runPrepare() {
     );
   }
 
-  // Save updated data (PC Steam + PlayStation 5).
+  // 8. PC Game Pass — New Additions (230 UAH/month subscription)
+  if (newGpGames.length > 0) {
+    await sendPhotoCards(
+      `🟩 <b>НОВИНКА В PC GAME PASS (230 грн/міс)!</b>\n\n`,
+      newGpGames,
+      `#pc #gamepass #pcgamepass #новинки`,
+      (game) => {
+        const lines = [`🎮 ${gameTitle(game.title)}`, `✅ Доступно в PC Game Pass`];
+        const shortDesc = truncateText(game.description, 150);
+        if (shortDesc) lines.push(`<i>${escapeHtml(shortDesc)}</i>`);
+        return lines.join('\n');
+      },
+      (game) => ({ key: `gp_new_${game.id}`, entry: {
+        title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'gp_new'
+      } }),
+      (game) => game.imageUrl,
+      (game) => ({
+        inline_keyboard: [[
+          { text: '🎮 Відкрити в Xbox Store', url: game.url },
+          { text: '🌐 PC Game Pass', url: gpSiteUrl },
+        ]],
+      }),
+      { label: '🌐 Увесь PC Game Pass', url: gpSiteUrl },
+    );
+  }
+
+  // 9. PC Game Pass — Popular Additions
+  if (newGpPopularGames.length > 0) {
+    await sendPhotoCards(
+      `🔥 <b>ПОПУЛЯРНЕ В PC GAME PASS!</b>\n\n`,
+      newGpPopularGames,
+      `#pc #gamepass #pcgamepass #топ`,
+      (game) => {
+        const lines = [`🎮 ${gameTitle(game.title)}`];
+        if (game.popularRank) lines.push(`🏆 #${game.popularRank} у топі PC Game Pass`);
+        const shortDesc = truncateText(game.description, 150);
+        if (shortDesc) lines.push(`<i>${escapeHtml(shortDesc)}</i>`);
+        return lines.join('\n');
+      },
+      (game) => ({ key: `gp_popular_${game.id}`, entry: {
+        title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'gp_popular'
+      } }),
+      (game) => game.imageUrl,
+      (game) => ({
+        inline_keyboard: [[
+          { text: '🎮 Відкрити в Xbox Store', url: game.url },
+          { text: '🌐 PC Game Pass', url: gpSiteUrl },
+        ]],
+      }),
+      { label: '🌐 Увесь PC Game Pass', url: gpSiteUrl },
+    );
+  }
+
+  // 10. GeForce NOW — Weekly New Additions
+  if (newGfnGames.length > 0) {
+    await sendPhotoCards(
+      `☁️ <b>НОВИНКА В GEFORCE NOW!</b>\n\n`,
+      newGfnGames,
+      `#geforcenow #gfn #cloudgaming`,
+      (game) => {
+        const lines = [`🎮 ${gameTitle(game.title)}`];
+        if (game.weekLabel) lines.push(`📅 ${escapeHtml(game.weekLabel)}`);
+        if (game.stores?.length) lines.push(`🏪 Магазини: ${escapeHtml(game.stores.join(', '))}`);
+        if (game.isGamePass) lines.push(`🟩 <b>Доступно через PC Game Pass!</b>`);
+        return lines.join('\n');
+      },
+      (game) => ({ key: `gfn_new_${game.id}`, entry: {
+        title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type: 'gfn_new'
+      } }),
+      (game) => game.imageUrl,
+      (game) => ({
+        inline_keyboard: [[
+          { text: '🎮 Відкрити гру', url: game.url },
+          { text: '☁️ Усі новинки GFN', url: gfnSiteUrl },
+        ]],
+      }),
+      { label: '☁️ Усі новинки GeForce NOW', url: gfnSiteUrl },
+    );
+  }
+
+  // Save updated data (PC Steam + PlayStation 5 + PC Game Pass + GeForce NOW).
   const { lastUpdated, sourceUpdates } = resolveCatalogTimestamps({
     nowIso: now.toISOString(),
     oldData,
     steamUpdated,
     playstationUpdated,
+    gamepassUpdated,
+    geforcenowUpdated,
   });
 
   const newData: DealsData = {
@@ -1320,6 +1528,8 @@ async function runPrepare() {
     priceHistory,
     steam,
     playstation,
+    gamepass,
+    geforcenow,
     notifiedHistory,
   };
 

@@ -1,4 +1,4 @@
-import type { NotifiedItem, PlayStationGame, PriceObservation, SteamGame } from './types';
+import type { GamePassGame, GeForceNowGame, NotifiedItem, PlayStationGame, PriceObservation, SteamGame } from './types';
 import { isPriceTrackedId } from './format';
 
 export interface SteamNotificationOptions {
@@ -307,6 +307,73 @@ export function choosePlayStationSnapshot(
   return { games: fresh, usedPrevious: false };
 }
 
+export function chooseGamePassSnapshot(
+  fresh: GamePassGame[],
+  previous: GamePassGame[],
+  fetchSucceeded: boolean,
+): { games: GamePassGame[]; usedPrevious: boolean } {
+  if (previous.length > 0 && (!fetchSucceeded || fresh.length === 0)) {
+    return { games: previous, usedPrevious: true };
+  }
+  return { games: fresh, usedPrevious: false };
+}
+
+export function chooseGeForceNowSnapshot(
+  fresh: GeForceNowGame[],
+  previous: GeForceNowGame[],
+  fetchSucceeded: boolean,
+): { games: GeForceNowGame[]; usedPrevious: boolean } {
+  if (previous.length > 0 && (!fetchSucceeded || fresh.length === 0)) {
+    return { games: previous, usedPrevious: true };
+  }
+  return { games: fresh, usedPrevious: false };
+}
+
+/**
+ * Plan PC Game Pass notifications with first-run baseline protection so the initial
+ * catalog snapshot does not spam Telegram with all existing items.
+ */
+export function planGamePassNotifications(
+  games: GamePassGame[],
+  history: Record<string, NotifiedItem>,
+  queuedKeys: ReadonlySet<string>,
+): { newGames: GamePassGame[]; popularGames: GamePassGame[] } {
+  const hasNewBaseline = Object.keys(history).some((k) => k.startsWith('gp_new_'));
+  const hasPopularBaseline = Object.keys(history).some((k) => k.startsWith('gp_popular_'));
+
+  const newGames = hasNewBaseline
+    ? games.filter((g) => g.isNew && !history[`gp_new_${g.id}`] && !queuedKeys.has(`gp_new_${g.id}`))
+    : [];
+
+  const popularGames = hasPopularBaseline
+    ? games.filter(
+        (g) =>
+          g.isPopular &&
+          !g.isNew &&
+          !history[`gp_popular_${g.id}`] &&
+          !queuedKeys.has(`gp_popular_${g.id}`),
+      )
+    : [];
+
+  return { newGames, popularGames };
+}
+
+/**
+ * Plan GeForce NOW weekly arrival notifications with first-run baseline protection.
+ */
+export function planGeForceNowNotifications(
+  games: GeForceNowGame[],
+  history: Record<string, NotifiedItem>,
+  queuedKeys: ReadonlySet<string>,
+): GeForceNowGame[] {
+  const hasBaseline = Object.keys(history).some((k) => k.startsWith('gfn_new_'));
+  if (!hasBaseline) return [];
+  return games.filter((g) => {
+    const key = `gfn_new_${g.id}`;
+    return !history[key] && !queuedKeys.has(key);
+  });
+}
+
 export function planPlayStationNotifications(
   games: PlayStationGame[],
   history: Record<string, NotifiedItem>,
@@ -367,6 +434,8 @@ export interface CatalogUpdateTimestamps {
   sourceUpdates: {
     steam?: string;
     playstation?: string;
+    gamepass?: string;
+    geforcenow?: string;
   };
 }
 
@@ -374,12 +443,21 @@ export function resolveCatalogTimestamps(params: {
   nowIso: string;
   oldData: {
     lastUpdated?: string;
-    sourceUpdates?: { steam?: string; playstation?: string };
+    sourceUpdates?: {
+      steam?: string;
+      playstation?: string;
+      gamepass?: string;
+      geforcenow?: string;
+    };
     steam?: unknown[];
     playstation?: unknown[];
+    gamepass?: unknown[];
+    geforcenow?: unknown[];
   };
   steamUpdated: boolean;
   playstationUpdated?: boolean;
+  gamepassUpdated?: boolean;
+  geforcenowUpdated?: boolean;
 }): CatalogUpdateTimestamps {
   const oldSteam =
     params.oldData.sourceUpdates?.steam ||
@@ -387,13 +465,21 @@ export function resolveCatalogTimestamps(params: {
   const oldPlaystation =
     params.oldData.sourceUpdates?.playstation ||
     (params.oldData.playstation && params.oldData.playstation.length > 0 ? params.oldData.lastUpdated : undefined);
+  const oldGamepass =
+    params.oldData.sourceUpdates?.gamepass ||
+    (params.oldData.gamepass && params.oldData.gamepass.length > 0 ? params.oldData.lastUpdated : undefined);
+  const oldGeforcenow =
+    params.oldData.sourceUpdates?.geforcenow ||
+    (params.oldData.geforcenow && params.oldData.geforcenow.length > 0 ? params.oldData.lastUpdated : undefined);
 
   const steam = params.steamUpdated ? params.nowIso : oldSteam;
   const playstation = params.playstationUpdated ? params.nowIso : oldPlaystation;
+  const gamepass = params.gamepassUpdated ? params.nowIso : oldGamepass;
+  const geforcenow = params.geforcenowUpdated ? params.nowIso : oldGeforcenow;
 
   // When all sources fail or keep previous catalogs, preserve old lastUpdated
   let lastUpdated = params.oldData.lastUpdated || '';
-  if (params.steamUpdated || params.playstationUpdated) {
+  if (params.steamUpdated || params.playstationUpdated || params.gamepassUpdated || params.geforcenowUpdated) {
     lastUpdated = params.nowIso;
   }
 
@@ -402,6 +488,8 @@ export function resolveCatalogTimestamps(params: {
     sourceUpdates: {
       ...(steam ? { steam } : {}),
       ...(playstation ? { playstation } : {}),
+      ...(gamepass ? { gamepass } : {}),
+      ...(geforcenow ? { geforcenow } : {}),
     },
   };
 }
