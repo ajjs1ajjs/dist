@@ -2,76 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "69773ac75da0166be04bc207",
-      "createdAt": "2026-12-18T18:00:36.172Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Atomfall</b>\n🏷️ Знижка: <b>-80%</b>\n💰 Ціна: <s>925 грн</s> ➡️ <b>185 грн</b>\n👍 Відгуки: <b>76%</b> (4.8K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/801800/90d302bd4bac575300dfa4bcae7531ee1af285c7/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/801800"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_801800",
-          "entry": {
-            "title": "Atomfall",
-            "price": 185,
-            "percent": 80,
-            "timestamp": "2026-12-18T18:00:36.172Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-18T18:00:41.424Z"
-    },
-    {
-      "id": "4f073c80345cfaae2a756ef6",
-      "createdAt": "2026-12-18T18:00:36.172Z",
-      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>Against the Storm - Keepers of the Stone</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>199 грн</s> ➡️ <b>129 грн</b>\n👍 Відгуки: <b>83%</b> (400)\n\n#pc #steam #dlc #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3075500/faa8faccf811d0c46fc5b76e244f2082df7ae328/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити DLC в Steam",
-              "url": "https://store.steampowered.com/app/3075500"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_dlc_3075500",
-          "entry": {
-            "title": "Against the Storm - Keepers of the Stone",
-            "price": 129,
-            "percent": 35,
-            "timestamp": "2026-12-18T18:00:36.172Z",
-            "type": "dlc"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-18T18:00:45.712Z"
-    },
-    {
       "id": "d888103f3ead1a56f2fc01c9",
       "createdAt": "2026-12-18T19:00:53.374Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>FINAL FANTASY VII REMAKE INTERGRADE</b>\n🏷️ Знижка: <b>-82%</b>\n💰 Ціна: <s>1 099 грн</s> ➡️ <b>197 грн</b>\n👍 Відгуки: <b>86%</b> (48K)\n\n#pc #steam #знижки #хіт",
@@ -2315,6 +2245,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-21T16:41:46.057Z"
+    },
+    {
+      "id": "5e32ea38878318ed9ae25a1a",
+      "createdAt": "2026-12-21T18:00:59.627Z",
+      "text": "🔥 <b>ПОПУЛЯРНЕ В PC GAME PASS!</b>\n\n🎮 <b>Call of Duty®: Modern Warfare® II - Standard Edition (Windows)</b>\n🏆 #20 у топі PC Game Pass\n<i>Call of Duty®: Modern Warfare® II drops players into an unprecedented global conflict that features the return of the iconic Operators of Task Force…</i>\n\n#pc #gamepass #pcgamepass #топ",
+      "photoUrl": "https://store-images.s-microsoft.com/image/apps.24257.14101915825563460.e102526c-a483-423c-87f0-446d67ef06cd.0e90003c-a756-4b5f-bb24-1de42ee0a978",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🎮 Відкрити в Xbox Store",
+              "url": "https://www.xbox.com/uk-UA/games/store/call-of-duty-modern-warfare-ii-standard-edition-windows/9P7RQ1QFFF8R"
+            },
+            {
+              "text": "🌐 PC Game Pass",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=gamepass"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "gp_popular_9P7RQ1QFFF8R",
+          "entry": {
+            "title": "Call of Duty®: Modern Warfare® II - Standard Edition (Windows)",
+            "price": 0,
+            "percent": 0,
+            "timestamp": "2026-12-21T18:00:59.627Z",
+            "type": "gp_popular"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
