@@ -2,41 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "42ebfa73ca12e917f09b44b4",
-      "createdAt": "2026-12-18T16:00:38.625Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Shadow of the Tomb Raider: Definitive Edition</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>740 грн</s> ➡️ <b>74 грн</b>\n👍 Відгуки: <b>84%</b> (73K)\n\n#pc #steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750920/0049fe5f7e3fbeea9c1171ed491003342cfb448f/capsule_616x353_alt_assets_0.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/750920"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_750920",
-          "entry": {
-            "title": "Shadow of the Tomb Raider: Definitive Edition",
-            "price": 74,
-            "percent": 90,
-            "timestamp": "2026-12-18T16:00:38.625Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-18T16:00:43.022Z"
-    },
-    {
       "id": "625eef5e2da536e4e134bb67",
       "createdAt": "2026-12-18T17:00:37.464Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Dome Keeper</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>375 грн</s> ➡️ <b>37 грн</b>\n👍 Відгуки: <b>92%</b> (20K)\n\n#pc #steam #знижки #хіт",
@@ -2385,6 +2350,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-21T14:00:48.807Z"
+    },
+    {
+      "id": "3456e96f2f2959bd8980088b",
+      "createdAt": "2026-12-21T16:41:38.888Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Police Simulator: Patrol Officers</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>599 грн</s> ➡️ <b>59 грн</b>\n👍 Відгуки: <b>75%</b> (19K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/997010/307d5ca5753456d8a32abc807aa90417627638ee/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/997010"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_997010",
+          "entry": {
+            "title": "Police Simulator: Patrol Officers",
+            "price": 59,
+            "percent": 90,
+            "timestamp": "2026-12-21T16:41:38.888Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
