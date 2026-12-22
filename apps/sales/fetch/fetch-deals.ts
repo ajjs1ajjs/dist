@@ -6,16 +6,19 @@ import { RateLimiter } from './rate-limiter';
 import {
   choosePlayStationSnapshot,
   chooseSteamSnapshot,
+  DEFAULT_NOTIFICATION_SETTINGS,
   detectAppleSiliconSupport,
   filterQualitySteamGames,
   isValidSteamSearchPage,
+  matchesNotificationSteamOs,
+  normalizeNotificationSettings,
   partitionMegaSteamDeals,
   planPlayStationNotifications,
   resolveCatalogTimestamps,
   selectSteamNotifications,
   updatePriceHistory,
 } from './collector-core';
-import type { SteamMetadata } from './collector-core';
+import type { NotificationSettings, SteamMetadata } from './collector-core';
 import { fetchPlayStationGames } from './playstation';
 import { writeJsonAtomically } from './persistence';
 import {
@@ -41,6 +44,7 @@ const logger = pino({
 const CONFIG = {
   dealsDir: process.env.DEALS_DIR ?? path.join(process.cwd(), 'public', 'data'),
   siteUrl: 'https://ajjs1ajjs.github.io/dist/sales/',
+  botSettingsUrl: process.env.BOT_SETTINGS_URL ?? 'https://sales-bot.yaroslav-andreichuk.workers.dev/notification-settings',
   freeGameCooldownMs: 14 * 24 * 60 * 60 * 1000,
   discountCooldownMs: 30 * 24 * 60 * 60 * 1000,
   historyRetentionMs: 30 * 24 * 60 * 60 * 1000,
@@ -956,6 +960,26 @@ export async function loadNotifiedHistory(
   return {};
 }
 
+async function loadNotificationSettings(): Promise<NotificationSettings> {
+  if (!CONFIG.botSettingsUrl) return { ...DEFAULT_NOTIFICATION_SETTINGS };
+  try {
+    const res = await fetch(CONFIG.botSettingsUrl, {
+      headers: { Accept: 'application/json' },
+      signal: AbortSignal.timeout(5000),
+    });
+    if (!res.ok) {
+      logger.warn({ status: res.status }, 'bot notification settings fetch failed; using defaults');
+      return { ...DEFAULT_NOTIFICATION_SETTINGS };
+    }
+    const settings = normalizeNotificationSettings(await res.json());
+    logger.info({ notificationSettings: settings }, 'loaded bot notification settings');
+    return settings;
+  } catch (err) {
+    logger.warn({ err: sanitizeLog(err instanceof Error ? err.message : String(err)) }, 'bot notification settings unreachable; using defaults');
+    return { ...DEFAULT_NOTIFICATION_SETTINGS };
+  }
+}
+
 async function runPrepare() {
   logger.info('Starting deals fetcher script (PC Steam + PlayStation 5)...');
 
@@ -1089,20 +1113,28 @@ async function runPrepare() {
   const outbox = readNotificationOutbox();
   const queuedKeys = pendingReceiptKeys(outbox);
 
+  // Read live bot notification filters (Telegram only; catalog deals.json always keeps everything).
+  const notifySettings = await loadNotificationSettings();
+
   // Detect Steam changes (freebies + base-game deals + DLC deals)
-  const { freeGames: newSteamFreeGames, deals: newSteamDeals, dlcDeals: newSteamDlcDeals } = selectSteamNotifications(
-    freshSteam,
-    notifiedHistory,
-    queuedKeys,
-    now,
-    {
-      minDiscountPercent: CONFIG.topSellerMinDiscountPercent,
-      freeCooldownMs: FREE_GAME_COOLDOWN_MS,
-      discountCooldownMs: DISCOUNT_COOLDOWN_MS,
-      maxDealsPerRun: CONFIG.tgMaxDealsPerRun,
-      maxDlcPerRun: CONFIG.tgMaxDlcPerRun,
-    },
-  );
+  const rawSteamSelection = notifySettings.steam
+    ? selectSteamNotifications(
+        freshSteam.filter((g) => matchesNotificationSteamOs(g, notifySettings.steamOs)),
+        notifiedHistory,
+        queuedKeys,
+        now,
+        {
+          minDiscountPercent: CONFIG.topSellerMinDiscountPercent,
+          freeCooldownMs: FREE_GAME_COOLDOWN_MS,
+          discountCooldownMs: DISCOUNT_COOLDOWN_MS,
+          maxDealsPerRun: CONFIG.tgMaxDealsPerRun,
+          maxDlcPerRun: CONFIG.tgMaxDlcPerRun,
+        },
+      )
+    : { freeGames: [] as SteamGame[], deals: [] as SteamGame[], dlcDeals: [] as SteamGame[] };
+  const newSteamFreeGames = rawSteamSelection.freeGames;
+  const newSteamDeals = rawSteamSelection.deals;
+  const newSteamDlcDeals = notifySettings.steamDlc ? rawSteamSelection.dlcDeals : [];
   const { megaDeals: newSteamMegaDeals, digestDeals: newSteamDigestDeals } = partitionMegaSteamDeals(
     newSteamDeals,
     CONFIG.tgMaxMegaCardsPerRun,
@@ -1119,15 +1151,14 @@ async function runPrepare() {
       }
     }
   }
-  const {
-    extra: newPsExtraGames,
-    psPlusDeals: newPsPlusDeals,
-    deals: newPsDeals,
-  } = planPlayStationNotifications(freshPlayStation, notifiedHistory, queuedKeys, now, {
+  const rawPsPlan = planPlayStationNotifications(freshPlayStation, notifiedHistory, queuedKeys, now, {
     minDiscountPercent: CONFIG.playstation.minDiscountPercent,
     discountCooldownMs: DISCOUNT_COOLDOWN_MS,
     maxDealsPerRun: CONFIG.playstation.tgMaxDealsPerRun,
   });
+  const newPsExtraGames = notifySettings.ps5Extra ? rawPsPlan.extra : [];
+  const newPsPlusDeals = notifySettings.ps5Deals ? rawPsPlan.psPlusDeals : [];
+  const newPsDeals = notifySettings.ps5Deals ? rawPsPlan.deals : [];
 
   logger.info(
     `Detected: ${newSteamFreeGames.length} free Steam, ${newSteamMegaDeals.length} mega + ${newSteamDigestDeals.length} Steam deals, ` +

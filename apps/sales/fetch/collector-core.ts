@@ -1,6 +1,49 @@
 import type { MacSupport, NotifiedItem, PlayStationGame, PriceObservation, SteamGame, SteamPlatform } from './types';
 import { isPriceTrackedId } from './format';
 
+export interface NotificationSettings {
+  steam: boolean;
+  steamOs: 'all' | 'windows' | 'mac';
+  steamDlc: boolean;
+  ps5Extra: boolean;
+  ps5Deals: boolean;
+  updatedAt?: string;
+}
+
+export const DEFAULT_NOTIFICATION_SETTINGS: NotificationSettings = {
+  steam: true,
+  steamOs: 'all',
+  steamDlc: true,
+  ps5Extra: true,
+  ps5Deals: true,
+};
+
+/** Normalize remote bot filter JSON safely; missing or malformed fields default to enabled. */
+export function normalizeNotificationSettings(raw: unknown): NotificationSettings {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
+    return { ...DEFAULT_NOTIFICATION_SETTINGS };
+  }
+  const obj = raw as Record<string, unknown>;
+  const steamOs = obj.steamOs === 'windows' || obj.steamOs === 'mac' || obj.steamOs === 'all'
+    ? obj.steamOs
+    : 'all';
+  return {
+    steam: typeof obj.steam === 'boolean' ? obj.steam : true,
+    steamOs,
+    steamDlc: typeof obj.steamDlc === 'boolean' ? obj.steamDlc : true,
+    ps5Extra: typeof obj.ps5Extra === 'boolean' ? obj.ps5Extra : true,
+    ps5Deals: typeof obj.ps5Deals === 'boolean' ? obj.ps5Deals : true,
+    ...(typeof obj.updatedAt === 'string' && obj.updatedAt ? { updatedAt: obj.updatedAt } : {}),
+  };
+}
+
+/** Check whether a Steam game matches the bot's OS notification filter. */
+export function matchesNotificationSteamOs(game: SteamGame, steamOs: NotificationSettings['steamOs']): boolean {
+  if (steamOs === 'windows') return !game.platforms?.length || game.platforms.includes('windows');
+  if (steamOs === 'mac') return Boolean(game.platforms?.includes('mac'));
+  return true;
+}
+
 export interface SteamNotificationOptions {
   minDiscountPercent: number;
   freeCooldownMs: number;

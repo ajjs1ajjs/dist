@@ -1,0 +1,18 @@
+name = "sales-bot"
+main = "src/worker.js"
+compatibility_date = "2026-12-22"
+
+[observability]
+enabled = true
+
+[observability.traces]
+enabled = true
+
+[vars]
+BOT_BASE_URL = "https://sales-bot.yaroslav-andreichuk.workers.dev"
+PUBLIC_BASE_URL = "https://ajjs1ajjs.github.io/dist/sales/"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sales-bot"
+database_id = "066239eb-90f7-4328-a5b5-cbace6f30a6b"
