@@ -2,41 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "8d9e1535119a8724e7691f53",
-      "createdAt": "2026-12-19T08:00:37.378Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Rise of the Tomb Raider™</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>550 грн</s> ➡️ <b>55 грн</b>\n👍 Відгуки: <b>94%</b> (130K)\n\n#pc #steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391220/c5862643ac1f22e9d26bbebf330fa7488fd07b03/capsule_616x353_alt_assets_0.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/391220"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_391220",
-          "entry": {
-            "title": "Rise of the Tomb Raider™",
-            "price": 55,
-            "percent": 90,
-            "timestamp": "2026-12-19T08:00:37.378Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-19T08:00:42.753Z"
-    },
-    {
       "id": "8ca9bea0cfead4848ffe3de4",
       "createdAt": "2026-12-19T15:00:48.656Z",
       "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Gamble With Your Friends</b>\n🏷️ Знижка: <b>-39%</b>\n💰 Ціна: <s>187 грн</s> ➡️ <b>115 грн</b>\n👍 Відгуки: <b>91%</b> (29K)\n\n#pc #steam #знижки",
@@ -3266,6 +3231,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-22T08:01:16.352Z"
+    },
+    {
+      "id": "1140d04a156e75765df1e9e2",
+      "createdAt": "2026-12-22T09:00:35.610Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Dub Night Live</b>\n🏷️ Знижка: <b>-25%</b>\n💰 Ціна: <s>76 грн</s> ➡️ <b>57 грн</b>\n👍 Відгуки: <b>95%</b> (908)\n🍎 Mac: macOS\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/66405cf0712996bd92439c2cd52ac817f45131c5/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/5099290"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_5099290",
+          "entry": {
+            "title": "Dub Night Live",
+            "price": 57,
+            "percent": 25,
+            "timestamp": "2026-12-22T09:00:35.610Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "8d91ee6a07f39920d8b46a2a",
+      "createdAt": "2026-12-22T09:00:35.610Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Booster Pack Heroes</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>240 грн</s> ➡️ <b>168 грн</b>\n👍 Відгуки: <b>94%</b> (5K)\n🍎 Mac: macOS\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4618570/cfd270242b96d8f634cd460de0b7ed398184ff8d/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/4618570"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_4618570",
+          "entry": {
+            "title": "Booster Pack Heroes",
+            "price": 168,
+            "percent": 30,
+            "timestamp": "2026-12-22T09:00:35.610Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
