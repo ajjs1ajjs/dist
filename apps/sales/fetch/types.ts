@@ -79,7 +79,8 @@ export interface DealsData {
   notifiedHistory?: Record<string, NotifiedItem>;
 }
 
-export type PlatformTab = 'all' | 'steam' | 'mac' | 'playstation' | 'wishlist';
+export type PlatformTab = 'all' | 'steam' | 'playstation' | 'wishlist';
+export type SteamOsFilter = 'all' | 'windows' | 'mac';
 
 export type FilterType =
   | 'all'
@@ -88,11 +89,6 @@ export type FilterType =
   | 'steam_specials'
   | 'steam_popular'
   | 'steam_dlc'
-  | 'mac_all'
-  | 'mac_free'
-  | 'mac_specials'
-  | 'mac_popular'
-  | 'mac_dlc'
   | 'ps_all'
   | 'ps_extra'
   | 'ps_plus_deals'
