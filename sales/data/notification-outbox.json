@@ -2353,6 +2353,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-22T02:00:45.517Z"
+    },
+    {
+      "id": "e68a88bf1ede0ac9f520cff3",
+      "createdAt": "2026-12-22T03:00:36.889Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>A Plague Tale: Innocence</b>\n🏷️ Знижка: <b>-80%</b>\n💰 Ціна: <s>1 199 грн</s> ➡️ <b>239,8 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2216/ZAIadbeOcklw9LD0PQKUzIcJ.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP4133-PPSA02387_00-APLAGUETALEGAME0"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EP4133-PPSA02387_00-APLAGUETALEGAME0",
+          "entry": {
+            "title": "A Plague Tale: Innocence",
+            "price": 239.8,
+            "percent": 80,
+            "timestamp": "2026-12-22T03:00:36.889Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "a3de7d5f4c4b4f8d76ec6cd8",
+      "createdAt": "2026-12-22T03:00:36.889Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Hellblade II: Senua’s Saga</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>1 399 грн</s> ➡️ <b>349,75 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/2009/ff0306069a922b65c257e00c0392816b94002dae861dd0cf.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/EP6311-PPSA25991_00-0714721000209651"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_EP6311-PPSA25991_00-0714721000209651",
+          "entry": {
+            "title": "Hellblade II: Senua’s Saga",
+            "price": 349.75,
+            "percent": 75,
+            "timestamp": "2026-12-22T03:00:36.889Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
