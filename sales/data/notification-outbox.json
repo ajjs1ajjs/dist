@@ -2,41 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "cdc5126352567579afd683f1",
-      "createdAt": "2026-12-19T07:00:55.067Z",
-      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Aliens: Dark Descent</b>\n🏷️ Знижка: <b>-65%</b>\n💰 Ціна: <s>1 499 грн</s> ➡️ <b>524,65 грн</b>\n\n#ps5 #знижки",
-      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202303/2213/80e09cca2530d80144ead1cd0fac555a5e0b0e2028c41912.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в PS Store",
-              "url": "https://store.playstation.com/uk-ua/product/EP4133-PPSA08312_00-ALIENSDARKDESCEN"
-            },
-            {
-              "text": "🌐 PS5 знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "ps_deal_EP4133-PPSA08312_00-ALIENSDARKDESCEN",
-          "entry": {
-            "title": "Aliens: Dark Descent",
-            "price": 524.65,
-            "percent": 65,
-            "timestamp": "2026-12-19T07:00:55.067Z",
-            "type": "ps_deal"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-19T07:00:59.385Z"
-    },
-    {
       "id": "8d9e1535119a8724e7691f53",
       "createdAt": "2026-12-19T08:00:37.378Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Rise of the Tomb Raider™</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>550 грн</s> ➡️ <b>55 грн</b>\n👍 Відгуки: <b>94%</b> (130K)\n\n#pc #steam #знижки #хіт",
@@ -2673,6 +2638,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-22T06:00:59.552Z"
+    },
+    {
+      "id": "78262a495bf2de583d3e0d5b",
+      "createdAt": "2026-12-22T07:00:56.964Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Sonic Racing: CrossWorlds PS4 &amp; PS5</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>1 349 грн</s> ➡️ <b>674,5 грн</b>\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2420/bccdbba86a2531b06bae4608e0a5fb1812e210e5818beb29.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/JP0177-PPSA08804_00-SONICRACINGCW000"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_JP0177-PPSA08804_00-SONICRACINGCW000",
+          "entry": {
+            "title": "Sonic Racing: CrossWorlds PS4 & PS5",
+            "price": 674.5,
+            "percent": 50,
+            "timestamp": "2026-12-22T07:00:56.964Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "497eb1d56ddcdb1447a72e14",
+      "createdAt": "2026-12-22T07:00:56.964Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Діспатч</b>\n🏷️ Знижка: <b>-25%</b>\n💰 Ціна: <s>1 109 грн</s> ➡️ <b>831,75 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0621/ec31656b48fcfb5a7e3bab986250cd82bafdb8ac401a1183.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/HP7386-PPSA27158_00-0022337374597692"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "ps_deal_HP7386-PPSA27158_00-0022337374597692",
+          "entry": {
+            "title": "Діспатч",
+            "price": 831.75,
+            "percent": 25,
+            "timestamp": "2026-12-22T07:00:56.964Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
