@@ -3301,6 +3301,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-22T09:00:48.300Z"
+    },
+    {
+      "id": "17dbcde06084016e45b8b568",
+      "createdAt": "2026-12-22T14:49:45.371Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Tiny Glade</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>250 грн</s> ➡️ <b>175 грн</b>\n👍 Відгуки: <b>97%</b> (23K)\n🍎 Mac: macOS\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2198150/954e84df0c16f80c234c26b063f6ee159bfdcc70/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2198150"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2198150",
+          "entry": {
+            "title": "Tiny Glade",
+            "price": 175,
+            "percent": 30,
+            "timestamp": "2026-12-22T14:49:45.371Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
