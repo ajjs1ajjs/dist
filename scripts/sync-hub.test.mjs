@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { fetchReleases, selectLatest, validateAsset } from './sync-hub.mjs';
+import { fetchReleases, selectLatest, selectLatestMatching, validateAsset } from './sync-hub.mjs';
 
 const response = (data, status = 200) => ({ ok: status === 200, status, json: async () => data });
 test('loads every release page and rejects incomplete listings', async () => {
@@ -24,4 +24,25 @@ test('incomplete releases fail before the HTML can be written', () => {
   assert.doesNotThrow(() => validateAsset('bck-v', { tag_name: 'bck-v1.2.3' }, { browser_download_url: 'https://github.com/ajjs1ajjs/dist/releases/download/bck-v1.2.3/bck.tar.gz' }));
   assert.throws(() => validateAsset('bck-v', { tag_name: 'bck-v1.2.3' }, { browser_download_url: 'https://evil.example/file' }), /Missing required asset/);
   assert.doesNotThrow(() => validateAsset('sales-v', { tag_name: 'sales-v1.2.3' }, null));
+});
+
+test('selectLatestMatching picks newest valid asset per platform', () => {
+  const releases = [
+    {
+      tag_name: 'rdm-v2.1.62',
+      assets: [{
+        name: 'RDM.Manager_2.1.62_aarch64.dmg',
+        browser_download_url: 'https://github.com/ajjs1ajjs/dist/releases/download/rdm-v2.1.62/RDM.Manager_2.1.62_aarch64.dmg',
+      }],
+    },
+    {
+      tag_name: 'rdm-v2.1.59',
+      assets: [{
+        name: 'RDM.Manager_2.1.59_x64-setup.exe',
+        browser_download_url: 'https://github.com/ajjs1ajjs/dist/releases/download/rdm-v2.1.59/RDM.Manager_2.1.59_x64-setup.exe',
+      }],
+    },
+  ];
+  assert.equal(selectLatestMatching(releases, 'rdm-v', /setup\.exe$/i).rel.tag_name, 'rdm-v2.1.59');
+  assert.equal(selectLatestMatching(releases, 'rdm-v', /aarch64\.dmg$/i).rel.tag_name, 'rdm-v2.1.62');
 });

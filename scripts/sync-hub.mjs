@@ -69,15 +69,37 @@ export function selectLatest(releases) {
   return latest;
 }
 
-export function validateAsset(prefix, rel, asset) {
-  let safeUrl = false;
+function isSafeAssetUrl(rel, asset) {
   try {
     const url = new URL(asset?.browser_download_url);
-    safeUrl = url.protocol === 'https:' && url.hostname === 'github.com' && url.pathname.startsWith(`/${REPO}/releases/download/${rel.tag_name}/`);
-  } catch {}
-  if (CONFIG[prefix]?.pattern && !safeUrl) {
+    return url.protocol === 'https:' && url.hostname === 'github.com' && url.pathname.startsWith(`/${REPO}/releases/download/${rel.tag_name}/`);
+  } catch {
+    return false;
+  }
+}
+
+export function validateAsset(prefix, rel, asset) {
+  if (CONFIG[prefix]?.pattern && !isSafeAssetUrl(rel, asset)) {
     throw new Error(`Missing required asset for ${rel.tag_name}`);
   }
+}
+
+export function selectLatestMatching(releases, prefix, pattern) {
+  if (!pattern) return null;
+  let best = null;
+  let bestVer = null;
+  for (const rel of releases) {
+    if (!rel.tag_name || !rel.tag_name.startsWith(prefix)) continue;
+    const version = verParts(rel.tag_name, prefix);
+    if (!version) continue;
+    const asset = rel.assets?.find(a => pattern.test(a.name));
+    if (!asset || !isSafeAssetUrl(rel, asset)) continue;
+    if (!best || cmpVer(version, bestVer) > 0) {
+      best = { rel, asset };
+      bestVer = version;
+    }
+  }
+  return best;
 }
 
 const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -106,21 +128,35 @@ async function main() {
     console.error('FAIL:', err.message);
     process.exit(1);
   });
-  const latest = selectLatest(releases);
+  const latestRaw = selectLatest(releases);
+  const latest = {};
 
   const selectedAssets = {};
   const selectedMacAssets = {};
-  for (const [prefix, rel] of Object.entries(latest)) {
+  for (const [prefix, rel] of Object.entries(latestRaw)) {
     const pattern = CONFIG[prefix].pattern;
-    const asset = pattern ? rel.assets?.find(a => pattern.test(a.name)) : null;
-    validateAsset(prefix, rel, asset);
-    selectedAssets[prefix] = asset;
     const macPattern = CONFIG[prefix].macosPattern;
-    const macAsset = macPattern ? rel.assets?.find(a => macPattern.test(a.name)) : null;
-    if (macAsset) {
-      validateAsset(prefix, rel, macAsset);
-      selectedMacAssets[prefix] = macAsset;
+    const macMatch = selectLatestMatching(releases, prefix, macPattern);
+    if (macMatch) {
+      selectedMacAssets[prefix] = macMatch.asset;
     }
+    const asset = pattern ? rel.assets?.find(a => pattern.test(a.name)) : null;
+    if (pattern && !isSafeAssetUrl(rel, asset)) {
+      const relMac = macPattern ? rel.assets?.find(a => macPattern.test(a.name)) : null;
+      if (relMac && isSafeAssetUrl(rel, relMac)) {
+        const primaryFallback = selectLatestMatching(releases, prefix, pattern);
+        if (!primaryFallback) {
+          throw new Error(`Missing required asset for ${rel.tag_name}`);
+        }
+        console.log(`Note: ${rel.tag_name} is macOS-only; keeping ${prefix} primary at ${primaryFallback.rel.tag_name}, macOS -> ${macMatch.rel.tag_name}`);
+        latest[prefix] = primaryFallback.rel;
+        selectedAssets[prefix] = primaryFallback.asset;
+        continue;
+      }
+    }
+    validateAsset(prefix, rel, asset);
+    latest[prefix] = rel;
+    selectedAssets[prefix] = asset;
   }
 
   const changes = [];
