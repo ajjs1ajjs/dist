@@ -1,3 +1,6 @@
+export type SteamPlatform = 'windows' | 'mac' | 'linux';
+export type MacSupport = 'apple_silicon' | 'macos';
+
 export interface SteamGame {
   id: string;
   title: string;
@@ -16,11 +19,13 @@ export interface SteamGame {
   reviewCount?: number;
   reviewLabel?: string;
   popularRank?: number;
+  platforms?: SteamPlatform[];
+  macSupport?: MacSupport;
 }
 
-export type PsPlusTier = 'essential' | 'extra';
+export type PsPlusTier = 'extra';
 
-/** Гра або підписна пропозиція PlayStation 5 (PS Store / PS Plus). */
+/** Гра або підписна пропозиція PlayStation 5 (PS Plus Extra / знижки PS+ / PS Store). */
 export interface PlayStationGame {
   id: string;
   title: string;
@@ -39,32 +44,6 @@ export interface PlayStationGame {
   popularRank?: number;
 }
 
-export interface GamePassGame {
-  id: string;
-  title: string;
-  imageUrl: string;
-  url: string;
-  description?: string;
-  isNew: boolean;
-  isPopular: boolean;
-  popularRank?: number;
-  subscriptionTier: 'pc';
-}
-
-export interface GeForceNowGame {
-  id: string;
-  title: string;
-  imageUrl: string;
-  url: string;
-  stores?: string[];
-  isGamePass?: boolean;
-  isNewRelease?: boolean;
-  addedDate?: string;
-  weekLabel?: string;
-  postUrl?: string;
-  description?: string;
-}
-
 export interface NotifiedItem {
   title: string;
   price: number;
@@ -76,18 +55,12 @@ export interface NotifiedItem {
     | 'popular'
     | 'dlc'
     | 'ps_deal'
-    | 'ps_essential'
-    | 'ps_extra'
-    | 'gp_new'
-    | 'gp_popular'
-    | 'gfn_new';
+    | 'ps_extra';
 }
 
 export interface SourceUpdates {
   steam?: string;
   playstation?: string;
-  gamepass?: string;
-  geforcenow?: string;
 }
 
 export interface PriceObservation {
@@ -101,16 +74,12 @@ export interface DealsData {
   sourceUpdates?: SourceUpdates;
   priceHistory?: Record<string, PriceObservation[]>;
   steam: SteamGame[];
-  /** PlayStation 5: знижки, топи продажів, PS Plus Essential та PS Plus Extra. */
+  /** PlayStation 5: PS Plus Extra, знижки з PS+ та звичайні знижки PS Store. */
   playstation?: PlayStationGame[];
-  /** PC Game Pass (230 грн/міс в Україні): нові та популярні поступлення. */
-  gamepass?: GamePassGame[];
-  /** GeForce NOW: нові поступлення з щотижневих анонсів GFN Thursday. */
-  geforcenow?: GeForceNowGame[];
   notifiedHistory?: Record<string, NotifiedItem>;
 }
 
-export type PlatformTab = 'all' | 'steam' | 'playstation' | 'gamepass' | 'geforcenow' | 'wishlist';
+export type PlatformTab = 'all' | 'steam' | 'mac' | 'playstation' | 'wishlist';
 
 export type FilterType =
   | 'all'
@@ -119,16 +88,15 @@ export type FilterType =
   | 'steam_specials'
   | 'steam_popular'
   | 'steam_dlc'
+  | 'mac_all'
+  | 'mac_free'
+  | 'mac_specials'
+  | 'mac_popular'
+  | 'mac_dlc'
   | 'ps_all'
-  | 'ps_essential'
   | 'ps_extra'
+  | 'ps_plus_deals'
   | 'ps_deals'
-  | 'ps_popular'
-  | 'gamepass_all'
-  | 'gamepass_new'
-  | 'gamepass_popular'
-  | 'gfn_all'
-  | 'gfn_gamepass'
   | 'wishlist';
 
 export type SortType = 'default' | 'name-asc' | 'name-desc' | 'price-asc' | 'price-desc' | 'discount-desc';

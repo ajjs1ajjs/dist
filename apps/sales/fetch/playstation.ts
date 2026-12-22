@@ -149,6 +149,15 @@ export function parsePsStoreProduct(
     finalPrice <= originalPrice;
   const isPopular = Boolean(opts.isPopular);
 
+  const hasPsPlusBranding =
+    Array.isArray(product.price?.serviceBranding) &&
+    product.price.serviceBranding.some((b) => /PS_PLUS|PLAYSTATION_PLUS/i.test(b));
+  const isPsPlusDiscount = Boolean(
+    product.price?.isExclusive ||
+      product.price?.isTiedToSubscription ||
+      hasPsPlusBranding,
+  );
+
   if (!isDeal && !isPopular) return null;
 
   return {
@@ -162,7 +171,7 @@ export function parsePsStoreProduct(
     currency: 'UAH',
     isDeal,
     isPopular,
-    ...(product.price?.isExclusive ? { isPsPlusExclusive: true } : {}),
+    ...(isPsPlusDiscount ? { isPsPlusExclusive: true } : {}),
     ...(isPopular && opts.popularRank !== undefined ? { popularRank: opts.popularRank } : {}),
   };
 }
@@ -223,21 +232,14 @@ function extractRssPostGames(
       return imgM ? `<img src="${imgM[1]}">` : '';
     });
 
-  if (tier === 'extra') {
-    const extraHeading = /<h[23][^>]*>(?:(?!<\/h[23]>).)*Game Catalog/is.exec(scope);
-    if (extraHeading && extraHeading.index >= 0) {
-      scope = scope.slice(extraHeading.index);
-    }
-    const premiumBoundary =
-      /<h[23][^>]*>(?:(?!<\/h[23]>).)*(?:PlayStation Plus (?:Premium|Deluxe)|Classics Catalog)/is.exec(scope);
-    if (premiumBoundary && premiumBoundary.index > 0) {
-      scope = scope.slice(0, premiumBoundary.index);
-    }
-  } else {
-    const lastChanceBoundary = /<h[23][^>]*>(?:(?!<\/h[23]>).)*Last chance to add/is.exec(scope);
-    if (lastChanceBoundary && lastChanceBoundary.index > 0) {
-      scope = scope.slice(0, lastChanceBoundary.index);
-    }
+  const extraHeading = /<h[23][^>]*>(?:(?!<\/h[23]>).)*Game Catalog/is.exec(scope);
+  if (extraHeading && extraHeading.index >= 0) {
+    scope = scope.slice(extraHeading.index);
+  }
+  const premiumBoundary =
+    /<h[23][^>]*>(?:(?!<\/h[23]>).)*(?:PlayStation Plus (?:Premium|Deluxe)|Classics Catalog)/is.exec(scope);
+  if (premiumBoundary && premiumBoundary.index > 0) {
+    scope = scope.slice(0, premiumBoundary.index);
   }
 
   // Tokenize images, headings, and paragraphs in document order.
@@ -326,12 +328,9 @@ function extractRssPostGames(
 export function parsePsBlogRss(xml: string): PlayStationGame[] {
   if (!xml) return [];
   const itemMatches = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)];
-  let foundEssential = false;
-  let foundExtra = false;
   const games: PlayStationGame[] = [];
 
   for (const match of itemMatches) {
-    if (foundEssential && foundExtra) break;
     const itemXml = match[1];
     const titleRaw = /<title>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/title>/i.exec(itemXml)?.[1] ?? '';
     const postTitle = decodeHtmlEntities(titleRaw).replace(/\s+/g, ' ').trim();
@@ -340,19 +339,12 @@ export function parsePsBlogRss(xml: string): PlayStationGame[] {
       /<content:encoded><!\[CDATA\[([\s\S]*?)\]\]><\/content:encoded>/i.exec(itemXml)?.[1] ?? '';
     if (!content) continue;
 
-    if (!foundEssential && /PlayStation Plus Monthly Games/i.test(postTitle)) {
-      const month = extractMonthLabel(postTitle, pubDate);
-      const parsed = extractRssPostGames(content, 'essential', month);
-      if (parsed.length > 0) {
-        games.push(...parsed);
-        foundEssential = true;
-      }
-    } else if (!foundExtra && /PlayStation Plus Game Catalog/i.test(postTitle)) {
+    if (/PlayStation Plus Game Catalog/i.test(postTitle)) {
       const month = extractMonthLabel(postTitle, pubDate);
       const parsed = extractRssPostGames(content, 'extra', month);
       if (parsed.length > 0) {
         games.push(...parsed);
-        foundExtra = true;
+        break;
       }
     }
   }
@@ -452,7 +444,8 @@ export async function fetchPlayStationGames(
         popularRank: idx + 1,
         minDiscountPercent: opts.minDiscountPercent,
       });
-      if (!parsed) return;
+      // Keep only discounted games from the top sellers feed (no standalone top-sellers list).
+      if (!parsed || !parsed.isDeal) return;
       const existing = byId.get(parsed.id);
       if (existing) {
         existing.isPopular = true;
