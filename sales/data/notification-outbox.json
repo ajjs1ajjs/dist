@@ -2317,6 +2317,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-22T01:01:07.816Z"
+    },
+    {
+      "id": "a165068a1ec067f664b12aa8",
+      "createdAt": "2026-12-22T02:00:39.365Z",
+      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>SILENT HILL f</b>\n🏷️ Знижка: <b>-72%</b>\n💰 Ціна: <s>1 999 грн</s> ➡️ <b>559,72 грн</b>\n\n#ps5 #знижки",
+      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0704/0ac946cfb6a43dee36df577f682cac09f8e2364c516a3a2d.png",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в PS Store",
+              "url": "https://store.playstation.com/uk-ua/product/JP0101-PPSA21159_00-MAINGAME00000000"
+            },
+            {
+              "text": "🌐 PS5 знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "ps_deal_JP0101-PPSA21159_00-MAINGAME00000000",
+          "entry": {
+            "title": "SILENT HILL f",
+            "price": 559.72,
+            "percent": 72,
+            "timestamp": "2026-12-22T02:00:39.365Z",
+            "type": "ps_deal"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }

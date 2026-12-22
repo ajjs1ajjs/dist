@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-22T01:00:38.524Z",
+  "lastUpdated": "2026-12-22T02:00:39.365Z",
   "sourceUpdates": {
-    "steam": "2026-12-22T01:00:38.524Z",
-    "playstation": "2026-12-22T01:00:38.524Z",
-    "gamepass": "2026-12-22T01:00:38.524Z",
-    "geforcenow": "2026-12-22T01:00:38.524Z"
+    "steam": "2026-12-22T02:00:39.365Z",
+    "playstation": "2026-12-22T02:00:39.365Z",
+    "gamepass": "2026-12-22T02:00:39.365Z",
+    "geforcenow": "2026-12-22T02:00:39.365Z"
   },
   "priceHistory": {
     "550": [
@@ -23471,6 +23471,11 @@
       },
       {
         "date": "2026-12-19",
+        "price": 149,
+        "currency": "UAH"
+      },
+      {
+        "date": "2026-12-22",
         "price": 149,
         "currency": "UAH"
       }
@@ -58313,6 +58318,13 @@
         "price": 419.7,
         "currency": "UAH"
       }
+    ],
+    "JP0101-PPSA21159_00-MAINGAME00000000": [
+      {
+        "date": "2026-12-22",
+        "price": 559.72,
+        "currency": "UAH"
+      }
     ]
   },
   "steam": [
@@ -58403,23 +58415,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "5246700",
-      "title": "Defilade",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/b9250f297021c48f6e31aba010b69d2ac990e30a/capsule_616x353.jpg?t=1797346593",
-      "originalPrice": 447,
-      "discountPrice": 447,
-      "discountPercent": 0,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/5246700",
-      "isSpecial": false,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 6,
-      "reviewCount": 5686,
-      "reviewPercent": 80,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "2406770",
       "title": "Bodycam",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ac4a1da41b76d1949da9d68d0f372c47ba854959/capsule_616x353.jpg?t=1797531809",
@@ -58437,23 +58432,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1771300",
-      "title": "Kingdom Come: Deliverance II",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/687baec8d5e9c61be1e1cbd410b362bdfbf7666d/capsule_616x353.jpg",
-      "originalPrice": 1599,
-      "discountPrice": 479,
-      "discountPercent": 70,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1771300",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 8,
-      "reviewCount": 152007,
-      "reviewPercent": 93,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "553850",
       "title": "HELLDIVERS™ 2",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/af30ddf125c4997404088a90af8a20def2ecfb57/capsule_616x353.jpg",
@@ -58465,10 +58443,44 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 9,
-      "reviewCount": 863122,
+      "popularRank": 8,
+      "reviewCount": 863143,
       "reviewPercent": 73,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "5246700",
+      "title": "Defilade",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/b9250f297021c48f6e31aba010b69d2ac990e30a/capsule_616x353.jpg?t=1797346593",
+      "originalPrice": 447,
+      "discountPrice": 447,
+      "discountPercent": 0,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/5246700",
+      "isSpecial": false,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 8,
+      "reviewCount": 5728,
+      "reviewPercent": 81,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "1771300",
+      "title": "Kingdom Come: Deliverance II",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/687baec8d5e9c61be1e1cbd410b362bdfbf7666d/capsule_616x353.jpg",
+      "originalPrice": 1599,
+      "discountPrice": 479,
+      "discountPercent": 70,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1771300",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 9,
+      "reviewCount": 152007,
+      "reviewPercent": 93,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1144200",
@@ -58558,7 +58570,7 @@
     {
       "id": "1426210",
       "title": "It Takes Two",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_616x353.jpg",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_616x353.jpg?t=1796999535",
       "originalPrice": 999,
       "discountPrice": 199,
       "discountPercent": 80,
@@ -58567,7 +58579,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 16,
+      "popularRank": 15,
       "reviewCount": 225240,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
@@ -58575,7 +58587,7 @@
     {
       "id": "413150",
       "title": "Stardew Valley",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/capsule_616x353.jpg",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/capsule_616x353.jpg?t=1786554168",
       "originalPrice": 229,
       "discountPrice": 137,
       "discountPercent": 40,
@@ -58584,7 +58596,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 17,
+      "popularRank": 16,
       "reviewCount": 912354,
       "reviewPercent": 98,
       "reviewLabel": "виключно схвальні"
@@ -58658,23 +58670,6 @@
       "reviewLabel": "виключно схвальні"
     },
     {
-      "id": "227300",
-      "title": "Euro Truck Simulator 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/5237101dc9efe4873c9be1804d4ed2619ad7bee4/capsule_616x353.jpg",
-      "originalPrice": 400,
-      "discountPrice": 100,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/227300",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 24,
-      "reviewCount": 774121,
-      "reviewPercent": 97,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "2358720",
       "title": "Black Myth: Wukong",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/f40ef565c380c617020e559b4b4b089edd93ec09/capsule_616x353.jpg",
@@ -58686,7 +58681,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 25,
+      "popularRank": 24,
       "reviewCount": 886622,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
@@ -58703,15 +58698,32 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 27,
+      "popularRank": 26,
       "reviewCount": 121403,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
     },
     {
+      "id": "227300",
+      "title": "Euro Truck Simulator 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/5237101dc9efe4873c9be1804d4ed2619ad7bee4/capsule_616x353.jpg",
+      "originalPrice": 400,
+      "discountPrice": 100,
+      "discountPercent": 75,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/227300",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 27,
+      "reviewCount": 774121,
+      "reviewPercent": 97,
+      "reviewLabel": "виключно схвальні"
+    },
+    {
       "id": "1326470",
       "title": "Sons Of The Forest",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/capsule_616x353.jpg?t=1708624856",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/capsule_616x353.jpg",
       "originalPrice": 600,
       "discountPrice": 162,
       "discountPercent": 73,
@@ -58755,7 +58767,7 @@
       "isFree": false,
       "isPopular": true,
       "popularRank": 35,
-      "reviewCount": 169092,
+      "reviewCount": 169130,
       "reviewPercent": 79,
       "reviewLabel": "переважно схвальні"
     },
@@ -58805,26 +58817,9 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 38,
+      "popularRank": 39,
       "reviewCount": 18438,
       "reviewPercent": 91,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "2075800",
-      "title": "STAR WARS Zero Company™",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2075800/cb4085e96d9ab8237ec40872eeee9e8c688f53ab/capsule_616x353.jpg",
-      "originalPrice": 1599,
-      "discountPrice": 1119,
-      "discountPercent": 30,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2075800",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 40,
-      "reviewCount": 25501,
-      "reviewPercent": 83,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -59735,7 +59730,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 265326,
+      "reviewCount": 265334,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
@@ -60397,7 +60392,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 19417,
+      "reviewCount": 19455,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
     },
@@ -60416,6 +60411,24 @@
       "reviewCount": 360531,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "1622100",
+      "title": "Outer Wilds - Echoes of the Eye",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622100/capsule_616x353.jpg",
+      "originalPrice": 299,
+      "discountPrice": 149,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1622100",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "isDlc": true,
+      "parentAppId": "753640",
+      "reviewCount": 6007,
+      "reviewPercent": 90,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "4001890",
@@ -60445,7 +60458,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 384264,
+      "reviewCount": 384309,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
@@ -60971,7 +60984,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": false,
-      "reviewCount": 68637,
+      "reviewCount": 68656,
       "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
@@ -61007,6 +61020,22 @@
       "isPopular": false,
       "reviewCount": 2315,
       "reviewPercent": 87,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "2075800",
+      "title": "STAR WARS Zero Company™",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2075800/cb4085e96d9ab8237ec40872eeee9e8c688f53ab/capsule_616x353.jpg",
+      "originalPrice": 1599,
+      "discountPrice": 1119,
+      "discountPercent": 30,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2075800",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "reviewCount": 25501,
+      "reviewPercent": 83,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -61143,24 +61172,6 @@
       "parentAppId": "1149460",
       "reviewCount": 529,
       "reviewPercent": 83,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "2214824",
-      "title": "Atomic Heart - Blood On Crystal",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2214824/ebb31f40f0908db99b0f1ae5e90046219812e85e/capsule_616x353.jpg",
-      "originalPrice": 169,
-      "discountPrice": 126,
-      "discountPercent": 25,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2214824",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "isDlc": true,
-      "parentAppId": "668580",
-      "reviewCount": 1192,
-      "reviewPercent": 88,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -61367,6 +61378,18 @@
       "isPopular": false
     },
     {
+      "id": "UP1001-PPSA35889_00-NBA2K27000000000",
+      "title": "NBA 2K27",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/eb9eb76654bdbaf8c3769bd1dec337a37171f7784f11621c.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/UP1001-PPSA35889_00-NBA2K27000000000",
+      "originalPrice": 3499,
+      "discountPrice": 1399.6,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
       "id": "EP7579-PPSA17599_00-EXP33000000PS5EU",
       "title": "Clair Obscur: Expedition 33",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0917/96d5b955f3833beb4e0be99c8699fa0abe83b81e2eb2a59e.jpg",
@@ -61374,6 +61397,18 @@
       "originalPrice": 1499,
       "discountPrice": 1049.3,
       "discountPercent": 30,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "UP0006-PPSA18054_00-BRUNOSTANDGAME00",
+      "title": "STAR WARS Zero Company™",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2110/4f4312547fbd2cdbdba9f972d011630132f1d7122d7e32a5.jpg",
+      "url": "https://store.playstation.com/uk-ua/product/UP0006-PPSA18054_00-BRUNOSTANDGAME00",
+      "originalPrice": 2199,
+      "discountPrice": 1473.33,
+      "discountPercent": 33,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -61402,18 +61437,6 @@
       "isDeal": true,
       "isPopular": true,
       "popularRank": 4
-    },
-    {
-      "id": "UP0006-PPSA18054_00-BRUNOSTANDGAME00",
-      "title": "STAR WARS Zero Company™",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2110/4f4312547fbd2cdbdba9f972d011630132f1d7122d7e32a5.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/UP0006-PPSA18054_00-BRUNOSTANDGAME00",
-      "originalPrice": 2199,
-      "discountPrice": 1473.33,
-      "discountPercent": 33,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
     },
     {
       "id": "HP6545-PPSA23226_00-GAME000000000000",
@@ -61523,18 +61546,6 @@
       "originalPrice": 1699,
       "discountPrice": 1189.3,
       "discountPercent": 30,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "UP1001-PPSA35889_00-NBA2K27000000000",
-      "title": "NBA 2K27",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/eb9eb76654bdbaf8c3769bd1dec337a37171f7784f11621c.jpg",
-      "url": "https://store.playstation.com/uk-ua/product/UP1001-PPSA35889_00-NBA2K27000000000",
-      "originalPrice": 3499,
-      "discountPrice": 1399.6,
-      "discountPercent": 60,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -61660,6 +61671,18 @@
       "originalPrice": 1999,
       "discountPrice": 999.5,
       "discountPercent": 50,
+      "currency": "UAH",
+      "isDeal": true,
+      "isPopular": false
+    },
+    {
+      "id": "JP0101-PPSA21159_00-MAINGAME00000000",
+      "title": "SILENT HILL f",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0704/0ac946cfb6a43dee36df577f682cac09f8e2364c516a3a2d.png",
+      "url": "https://store.playstation.com/uk-ua/product/JP0101-PPSA21159_00-MAINGAME00000000",
+      "originalPrice": 1999,
+      "discountPrice": 559.72,
+      "discountPercent": 72,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -61915,18 +61938,6 @@
       "originalPrice": 949,
       "discountPrice": 284.7,
       "discountPercent": 70,
-      "currency": "UAH",
-      "isDeal": true,
-      "isPopular": false
-    },
-    {
-      "id": "UP0102-PPSA07862_00-MHWILDSSTANDARD0",
-      "title": "Monster Hunter Wilds",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/0506/22b81c7c1b280be4d2586529fc086646fd5d3912c95f74f8.png",
-      "url": "https://store.playstation.com/uk-ua/product/UP0102-PPSA07862_00-MHWILDSSTANDARD0",
-      "originalPrice": 1349,
-      "discountPrice": 1011.75,
-      "discountPercent": 25,
       "currency": "UAH",
       "isDeal": true,
       "isPopular": false
@@ -63344,27 +63355,6 @@
       "price": 39,
       "percent": 90,
       "timestamp": "2026-12-18T00:00:33.565Z",
-      "type": "discount"
-    },
-    "steam_discount_1583230": {
-      "title": "High On Life",
-      "price": 174,
-      "percent": 75,
-      "timestamp": "2026-11-22T02:00:32.699Z",
-      "type": "discount"
-    },
-    "steam_discount_538030": {
-      "title": "Xenonauts 2",
-      "price": 239,
-      "percent": 60,
-      "timestamp": "2026-11-22T02:00:32.699Z",
-      "type": "discount"
-    },
-    "steam_discount_1040200": {
-      "title": "Crime Scene Cleaner",
-      "price": 419,
-      "percent": 30,
-      "timestamp": "2026-11-22T02:00:32.699Z",
       "type": "discount"
     },
     "steam_discount_1622100": {
