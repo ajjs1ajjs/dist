@@ -2839,6 +2839,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-23T13:01:02.894Z"
+    },
+    {
+      "id": "8f2b55ae3b0c55a9ad4acd0e",
+      "createdAt": "2026-12-23T16:00:40.966Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Train Sim World® 7</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>955 грн</s> ➡️ <b>620 грн</b>\n👍 Відгуки: <b>83%</b> (678)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678800/73a59941a9b184a9c0b1e82de09be79dfeb332a7/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/4678800"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_4678800",
+          "entry": {
+            "title": "Train Sim World® 7",
+            "price": 620,
+            "percent": 35,
+            "timestamp": "2026-12-23T16:00:40.966Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
