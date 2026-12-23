@@ -2839,6 +2839,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-23T05:00:50.225Z"
+    },
+    {
+      "id": "4abb1dabb1806d4a23cb8f49",
+      "createdAt": "2026-12-23T13:00:56.378Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Grounded</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>479 грн</s> ➡️ <b>191 грн</b>\n👍 Відгуки: <b>90%</b> (77K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/962130/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/962130"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_962130",
+          "entry": {
+            "title": "Grounded",
+            "price": 191,
+            "percent": 60,
+            "timestamp": "2026-12-23T13:00:56.378Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
