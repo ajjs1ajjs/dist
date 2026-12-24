@@ -2257,6 +2257,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-24T07:00:47.471Z"
+    },
+    {
+      "id": "1e843b8ab31ae16276d65c11",
+      "createdAt": "2026-12-24T09:00:39.323Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Marvel’s Spider-Man: Miles Morales</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>1 499 грн</s> ➡️ <b>599 грн</b>\n👍 Відгуки: <b>93%</b> (41K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1817190"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1817190",
+          "entry": {
+            "title": "Marvel’s Spider-Man: Miles Morales",
+            "price": 599,
+            "percent": 60,
+            "timestamp": "2026-12-24T09:00:39.323Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
