@@ -2292,6 +2292,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-24T19:00:50.374Z"
+    },
+    {
+      "id": "a8959b862bc781f7c093c4e3",
+      "createdAt": "2026-12-24T20:00:35.548Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Atomic Heart</b>\n🏷️ Знижка: <b>-80%</b>\n💰 Ціна: <s>1 499 грн</s> ➡️ <b>299 грн</b>\n👍 Відгуки: <b>82%</b> (49K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/668580"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_668580",
+          "entry": {
+            "title": "Atomic Heart",
+            "price": 299,
+            "percent": 80,
+            "timestamp": "2026-12-24T20:00:35.548Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "14b4ae57e3feaa4929355f52",
+      "createdAt": "2026-12-24T20:00:35.548Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>Risk of Rain 2: Alloyed Collective</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>209 грн</s> ➡️ <b>135 грн</b>\n👍 Відгуки: <b>91%</b> (3.5K)\n\n#pc #steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2781620/8f89fb3295095806721ba90d3452f991379bb9e9/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/2781620"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_dlc_2781620",
+          "entry": {
+            "title": "Risk of Rain 2: Alloyed Collective",
+            "price": 135,
+            "percent": 35,
+            "timestamp": "2026-12-24T20:00:35.548Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
