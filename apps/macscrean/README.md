@@ -1,25 +1,25 @@
 # MacScrean — Скріншоти для macOS у 2 клавіші
 
-Швидка нативна програма для скріншотів на macOS з керуванням двома клавішами (`Option + S` за замовчуванням).
+Швидка нативна програма для скріншотів на macOS з керуванням двома клавішами (`Control + S` за замовчуванням).
 **7 днів безкоштовного тріалу** без реєстрації; далі — **250 ₴/міс** або **2500 ₴/рік** (активація через `https://license-api.yaroslav-andreichuk.workers.dev`).
 
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=macscrean)
-- Пряме посилання на версію `v1.0.0`:
-  `https://github.com/ajjs1ajjs/dist/releases/download/macscrean-v1.0.0/MacScrean-1.0.0.dmg`
+- Пряме посилання на версію `v1.0.1`:
+  `https://github.com/ajjs1ajjs/dist/releases/download/macscrean-v1.0.1/MacScrean-1.0.1.dmg`
 
 ## Перевірка цілісності (SHA-256)
 
 ```bash
-shasum -a 256 MacScrean-1.0.0.dmg
+shasum -a 256 MacScrean-1.0.1.dmg
 ```
 
 Очікуваний хеш (`SHA256SUMS.txt`): `c3d622c16c7056a35dcc635aaf0d4ee5626a3b02c3c7ce77ebcf78c3d37f3fca`
 
 ## Встановлення на macOS (збірка без сертифіката Apple)
 
-1. Відкрийте `MacScrean-1.0.0.dmg` і перетягніть **MacScrean.app** у папку **Applications**.
+1. Відкрийте `MacScrean-1.0.1.dmg` і перетягніть **MacScrean.app** у папку **Applications**.
 2. Оскільки збірка підписана **ad-hoc** (без платного сертифіката Apple Developer ID), виконайте один раз у Терміналі:
 
 ```bash
@@ -27,7 +27,7 @@ xattr -cr /Applications/MacScrean.app
 ```
 
 3. Запустіть **MacScrean** та надайте дозвіл у *Системні параметри → Конфіденційність і безпека → Запис екрана*.
-4. Натисніть `⌥ S` — 7-денний безкоштовний тріал стартує автоматично.
+4. Натисніть `⌃ S` — 7-денний безкоштовний тріал стартує автоматично.
 
 ## Активація ліцензії (250 ₴/міс • 2500 ₴/рік)
 
