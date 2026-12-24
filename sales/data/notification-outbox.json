@@ -2,41 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "5e32ea38878318ed9ae25a1a",
-      "createdAt": "2026-12-21T18:00:59.627Z",
-      "text": "🔥 <b>ПОПУЛЯРНЕ В PC GAME PASS!</b>\n\n🎮 <b>Call of Duty®: Modern Warfare® II - Standard Edition (Windows)</b>\n🏆 #20 у топі PC Game Pass\n<i>Call of Duty®: Modern Warfare® II drops players into an unprecedented global conflict that features the return of the iconic Operators of Task Force…</i>\n\n#pc #gamepass #pcgamepass #топ",
-      "photoUrl": "https://store-images.s-microsoft.com/image/apps.24257.14101915825563460.e102526c-a483-423c-87f0-446d67ef06cd.0e90003c-a756-4b5f-bb24-1de42ee0a978",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🎮 Відкрити в Xbox Store",
-              "url": "https://www.xbox.com/uk-UA/games/store/call-of-duty-modern-warfare-ii-standard-edition-windows/9P7RQ1QFFF8R"
-            },
-            {
-              "text": "🌐 PC Game Pass",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=gamepass"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "gp_popular_9P7RQ1QFFF8R",
-          "entry": {
-            "title": "Call of Duty®: Modern Warfare® II - Standard Edition (Windows)",
-            "price": 0,
-            "percent": 0,
-            "timestamp": "2026-12-21T18:00:59.627Z",
-            "type": "gp_popular"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-21T18:01:07.095Z"
-    },
-    {
       "id": "7930519eca5cc7159f486ee7",
       "createdAt": "2026-12-21T20:00:36.481Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>The Escapists 2</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>450 грн</s> ➡️ <b>45 грн</b>\n👍 Відгуки: <b>90%</b> (27K)\n\n#pc #steam #знижки #хіт",
@@ -2257,6 +2222,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-24T11:00:49.299Z"
+    },
+    {
+      "id": "4822c0b73d7f743a294296cf",
+      "createdAt": "2026-12-24T19:00:36.612Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Warhammer 40,000: Space Marine 2</b>\n🏷️ Знижка: <b>-76%</b>\n💰 Ціна: <s>1 559 грн</s> ➡️ <b>374 грн</b>\n👍 Відгуки: <b>84%</b> (180K)\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/db611b4424c2b7799c943c0424ca82227300fd69/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2183900"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2183900",
+          "entry": {
+            "title": "Warhammer 40,000: Space Marine 2",
+            "price": 374,
+            "percent": 76,
+            "timestamp": "2026-12-24T19:00:36.612Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "e8f017e5d7d3935b33aaf969",
+      "createdAt": "2026-12-24T19:00:36.612Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>Risk of Rain 2: Survivors of the Void</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>209 грн</s> ➡️ <b>104 грн</b>\n👍 Відгуки: <b>88%</b> (5.5K)\n\n#pc #steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607890/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/1607890"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_dlc_1607890",
+          "entry": {
+            "title": "Risk of Rain 2: Survivors of the Void",
+            "price": 104,
+            "percent": 50,
+            "timestamp": "2026-12-24T19:00:36.612Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
