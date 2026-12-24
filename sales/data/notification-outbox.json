@@ -2,76 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "7930519eca5cc7159f486ee7",
-      "createdAt": "2026-12-21T20:00:36.481Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>The Escapists 2</b>\n🏷️ Знижка: <b>-90%</b>\n💰 Ціна: <s>450 грн</s> ➡️ <b>45 грн</b>\n👍 Відгуки: <b>90%</b> (27K)\n\n#pc #steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/641990/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/641990"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_641990",
-          "entry": {
-            "title": "The Escapists 2",
-            "price": 45,
-            "percent": 90,
-            "timestamp": "2026-12-21T20:00:36.481Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-21T20:00:42.900Z"
-    },
-    {
-      "id": "db221c88926764b760c9554c",
-      "createdAt": "2026-12-21T20:00:36.481Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Outer Wilds</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>499 грн</s> ➡️ <b>249 грн</b>\n👍 Відгуки: <b>95%</b> (93K)\n\n#pc #steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/d8d60759820aab1272090bb2edd60fde2b42dcf7/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/753640"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_753640",
-          "entry": {
-            "title": "Outer Wilds",
-            "price": 249,
-            "percent": 50,
-            "timestamp": "2026-12-21T20:00:36.481Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-21T20:00:47.067Z"
-    },
-    {
       "id": "3c8ac0c9b157c0bb7a71839b",
       "createdAt": "2026-12-22T01:00:38.524Z",
       "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>LEGO® Voyagers</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>819 грн</s> ➡️ <b>409,5 грн</b>\n\n#ps5 #знижки",
@@ -2362,6 +2292,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-24T20:00:46.593Z"
+    },
+    {
+      "id": "6dc92d09a509b20e618d41ca",
+      "createdAt": "2026-12-24T21:00:48.476Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Return of the Obra Dinn</b>\n🏷️ Знижка: <b>-33%</b>\n💰 Ціна: <s>415 грн</s> ➡️ <b>278 грн</b>\n👍 Відгуки: <b>96%</b> (33K)\n🍎 Mac: macOS\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/653530"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_653530",
+          "entry": {
+            "title": "Return of the Obra Dinn",
+            "price": 278,
+            "percent": 33,
+            "timestamp": "2026-12-24T21:00:48.476Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
