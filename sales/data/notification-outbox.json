@@ -2188,6 +2188,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-24T03:00:49.289Z"
+    },
+    {
+      "id": "a773d6ff55790d7f9b4ffa3b",
+      "createdAt": "2026-12-24T07:00:34.560Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Wolfenstein II: The New Colossus</b>\n🏷️ Знижка: <b>-92%</b>\n💰 Ціна: <s>1 632 грн</s> ➡️ <b>130 грн</b>\n👍 Відгуки: <b>81%</b> (36K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/612880"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_612880",
+          "entry": {
+            "title": "Wolfenstein II: The New Colossus",
+            "price": 130,
+            "percent": 92,
+            "timestamp": "2026-12-24T07:00:34.560Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "7ca31da35e645b75c7047009",
+      "createdAt": "2026-12-24T07:00:34.560Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Easy Red 2</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>210 грн</s> ➡️ <b>136 грн</b>\n👍 Відгуки: <b>90%</b> (16K)\n🍎 Mac: macOS\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/d5b4ffd28d46750691592a8920d92a8e75d9c7a8/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1324780"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1324780",
+          "entry": {
+            "title": "Easy Red 2",
+            "price": 136,
+            "percent": 35,
+            "timestamp": "2026-12-24T07:00:34.560Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
