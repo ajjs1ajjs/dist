@@ -2328,6 +2328,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-24T21:00:55.973Z"
+    },
+    {
+      "id": "65ddce69c86f9616566b0620",
+      "createdAt": "2026-12-24T22:00:35.329Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Hades</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>515 грн</s> ➡️ <b>128 грн</b>\n👍 Відгуки: <b>97%</b> (290K)\n🍎 Mac: macOS\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1145360"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_1145360",
+          "entry": {
+            "title": "Hades",
+            "price": 128,
+            "percent": 75,
+            "timestamp": "2026-12-24T22:00:35.329Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "ebdfc32609d6c838f05b7fa6",
+      "createdAt": "2026-12-24T22:00:35.329Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>Ready or Not: Boiling Point</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>225 грн</s> ➡️ <b>112 грн</b>\n👍 Відгуки: <b>78%</b> (1.9K)\n\n#pc #steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4224910/fe661496f400d7d873cdb337afc52f946f65ca6a/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/4224910"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_dlc_4224910",
+          "entry": {
+            "title": "Ready or Not: Boiling Point",
+            "price": 112,
+            "percent": 50,
+            "timestamp": "2026-12-24T22:00:35.329Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
