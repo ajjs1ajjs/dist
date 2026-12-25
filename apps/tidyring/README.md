@@ -6,20 +6,20 @@
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=tidyring)
-- Пряме посилання на версію `v1.1.0`:
-  `https://github.com/ajjs1ajjs/dist/releases/download/tidyring-v1.1.0/Tidyring-1.1.0.dmg`
+- Пряме посилання на версію `v1.1.1`:
+  `https://github.com/ajjs1ajjs/dist/releases/download/tidyring-v1.1.1/Tidyring-1.1.1.dmg`
 
 ## Перевірка цілісності (SHA-256)
 
 ```bash
-shasum -a 256 Tidyring-1.1.0.dmg
+shasum -a 256 Tidyring-1.1.1.dmg
 ```
 
-Очікуваний хеш (`SHA256SUMS.txt`): `f33df390777cf54d0438aa64b7d2d5346bb7e67f6c451468f81cb3a19c2d27ef`
+Очікуваний хеш (`SHA256SUMS.txt`): `f91e9a5e577784f306395a8a81d4e0adc48d9bf1b1d25675457cb7030d55bca1`
 
 ## Встановлення на macOS 14+ (Apple Silicon, збірка без сертифіката Apple)
 
-1. Відкрийте `Tidyring-1.1.0.dmg` і перетягніть **Tidyring.app** у папку **Applications**.
+1. Відкрийте `Tidyring-1.1.1.dmg` і перетягніть **Tidyring.app** у папку **Applications**.
 2. Відкрийте **Термінал** (`⌘ Пробіл` → «Термінал» → `Enter`) і один раз виконайте:
 
 ```bash
@@ -33,6 +33,7 @@ xattr -cr /Applications/Tidyring.app
 
 - `Operation not permitted`: *Приватність і безпека → Керування програмами* → увімкніть Термінал і повторіть команду.
 - Без Термінала: спробуйте відкрити програму, потім *Приватність і безпека* → «Все одно відкрити» (кнопка є близько години).
+- Щоб видалити програму, встановлену з App Store чи інсталятором, Tidyring просить Finder: дозвольте керувати Finder і введіть пароль адміністратора.
 - Після оновлення macOS може знову попросити Повний доступ до диска.
 
 ## Оновлення
