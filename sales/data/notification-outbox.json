@@ -1309,6 +1309,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-25T15:00:47.103Z"
+    },
+    {
+      "id": "ae4174e7f3f8954669542a13",
+      "createdAt": "2026-12-25T19:00:36.517Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>TUNIC</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>300 грн</b>\n👍 Відгуки: <b>91%</b> (17K)\n🍎 Mac: macOS\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/553420"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_553420",
+          "entry": {
+            "title": "TUNIC",
+            "price": 300,
+            "percent": 50,
+            "timestamp": "2026-12-25T19:00:36.517Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
