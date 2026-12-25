@@ -267,7 +267,7 @@ Self-hosted Git-платформа — GitLab/Gitea-альтернатива
 </td>
 <td align="center" width="50%">
 <br>
-<a href="https://github.com/ajjs1ajjs/codex-account-switcher/releases/latest"><img src="https://img.shields.io/badge/Codex_Switch-v0.1.30-10A37F?style=for-the-badge&logo=windows&logoColor=white" alt="Codex Switch"></a>
+<a href="https://github.com/ajjs1ajjs/codex-account-switcher/releases/latest"><img src="https://img.shields.io/badge/Codex_Switch-v0.1.31-10A37F?style=for-the-badge&logo=windows&logoColor=white" alt="Codex Switch"></a>
 <br>
 <sub>Windows · macOS · MIT</sub>
 <br><br>
