@@ -39,7 +39,7 @@ Object.assign(window.SITE_I18N, {
     "p.codex-switch.links.1": "Завантажити для macOS (.dmg, без підпису) ↗",
     "p.codex-switch.links.2": "Релізи на GitHub ↗",
     "p.codex-switch.links.3": "Вихідний код (GitHub) ↗",
-    "p.codex-switch.install.note": "Завантажте Codex-Account-Switcher-windows-x64.exe (або .dmg без підпису для macOS) із релізу v0.1.28 — усі залежності вже вбудовані."
+    "p.codex-switch.install.note": "Завантажте Codex-Account-Switcher-windows-x64.exe (або .dmg без підпису для macOS) із релізу v0.1.30 — усі залежності вже вбудовані."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-codex-switch.title": "Codex Switch — Native Codex Desktop account switcher for Windows and macOS",
@@ -79,6 +79,6 @@ Object.assign(window.SITE_I18N, {
     "p.codex-switch.links.1": "Download for macOS (.dmg, unsigned) ↗",
     "p.codex-switch.links.2": "GitHub releases ↗",
     "p.codex-switch.links.3": "Source code (GitHub) ↗",
-    "p.codex-switch.install.note": "Download Codex-Account-Switcher-windows-x64.exe (or the unsigned .dmg for macOS) from release v0.1.28 — all dependencies are bundled."
+    "p.codex-switch.install.note": "Download Codex-Account-Switcher-windows-x64.exe (or the unsigned .dmg for macOS) from release v0.1.30 — all dependencies are bundled."
   })
 });
