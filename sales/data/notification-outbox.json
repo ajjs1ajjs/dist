@@ -2,76 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "1140d04a156e75765df1e9e2",
-      "createdAt": "2026-12-22T09:00:35.610Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Dub Night Live</b>\n🏷️ Знижка: <b>-25%</b>\n💰 Ціна: <s>76 грн</s> ➡️ <b>57 грн</b>\n👍 Відгуки: <b>95%</b> (908)\n🍎 Mac: macOS\n\n#pc #steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/66405cf0712996bd92439c2cd52ac817f45131c5/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/5099290"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_5099290",
-          "entry": {
-            "title": "Dub Night Live",
-            "price": 57,
-            "percent": 25,
-            "timestamp": "2026-12-22T09:00:35.610Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-22T09:00:43.075Z"
-    },
-    {
-      "id": "8d91ee6a07f39920d8b46a2a",
-      "createdAt": "2026-12-22T09:00:35.610Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Booster Pack Heroes</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>240 грн</s> ➡️ <b>168 грн</b>\n👍 Відгуки: <b>94%</b> (5K)\n🍎 Mac: macOS\n\n#pc #steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4618570/cfd270242b96d8f634cd460de0b7ed398184ff8d/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/4618570"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_4618570",
-          "entry": {
-            "title": "Booster Pack Heroes",
-            "price": 168,
-            "percent": 30,
-            "timestamp": "2026-12-22T09:00:35.610Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-22T09:00:48.300Z"
-    },
-    {
       "id": "17dbcde06084016e45b8b568",
       "createdAt": "2026-12-22T14:49:45.371Z",
       "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Tiny Glade</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>250 грн</s> ➡️ <b>175 грн</b>\n👍 Відгуки: <b>97%</b> (23K)\n🍎 Mac: macOS\n\n#pc #steam #знижки",
@@ -1379,6 +1309,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-25T05:00:46.850Z"
+    },
+    {
+      "id": "4508c9dd48be0fa73b5a9638",
+      "createdAt": "2026-12-25T10:00:39.870Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Повне видання Horizon Forbidden West™</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>1 699 грн</s> ➡️ <b>849 грн</b>\n👍 Відгуки: <b>87%</b> (21K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420110/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2420110"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2420110",
+          "entry": {
+            "title": "Повне видання Horizon Forbidden West™",
+            "price": 849,
+            "percent": 50,
+            "timestamp": "2026-12-25T10:00:39.870Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
