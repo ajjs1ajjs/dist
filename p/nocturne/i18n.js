@@ -16,7 +16,7 @@ Object.assign(window.SITE_I18N, {
     "p.nocturne.intro.0": "Nocturne — швидке браузерне розширення (Manifest V3) для Chrome, Edge, Brave, Opera та Vivaldi, яке вмикає комфортний темний режим на будь-яких сайтах без сліпучих білих спалахів під час завантаження (Zero-Flash) та без гальмування важких SPA-додатків на кшталт YouTube, Notion, Google Docs чи Google Таблиць.",
     "p.nocturne.intro.1": "Гібридний 3-рівневий рушій автоматично визначає нативні темні сайти, підвантажує cross-origin CDN-стилі, підтримує @layer/@supports/@container, Material 3 та вкладений Shadow DOM, а також має двосторонній WCAG-захист контрасту. 7 днів безкоштовного тріалу без телеметрії; далі — разова оплата 250 ₴ (~$6, Visa/Mastercard) за довічну ліцензію.",
     "p.nocturne.how.0.t": "Завантажте архів розширення",
-    "p.nocturne.how.0.d": "Скачайте Nocturne-v0.2.1.zip із релізів nocturne-v*, перевірте SHA-256 за SHA256SUMS.txt і розпакуйте в окрему папку.",
+    "p.nocturne.how.0.d": "Скачайте Nocturne-v0.2.2.zip із релізів nocturne-v*, перевірте SHA-256 за SHA256SUMS.txt і розпакуйте в окрему папку.",
     "p.nocturne.how.1.t": "Встановіть у Chrome і спробуйте 7 днів безкоштовно",
     "p.nocturne.how.1.d": "Відкрийте chrome://extensions, увімкніть Developer mode, натисніть Load unpacked і виберіть розпаковану папку з manifest.json — 7-денний тріал стартує одразу.",
     "p.nocturne.how.2.t": "Оплатіть разово 250 ₴ (~$6)",
@@ -36,7 +36,7 @@ Object.assign(window.SITE_I18N, {
     "p.nocturne.stack.2.g": "Інтерфейс",
     "p.nocturne.stack.3.g": "Ліцензія та безпека",
     "p.nocturne.reqs.0": "Google Chrome, Edge, Brave, Opera або Vivaldi з підтримкою Manifest V3",
-    "p.nocturne.reqs.1": "Розпакуйте Nocturne-v0.2.1.zip і завантажте через chrome://extensions → Load unpacked",
+    "p.nocturne.reqs.1": "Розпакуйте Nocturne-v0.2.2.zip і завантажте через chrome://extensions → Load unpacked",
     "p.nocturne.reqs.2": "7 днів безкоштовного тріалу, далі довічна ліцензія (разово 250 ₴ / ~$6, Visa/Mastercard) через Monobank",
     "p.nocturne.reqs.3": "Уся обробка стилів відбувається локально в браузері без збору історії чи даних сторінок",
     "p.nocturne.shots.0.cap": "Nocturne — миттєвий темний режим без білих спалахів і мінімалістичний попап",
@@ -44,7 +44,7 @@ Object.assign(window.SITE_I18N, {
     "p.nocturne.links.1": "релізи ↗",
     "p.nocturne.links.2": "інструкція встановлення ↗",
     "p.nocturne.links.3": "політика приватності",
-    "p.nocturne.install.note": "Завантажте Nocturne-v0.2.1.zip, розпакуйте та додайте в chrome://extensions → Load unpacked"
+    "p.nocturne.install.note": "Завантажте Nocturne-v0.2.2.zip, розпакуйте та додайте в chrome://extensions → Load unpacked"
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-nocturne.title": "Nocturne — Zero-flash perceptual dark mode for Chrome & Chromium",
@@ -61,7 +61,7 @@ Object.assign(window.SITE_I18N, {
     "p.nocturne.intro.0": "Nocturne is a fast Manifest V3 browser extension for Chrome, Edge, Brave, Opera and Vivaldi that enables comfortable dark mode across the web with zero white flash on page load and smooth performance on heavy SPAs like YouTube, Notion, Google Docs and Google Sheets.",
     "p.nocturne.intro.1": "Its 3-tier hybrid engine detects natively dark websites, fetches cross-origin CDN stylesheets, handles @layer/@supports/@container, Material 3 and nested Shadow DOM, and enforces bidirectional WCAG contrast. Includes a 7-day free trial with zero telemetry; one-time lifetime license is 250 UAH (~$6, Visa/Mastercard).",
     "p.nocturne.how.0.t": "Download the extension ZIP",
-    "p.nocturne.how.0.d": "Grab Nocturne-v0.2.1.zip from nocturne-v* releases, verify its SHA-256 against SHA256SUMS.txt, and extract it to a folder.",
+    "p.nocturne.how.0.d": "Grab Nocturne-v0.2.2.zip from nocturne-v* releases, verify its SHA-256 against SHA256SUMS.txt, and extract it to a folder.",
     "p.nocturne.how.1.t": "Load into Chrome — 7-day free trial starts immediately",
     "p.nocturne.how.1.d": "Open chrome://extensions, enable Developer mode, click Load unpacked, and select the extracted folder containing manifest.json.",
     "p.nocturne.how.2.t": "Pay 250 UAH (~$6) once",
@@ -81,7 +81,7 @@ Object.assign(window.SITE_I18N, {
     "p.nocturne.stack.2.g": "UI",
     "p.nocturne.stack.3.g": "Licensing",
     "p.nocturne.reqs.0": "Google Chrome, Edge, Brave, Opera or Vivaldi with Manifest V3 support",
-    "p.nocturne.reqs.1": "Extract Nocturne-v0.2.1.zip and load via chrome://extensions → Load unpacked",
+    "p.nocturne.reqs.1": "Extract Nocturne-v0.2.2.zip and load via chrome://extensions → Load unpacked",
     "p.nocturne.reqs.2": "7-day free trial; one-time lifetime license (250 UAH / ~$6, Visa/Mastercard) via Monobank",
     "p.nocturne.reqs.3": "All stylesheet processing runs locally in your browser with zero browsing telemetry",
     "p.nocturne.shots.0.cap": "Nocturne — zero-flash dark mode showcase and minimalist popup UI",
@@ -89,6 +89,6 @@ Object.assign(window.SITE_I18N, {
     "p.nocturne.links.1": "releases ↗",
     "p.nocturne.links.2": "install guide ↗",
     "p.nocturne.links.3": "privacy policy",
-    "p.nocturne.install.note": "Download Nocturne-v0.2.1.zip, extract it, and load via chrome://extensions → Load unpacked"
+    "p.nocturne.install.note": "Download Nocturne-v0.2.2.zip, extract it, and load via chrome://extensions → Load unpacked"
   })
 });
