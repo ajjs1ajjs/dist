@@ -61,7 +61,7 @@ find_free_port() {
     echo "$1"
 }
 
-if [ "$(id -u)" -ne 0 ]; then
+if [ "${DIST_VERIFY_ONLY:-0}" != "1" ] && [ "$(id -u)" -ne 0 ]; then
     echo "Please run as root (sudo ./install.sh)"
     exit 1
 fi
@@ -210,12 +210,18 @@ if [ "${DIST_REQUIRE_SIGNATURE:-0}" = "1" ]; then
         echo "ERROR: curl or wget is required to download the signature." >&2; rm -f "$TMP_BIN" "$TMP_SIGNATURE"; exit 1
     fi
     if ! cosign verify-blob --bundle "$TMP_SIGNATURE" \
-        --certificate-identity "https://github.com/ajjs1ajjs/MyGit/.github/workflows/release.yml@refs/heads/main" \
+        --certificate-identity-regexp '^https://github\.com/ajjs1ajjs/MyGit/\.github/workflows/(release|release-sigstore)\.yml@refs/heads/main$' \
         --certificate-oidc-issuer https://token.actions.githubusercontent.com "$TMP_BIN"; then
         echo "ERROR: Sigstore signature verification failed." >&2; rm -f "$TMP_BIN" "$TMP_SIGNATURE"; exit 1
     fi
     rm -f "$TMP_SIGNATURE"
     echo "Sigstore signature verified."
+fi
+
+if [ "${DIST_VERIFY_ONLY:-0}" = "1" ]; then
+    rm -f "$TMP_BIN"
+    echo "$TAG ($ARCH) verification passed."
+    exit 0
 fi
 
 chmod +x "$TMP_BIN"

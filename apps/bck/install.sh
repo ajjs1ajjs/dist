@@ -112,7 +112,7 @@ esac
 check_ubuntu_version
 
 # Re-exec as root only from an existing local script file (never re-fetch main).
-if [ "$(id -u)" -ne 0 ]; then
+if [ "${DIST_VERIFY_ONLY:-0}" != "1" ] && [ "$(id -u)" -ne 0 ]; then
     if command -v sudo >/dev/null 2>&1 && [ -f "$0" ] && [ -r "$0" ]; then
         log "Not running as root — re-executing local installer with sudo..."
         if [ -n "${BCK_INSTALL_REEXEC:-}" ]; then
@@ -130,18 +130,20 @@ if [ "$(id -u)" -ne 0 ]; then
     fi
 fi
 
-# Install the small runtime prerequisites on minimal Ubuntu installations.
-missing_runtime=()
-for pair in python3:python3 openssl:openssl ip:iproute2 curl:curl; do
-    command -v "${pair%%:*}" >/dev/null 2>&1 || missing_runtime+=("${pair#*:}")
-done
-if [ ${#missing_runtime[@]} -gt 0 ]; then
-    apt-get update || fail "Could not update package metadata."
-    DEBIAN_FRONTEND=noninteractive apt-get install -y "${missing_runtime[@]}" || fail "Could not install runtime prerequisites."
-fi
-command -v systemctl >/dev/null 2>&1 || fail "A working systemd installation is required."
-systemctl show --property=Version >/dev/null 2>&1 || fail "systemd is not running; install on a booted Ubuntu system."
+if [ "${DIST_VERIFY_ONLY:-0}" != "1" ]; then
+    # Install the small runtime prerequisites on minimal Ubuntu installations.
+    missing_runtime=()
+    for pair in python3:python3 openssl:openssl ip:iproute2 curl:curl; do
+        command -v "${pair%%:*}" >/dev/null 2>&1 || missing_runtime+=("${pair#*:}")
+    done
+    if [ ${#missing_runtime[@]} -gt 0 ]; then
+        apt-get update || fail "Could not update package metadata."
+        DEBIAN_FRONTEND=noninteractive apt-get install -y "${missing_runtime[@]}" || fail "Could not install runtime prerequisites."
+    fi
+    command -v systemctl >/dev/null 2>&1 || fail "A working systemd installation is required."
+    systemctl show --property=Version >/dev/null 2>&1 || fail "systemd is not running; install on a booted Ubuntu system."
 
+fi
 
 for value in "$BCK_PORT" "$BCK_GRPC_PORT"; do
     [[ "$value" =~ ^[0-9]+$ ]] && [ "$value" -ge 1 ] && [ "$value" -le 65535 ] || fail "Invalid port: $value"
@@ -410,7 +412,7 @@ PY
                 command -v cosign >/dev/null 2>&1 || fail "cosign is required for signature verification."
                 release_asset "$URL.sigstore.json" "$TMPDIR/$ARCHIVE.sigstore.json" || fail "Sigstore signature bundle unavailable."
                 cosign verify-blob --bundle "$TMPDIR/$ARCHIVE.sigstore.json" \
-                    --certificate-identity "https://github.com/ajjs1ajjs/BCK/.github/workflows/release.yml@refs/heads/main" \
+                    --certificate-identity-regexp '^https://github\.com/ajjs1ajjs/BCK/\.github/workflows/(release|release-sigstore)\.yml@refs/heads/main$' \
                     --certificate-oidc-issuer https://token.actions.githubusercontent.com "$TMPDIR/$ARCHIVE" || fail "Sigstore signature verification failed."
                 log "Sigstore signature verified"
             fi
@@ -439,6 +441,9 @@ PY
 fi
 
 if [ "$MODE" = "source" ]; then
+    if [ "${DIST_REQUIRE_SIGNATURE:-0}" = "1" ] || [ "${DIST_VERIFY_ONLY:-0}" = "1" ]; then
+        fail "Artifact verification requires a prebuilt release archive."
+    fi
     [ -n "${BCK_SOURCE_URL:-}" ] || fail "Source build requested but BCK_SOURCE_URL is not set (the source repository is private)."
     log "Building from source (this requires Rust + a C toolchain)..."
     if ! ensure_rust; then
@@ -498,6 +503,11 @@ for b in "${BIN_NAMES[@]}"; do
     [ -f "$BIN_DIR/$b" ] || fail "Required binary is missing from the release: $b"
 done
 [ -f "$BIN_DIR/bck-network-tls" ] || fail "This release does not include the HTTPS setup helper. Install a BCK release with managed TLS support."
+
+if [ "${DIST_VERIFY_ONLY:-0}" = "1" ]; then
+    log "BCK $TAG ($ARCH_LOWER) verification passed."
+    exit 0
+fi
 
 # ------------------------------------------------------------- install ---------
 log "Installing to $BCK_HOME ..."
