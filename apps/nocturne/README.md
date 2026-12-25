@@ -6,22 +6,22 @@ Zero-flash, перцепційний темний режим для Chrome, Edge
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=nocturne)
-- Пряме посилання на версію `v0.2.2`:
-  `https://github.com/ajjs1ajjs/dist/releases/download/nocturne-v0.2.2/Nocturne-v0.2.2.zip`
+- Пряме посилання на версію `v0.2.3`:
+  `https://github.com/ajjs1ajjs/dist/releases/download/nocturne-v0.2.3/Nocturne-v0.2.3.zip`
 
 ## Перевірка цілісності (SHA-256)
 
 Кожен реліз містить `SHA256SUMS.txt`. Перевірка у PowerShell:
 
 ```powershell
-Get-FileHash .\Nocturne-v0.2.2.zip -Algorithm SHA256
+Get-FileHash .\Nocturne-v0.2.3.zip -Algorithm SHA256
 ```
 
-Порівняйте хеш із файлом `SHA256SUMS.txt` у релізі (`cda8c41ac43344bd933952b5301dff07baaf698053ddeee1e444abf6bf30b76a`).
+Порівняйте хеш із файлом `SHA256SUMS.txt` у релізі (`df68a641b74fc431ad9407d073c7fc19ca7cb92c37194e069f674bf1a384bd4d`).
 
 ## Встановлення в Chrome / Chromium
 
-1. Завантажте `Nocturne-v0.2.2.zip` і розпакуйте в окрему папку (наприклад, `C:\Tools\Nocturne`).
+1. Завантажте `Nocturne-v0.2.3.zip` і розпакуйте в окрему папку (наприклад, `C:\Tools\Nocturne`).
 2. Відкрийте `chrome://extensions` (або `edge://extensions`) і увімкніть **Developer mode** (Режим розробника).
 3. Натисніть **Load unpacked** (Завантажити розпаковане розширення) і оберіть розпаковану папку (де лежить `manifest.json`).
 4. Закріпіть іконку **Nocturne** на панелі браузера — 7-денний безкоштовний тріал стартує одразу.
