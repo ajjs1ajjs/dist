@@ -2,78 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "4b41281722212ed9cedb8426",
-      "createdAt": "2026-12-22T05:00:35.566Z",
-      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>The Lord of the Rings: War in the North™ Legacy Edition</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>789 грн</s> ➡️ <b>394,5 грн</b>\n\n#ps5 #знижки",
-      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2020/daeeabd90efa6c0af45c6c8a42a39f80f564b94ce71a90ad.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в PS Store",
-              "url": "https://store.playstation.com/uk-ua/product/UP1032-PPSA22721_00-LORWARINNORTH325"
-            },
-            {
-              "text": "🌐 PS5 знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "ps_deal_UP1032-PPSA22721_00-LORWARINNORTH325",
-          "entry": {
-            "title": "The Lord of the Rings: War in the North™ Legacy Edition",
-            "price": 394.5,
-            "percent": 50,
-            "timestamp": "2026-12-22T05:00:35.566Z",
-            "type": "ps_deal"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-22T05:00:41.641Z"
-    },
-    {
-      "id": "905744fa0127a9f80514e567",
-      "createdAt": "2026-12-22T05:00:35.566Z",
-      "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>Phasmophobia</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>619 грн</s> ➡️ <b>433,3 грн</b>\n\n#ps5 #знижки",
-      "photoUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/2312/ea83bd285ccc2655d4775a254c0ddbcdcd3937c9fb00270d.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в PS Store",
-              "url": "https://store.playstation.com/uk-ua/product/EP7789-PPSA09030_00-5648706170853559"
-            },
-            {
-              "text": "🌐 PS5 знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=ps5"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "ps_deal_EP7789-PPSA09030_00-5648706170853559",
-          "entry": {
-            "title": "Phasmophobia",
-            "price": 433.3,
-            "percent": 30,
-            "timestamp": "2026-12-22T05:00:35.566Z",
-            "type": "ps_deal"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-22T05:00:45.903Z"
-    },
-    {
       "id": "bb8bb6027b4e0982376b122c",
       "createdAt": "2026-12-22T06:00:34.791Z",
       "text": "🎮 <b>ЗНИЖКА PLAYSTATION 5!</b>\n\n🎮 <b>No Man&#39;s Sky PS4 &amp; PS5</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>1 499 грн</s> ➡️ <b>599,6 грн</b>\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#ps5 #знижки",
@@ -2220,6 +2148,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-25T03:00:48.999Z"
+    },
+    {
+      "id": "e3be8649278c744386f4f6cc",
+      "createdAt": "2026-12-25T05:00:38.911Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Приватний детектив МАУС</b>\n🏷️ Знижка: <b>-34%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>396 грн</b>\n👍 Відгуки: <b>94%</b> (18K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416450/a495751f3ff5c722860319c89d7962ffee7ab743/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2416450"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_2416450",
+          "entry": {
+            "title": "Приватний детектив МАУС",
+            "price": 396,
+            "percent": 34,
+            "timestamp": "2026-12-25T05:00:38.911Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
