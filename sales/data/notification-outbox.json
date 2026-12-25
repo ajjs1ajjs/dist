@@ -1345,6 +1345,74 @@
       "attempts": 1,
       "claimedAt": "2026-12-25T19:00:52.551Z",
       "lastError": "Telegram send failed: fetch failed"
+    },
+    {
+      "id": "0dcff5f6d9e4b753189e2a14",
+      "createdAt": "2026-12-25T20:00:42.252Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>SILENT HILL 2</b>\n🏷️ Знижка: <b>-72%</b>\n💰 Ціна: <s>1 315 грн</s> ➡️ <b>368 грн</b>\n👍 Відгуки: <b>94%</b> (46K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2124490"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2124490",
+          "entry": {
+            "title": "SILENT HILL 2",
+            "price": 368,
+            "percent": 72,
+            "timestamp": "2026-12-25T20:00:42.252Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "32e33f3dcce06c1d1c3c7547",
+      "createdAt": "2026-12-25T20:00:42.252Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>SILENT HILL f</b>\n🏷️ Знижка: <b>-72%</b>\n💰 Ціна: <s>1 475 грн</s> ➡️ <b>413 грн</b>\n👍 Відгуки: <b>79%</b> (21K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/fff09a07dbcb20b4fbfcc1105dcef9fe9d06e1b3/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2947440"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2947440",
+          "entry": {
+            "title": "SILENT HILL f",
+            "price": 413,
+            "percent": 72,
+            "timestamp": "2026-12-25T20:00:42.252Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
