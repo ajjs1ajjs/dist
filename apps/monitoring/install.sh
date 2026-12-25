@@ -13,6 +13,7 @@ DATA_DIR="/var/lib/pymon"
 LOG_DIR="/var/log/pymon"
 SERVICE_NAME="pymon"
 PYMON_VER="${PYMON_VERSION:-latest}"
+VERIFY_ONLY="${PYMON_VERIFY_ONLY:-0}"
 # Релізи живуть у публічному dist (кодовий репозиторій приватний), тег monitoring-v<version>.
 DIST_REPO="ajjs1ajjs/dist"
 TAG_PREFIX="monitoring-v"
@@ -73,7 +74,7 @@ fi
 
 CONFIG_FILE="$CONFIG_DIR/config.yml"
 
-if [ "$(id -u)" -ne 0 ]; then
+if [ "$VERIFY_ONLY" != "1" ] && [ "$(id -u)" -ne 0 ]; then
     echo "Please run as root (sudo ./install.sh)"
     exit 1
 fi
@@ -276,75 +277,6 @@ apply_storage_config() {
 }
 
 # --- Detect existing installation -------------------------------------------
-IS_UPDATE=0
-if [ -f "/etc/systemd/system/$SERVICE_NAME.service" ] || [ -x "$INSTALL_DIR/pymon" ] || [ -f "$DATA_DIR/pymon.db" ]; then
-    IS_UPDATE=1
-fi
-
-
-if [ "$IS_UPDATE" = "1" ]; then
-    MODE="Оновлення (update)"
-else
-    MODE="Встановлення (install)"
-fi
-
-# An existing binary/unit without its config is a broken install. Guessing the
-# backend here could silently create a fresh SQLite DB next to a PostgreSQL
-# service and hide all existing data.
-if [ "$IS_UPDATE" = "1" ] && [ ! -f "$CONFIG_FILE" ]; then
-    echo "ERROR: знайдено існуючу інсталяцію, але $CONFIG_FILE відсутній."
-    echo "Відновіть конфіг (або базу) перед оновленням; автоматично створювати новий небезпечно."
-    echo "Якщо це справді нове встановлення — видаліть /opt/pymon/pymon і повторіть."
-    exit 1
-fi
-
-# --- Choose the database backend --------------------------------------------
-EFFECTIVE_BACKEND="$DB_BACKEND"
-if [ -z "$EFFECTIVE_BACKEND" ]; then
-    if [ "$IS_UPDATE" = "1" ]; then
-        EFFECTIVE_BACKEND="$(existing_backend)"
-    else
-        EFFECTIVE_BACKEND="postgres"
-    fi
-fi
-EFFECTIVE_BACKEND="$(printf '%s' "$EFFECTIVE_BACKEND" | tr 'A-Z' 'a-z')"
-case "$EFFECTIVE_BACKEND" in
-    postgres|postgresql|pg) EFFECTIVE_BACKEND="postgres" ;;
-    *)                      EFFECTIVE_BACKEND="sqlite" ;;
-esac
-if [ -n "$DB_DSN" ]; then EFFECTIVE_BACKEND="postgres"; fi
-if [ "$EFFECTIVE_BACKEND" = "postgres" ] && [ -z "$DB_DSN" ]; then
-    DB_DSN="$(existing_dsn)"
-fi
-if [ "$IS_UPDATE" = "1" ] && [ "$EFFECTIVE_BACKEND" = "postgres" ] && [ "$(existing_backend)" != "postgres" ]; then
-    echo "ERROR: перемикання наявної SQLite-інсталяції на PostgreSQL не робиться автоматично."
-    echo "Спершу перенесіть дані:"
-    echo "  sudo DB_PATH=$DATA_DIR/pymon.db $INSTALL_DIR/pymon db-migrate --source $DATA_DIR/pymon.db --target 'postgres://...'"
-    echo "Потім задайте storage.backend: postgres і storage.dsn у $CONFIG_FILE та запустіть інсталятор ще раз."
-    exit 1
-fi
-if [ "$EFFECTIVE_BACKEND" = "postgres" ] && [ -z "$DB_DSN" ]; then
-    provision_postgres
-fi
-# 3.5.0 shipped config.example with data_dir: ""; on an existing PostgreSQL
-# install that silently moved the JWT secret to the service user's XDG dir.
-# Fill it in on update too (only when the value is empty).
-if [ "$IS_UPDATE" = "1" ] && grep -q '^[[:space:]]*data_dir:[[:space:]]*""' "$CONFIG_FILE" 2>/dev/null; then
-    sed -i "s|^\([[:space:]]*\)data_dir:.*|\1data_dir: ${DATA_DIR}|" "$CONFIG_FILE"
-    chmod 600 "$CONFIG_FILE"
-fi
-if [ "$EFFECTIVE_BACKEND" = "postgres" ]; then
-    echo "[i] База даних: PostgreSQL (${PG_DB_HOST}:${PG_DB_PORT}/${PG_DB_NAME})"
-else
-    echo "[i] База даних: SQLite ($DATA_DIR/pymon.db)"
-fi
-echo "=============================================="
-echo "   PyMon NOC - $MODE"
-echo "=============================================="
-echo ""
-
-OLD_VERSION=""
-
 # --- Architecture detection -------------------------------------------------
 case "$(uname -m)" in
     x86_64|amd64)  ARCH="amd64" ;;
@@ -446,7 +378,7 @@ if [ "${DIST_REQUIRE_SIGNATURE:-0}" = "1" ]; then
         echo "ERROR: curl or wget is required to download the signature." >&2; rm -f "$TMP_BIN" "$TMP_SIGNATURE"; exit 1
     fi
     if ! cosign verify-blob --bundle "$TMP_SIGNATURE" \
-        --certificate-identity "https://github.com/ajjs1ajjs/Monitoring/.github/workflows/release.yml@refs/heads/main" \
+        --certificate-identity-regexp '^https://github\.com/ajjs1ajjs/Monitoring/\.github/workflows/(release|release-sigstore)\.yml@refs/heads/main$' \
         --certificate-oidc-issuer https://token.actions.githubusercontent.com "$TMP_BIN"; then
         echo "ERROR: Sigstore signature verification failed." >&2; rm -f "$TMP_BIN" "$TMP_SIGNATURE"; exit 1
     fi
@@ -454,9 +386,84 @@ if [ "${DIST_REQUIRE_SIGNATURE:-0}" = "1" ]; then
     echo "Sigstore signature verified."
 fi
 
+if [ "$VERIFY_ONLY" = "1" ]; then
+    rm -f "$TMP_BIN"
+    echo "PyMon $TAG ($ARCH) verification passed."
+    exit 0
+fi
+
 chmod +x "$TMP_BIN"
 "$TMP_BIN" --version >/dev/null 2>&1 || { echo "ERROR: downloaded file is not a valid PyMon binary"; rm -f "$TMP_BIN"; exit 1; }
 NEW_VERSION="$("$TMP_BIN" --version 2>/dev/null || echo "?")"
+
+IS_UPDATE=0
+if [ -f "/etc/systemd/system/$SERVICE_NAME.service" ] || [ -x "$INSTALL_DIR/pymon" ] || [ -f "$DATA_DIR/pymon.db" ]; then
+    IS_UPDATE=1
+fi
+
+
+if [ "$IS_UPDATE" = "1" ]; then
+    MODE="Оновлення (update)"
+else
+    MODE="Встановлення (install)"
+fi
+
+# An existing binary/unit without its config is a broken install. Guessing the
+# backend here could silently create a fresh SQLite DB next to a PostgreSQL
+# service and hide all existing data.
+if [ "$IS_UPDATE" = "1" ] && [ ! -f "$CONFIG_FILE" ]; then
+    echo "ERROR: знайдено існуючу інсталяцію, але $CONFIG_FILE відсутній."
+    echo "Відновіть конфіг (або базу) перед оновленням; автоматично створювати новий небезпечно."
+    echo "Якщо це справді нове встановлення — видаліть /opt/pymon/pymon і повторіть."
+    exit 1
+fi
+
+# --- Choose the database backend --------------------------------------------
+EFFECTIVE_BACKEND="$DB_BACKEND"
+if [ -z "$EFFECTIVE_BACKEND" ]; then
+    if [ "$IS_UPDATE" = "1" ]; then
+        EFFECTIVE_BACKEND="$(existing_backend)"
+    else
+        EFFECTIVE_BACKEND="postgres"
+    fi
+fi
+EFFECTIVE_BACKEND="$(printf '%s' "$EFFECTIVE_BACKEND" | tr 'A-Z' 'a-z')"
+case "$EFFECTIVE_BACKEND" in
+    postgres|postgresql|pg) EFFECTIVE_BACKEND="postgres" ;;
+    *)                      EFFECTIVE_BACKEND="sqlite" ;;
+esac
+if [ -n "$DB_DSN" ]; then EFFECTIVE_BACKEND="postgres"; fi
+if [ "$EFFECTIVE_BACKEND" = "postgres" ] && [ -z "$DB_DSN" ]; then
+    DB_DSN="$(existing_dsn)"
+fi
+if [ "$IS_UPDATE" = "1" ] && [ "$EFFECTIVE_BACKEND" = "postgres" ] && [ "$(existing_backend)" != "postgres" ]; then
+    echo "ERROR: перемикання наявної SQLite-інсталяції на PostgreSQL не робиться автоматично."
+    echo "Спершу перенесіть дані:"
+    echo "  sudo DB_PATH=$DATA_DIR/pymon.db $INSTALL_DIR/pymon db-migrate --source $DATA_DIR/pymon.db --target 'postgres://...'"
+    echo "Потім задайте storage.backend: postgres і storage.dsn у $CONFIG_FILE та запустіть інсталятор ще раз."
+    exit 1
+fi
+if [ "$EFFECTIVE_BACKEND" = "postgres" ] && [ -z "$DB_DSN" ]; then
+    provision_postgres
+fi
+# 3.5.0 shipped config.example with data_dir: ""; on an existing PostgreSQL
+# install that silently moved the JWT secret to the service user's XDG dir.
+# Fill it in on update too (only when the value is empty).
+if [ "$IS_UPDATE" = "1" ] && grep -q '^[[:space:]]*data_dir:[[:space:]]*""' "$CONFIG_FILE" 2>/dev/null; then
+    sed -i "s|^\([[:space:]]*\)data_dir:.*|\1data_dir: ${DATA_DIR}|" "$CONFIG_FILE"
+    chmod 600 "$CONFIG_FILE"
+fi
+if [ "$EFFECTIVE_BACKEND" = "postgres" ]; then
+    echo "[i] База даних: PostgreSQL (${PG_DB_HOST}:${PG_DB_PORT}/${PG_DB_NAME})"
+else
+    echo "[i] База даних: SQLite ($DATA_DIR/pymon.db)"
+fi
+echo "=============================================="
+echo "   PyMon NOC - $MODE"
+echo "=============================================="
+echo ""
+
+OLD_VERSION=""
 
 # --- Install binary ---------------------------------------------------------
 echo "[2/4] Installing binary to ${INSTALL_DIR}/pymon..."
