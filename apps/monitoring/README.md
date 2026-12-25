@@ -16,8 +16,25 @@ curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/monitoring/
 Конкретна версія:
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/monitoring/install.sh | sudo env PYMON_VERSION=3.3.2 bash
+curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/monitoring/install.sh | sudo env PYMON_VERSION=3.6.7 bash
 ```
+
+## Перевірка підпису Sigstore
+
+Реліз [Monitoring 3.6.7](https://github.com/ajjs1ajjs/dist/releases/tag/monitoring-v3.6.7)
+містить Sigstore bundles для Linux amd64 і arm64. Для перевірки потрібен
+довірений Cosign. Цю версію перевірено з Cosign 3.1.7.
+
+Запустіть перевірку без встановлення на Ubuntu:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/monitoring/install.sh \
+  | env PYMON_VERSION=3.6.7 PYMON_VERIFY_ONLY=1 DIST_REQUIRE_SIGNATURE=1 bash
+```
+
+Для встановлення з обовʼязковим підписом приберіть `PYMON_VERIFY_ONLY=1`
+і запустіть `env` через `sudo`. Інсталятор перевіряє суму і підпис до зміни
+конфігурації, бази або служби. Звичайні встановлення перевіряють SHA-256.
 
 ## Що робить скрипт
 
