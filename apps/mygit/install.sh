@@ -272,6 +272,15 @@ for KEY_NAME in MYGIT_DATA_ENCRYPTION_KEY MYGIT_BACKUP_KEY; do
         printf '\n%s=%s\n' "$KEY_NAME" "$KEY_VALUE" >> "$ENV_FILE"
     fi
 done
+if ! grep -q '^MYGIT_BOOTSTRAP_TOKEN=' "$ENV_FILE"; then
+    BOOTSTRAP_TOKEN="$(od -An -N32 -tx1 /dev/urandom | tr -d '[:space:]')"
+    if [ "${#BOOTSTRAP_TOKEN}" -ne 64 ]; then
+        echo "ERROR: Could not generate the administrator setup token." >&2
+        exit 1
+    fi
+    printf '\nMYGIT_BOOTSTRAP_TOKEN=%s\n' "$BOOTSTRAP_TOKEN" >> "$ENV_FILE"
+    unset BOOTSTRAP_TOKEN
+fi
 chmod 600 "$ENV_FILE"
 
 cat > /etc/systemd/system/$SERVICE_NAME.service <<EOF
@@ -514,7 +523,14 @@ fi
 echo ""
 echo "Dashboard: http://localhost:$PORT/"
 echo "Ліцензія:   sudo mygit license status   (activate)"
-echo "Зареєструйте ПЕРШИЙ обліковий запис — він стане власником (superuser)."
+if [ "$IS_UPDATE" = "0" ]; then
+    if curl -fsS --max-time 3 "http://localhost:$PORT/api/v1/auth/registration/" 2>/dev/null | grep -q 'requires_setup_token'; then
+        echo "Для першого адміністратора потрібен токен налаштування з $ENV_FILE."
+        echo "Переглянути тільки токен на сервері: sudo sed -n 's/^MYGIT_BOOTSTRAP_TOKEN=//p' $ENV_FILE"
+    else
+        echo "Для старих версій обмежте мережевий доступ, доки не створите першого адміністратора."
+    fi
+fi
 echo ""
 if [ -f "$INSTALL_DIR/mygit.old" ]; then echo "Previous binary kept at: $INSTALL_DIR/mygit.old"; fi
 echo "Installed version: $("$INSTALL_DIR/mygit" --version)"
