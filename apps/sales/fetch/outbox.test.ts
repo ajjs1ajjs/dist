@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
   claimNextMessage, classifyDeliveryFailure, emptyOutbox, enqueueMessage, normalizeOutbox, pendingReceiptKeys,
-  pruneDelivered, recordDeliveryOutcome,
+  historyForSelection, pruneFinalized, recordDeliveryOutcome,
 } from './outbox';
 import type { OutboxReceipt } from './outbox';
 
@@ -105,7 +105,7 @@ test('outbox preserves valid photoUrl, omits absent/invalid photoUrl, and reject
   }), /Invalid/);
 });
 
-test('pruneDelivered drops delivered entries older than retention while keeping recent and active items', () => {
+test('pruneFinalized drops delivered entries older than retention while keeping recent and active items', () => {
   const outbox = emptyOutbox();
   const oldDelivered = enqueueMessage(outbox, '<b>Old</b>', [receipt], new Date('2026-11-01T00:00:00.000Z'))!;
   oldDelivered.status = 'delivered';
@@ -124,6 +124,20 @@ test('pruneDelivered drops delivered entries older than retention while keeping 
   const oldUncertain = enqueueMessage(outbox, '<b>Uncertain</b>', [oldUncertainReceipt], new Date('2026-11-01T00:00:00.000Z'))!;
   oldUncertain.status = 'uncertain';
 
-  pruneDelivered(outbox, new Date('2026-11-23T00:00:00.000Z'));
+  pruneFinalized(outbox, new Date('2026-11-23T00:00:00.000Z'));
   assert.deepEqual(outbox.messages.map((m) => m.id), [recentDelivered.id, oldUncertain.id]);
+});
+
+test('discarded cards cannot be claimed or re-enqueued and only affect notification selection', () => {
+  const outbox = emptyOutbox();
+  const message = enqueueMessage(outbox, '<b>Game</b>', [receipt])!;
+  message.status = 'discarded';
+  const restored = normalizeOutbox(outbox);
+  const history = {};
+  assert.deepEqual(historyForSelection(history, restored), { [receipt.key]: receipt.entry });
+  assert.deepEqual(history, {});
+  assert.equal(claimNextMessage(restored), undefined);
+  assert.equal(enqueueMessage(restored, '<b>Game</b>', [receipt]), undefined);
+  const cheaper = { ...receipt, entry: { ...receipt.entry, price: 4 } };
+  assert.equal(enqueueMessage(restored, '<b>Game for less</b>', [cheaper])?.status, 'pending');
 });

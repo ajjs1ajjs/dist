@@ -144,6 +144,7 @@ jobs:
             '- Inspect queue: `npm --prefix apps/sales/fetch run fetch -- --list-outbox`',
             '- Confirm sent to Telegram: `npm --prefix apps/sales/fetch run fetch -- --resolve <id> delivered`',
             '- Retry delivery: `npm --prefix apps/sales/fetch run fetch -- --resolve <id> pending`',
+            '- Close without sending: `npm --prefix apps/sales/fetch run fetch -- --resolve <id> discarded`',
           ];
           if (process.env.GITHUB_STEP_SUMMARY) {
             fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');

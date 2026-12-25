@@ -3,7 +3,7 @@ import type { NotifiedItem } from './types';
 import { normalizeTelegramPhotoUrl } from './telegram';
 import type { TelegramReplyMarkup } from './telegram';
 
-export type OutboxStatus = 'pending' | 'sending' | 'delivered' | 'blocked' | 'uncertain';
+export type OutboxStatus = 'pending' | 'sending' | 'delivered' | 'blocked' | 'uncertain' | 'discarded';
 
 export interface OutboxReceipt {
   key: string;
@@ -58,7 +58,7 @@ export function normalizeOutbox(value: unknown): NotificationOutbox {
       validReplyMarkup &&
       validDisableNotif &&
       validReceipts && typeof item.createdAt === 'string' && !Number.isNaN(Date.parse(item.createdAt)) &&
-      ['pending', 'sending', 'delivered', 'blocked', 'uncertain'].includes(String(item.status)) &&
+      ['pending', 'sending', 'delivered', 'blocked', 'uncertain', 'discarded'].includes(String(item.status)) &&
       Number.isInteger(item.attempts) && (item.attempts as number) >= 0 &&
       (item.nextAttemptAt === undefined || (typeof item.nextAttemptAt === 'string' && !Number.isNaN(Date.parse(item.nextAttemptAt))));
     if (!valid) throw new Error('Invalid notification outbox entry');
@@ -88,8 +88,26 @@ function isValidReplyMarkup(value: unknown): value is TelegramReplyMarkup {
 
 export function pendingReceiptKeys(outbox: NotificationOutbox): Set<string> {
   return new Set(outbox.messages
-    .filter(message => message.status !== 'delivered')
+    .filter(message => message.status !== 'delivered' && message.status !== 'discarded')
     .flatMap(message => message.receipts.map(receipt => receipt.key)));
+}
+
+// Reuse the existing offer cooldown without recording a discarded post as delivered.
+export function historyForSelection(
+  history: Record<string, NotifiedItem>,
+  outbox: NotificationOutbox,
+): Record<string, NotifiedItem> {
+  const selectionHistory = { ...history };
+  for (const message of outbox.messages) {
+    if (message.status !== 'discarded') continue;
+    for (const { key, entry } of message.receipts) {
+      const currentTime = Date.parse(selectionHistory[key]?.timestamp ?? '');
+      if (!Number.isFinite(currentTime) || Date.parse(entry.timestamp) > currentTime) {
+        selectionHistory[key] = entry;
+      }
+    }
+  }
+  return selectionHistory;
 }
 
 export function enqueueMessage(
@@ -109,7 +127,7 @@ export function enqueueMessage(
     .update(`${text}${photoSegment}\0${freshReceipts.map(receipt => receipt.key).join('\0')}`)
     .digest('hex').slice(0, 24);
   const existing = outbox.messages.find(message => message.id === id);
-  if (existing) return existing;
+  if (existing) return existing.status === 'discarded' ? undefined : existing;
   const message: OutboxMessage = {
     id,
     createdAt: now.toISOString(),
@@ -172,8 +190,17 @@ export function recordDeliveryOutcome(outbox: NotificationOutbox, id: string, ou
   return message;
 }
 
-export function pruneDelivered(outbox: NotificationOutbox, now = new Date(), retentionMs = 3 * 24 * 60 * 60 * 1000): void {
-  const cutoff = now.getTime() - retentionMs;
-  outbox.messages = outbox.messages.filter(message =>
-    message.status !== 'delivered' || Date.parse(message.createdAt) >= cutoff);
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+export function pruneFinalized(
+  outbox: NotificationOutbox,
+  now = new Date(),
+  { deliveredMs = 3 * DAY_MS, discardedMs = 30 * DAY_MS } = {},
+): void {
+  outbox.messages = outbox.messages.filter(message => {
+    const age = now.getTime() - Date.parse(message.createdAt);
+    if (message.status === 'delivered') return age <= deliveredMs;
+    if (message.status === 'discarded') return age <= discardedMs;
+    return true;
+  });
 }

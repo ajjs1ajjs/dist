@@ -29,7 +29,7 @@ import {
 import type { TelegramReplyMarkup } from './telegram';
 import {
   claimNextMessage, classifyDeliveryFailure, emptyOutbox, enqueueMessage, normalizeOutbox, pendingReceiptKeys,
-  pruneDelivered, recordDeliveryOutcome,
+  historyForSelection, pruneFinalized, recordDeliveryOutcome,
 } from './outbox';
 import type { NotificationOutbox, OutboxReceipt } from './outbox';
 import type { SteamGame, SteamPlatform, PlayStationGame, DealsData, NotifiedItem } from './types';
@@ -861,8 +861,11 @@ async function runOutboxCommand(args: string[]) {
       delete message.claimedAt;
       delete message.nextAttemptAt;
       delete message.lastError;
+    } else if (resolution === 'discarded') {
+      message.status = 'discarded';
+      delete message.nextAttemptAt;
     } else {
-      throw new Error('Resolution must be delivered or pending');
+      throw new Error('Resolution must be delivered, pending or discarded');
     }
     await writeJsonAtomically(OUTBOX_PATH, outbox);
     console.log(`RESOLVED ${id} ${resolution}`);
@@ -1111,7 +1114,9 @@ async function runPrepare() {
 
   // Read outbox early so already-queued items do not consume the per-run cap.
   const outbox = readNotificationOutbox();
+  pruneFinalized(outbox, now, { discardedMs: Math.max(DISCOUNT_COOLDOWN_MS, FREE_GAME_COOLDOWN_MS) });
   const queuedKeys = pendingReceiptKeys(outbox);
+  const selectionHistory = historyForSelection(notifiedHistory, outbox);
 
   // Read live bot notification filters (Telegram only; catalog deals.json always keeps everything).
   const notifySettings = await loadNotificationSettings();
@@ -1120,7 +1125,7 @@ async function runPrepare() {
   const rawSteamSelection = notifySettings.steam
     ? selectSteamNotifications(
         freshSteam.filter((g) => matchesNotificationSteamOs(g, notifySettings.steamOs)),
-        notifiedHistory,
+        selectionHistory,
         queuedKeys,
         now,
         {
@@ -1151,7 +1156,7 @@ async function runPrepare() {
       }
     }
   }
-  const rawPsPlan = planPlayStationNotifications(freshPlayStation, notifiedHistory, queuedKeys, now, {
+  const rawPsPlan = planPlayStationNotifications(freshPlayStation, selectionHistory, queuedKeys, now, {
     minDiscountPercent: CONFIG.playstation.minDiscountPercent,
     discountCooldownMs: DISCOUNT_COOLDOWN_MS,
     maxDealsPerRun: CONFIG.playstation.tgMaxDealsPerRun,
@@ -1439,7 +1444,6 @@ async function runPrepare() {
   await writeJsonAtomically(DEALS_PATH, newData);
   logger.info(`✅ Saved new data to ${DEALS_PATH}`);
 
-  pruneDelivered(outbox, now);
   await writeJsonAtomically(OUTBOX_PATH, outbox);
 
   await saveHistory();

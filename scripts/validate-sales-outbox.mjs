@@ -17,7 +17,7 @@ if (!existsSync(outboxPath)) {
     if (stuck.length > 0) {
       errors.push(`${stuck.length} outbox message(s) are uncertain/blocked: ${stuck.map((m) => m.id).join(', ')}`);
     }
-    const invalid = messages.filter((m) => !['pending', 'sending', 'delivered', 'blocked', 'uncertain'].includes(m.status));
+    const invalid = messages.filter((m) => !['pending', 'sending', 'delivered', 'blocked', 'uncertain', 'discarded'].includes(m.status));
     if (invalid.length > 0) {
       errors.push(`${invalid.length} outbox message(s) have an unknown status`);
     }
