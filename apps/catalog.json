@@ -78,8 +78,9 @@
     },
     {
       "prefix": "slovakia-v",
+      "sourceRepository": "ajjs1ajjs/Slovakia_Language",
       "name": "Slovenčina 0→B2",
-      "assetPattern": "\\.pdf$",
+      "assetPattern": "^Slovak-0-B2-full\\.pdf$",
       "slug": "slovakia"
     },
     {

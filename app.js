@@ -652,7 +652,9 @@
     $$('[data-latest-href]').forEach((el) => {
       if (accepted.get(el.dataset.latestHref) === false) return;
       const item = latest[el.dataset.latestHref];
-      if (item?.downloadUrl && /^https:\/\/(?:github\.com\/ajjs1ajjs\/dist\/releases\/download\/|objects\.githubusercontent\.com\/)/.test(item.downloadUrl)) el.href = item.downloadUrl;
+      const coursePdf = el.dataset.latestHref === 'slovakia-v'
+        && /^https:\/\/github\.com\/ajjs1ajjs\/Slovakia_Language\/releases\/download\/v\d+\.\d+\.\d+\/Slovak-0-B2-full\.pdf$/.test(item?.downloadUrl);
+      if (coursePdf || (item?.downloadUrl && /^https:\/\/(?:github\.com\/ajjs1ajjs\/dist\/releases\/download\/|objects\.githubusercontent\.com\/)/.test(item.downloadUrl))) el.href = item.downloadUrl;
     });
     $$('[data-latest-code]').forEach((el) => {
       if (accepted.get(el.dataset.latestCode) === false) return;

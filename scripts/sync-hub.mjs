@@ -8,6 +8,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isDedicatedAssetUrl, withDedicatedReleases } from './release-sources.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const INDEX = join(ROOT, 'index.html');
@@ -72,6 +73,7 @@ export function selectLatest(releases) {
 function isSafeAssetUrl(rel, asset) {
   try {
     const url = new URL(asset?.browser_download_url);
+    if (rel.sourceRepository) return isDedicatedAssetUrl(rel, url);
     return url.protocol === 'https:' && url.hostname === 'github.com' && url.pathname.startsWith(`/${REPO}/releases/download/${rel.tag_name}/`);
   } catch {
     return false;
@@ -124,10 +126,7 @@ async function main() {
   if (args.includes('--check-catalog')) return checkCatalog();
 
   const checkOnly = args.includes('--check');
-  const releases = await fetchReleases().catch(err => {
-    console.error('FAIL:', err.message);
-    process.exit(1);
-  });
+  const releases = await withDedicatedReleases(await fetchReleases(), products);
   const latestRaw = selectLatest(releases);
   const latest = {};
 

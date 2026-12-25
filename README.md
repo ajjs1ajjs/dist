@@ -232,7 +232,7 @@ Self-hosted Git-платформа — GitLab/Gitea-альтернатива
 <tr>
 <td align="center" width="50%">
 <br>
-<a href="#slovakia"><img src="https://img.shields.io/badge/Sloven%C4%8Dina_0%E2%86%92B2-v1.2.1-0D9488?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Slovenčina 0→B2"></a>
+<a href="#slovakia"><img src="https://img.shields.io/badge/Sloven%C4%8Dina_0%E2%86%92B2-v1.4.0-0D9488?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Slovenčina 0→B2"></a>
 <br>
 <sub>PDF · Самопідготовка A1 → B2</sub>
 <br><br>
@@ -538,8 +538,8 @@ curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-moni
 
 > Структурований самовчитель словацької мови (A1 → B2) у форматі PDF з граматикою, фонетикою та лексичними блоками.
 
-- [⬇️ Завантажити `Slovak-0-B2-full.pdf` (`v1.2.1`)](https://github.com/ajjs1ajjs/dist/releases/download/slovakia-v1.2.1/Slovak-0-B2-full.pdf)
-- [📄 Сторінка продукту](https://ajjs1ajjs.github.io/dist/p/slovakia/) &nbsp;·&nbsp; [📦 Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=slovakia)
+- [⬇️ Завантажити `Slovak-0-B2-full.pdf` (`v1.4.0`)](https://github.com/ajjs1ajjs/Slovakia_Language/releases/download/v1.4.0/Slovak-0-B2-full.pdf)
+- [📄 Сторінка продукту](https://ajjs1ajjs.github.io/dist/p/slovakia/) &nbsp;·&nbsp; [📦 Усі релізи](https://github.com/ajjs1ajjs/Slovakia_Language/releases)
 
 ---
 

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { fetchReleases, selectLatest, selectLatestMatching, validateAsset } from './sync-hub.mjs';
+import { withDedicatedReleases } from './release-sources.mjs';
 
 const response = (data, status = 200) => ({ ok: status === 200, status, json: async () => data });
 test('loads every release page and rejects incomplete listings', async () => {
@@ -45,4 +46,25 @@ test('selectLatestMatching picks newest valid asset per platform', () => {
   ];
   assert.equal(selectLatestMatching(releases, 'rdm-v', /setup\.exe$/i).rel.tag_name, 'rdm-v2.1.59');
   assert.equal(selectLatestMatching(releases, 'rdm-v', /aarch64\.dmg$/i).rel.tag_name, 'rdm-v2.1.62');
+});
+
+
+test('course release resolves from its own repository and rejects unrelated download origins', async () => {
+  const pdf = 'https://github.com/ajjs1ajjs/Slovakia_Language/releases/download/v1.4.0/Slovak-0-B2-full.pdf';
+  const assets = [{ name: 'Slovak-0-B2-full.pdf', browser_download_url: pdf }];
+  const releases = await withDedicatedReleases(
+    [{ tag_name: 'slovakia-v1.2.1' }, { tag_name: 'bck-v1.2.3' }],
+    [{ prefix: 'slovakia-v', sourceRepository: 'ajjs1ajjs/Slovakia_Language' }],
+    async url => {
+      assert.equal(url, 'https://api.github.com/repos/ajjs1ajjs/Slovakia_Language/releases/latest');
+      return response({ tag_name: 'v1.4.0', assets });
+    }
+  );
+  const latest = selectLatest(releases);
+  assert.equal(latest['bck-v'].tag_name, 'bck-v1.2.3');
+  assert.equal(latest['slovakia-v'].tag_name, 'slovakia-v1.4.0');
+  assert.doesNotThrow(() => validateAsset('slovakia-v', latest['slovakia-v'], assets[0]));
+  assert.throws(() => validateAsset('slovakia-v', latest['slovakia-v'], {
+    browser_download_url: pdf.replace('/Slovakia_Language/', '/dist/'),
+  }), /Missing required asset/);
 });
