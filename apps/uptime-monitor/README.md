@@ -2,7 +2,7 @@
 
 Моніторинг доступності та SSL (Go). **Сервер — Linux: Ubuntu 24/25/26 або Debian 11/12/13** (amd64/arm64).
 
-Актуальний реліз: [Uptime Monitor 3.11.1](https://github.com/ajjs1ajjs/dist/releases/tag/uptime-v3.11.1).
+Актуальний реліз: [Uptime Monitor 3.11.2](https://github.com/ajjs1ajjs/dist/releases/tag/uptime-v3.11.2).
 
 ## Встановлення / оновлення (одна команда)
 
@@ -17,7 +17,7 @@ curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-moni
 Конкретна версія:
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-monitor/install.sh | sudo env UPTIME_MONITOR_VERSION=3.11.1 bash
+curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-monitor/install.sh | sudo env UPTIME_MONITOR_VERSION=3.11.2 bash
 ```
 
 ## Власний домен та HTTPS (3.10.31+)
@@ -79,6 +79,22 @@ curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-mon
   (`UPTIME_MONITOR_SKIP_CHECKSUM=1` - лише для air-gapped сценаріїв).
 - Ставить systemd-юніт з hardening і рестартить службу; невдалий старт не
   рапортується як успішне оновлення (бінарник відкочується).
+
+## Перевірка підпису Sigstore
+
+Реліз [Uptime Monitor 3.11.2](https://github.com/ajjs1ajjs/dist/releases/tag/uptime-v3.11.2)
+містить Sigstore bundle для бінарників Linux amd64 і arm64. Для перевірки потрібен довірений Cosign.
+Реліз перевірено з Cosign 3.1.7.
+
+Перевірити завантаження і підпис без встановлення можна так:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-monitor/install.sh \
+  | env UPTIME_MONITOR_VERSION=3.11.2 DIST_VERIFY_ONLY=1 DIST_REQUIRE_SIGNATURE=1 bash
+```
+
+Для встановлення з обовʼязковим підписом запустіть `env` через `sudo`
+і приберіть `DIST_VERIFY_ONLY=1`. Типове встановлення перевіряє SHA-256.
 
 ## Ліцензія
 

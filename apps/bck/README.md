@@ -24,7 +24,7 @@ curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/bck/instal
 ### Встановлення конкретної версії
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/bck/install.sh | sudo env BCK_VERSION=0.10.10 bash
+curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/bck/install.sh | sudo env BCK_VERSION=0.10.46 bash
 ```
 
 ---
@@ -41,6 +41,22 @@ curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/bck/instal
 | **Керування доступом** | Аутентифікація JWT + Argon2, корпоративний SSO (OIDC / LDAP), журнал аудиту дій, multi-tenancy |
 
 ---
+
+## Перевірка підпису Sigstore
+
+Реліз [BCK 0.10.46](https://github.com/ajjs1ajjs/dist/releases/tag/bck-v0.10.46)
+містить Sigstore bundle для архіву Linux x86_64. Для перевірки потрібен довірений Cosign.
+Реліз перевірено з Cosign 3.1.7.
+
+Перевірити завантаження і підпис без встановлення можна так:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/bck/install.sh \
+  | env BCK_VERSION=0.10.46 DIST_VERIFY_ONLY=1 DIST_REQUIRE_SIGNATURE=1 bash
+```
+
+Для встановлення з обовʼязковим підписом запустіть `env` через `sudo`
+і приберіть `DIST_VERIFY_ONLY=1`. Типове встановлення перевіряє SHA-256.
 
 ## Ліцензія
 

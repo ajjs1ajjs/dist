@@ -26,7 +26,7 @@ sudo sed -n 's/^MYGIT_BOOTSTRAP_TOKEN=//p' /etc/mygit/mygit.env
 Конкретна версія:
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/mygit/install.sh | sudo env MYGIT_VERSION=3.7.0 bash
+curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/mygit/install.sh | sudo env MYGIT_VERSION=3.7.26 bash
 ```
 
 ## Що робить скрипт
@@ -37,6 +37,22 @@ curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/mygit/insta
   air-gapped дзеркал).
 - Генерує обов'язкові секрети (`MYGIT_JWT_SECRET`, `MYGIT_INTERNAL_API_TOKEN`) у `/etc/mygit/mygit.env`.
 - Ставить systemd-юніт; порт типово **9555** (`MYGIT_PORT` для зміни).
+
+## Перевірка підпису Sigstore
+
+Реліз [MyGit 3.7.26](https://github.com/ajjs1ajjs/dist/releases/tag/mygit-v3.7.26)
+містить Sigstore bundle для бінарників Linux amd64 і arm64. Для перевірки потрібен довірений Cosign.
+Реліз перевірено з Cosign 3.1.7.
+
+Перевірити завантаження і підпис без встановлення можна так:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/mygit/install.sh \
+  | env MYGIT_VERSION=3.7.26 DIST_VERIFY_ONLY=1 DIST_REQUIRE_SIGNATURE=1 bash
+```
+
+Для встановлення з обовʼязковим підписом запустіть `env` через `sudo`
+і приберіть `DIST_VERIFY_ONLY=1`. Типове встановлення перевіряє SHA-256.
 
 ## Ліцензія
 

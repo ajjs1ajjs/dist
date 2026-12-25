@@ -20,6 +20,15 @@ This mode requires Cosign and fails if the signature bundle is missing or
 invalid. The bundle authenticates the release artifact. Obtain the installer
 script through a trusted channel and review it before executing it as root.
 
+## Signed Linux releases
+
+The following versions publish Sigstore bundles for their Linux downloads.
+
+- [BCK 0.10.46](https://github.com/ajjs1ajjs/dist/releases/tag/bck-v0.10.46) for x86_64.
+- [MyGit 3.7.26](https://github.com/ajjs1ajjs/dist/releases/tag/mygit-v3.7.26) for amd64 and arm64.
+- [Monitoring 3.6.7](https://github.com/ajjs1ajjs/dist/releases/tag/monitoring-v3.6.7) for amd64 and arm64.
+- [Uptime Monitor 3.11.2](https://github.com/ajjs1ajjs/dist/releases/tag/uptime-v3.11.2) for amd64 and arm64.
+
 ## Reporting
 
 Please report security issues privately to yaroslav.andreichuk@gmail.com. Do not
