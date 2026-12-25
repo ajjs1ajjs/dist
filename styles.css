@@ -712,6 +712,20 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 760px; font-si
   .footer { margin-top: 68px; }
 }
 
+/* Картка каталогу: лише кнопки дії — команда й назва файлу лишаються на сторінці продукту. */
+#productGrid .card-actions { flex-direction: row; flex-wrap: wrap; }
+#productGrid .cmd { flex: 1 1 0; background: none; border: 0; padding: 0; }
+#productGrid .cmd code { display: none; }
+#productGrid .cmd button, #productGrid .cmd a.copybtn { flex: 1; text-align: center; font-size: 13px; padding: 9px 12px; border-radius: 10px; }
+#productGrid .cmd a[data-i18n="prod.download"]::first-letter { text-transform: uppercase; }
+#productGrid .links { flex-basis: 100%; }
+
+/* Телефон: коротка картка — картинка, назва, один рядок, ціна, «Детальніше». */
+@media (max-width: 720px) {
+  #productGrid .card-desc, #productGrid .tags, #productGrid .license-note, #productGrid .ver,
+  #productGrid .card:has(.details-link) .card-actions { display: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
