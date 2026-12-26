@@ -1344,6 +1344,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-25T20:00:58.729Z"
+    },
+    {
+      "id": "2095b93f80a4e50aaca27d8a",
+      "createdAt": "2026-12-26T16:00:34.052Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Cuphead</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>279 грн</s> ➡️ <b>195 грн</b>\n👍 Відгуки: <b>96%</b> (203K)\n🍎 Mac: macOS\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/268910"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_268910",
+          "entry": {
+            "title": "Cuphead",
+            "price": 195,
+            "percent": 30,
+            "timestamp": "2026-12-26T16:00:34.052Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "2ae76999e055b8175c6523b9",
+      "createdAt": "2026-12-26T16:00:34.052Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Manor Lords</b>\n🏷️ Знижка: <b>-35%</b>\n💰 Ціна: <s>599 грн</s> ➡️ <b>389 грн</b>\n👍 Відгуки: <b>84%</b> (79K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1363080"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1363080",
+          "entry": {
+            "title": "Manor Lords",
+            "price": 389,
+            "percent": 35,
+            "timestamp": "2026-12-26T16:00:34.052Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
