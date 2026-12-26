@@ -1,4 +1,4 @@
-import type { PlayStationGame, PsPlusTier } from './types';
+import type { PlayStationGame, PlayStationSource, PlayStationSources, PsPlusTier } from './types';
 import type { RateLimiter } from './rate-limiter';
 
 export const PS_GRAPHQL_URL = 'https://web.np.playstation.com/api/graphql/v1/op';
@@ -386,7 +386,7 @@ async function fetchCategoryGrid(
     },
   });
   const data = (await res.json()) as PsCategoryGridResponse;
-  if (data.errors && data.errors.length > 0 && !data.data?.categoryGridRetrieve) {
+  if (data.errors?.length) {
     throw new Error(`PS Store GraphQL error: ${data.errors[0]?.message ?? 'unknown'}`);
   }
   const products = data.data?.categoryGridRetrieve?.products;
@@ -396,81 +396,101 @@ async function fetchCategoryGrid(
   return products;
 }
 
-export async function fetchPlayStationGames(
+const SOURCES = ['deals', 'top', 'extra'] as const satisfies readonly PlayStationSource[];
+type SourceResults = Record<PlayStationSource, PromiseSettledResult<PlayStationGame[]>>;
+
+export async function fetchPlayStationSources(
   fetchFn: FetchLike,
   limiter: RateLimiter,
-  opts: { minDiscountPercent: number },
-): Promise<PlayStationGame[]> {
-  const [dealsRes, topRes, rssRes] = await Promise.allSettled([
+  minDiscountPercent: number,
+): Promise<SourceResults> {
+  const [deals, top, extra] = await Promise.allSettled([
     (async () => {
       const page0 = await fetchCategoryGrid(fetchFn, limiter, PS_DEALS_CATEGORY_ID, 0, 36);
       const page1 = await fetchCategoryGrid(fetchFn, limiter, PS_DEALS_CATEGORY_ID, 36, 36);
-      return [...page0, ...page1];
+      return [...page0, ...page1]
+        .map(product => parsePsStoreProduct(product, { minDiscountPercent }))
+        .filter(game => game !== null);
     })(),
-    fetchCategoryGrid(fetchFn, limiter, PS_TOP_GAMES_CATEGORY_ID, 0, 24),
+    (async () => {
+      const products = await fetchCategoryGrid(fetchFn, limiter, PS_TOP_GAMES_CATEGORY_ID, 0, 24);
+      return products
+        .map((product, index) => parsePsStoreProduct(product, {
+          isPopular: true,
+          popularRank: index + 1,
+          minDiscountPercent,
+        }))
+        .filter((game): game is PlayStationGame => game?.isDeal === true);
+    })(),
     (async () => {
       await limiter.take();
       const res = await fetchFn(PS_BLOG_RSS_URL, {
         headers: { 'User-Agent': PS_USER_AGENT, Accept: 'application/rss+xml, application/xml, text/xml' },
       });
-      return parsePsBlogRss(await res.text());
+      const games = parsePsBlogRss(await res.text());
+      if (!games.length) throw new Error('PS Blog feed has no recognizable PS5 Game Catalog entries');
+      return games;
     })(),
   ]);
+  return { deals, top, extra };
+}
 
-  const anySucceeded =
-    dealsRes.status === 'fulfilled' || topRes.status === 'fulfilled' || rssRes.status === 'fulfilled';
-  if (!anySucceeded) {
-    throw new Error('All PlayStation sub-sources failed');
-  }
-
+function combineSources(sources: PlayStationSources): PlayStationGame[] {
   const byId = new Map<string, PlayStationGame>();
-
-  if (dealsRes.status === 'fulfilled') {
-    for (const product of dealsRes.value) {
-      const parsed = parsePsStoreProduct(product, {
-        isPopular: false,
-        minDiscountPercent: opts.minDiscountPercent,
-      });
-      if (parsed && !byId.has(parsed.id)) {
-        byId.set(parsed.id, parsed);
-      }
-    }
+  for (const game of sources.deals?.games ?? []) {
+    if (!byId.has(game.id)) byId.set(game.id, game);
   }
-
-  if (topRes.status === 'fulfilled') {
-    topRes.value.forEach((product, idx) => {
-      const parsed = parsePsStoreProduct(product, {
-        isPopular: true,
-        popularRank: idx + 1,
-        minDiscountPercent: opts.minDiscountPercent,
-      });
-      // Keep only discounted games from the top sellers feed (no standalone top-sellers list).
-      if (!parsed || !parsed.isDeal) return;
-      const existing = byId.get(parsed.id);
-      if (existing) {
-        existing.isPopular = true;
-        existing.popularRank = existing.popularRank ?? parsed.popularRank;
-        if ((parsed.discountPercent ?? 0) > (existing.discountPercent ?? 0)) {
-          existing.discountPercent = parsed.discountPercent;
-          existing.originalPrice = parsed.originalPrice;
-          existing.discountPrice = parsed.discountPrice;
-          existing.isDeal = existing.isDeal || parsed.isDeal;
-        }
-        if (parsed.isPsPlusExclusive) existing.isPsPlusExclusive = true;
-      } else {
-        byId.set(parsed.id, parsed);
-      }
+  for (const game of sources.top?.games ?? []) {
+    const existing = byId.get(game.id);
+    if (!existing) {
+      byId.set(game.id, game);
+      continue;
+    }
+    const offer = (game.discountPercent ?? 0) > (existing.discountPercent ?? 0) ? game : existing;
+    byId.set(game.id, {
+      ...existing,
+      originalPrice: offer.originalPrice,
+      discountPrice: offer.discountPrice,
+      discountPercent: offer.discountPercent,
+      isPsPlusExclusive: offer.isPsPlusExclusive,
+      isPopular: true,
+      popularRank: existing.popularRank ?? game.popularRank,
     });
   }
+  for (const game of sources.extra?.games ?? []) {
+    if (!byId.has(game.id)) byId.set(game.id, game);
+  }
+  return [...byId.values()];
+}
 
-  const result = [...byId.values()];
-  if (rssRes.status === 'fulfilled') {
-    for (const subGame of rssRes.value) {
-      if (!byId.has(subGame.id)) {
-        result.push(subGame);
-      }
+export function resolvePlayStationCatalog(
+  results: SourceResults,
+  previousGames: PlayStationGame[],
+  previous: PlayStationSources | undefined,
+  now: string,
+) {
+  const sources: PlayStationSources = {};
+  const fresh: PlayStationSources = {};
+  for (const key of SOURCES) {
+    const result = results[key];
+    const old = previous?.[key];
+    if (result.status === 'fulfilled') {
+      fresh[key] = { games: result.value, updatedAt: now };
+      sources[key] = fresh[key];
+    } else if (old && Array.isArray(old.games) && Number.isFinite(Date.parse(old.updatedAt))) {
+      sources[key] = old;
     }
   }
 
-  return result;
+  const complete = SOURCES.every(key => sources[key] !== undefined);
+  // Old snapshots have no provenance for deals that also appeared in top sellers.
+  // Keep the old catalog until every source has a snapshot, even across runs.
+  const preserveLegacy = !complete && previousGames.length > 0;
+  return {
+    sources,
+    freshGames: preserveLegacy ? [] : combineSources(fresh),
+    games: preserveLegacy ? previousGames : combineSources(sources),
+    updatedAt: complete ? Object.values(sources).map(source => source.updatedAt).sort()[0] : undefined,
+    updated: !preserveLegacy && Object.keys(fresh).length > 0,
+  };
 }

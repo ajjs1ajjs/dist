@@ -63,6 +63,12 @@ export interface SourceUpdates {
   playstation?: string;
 }
 
+export type PlayStationSource = 'deals' | 'top' | 'extra';
+export type PlayStationSources = Partial<Record<PlayStationSource, {
+  updatedAt: string;
+  games: PlayStationGame[];
+}>>;
+
 export interface PriceObservation {
   date: string;
   price: number;
@@ -76,6 +82,7 @@ export interface DealsData {
   steam: SteamGame[];
   /** PlayStation 5: PS Plus Extra, знижки з PS+ та звичайні знижки PS Store. */
   playstation?: PlayStationGame[];
+  playstationSources?: PlayStationSources;
   notifiedHistory?: Record<string, NotifiedItem>;
 }
 

@@ -18,22 +18,22 @@ export const DEFAULT_NOTIFICATION_SETTINGS: NotificationSettings = {
   ps5Deals: true,
 };
 
-/** Normalize remote bot filter JSON safely; missing or malformed fields default to enabled. */
-export function normalizeNotificationSettings(raw: unknown): NotificationSettings {
-  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
-    return { ...DEFAULT_NOTIFICATION_SETTINGS };
-  }
+export function normalizeNotificationSettings(raw: unknown): NotificationSettings | undefined {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return undefined;
   const obj = raw as Record<string, unknown>;
-  const steamOs = obj.steamOs === 'windows' || obj.steamOs === 'mac' || obj.steamOs === 'all'
-    ? obj.steamOs
-    : 'all';
+  const { steam, steamOs, steamDlc, ps5Extra, ps5Deals, updatedAt } = obj;
+  if (typeof steam !== 'boolean' ||
+    (steamOs !== 'windows' && steamOs !== 'mac' && steamOs !== 'all') ||
+    typeof steamDlc !== 'boolean' || typeof ps5Extra !== 'boolean' || typeof ps5Deals !== 'boolean') {
+    return undefined;
+  }
   return {
-    steam: typeof obj.steam === 'boolean' ? obj.steam : true,
+    steam,
     steamOs,
-    steamDlc: typeof obj.steamDlc === 'boolean' ? obj.steamDlc : true,
-    ps5Extra: typeof obj.ps5Extra === 'boolean' ? obj.ps5Extra : true,
-    ps5Deals: typeof obj.ps5Deals === 'boolean' ? obj.ps5Deals : true,
-    ...(typeof obj.updatedAt === 'string' && obj.updatedAt ? { updatedAt: obj.updatedAt } : {}),
+    steamDlc,
+    ps5Extra,
+    ps5Deals,
+    ...(typeof updatedAt === 'string' && updatedAt ? { updatedAt } : {}),
   };
 }
 
@@ -376,17 +376,6 @@ export function chooseSteamSnapshot(
   previous: SteamGame[],
   fetchSucceeded: boolean,
 ): { games: SteamGame[]; usedPrevious: boolean } {
-  if (previous.length > 0 && (!fetchSucceeded || fresh.length === 0)) {
-    return { games: previous, usedPrevious: true };
-  }
-  return { games: fresh, usedPrevious: false };
-}
-
-export function choosePlayStationSnapshot(
-  fresh: PlayStationGame[],
-  previous: PlayStationGame[],
-  fetchSucceeded: boolean,
-): { games: PlayStationGame[]; usedPrevious: boolean } {
   if (previous.length > 0 && (!fetchSucceeded || fresh.length === 0)) {
     return { games: previous, usedPrevious: true };
   }

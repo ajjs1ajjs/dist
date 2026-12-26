@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import type { NotifiedItem } from './types';
+import { normalizeNotificationSettings, type NotificationSettings } from './collector-core';
 import { normalizeTelegramPhotoUrl } from './telegram';
 import type { TelegramReplyMarkup } from './telegram';
 
@@ -28,6 +29,7 @@ export interface OutboxMessage {
 export interface NotificationOutbox {
   schemaVersion: 1;
   messages: OutboxMessage[];
+  notificationSettings?: NotificationSettings;
 }
 
 export const emptyOutbox = (): NotificationOutbox => ({ schemaVersion: 1, messages: [] });
@@ -64,7 +66,8 @@ export function normalizeOutbox(value: unknown): NotificationOutbox {
     if (!valid) throw new Error('Invalid notification outbox entry');
     return candidate as OutboxMessage;
   });
-  return { schemaVersion: 1, messages };
+  const notificationSettings = normalizeNotificationSettings(root.notificationSettings);
+  return { schemaVersion: 1, messages, ...(notificationSettings ? { notificationSettings } : {}) };
 }
 
 function isValidReplyMarkup(value: unknown): value is TelegramReplyMarkup {
@@ -123,14 +126,18 @@ export function enqueueMessage(
   if (freshReceipts.length === 0) return undefined;
   const normalizedPhotoUrl = normalizeTelegramPhotoUrl(photoUrl);
   const photoSegment = normalizedPhotoUrl ? `\0${normalizedPhotoUrl}` : '';
+  const receiptKeys = freshReceipts.map(receipt => receipt.key).join('\0');
+  if (outbox.messages.some(message => message.status === 'discarded' &&
+    message.text === text && message.photoUrl === normalizedPhotoUrl &&
+    message.receipts.map(receipt => receipt.key).join('\0') === receiptKeys)) return undefined;
+  const createdAt = now.toISOString();
   const id = createHash('sha256')
-    .update(`${text}${photoSegment}\0${freshReceipts.map(receipt => receipt.key).join('\0')}`)
+    .update(`${createdAt}\0${text}${photoSegment}\0${receiptKeys}`)
     .digest('hex').slice(0, 24);
-  const existing = outbox.messages.find(message => message.id === id);
-  if (existing) return existing.status === 'discarded' ? undefined : existing;
+  if (outbox.messages.some(message => message.id === id)) return undefined;
   const message: OutboxMessage = {
     id,
-    createdAt: now.toISOString(),
+    createdAt,
     text,
     ...(normalizedPhotoUrl ? { photoUrl: normalizedPhotoUrl } : {}),
     ...(opts?.replyMarkup && isValidReplyMarkup(opts.replyMarkup) ? { replyMarkup: opts.replyMarkup } : {}),

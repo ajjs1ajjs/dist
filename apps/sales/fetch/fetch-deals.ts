@@ -4,7 +4,6 @@ import pino from 'pino';
 import { fileURLToPath } from 'node:url';
 import { RateLimiter } from './rate-limiter';
 import {
-  choosePlayStationSnapshot,
   chooseSteamSnapshot,
   DEFAULT_NOTIFICATION_SETTINGS,
   detectAppleSiliconSupport,
@@ -19,7 +18,7 @@ import {
   updatePriceHistory,
 } from './collector-core';
 import type { NotificationSettings, SteamMetadata } from './collector-core';
-import { fetchPlayStationGames } from './playstation';
+import { fetchPlayStationSources, resolvePlayStationCatalog } from './playstation';
 import { writeJsonAtomically } from './persistence';
 import {
   buildTelegramBatches,
@@ -270,6 +269,7 @@ function upsertGame(
       existing.discountPercent = discountPercent;
       existing.originalPrice = originalPrice;
       existing.discountPrice = discountPrice;
+      if (currency) existing.currency = currency;
       if (imageUrl && (!existing.imageUrl || isLowResSteamCapsule(existing.imageUrl) || !isLowResSteamCapsule(imageUrl))) {
         existing.imageUrl = imageUrl;
       }
@@ -301,6 +301,12 @@ function upsertGame(
   });
 }
 
+function discountFromPrices(originalPrice: number, discountPrice: number): number {
+  if (originalPrice <= discountPrice) return 0;
+  if (discountPrice === 0) return 100;
+  return Math.min(99, Math.round((1 - discountPrice / originalPrice) * 100));
+}
+
 export function processCategoryItems(
   gamesMap: Map<string, SteamGame>,
   items: SteamItem[],
@@ -326,7 +332,7 @@ export function processCategoryItems(
     const originalPrice = finiteOr(Number(item.original_price ?? item.final_price), NaN) / 100;
     const discountPrice = finiteOr(Number(item.final_price), NaN) / 100;
     if (!Number.isFinite(originalPrice) || !Number.isFinite(discountPrice) || originalPrice < 0 || discountPrice < 0) continue;
-    const pct = finiteOr(Number(item.discount_percent ?? 0), 0);
+    const pct = discountFromPrices(originalPrice, discountPrice);
     const isFree = originalPrice > 0 && discountPrice === 0;
     const minPct = opts.popularBucket ? CONFIG.topSellerMinDiscountPercent : CONFIG.minDiscountPercent;
     const isDiscounted = !isFree && pct >= minPct;
@@ -408,28 +414,27 @@ export function parseSearchHtml(
     const finalM = body.match(/data-price-final="(\d+)"/);
     if (!titleM || !pctM || !finalM) continue;
 
-    const discountPercent = finiteOr(Number(pctM[1]), 0);
+    const advertisedPercent = finiteOr(Number(pctM[1]), 0);
     const finalCents = finiteOr(Number(finalM[1]), NaN);
     if (!Number.isFinite(finalCents)) continue;
     const parsedOriginal = origM ? parseSteamPriceText(decodeEntities(origM[1])) : null;
     const parsedFinal = finalTextM ? parseSteamPriceText(decodeEntities(finalTextM[1])) : null;
     let discountPrice = finalCents / 100;
-    if (finalCents === 0 && discountPercent < 100) {
+    if (finalCents === 0) {
       if (parsedFinal !== null && parsedFinal > 0) {
         discountPrice = parsedFinal;
-      } else if (parsedOriginal !== null && parsedOriginal > 0 && discountPercent > 0) {
-        discountPrice = Math.round(parsedOriginal * (1 - discountPercent / 100) * 100) / 100;
+      } else if (parsedOriginal !== null && parsedOriginal > 0 && advertisedPercent > 0 && advertisedPercent < 100) {
+        discountPrice = Math.round(parsedOriginal * (1 - advertisedPercent / 100) * 100) / 100;
       }
     }
     const originalPrice =
       parsedOriginal !== null && parsedOriginal >= discountPrice
         ? parsedOriginal
-        : discountPercent > 0 && discountPercent < 100
-          ? Math.round((discountPrice / (1 - discountPercent / 100)) * 100) / 100
+        : advertisedPercent > 0 && advertisedPercent < 100
+          ? Math.round((discountPrice / (1 - advertisedPercent / 100)) * 100) / 100
           : discountPrice;
-    const isFree =
-      discountPercent >= 100 ||
-      (originalPrice > 0 && discountPrice === 0 && !(parsedFinal !== null && parsedFinal > 0));
+    const isFree = discountPrice === 0 && (originalPrice > 0 || advertisedPercent === 100);
+    const discountPercent = isFree ? 100 : discountFromPrices(originalPrice, discountPrice);
     const isDlc = Boolean(opts?.isDlc);
     const isPopular = !isDlc && (opts?.popularLimit === undefined || currentRank <= opts.popularLimit);
     const minPct = isDlc
@@ -963,23 +968,30 @@ export async function loadNotifiedHistory(
   return {};
 }
 
-async function loadNotificationSettings(): Promise<NotificationSettings> {
-  if (!CONFIG.botSettingsUrl) return { ...DEFAULT_NOTIFICATION_SETTINGS };
+export async function loadNotificationSettings(
+  previous: NotificationSettings | undefined,
+  read: typeof fetch = fetch,
+  url = CONFIG.botSettingsUrl,
+): Promise<NotificationSettings | undefined> {
+  if (!url) return { ...DEFAULT_NOTIFICATION_SETTINGS };
   try {
-    const res = await fetch(CONFIG.botSettingsUrl, {
+    const res = await read(url, {
       headers: { Accept: 'application/json' },
       signal: AbortSignal.timeout(5000),
     });
-    if (!res.ok) {
-      logger.warn({ status: res.status }, 'bot notification settings fetch failed; using defaults');
-      return { ...DEFAULT_NOTIFICATION_SETTINGS };
-    }
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const settings = normalizeNotificationSettings(await res.json());
+    if (!settings) throw new Error('Invalid bot notification settings');
     logger.info({ notificationSettings: settings }, 'loaded bot notification settings');
     return settings;
   } catch (err) {
-    logger.warn({ err: sanitizeLog(err instanceof Error ? err.message : String(err)) }, 'bot notification settings unreachable; using defaults');
-    return { ...DEFAULT_NOTIFICATION_SETTINGS };
+    logger.warn({ err: sanitizeLog(err), hasPrevious: !!previous }, previous
+      ? 'bot notification settings unavailable; keeping last valid settings'
+      : 'bot notification settings unavailable; skipping new Telegram notifications');
+    if (!previous && process.env.GITHUB_ACTIONS === 'true') {
+      console.log('::warning::Bot notification settings unavailable; new Telegram notifications were skipped.');
+    }
+    return previous;
   }
 }
 
@@ -1008,6 +1020,7 @@ async function runPrepare() {
       priceHistory: p.priceHistory as DealsData['priceHistory'],
       steam: Array.isArray(p.steam) ? (p.steam as DealsData['steam']) : [],
       playstation: Array.isArray(p.playstation) ? (p.playstation as PlayStationGame[]) : [],
+      playstationSources: p.playstationSources as DealsData['playstationSources'],
       notifiedHistory: {},
     };
   };
@@ -1078,29 +1091,21 @@ async function runPrepare() {
   const steam = steamSnapshot.games;
   const steamUpdated = !steamSnapshot.usedPrevious && freshSteam.length > 0;
 
-  // Fetch PlayStation 5 (PS Plus Extra + PS+ discounts + PS Store Deals)
-  let freshPlayStation: PlayStationGame[] = [];
-  let playstationFetchSuccess = false;
-  try {
-    freshPlayStation = await fetchPlayStationGames(
-      (url, options) => fetchWithRetry(url, options, CONFIG.fetchRetries, CONFIG.fetchRetryDelayMs, CONFIG.fetchTimeoutMs),
-      psLimiter,
-      { minDiscountPercent: CONFIG.playstation.minDiscountPercent },
-    );
-    playstationFetchSuccess = true;
-    logger.info({ count: freshPlayStation.length }, 'playstation catalog fetched');
-  } catch (err) {
-    logger.error({ err: err instanceof Error ? err.message : String(err) }, 'playstation fetch failed');
+  const psResults = await fetchPlayStationSources(
+    (url, options) => fetchWithRetry(url, options, CONFIG.fetchRetries, CONFIG.fetchRetryDelayMs, CONFIG.fetchTimeoutMs),
+    psLimiter,
+    CONFIG.playstation.minDiscountPercent,
+  );
+  for (const [source, result] of Object.entries(psResults)) {
+    if (result.status === 'rejected') {
+      logger.warn({ source, err: sanitizeLog(result.reason) }, 'PlayStation source unavailable; keeping its previous snapshot');
+      if (process.env.GITHUB_ACTIONS === 'true') console.log(`::warning::PlayStation source unavailable: ${source}`);
+    }
   }
-  const psSnapshot = choosePlayStationSnapshot(freshPlayStation, oldData.playstation ?? [], playstationFetchSuccess);
-  if (psSnapshot.usedPrevious) {
-    logger.warn(
-      { fetchSucceeded: playstationFetchSuccess, freshCount: freshPlayStation.length, keptCount: oldData.playstation?.length ?? 0 },
-      'keeping previous PlayStation snapshot',
-    );
-  }
-  const playstation = psSnapshot.games;
-  const playstationUpdated = !psSnapshot.usedPrevious && freshPlayStation.length > 0;
+  const psCatalog = resolvePlayStationCatalog(psResults, oldData.playstation ?? [], oldData.playstationSources, now.toISOString());
+  const playstation = psCatalog.games;
+  const freshPlayStation = psCatalog.freshGames;
+  const playstationUpdated = psCatalog.updated;
 
   // Update 90-day price history (Steam + PS5) before notifications so lowest-price badges are current.
   const priceHistory = updatePriceHistory(
@@ -1119,10 +1124,11 @@ async function runPrepare() {
   const selectionHistory = historyForSelection(notifiedHistory, outbox);
 
   // Read live bot notification filters (Telegram only; catalog deals.json always keeps everything).
-  const notifySettings = await loadNotificationSettings();
+  const notifySettings = await loadNotificationSettings(outbox.notificationSettings);
+  if (notifySettings) outbox.notificationSettings = notifySettings;
 
   // Detect Steam changes (freebies + base-game deals + DLC deals)
-  const rawSteamSelection = notifySettings.steam
+  const rawSteamSelection = notifySettings?.steam
     ? selectSteamNotifications(
         freshSteam.filter((g) => matchesNotificationSteamOs(g, notifySettings.steamOs)),
         selectionHistory,
@@ -1139,7 +1145,7 @@ async function runPrepare() {
     : { freeGames: [] as SteamGame[], deals: [] as SteamGame[], dlcDeals: [] as SteamGame[] };
   const newSteamFreeGames = rawSteamSelection.freeGames;
   const newSteamDeals = rawSteamSelection.deals;
-  const newSteamDlcDeals = notifySettings.steamDlc ? rawSteamSelection.dlcDeals : [];
+  const newSteamDlcDeals = notifySettings?.steamDlc ? rawSteamSelection.dlcDeals : [];
   const { megaDeals: newSteamMegaDeals, digestDeals: newSteamDigestDeals } = partitionMegaSteamDeals(
     newSteamDeals,
     CONFIG.tgMaxMegaCardsPerRun,
@@ -1161,9 +1167,9 @@ async function runPrepare() {
     discountCooldownMs: DISCOUNT_COOLDOWN_MS,
     maxDealsPerRun: CONFIG.playstation.tgMaxDealsPerRun,
   });
-  const newPsExtraGames = notifySettings.ps5Extra ? rawPsPlan.extra : [];
-  const newPsPlusDeals = notifySettings.ps5Deals ? rawPsPlan.psPlusDeals : [];
-  const newPsDeals = notifySettings.ps5Deals ? rawPsPlan.deals : [];
+  const newPsExtraGames = notifySettings?.ps5Extra ? rawPsPlan.extra : [];
+  const newPsPlusDeals = notifySettings?.ps5Deals ? rawPsPlan.psPlusDeals : [];
+  const newPsDeals = notifySettings?.ps5Deals ? rawPsPlan.deals : [];
 
   logger.info(
     `Detected: ${newSteamFreeGames.length} free Steam, ${newSteamMegaDeals.length} mega + ${newSteamDigestDeals.length} Steam deals, ` +
@@ -1431,6 +1437,8 @@ async function runPrepare() {
     steamUpdated,
     playstationUpdated,
   });
+  if (psCatalog.updatedAt) sourceUpdates.playstation = psCatalog.updatedAt;
+  else if (playstationUpdated) delete sourceUpdates.playstation;
 
   const newData: DealsData = {
     lastUpdated,
@@ -1438,6 +1446,7 @@ async function runPrepare() {
     priceHistory,
     steam,
     playstation,
+    playstationSources: psCatalog.sources,
     notifiedHistory,
   };
 
@@ -1448,6 +1457,30 @@ async function runPrepare() {
 
   await saveHistory();
   logger.info(`✅ Saved notified history to ${HISTORY_PATH}`);
+
+  const catalogSources = [
+    { name: 'Steam', count: steam.length, updatedAt: sourceUpdates.steam },
+    ...Object.entries(psResults).map(([name, result]) => {
+      const snapshot = psCatalog.sources[name as keyof typeof psCatalog.sources];
+      return { name: `PS5 ${name}`, count: snapshot?.games.length, updatedAt: snapshot?.updatedAt, fetched: result.status === 'fulfilled' };
+    }),
+  ];
+  logger.info({ catalogSources }, 'catalog source status');
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    try {
+      await fs.promises.appendFile(process.env.GITHUB_STEP_SUMMARY, [
+        '### Sales catalog freshness',
+        '',
+        '| Source | Entries | Last successful refresh (UTC) |',
+        '| --- | ---: | --- |',
+        ...catalogSources.map(({ name, count, updatedAt }) => `| ${name} | ${count ?? '—'} | ${updatedAt || '—'} |`),
+        '',
+        '',
+      ].join('\n'));
+    } catch (err) {
+      logger.warn({ err: sanitizeLog(err) }, 'could not write catalog job summary');
+    }
+  }
 }
 
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
