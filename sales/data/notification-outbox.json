@@ -2,42 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "0c3e6614282b6a5d5c261ed5",
-      "createdAt": "2026-12-24T03:00:42.506Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>VEIN</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>430 грн</s> ➡️ <b>301 грн</b>\n👍 Відгуки: <b>87%</b> (13K)\n\n#pc #steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857950/405391135d0604df773c77ec9bb3310517ed43fc/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/1857950"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_discount_1857950",
-          "entry": {
-            "title": "VEIN",
-            "price": 301,
-            "percent": 30,
-            "timestamp": "2026-12-24T03:00:42.506Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-24T03:00:49.289Z"
-    },
-    {
       "id": "a773d6ff55790d7f9b4ffa3b",
       "createdAt": "2026-12-24T07:00:34.560Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Wolfenstein II: The New Colossus</b>\n🏷️ Знижка: <b>-92%</b>\n💰 Ціна: <s>1 632 грн</s> ➡️ <b>130 грн</b>\n👍 Відгуки: <b>81%</b> (36K)\n\n#pc #steam #знижки #хіт",
@@ -1171,6 +1135,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-27T03:00:44.346Z"
+    },
+    {
+      "id": "14430e198dc1481e42323b4d",
+      "createdAt": "2026-12-27T04:00:36.517Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Gang Beasts</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>389 грн</s> ➡️ <b>155 грн</b>\n👍 Відгуки: <b>86%</b> (56K)\n🍎 Mac: macOS\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/285900/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/285900"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_285900",
+          "entry": {
+            "title": "Gang Beasts",
+            "price": 155,
+            "percent": 60,
+            "timestamp": "2026-12-27T04:00:36.517Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
