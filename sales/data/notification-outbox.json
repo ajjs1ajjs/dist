@@ -1066,6 +1066,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-27T07:00:44.836Z"
+    },
+    {
+      "id": "ae6bf318e9e882f8e3f37ad1",
+      "createdAt": "2026-12-27T13:00:37.868Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Le Mans Ultimate</b>\n🏷️ Знижка: <b>-45%</b>\n💰 Ціна: <s>1 450 грн</s> ➡️ <b>797 грн</b>\n👍 Відгуки: <b>79%</b> (17K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399420/eefeee37cce081143c54630d2b29879499eba20e/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2399420"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_2399420",
+          "entry": {
+            "title": "Le Mans Ultimate",
+            "price": 797,
+            "percent": 45,
+            "timestamp": "2026-12-27T13:00:37.868Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
