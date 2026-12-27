@@ -1027,6 +1027,76 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-27T00:00:42.046Z"
+    },
+    {
+      "id": "054e11cb3a90cba7a1b10d7c",
+      "createdAt": "2026-12-27T01:00:36.913Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Cyberpunk 2077</b>\n🏷️ Знижка: <b>-70%</b>\n💰 Ціна: <s>1 399 грн</s> ➡️ <b>419 грн</b>\n👍 Відгуки: <b>87%</b> (920K)\n🍎 Mac: macOS\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/a757b56d2078be8b09a04e2ad531f1fefafaa129/capsule_616x353.jpg?t=1794474878",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1091500"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_1091500",
+          "entry": {
+            "title": "Cyberpunk 2077",
+            "price": 419,
+            "percent": 70,
+            "timestamp": "2026-12-27T01:00:36.913Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "1169a8b447eb528545fd5b8c",
+      "createdAt": "2026-12-27T01:00:36.913Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>Cyberpunk 2077: Ілюзія свободи</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>699 грн</s> ➡️ <b>419 грн</b>\n👍 Відгуки: <b>89%</b> (23K)\n🍎 Mac: macOS\n\n#pc #steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/4fc31975413513de4f1ca313b8459f7606b0112f/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/2138330"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_dlc_2138330",
+          "entry": {
+            "title": "Cyberpunk 2077: Ілюзія свободи",
+            "price": 419,
+            "percent": 40,
+            "timestamp": "2026-12-27T01:00:36.913Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
