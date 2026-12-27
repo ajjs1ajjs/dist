@@ -1099,6 +1099,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-27T01:00:57.928Z"
+    },
+    {
+      "id": "3f703ede96bd9fa39b283724",
+      "createdAt": "2026-12-27T02:00:36.978Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Active Matter</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>799 грн</s> ➡️ <b>559 грн</b>\n👍 Відгуки: <b>80%</b> (6.4K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2887580/b2d6a64ab350c75714093142dada7d0a04a42a7a/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2887580"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_2887580",
+          "entry": {
+            "title": "Active Matter",
+            "price": 559,
+            "percent": 30,
+            "timestamp": "2026-12-27T02:00:36.978Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
