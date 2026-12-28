@@ -2,78 +2,6 @@
   "schemaVersion": 1,
   "messages": [
     {
-      "id": "0aa383a30083fd1c466447d7",
-      "createdAt": "2026-12-25T00:00:55.118Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>The Jackbox Party Pack 7</b>\n🏷️ Знижка: <b>-45%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>330 грн</b>\n👍 Відгуки: <b>96%</b> (4K)\n🍎 Mac: macOS\n\n#pc #steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1211630/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/1211630"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_discount_1211630",
-          "entry": {
-            "title": "The Jackbox Party Pack 7",
-            "price": 330,
-            "percent": 45,
-            "timestamp": "2026-12-25T00:00:55.118Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-25T00:01:02.557Z"
-    },
-    {
-      "id": "551d441742fc36cd307ece7a",
-      "createdAt": "2026-12-25T00:00:55.118Z",
-      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>Outer Wilds - Echoes of the Eye</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>299 грн</s> ➡️ <b>149 грн</b>\n👍 Відгуки: <b>90%</b> (6K)\n\n#pc #steam #dlc #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622100/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити DLC в Steam",
-              "url": "https://store.steampowered.com/app/1622100"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "disableNotification": true,
-      "receipts": [
-        {
-          "key": "steam_dlc_1622100",
-          "entry": {
-            "title": "Outer Wilds - Echoes of the Eye",
-            "price": 149,
-            "percent": 50,
-            "timestamp": "2026-12-25T00:00:55.118Z",
-            "type": "dlc"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-25T00:01:06.240Z"
-    },
-    {
       "id": "4a5925190151dfafd90ffe2c",
       "createdAt": "2026-12-25T02:00:31.872Z",
       "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Slay the Princess — The Pristine Cut</b>\n🏷️ Знижка: <b>-60%</b>\n💰 Ціна: <s>349 грн</s> ➡️ <b>139 грн</b>\n👍 Відгуки: <b>96%</b> (34K)\n🍎 Mac: macOS\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки #хіт",
@@ -960,6 +888,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-27T21:00:44.332Z"
+    },
+    {
+      "id": "6c8bfca0bcb21a1a252df5e1",
+      "createdAt": "2026-12-28T01:00:39.399Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Avatar: Frontiers of Pandora™</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>859 грн</s> ➡️ <b>429 грн</b>\n👍 Відгуки: <b>78%</b> (16K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2840770/192cba5b2a29346ba8899042c4f72e03d8f6515c/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2840770"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_2840770",
+          "entry": {
+            "title": "Avatar: Frontiers of Pandora™",
+            "price": 429,
+            "percent": 50,
+            "timestamp": "2026-12-28T01:00:39.399Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
