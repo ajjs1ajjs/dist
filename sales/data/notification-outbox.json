@@ -38,76 +38,6 @@
       "lastError": "Telegram send failed: fetch failed"
     },
     {
-      "id": "0dcff5f6d9e4b753189e2a14",
-      "createdAt": "2026-12-25T20:00:42.252Z",
-      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>SILENT HILL 2</b>\n🏷️ Знижка: <b>-72%</b>\n💰 Ціна: <s>1 315 грн</s> ➡️ <b>368 грн</b>\n👍 Відгуки: <b>94%</b> (46K)\n\n#pc #steam #знижки #хіт",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/2124490"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_2124490",
-          "entry": {
-            "title": "SILENT HILL 2",
-            "price": 368,
-            "percent": 72,
-            "timestamp": "2026-12-25T20:00:42.252Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-25T20:00:54.435Z"
-    },
-    {
-      "id": "32e33f3dcce06c1d1c3c7547",
-      "createdAt": "2026-12-25T20:00:42.252Z",
-      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>SILENT HILL f</b>\n🏷️ Знижка: <b>-72%</b>\n💰 Ціна: <s>1 475 грн</s> ➡️ <b>413 грн</b>\n👍 Відгуки: <b>79%</b> (21K)\n\n#pc #steam #знижки",
-      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/fff09a07dbcb20b4fbfcc1105dcef9fe9d06e1b3/capsule_616x353.jpg",
-      "replyMarkup": {
-        "inline_keyboard": [
-          [
-            {
-              "text": "🛒 Купити в Steam",
-              "url": "https://store.steampowered.com/app/2947440"
-            },
-            {
-              "text": "🌐 PC знижки",
-              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
-            }
-          ]
-        ]
-      },
-      "receipts": [
-        {
-          "key": "steam_discount_2947440",
-          "entry": {
-            "title": "SILENT HILL f",
-            "price": 413,
-            "percent": 72,
-            "timestamp": "2026-12-25T20:00:42.252Z",
-            "type": "discount"
-          }
-        }
-      ],
-      "status": "delivered",
-      "attempts": 1,
-      "claimedAt": "2026-12-25T20:00:58.729Z"
-    },
-    {
       "id": "2095b93f80a4e50aaca27d8a",
       "createdAt": "2026-12-26T16:00:34.052Z",
       "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Cuphead</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>279 грн</s> ➡️ <b>195 грн</b>\n👍 Відгуки: <b>96%</b> (203K)\n🍎 Mac: macOS\n\n#pc #steam #знижки",
@@ -780,6 +710,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-28T19:00:50.705Z"
+    },
+    {
+      "id": "173c147b441184dd59d4f6ae",
+      "createdAt": "2026-12-28T21:00:41.567Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Total War: ROME II - Emperor Edition</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>639 грн</s> ➡️ <b>159 грн</b>\n👍 Відгуки: <b>87%</b> (55K)\n🍎 Mac: macOS\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214950/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/214950"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_214950",
+          "entry": {
+            "title": "Total War: ROME II - Emperor Edition",
+            "price": 159,
+            "percent": 75,
+            "timestamp": "2026-12-28T21:00:41.567Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
