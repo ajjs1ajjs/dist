@@ -6,20 +6,24 @@
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=tidyring)
-- Пряме посилання на версію `v1.1.3`:
-  `https://github.com/ajjs1ajjs/dist/releases/download/tidyring-v1.1.3/Tidyring-1.1.3.dmg`
+- Пряме посилання на версію `v1.2.0`:
+  `https://github.com/ajjs1ajjs/dist/releases/download/tidyring-v1.2.0/Tidyring-1.2.0.dmg`
+
+## Нове у 1.2.0
+
+Пошук і сортування програм, розширений пошук залишків, нові кеші інструментів розробника, фільтри великих файлів та Universal Binary для Apple Silicon і Intel.
 
 ## Перевірка цілісності (SHA-256)
 
 ```bash
-shasum -a 256 Tidyring-1.1.3.dmg
+shasum -a 256 Tidyring-1.2.0.dmg
 ```
 
-Очікуваний хеш (`SHA256SUMS.txt`): `9022d126ef7edcc2b7d4e56fb3a0319062b1fbdf423200c4a90848a759d65648`
+Очікуваний хеш (`SHA256SUMS.txt`): `1ba4c011be9fd032f05f4ca50194c47321cd95c7252062c90de0d32b40e05fce`
 
-## Встановлення на macOS 14+ (Apple Silicon, збірка без сертифіката Apple)
+## Встановлення на macOS 14+ (Apple Silicon та Intel (Universal Binary), збірка без сертифіката Apple)
 
-1. Відкрийте `Tidyring-1.1.3.dmg` і перетягніть **Tidyring.app** у папку **Applications**.
+1. Відкрийте `Tidyring-1.2.0.dmg` і перетягніть **Tidyring.app** у папку **Applications**.
 2. Відкрийте **Термінал** (`⌘ Пробіл` → «Термінал» → `Enter`) і один раз виконайте:
 
 ```bash
