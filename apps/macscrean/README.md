@@ -6,21 +6,21 @@
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=macscrean)
-- Пряме посилання на версію `v1.0.4`:
-  `https://github.com/ajjs1ajjs/dist/releases/download/macscrean-v1.0.4/MacScrean-1.0.4.dmg`
+- Пряме посилання на версію `v1.1.0`:
+  `https://github.com/ajjs1ajjs/dist/releases/download/macscrean-v1.1.0/MacScrean-1.1.0.dmg`
 
 ## Перевірка цілісності (SHA-256)
 
 ```bash
-shasum -a 256 MacScrean-1.0.4.dmg
+shasum -a 256 MacScrean-1.1.0.dmg
 ```
 
-Очікуваний хеш (`SHA256SUMS.txt`): `48ddc78d338e43031721790be54250ef06aaa63c4209594d9b3571e336db1551`
+Очікуваний хеш (`SHA256SUMS.txt`): `b39b6b1aa91fc0b6acb4e705a7776e8916f6b2f02ce980d5e4e0cc9f3aa4f740`
 
 ## Встановлення на macOS (збірка без сертифіката Apple)
 
-1. Відкрийте `MacScrean-1.0.4.dmg` і перетягніть **MacScrean.app** у папку **Applications**.
-2. Оскільки збірка підписана **ad-hoc** (без платного сертифіката Apple Developer ID), виконайте один раз у Терміналі:
+1. Відкрийте `MacScrean-1.1.0.dmg` і перетягніть **MacScrean.app** у папку **Applications**.
+2. Оскільки збірка підписана **власним сертифікатом** (без платного Apple Developer ID), виконайте після встановлення в Терміналі:
 
 ```bash
 xattr -cr /Applications/MacScrean.app
@@ -28,6 +28,10 @@ xattr -cr /Applications/MacScrean.app
 
 3. Запустіть **MacScrean** та надайте дозвіл у *Системні параметри → Конфіденційність і безпека → Запис екрана*.
 4. Натисніть `⌃ S` — 7-денний безкоштовний тріал стартує автоматично.
+
+Оновлюєтесь з 1.0.4 чи давнішої: дозвіл на запис екрана треба надати ще один раз (приберіть MacScrean зі списку й додайте знову). Наступні оновлення дозвіл зберігають.
+
+Працює на Apple Silicon та Intel, macOS 14+.
 
 ## Активація ліцензії (250 ₴/міс • 2500 ₴/рік)
 
