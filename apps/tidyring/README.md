@@ -19,7 +19,7 @@
 shasum -a 256 Tidyring-1.2.0.dmg
 ```
 
-Очікуваний хеш (`SHA256SUMS.txt`): `1ba4c011be9fd032f05f4ca50194c47321cd95c7252062c90de0d32b40e05fce`
+Очікуваний хеш (`SHA256SUMS.txt`): `2700244ca2c0625e4eda5d014fdb364bbb3b7a750fa980f9794c9d0d78de6b57`
 
 ## Встановлення на macOS 14+ (Apple Silicon та Intel (Universal Binary), збірка без сертифіката Apple)
 
