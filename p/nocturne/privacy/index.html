@@ -15,12 +15,15 @@
   <main class="wrap" style="padding: 48px 20px; max-width: 820px;">
     <p><a href="../" class="btn btn-sm">← Back to Nocturne</a></p>
     <h1 style="margin-top: 20px;">Privacy Policy — Nocturne Smart Dark Mode</h1>
-    <p style="opacity: 0.75; margin: 8px 0 28px;">Author: Yaroslav Andreichuk · Effective date: 2026-12-15 · Contact: <a href="mailto:yaroslav.andreichuk@gmail.com">yaroslav.andreichuk@gmail.com</a></p>
+    <p style="opacity: 0.75; margin: 8px 0 28px;">Author: Yaroslav Andreichuk · Effective date: 2026-12-29 · Contact: <a href="mailto:yaroslav.andreichuk@gmail.com">yaroslav.andreichuk@gmail.com</a></p>
 
     <section style="display: grid; gap: 20px; line-height: 1.65;">
       <div>
         <h2>1. Zero Browsing Data Collection</h2>
-        <p>Nocturne processes website stylesheets, CSS variables, and colors <strong>100% locally</strong> inside your browser. The extension does not collect, log, sell, or transmit your browsing history, visited URLs, page contents, DOM data, keystrokes, or personal information.</p>
+        <p>Nocturne processes website stylesheets, CSS variables, and colors <strong>100% locally</strong> inside your browser. The extension does not collect, log, sell, or transmit your browsing history, visited URLs, page contents, DOM data, or keystrokes to the developer or to any analytics service.</p>
+        <p>To show a site without a white flash, Nocturne keeps the generated styles of recently visited sites, together with the host names of those sites, in local browser storage on your device. Nothing is saved in incognito windows, old entries are dropped automatically, and you can delete them in the settings (<em>Clear CSS Cache</em>).</p>
+        <p>Some sites load public stylesheets from other servers. Nocturne requests the same stylesheet addresses once more, without cookies, to be able to darken them.</p>
+        <p>Your settings (themes, per-site rules with their host names, schedule, and coordinates if you enter them for the sunrise schedule) are stored on your device. If synchronization is turned on in your browser, the browser vendor copies them between your devices through your browser account. The developer has no access to them.</p>
       </div>
 
       <div>
@@ -34,8 +37,9 @@
       </div>
 
       <div>
-        <h2>3. License Verification</h2>
-        <p>Nocturne is distributed with a one-time lifetime license (250 UAH). Only when you click <em>Activate License</em> (and during periodic background license revalidation), the extension sends your entered license key (or email and password), the product name (<code>Nocturne</code>), and a randomly generated anonymous installation UUID over HTTPS to <code>https://license-api.yaroslav-andreichuk.workers.dev/api/license/verify</code>. No website URLs, browsing history, or page data are ever sent.</p>
+        <h2>3. License Verification &amp; Payment</h2>
+        <p>Nocturne is distributed with a one-time lifetime license (250 UAH). Only when you click <em>Activate License</em> (and during periodic background license revalidation), the extension sends your entered license key (or email and password), the product name (<code>Nocturne</code>), and a randomly generated installation UUID over HTTPS to <code>https://license-api.yaroslav-andreichuk.workers.dev/api/license/verify</code>. No website URLs, browsing history, or page data are ever sent.</p>
+        <p>If you enter an email address before buying a license, it is placed in the comment of the Monobank payment page that you open, so that the key can be sent to you. The extension itself does not send this address anywhere else and does not process payment details.</p>
       </div>
 
       <div>
@@ -45,7 +49,10 @@
 
       <div>
         <h2>5. Політика конфіденційності (UA)</h2>
-        <p>Розширення Nocturne обробляє стилі та кольори вебсторінок <strong>повністю локально</strong> у вашому браузері. Історія переглядів, URL-адреси, вміст сторінок і персональні дані не збираються та не передаються на сторонні сервери. Для активації ліцензії передається лише введений вами ключ (або email/пароль), назва продукту <code>Nocturne</code> та випадковий анонімний ідентифікатор встановлення на HTTPS-сервер ліцензування.</p>
+        <p>Розширення Nocturne обробляє стилі та кольори вебсторінок <strong>повністю локально</strong> у вашому браузері. Історія переглядів, URL-адреси та вміст сторінок не передаються ні розробнику, ні службам аналітики.</p>
+        <p>Щоб сайт відкривався без білого спалаху, Nocturne зберігає у вашому браузері готові стилі нещодавно відвіданих сайтів разом з іменами цих сайтів. В інкогніто нічого не зберігається, старі записи видаляються самі, а очистити їх можна в налаштуваннях («Очистити кеш CSS»). Публічні стилі, які сайт бере з інших серверів, Nocturne запитує ще раз за тими самими адресами без cookies.</p>
+        <p>Налаштування (теми, правила для сайтів, розклад і координати, якщо ви їх ввели) зберігаються на вашому пристрої. Якщо у браузері ввімкнено синхронізацію, їх між вашими пристроями копіює виробник браузера; розробник доступу до них не має.</p>
+        <p>Для активації ліцензії та її періодичної перевірки передаються лише введений вами ключ (або email і пароль), назва продукту <code>Nocturne</code> та випадковий ідентифікатор встановлення — на HTTPS-сервер ліцензування. Email, введений перед купівлею, потрапляє в коментар сторінки оплати Monobank, яку ви відкриваєте, щоб на нього надійшов ключ; платіжних даних розширення не обробляє.</p>
       </div>
     </section>
   </main>
