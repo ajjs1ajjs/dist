@@ -6,20 +6,20 @@
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=macscrean)
-- Пряме посилання на версію `v1.0.3`:
-  `https://github.com/ajjs1ajjs/dist/releases/download/macscrean-v1.0.3/MacScrean-1.0.3.dmg`
+- Пряме посилання на версію `v1.0.4`:
+  `https://github.com/ajjs1ajjs/dist/releases/download/macscrean-v1.0.4/MacScrean-1.0.4.dmg`
 
 ## Перевірка цілісності (SHA-256)
 
 ```bash
-shasum -a 256 MacScrean-1.0.3.dmg
+shasum -a 256 MacScrean-1.0.4.dmg
 ```
 
-Очікуваний хеш (`SHA256SUMS.txt`): `a6b894b08528b8439d51255350ac99c54f4d1e519761f12b978011b5b5f89238`
+Очікуваний хеш (`SHA256SUMS.txt`): `48ddc78d338e43031721790be54250ef06aaa63c4209594d9b3571e336db1551`
 
 ## Встановлення на macOS (збірка без сертифіката Apple)
 
-1. Відкрийте `MacScrean-1.0.3.dmg` і перетягніть **MacScrean.app** у папку **Applications**.
+1. Відкрийте `MacScrean-1.0.4.dmg` і перетягніть **MacScrean.app** у папку **Applications**.
 2. Оскільки збірка підписана **ad-hoc** (без платного сертифіката Apple Developer ID), виконайте один раз у Терміналі:
 
 ```bash
