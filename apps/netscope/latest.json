@@ -1,14 +1,10 @@
 {
-  "version": "2.5.1",
-  "notes": "Ліцензія\nНові сканування (у вікні програми, через API, L2-скан і планувальник Team Server) тепер потребують активної ліцензії. Історія, звіти та експорт доступні без неї.\nУже активована ліцензія працює й без інтернету — до дати завершення.\nПеревищення ліміту запитів чи збій сервера ліцензій більше не вважаються відмовою.\nmacOS: зміна мережі (імені комп'ютера) більше не займає ще одне місце в ліцензії.\nВідмова сканування тепер пояснюється на екрані замість «Нічого не знайдено».",
+  "version": "2.5.2",
+  "notes": "Ліцензія\nmacOS: ключ, активований до 2.5.1, зберігає своє місце в ліцензії, навіть якщо ім'я комп'ютера відтоді змінилося.",
   "pubkey": "/glRZ7Haj1p+DzVlqrFkteJ8TglE4q7g6yjmPV+WhKQ=",
   "portable": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/netscope-v2.5.1/NetScope-v2.5.1-update.zip",
-    "sha256": "12fa960f0360591b3863b076bf239e971d65eef2b0bc1011dfa225ff35d03b9a",
-    "signature": "Et//kzXAHoRrwI9ds9FAvMUOQGYOcQdtAdwo+v+ORcmVH4mUUQtnpii3OajWACG1LK+qiq/vFZ+wXLy2BhgCCA=="
-  },
-  "macos": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/netscope-v2.5.1/NetScope-v2.5.1-macos-arm64.dmg",
-    "sha256": "bca3296fd91e3e82b54f01af1fc982e13563668442e0add6d86728aad4c6023e"
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/netscope-v2.5.2/NetScope-v2.5.2-update.zip",
+    "sha256": "c963b7c5148e309f0d177f72b289f27de95079994340d332dd63e4d852452dfc",
+    "signature": "6nojYPwAT3hJgQNlNERvrPy6E9fkoNojuW3hQpZXjuVWufvemd+HRhWZh9ghgxhPkkKsNPIGmfq+qPe9qY8ZBA=="
   }
 }
