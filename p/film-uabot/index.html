@@ -72,7 +72,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css?v=e187295644">
+  <link rel="stylesheet" href="../../styles.css?v=ca04481137">
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
 </head>
 <body data-page="p-film-uabot">
@@ -312,6 +312,11 @@
       <button class="modal-close" type="button" data-close-modal aria-label="Закрити" data-i18n-attr="aria-label:modal.close">✕</button>
       <h3 id="buyTitle"><span data-i18n="buy.title">Ліцензія</span> · <span id="buyName">—</span></h3>
       <p class="modal-sub" data-i18n="buy.sub">Оформлення підписки за 3 кроки.</p>
+      <div class="buyer-email">
+        <label for="buyerEmail" data-i18n="buy.emailLabel">Email, на який надіслати ключ</label>
+        <input id="buyerEmail" type="email" inputmode="email" autocomplete="email" maxlength="254" required placeholder="name@example.com" aria-describedby="buyerEmailError">
+        <p id="buyerEmailError" role="alert" data-i18n="buy.emailError" hidden>Вкажіть правильний email — на нього прийде ключ.</p>
+      </div>
       <div class="price-pair">
         <a class="price-opt" id="buyMonthLink" href="https://send.monobank.ua/jar/89iqM1LmXv" target="_blank" rel="noopener">
           <b id="buyMonth">—</b><span data-i18n="buy.month">за місяць</span><em data-i18n="buy.payHint">оплатити ↗</em>
@@ -322,7 +327,7 @@
       </div>
       <div class="buy-steps">
         <div class="buy-step"><b data-i18n="buy.step1.t">1 · Встановіть програму</b><p data-i18n="buy.step1.d">Завантажте й встановіть програму. Ліцензія не потрібна для встановлення.</p></div>
-        <div class="buy-step"><b data-i18n="buy.step2.t">2 · Оплата</b><p id="buyStep2Desc" data-i18n="buy.step2.d" data-i18n-name="BCK">Натисніть суму — відкриється банка Monobank. У коментарі вкажіть email і назву програми, наприклад: user@example.com BCK.</p></div>
+        <div class="buy-step"><b data-i18n="buy.step2.t">2 · Оплата</b><p id="buyStep2Desc" data-i18n="buy.step2.d" data-i18n-name="BCK">Вкажіть email і натисніть суму — банка Monobank відкриється з готовою сумою та коментарем. Не змінюйте їх: за ними визначаються програма й термін ліцензії. Якщо коментар порожній, впишіть «BCK» і ваш email.</p></div>
         <div class="buy-step"><b data-i18n="buy.step3.t">3 · Активація</b><p data-i18n="buy.step3.d">Після підтвердження платежу ключ надійде на email автоматично (зазвичай до 5 хвилин). Введіть його в програмі.</p></div>
       </div>
       <div class="modal-actions">
@@ -342,9 +347,9 @@
 
   <div class="toast" id="toast" role="status"></div>
 
-  <script src="../../translations.js?v=e187295644" defer></script>
+  <script src="../../translations.js?v=ca04481137" defer></script>
   <script src="./i18n.js?v=dbac3cbcc1" defer></script>
-  <script src="../../app.js?v=e187295644" defer></script>
+  <script src="../../app.js?v=ca04481137" defer></script>
 
 </body>
 </html>

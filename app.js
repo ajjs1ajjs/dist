@@ -408,6 +408,40 @@
   const fmtNum = (n) => Number(n).toLocaleString('uk-UA').replace(/\u00A0/g, ' ');
   const fmtPrice = (n) => (n ? fmtNum(n) + ' ₴' : '—');
   const MONO_JAR = 'https://send.monobank.ua/jar/89iqM1LmXv';
+  // The licensing server reads the product and email from the payment comment and the term from the amount.
+  const BUYER_EMAIL = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+  function buyerEmail() {
+    const value = ($('#buyerEmail')?.value || '').trim();
+    return BUYER_EMAIL.test(value) ? value : '';
+  }
+  function updatePayLinks() {
+    const { name, once, month, year } = $('#buyModal').dataset;
+    const comment = encodeURIComponent(`${name} ${buyerEmail()}`.trim());
+    const setLink = (link, price) => {
+      if (link) link.href = price ? `${MONO_JAR}?a=${price}&t=${comment}` : MONO_JAR;
+    };
+    setLink($('#buyMonthLink'), once || month);
+    setLink($('#buyYearLink'), year);
+  }
+  function showEmailError(show) {
+    const input = $('#buyerEmail');
+    const error = $('#buyerEmailError');
+    if (error) error.hidden = !show;
+    if (input) input.setAttribute('aria-invalid', String(show));
+  }
+  document.addEventListener('input', (e) => {
+    if (e.target.id !== 'buyerEmail') return;
+    updatePayLinks();
+    if (buyerEmail()) showEmailError(false);
+  });
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('#buyMonthLink, #buyYearLink')) return;
+    updatePayLinks(); // browser autofill does not always fire "input"
+    if (buyerEmail()) return;
+    e.preventDefault();
+    showEmailError(true);
+    $('#buyerEmail')?.focus();
+  });
   document.addEventListener('click', (e) => {
     const b = e.target.closest('[data-buy]');
     if (!b) return;
@@ -436,19 +470,16 @@
       $('#buyMonth').textContent = `${fmtPrice(once)} · ${t('buy.onceSuffix') || 'разово'}`;
       if (monthSpan) monthSpan.textContent = t('buy.once') || 'разовий платіж';
       if (subEl) subEl.textContent = t('buy.subOnce') || 'Оформлення довічної ліцензії за 3 кроки.';
-      if (monthLink) monthLink.href = `${MONO_JAR}?amount=${once}`;
       if (yearLink) yearLink.hidden = true;
     } else {
       $('#buyMonth').textContent = `${fmtPrice(month)} / ${t('buy.moSuffix')}`;
       $('#buyYear').textContent = `${fmtPrice(year)} / ${t('buy.yrSuffix')}`;
       if (monthSpan) monthSpan.textContent = t('buy.month') || 'за місяць';
       if (subEl) subEl.textContent = t('buy.sub') || 'Оформлення підписки за 3 кроки.';
-      if (monthLink) monthLink.href = month ? `${MONO_JAR}?amount=${month}` : MONO_JAR;
-      if (yearLink) {
-        yearLink.hidden = false;
-        yearLink.href = year ? `${MONO_JAR}?amount=${year}` : MONO_JAR;
-      }
+      if (yearLink) yearLink.hidden = false;
     }
+    updatePayLinks();
+    showEmailError(false);
     const mail = $('#buyEmail');
     if (mail) {
       const subj = (currentLang === 'en' ? 'License — ' : 'Ліцензія — ') + name;

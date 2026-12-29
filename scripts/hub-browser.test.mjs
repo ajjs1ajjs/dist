@@ -89,6 +89,8 @@ test('buy modal opens via HTMLDialogElement and filter counts populate without {
     buyMonthLink: { href: '' },
     buyYearLink: { href: '' },
     buyEmail: { href: '' },
+    buyerEmail: { value: 'buyer@example.com', setAttribute: noop, focus: noop },
+    buyerEmailError: { hidden: true },
     resultCount: { textContent: '' },
     productGrid: { querySelectorAll: () => cards, append() {} },
   };
@@ -145,4 +147,19 @@ test('buy modal opens via HTMLDialogElement and filter counts populate without {
   assert.equal(nodes.buyModal.open, true);
   assert.equal(nodes.buyName.textContent, 'BCK');
   assert.equal(nodes.buyMonth.textContent, '2 500 ₴ / міс');
+  const jar = 'https://send.monobank.ua/jar/89iqM1LmXv';
+  const comment = encodeURIComponent('BCK buyer@example.com');
+  assert.equal(nodes.buyMonthLink.href, `${jar}?a=2500&t=${comment}`);
+  assert.equal(nodes.buyYearLink.href, `${jar}?a=28000&t=${comment}`);
+
+  const pay = () => {
+    let prevented = false;
+    const payEvent = { target: { closest: (sel) => sel.includes('#buyMonthLink') ? {} : null }, preventDefault() { prevented = true; } };
+    for (const listener of listeners) listener(payEvent);
+    return prevented;
+  };
+  assert.equal(pay(), false);
+  nodes.buyerEmail.value = 'not-an-email';
+  assert.equal(pay(), true);
+  assert.equal(nodes.buyerEmailError.hidden, false);
 });
