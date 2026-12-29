@@ -280,11 +280,11 @@ Self-hosted Git-платформа — GitLab/Gitea-альтернатива
 <tr>
 <td align="center" width="50%">
 <br>
-<a href="https://t.me/svitloifif_bot"><img src="https://img.shields.io/badge/Світло_ІФ-v1.3.0-F59E0B?style=for-the-badge&logo=telegram&logoColor=white" alt="Світло ІФ"></a>
+<a href="https://t.me/svitloifif_bot"><img src="https://img.shields.io/badge/Світло_ІФ-v2.3.0-F59E0B?style=for-the-badge&logo=telegram&logoColor=white" alt="Світло ІФ"></a>
 <br>
-<sub>Telegram Bot · Node.js 22 · SQLite</sub>
+<sub>Telegram Bot · Cloudflare Workers · D1</sub>
 <br><br>
-Графіки відключень світла в Івано-Франківську (@svitloifif_bot): HD-картки, пошук за адресою та сповіщення
+Графіки відключень світла в Івано-Франківську та області: текстовий графік, інтерактивний мінізастосунок, пошук за адресою та сповіщення
 <br><br>
 <a href="https://t.me/svitloifif_bot">▶️ <b>Відкрити @svitloifif_bot</b></a>
 <br><br>
