@@ -21,6 +21,8 @@ export interface SteamGame {
   popularRank?: number;
   platforms?: SteamPlatform[];
   macSupport?: MacSupport;
+  /** When the collector last asked Steam about Apple Silicon support. */
+  macCheckedAt?: string;
 }
 
 export type PsPlusTier = 'extra';
@@ -87,7 +89,7 @@ export interface DealsData {
 }
 
 export type PlatformTab = 'all' | 'steam' | 'playstation' | 'wishlist';
-export type SteamOsFilter = 'all' | 'windows' | 'mac';
+export type SteamOsFilter = 'all' | 'windows' | 'mac' | 'apple_silicon' | 'linux';
 
 export type FilterType =
   | 'all'
@@ -102,4 +104,4 @@ export type FilterType =
   | 'ps_deals'
   | 'wishlist';
 
-export type SortType = 'default' | 'name-asc' | 'name-desc' | 'price-asc' | 'price-desc' | 'discount-desc';
+export type SortType = 'default' | 'name-asc' | 'name-desc' | 'price-asc' | 'price-desc' | 'discount-desc' | 'rating-desc';

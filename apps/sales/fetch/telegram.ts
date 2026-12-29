@@ -36,57 +36,6 @@ export function isQuietHoursKyiv(now = new Date()): boolean {
   return hour >= 23 || hour < 8;
 }
 
-/** Group items into compact multi-item digest posts, attaching hero photo only when caption <= 1000 chars. */
-export function buildDigestBatches<T>(
-  items: T[],
-  opts: {
-    header: string;
-    footer: string;
-    renderItem: (item: T, index: number) => string;
-    maxChars?: number;
-    maxItems?: number;
-    heroPhotoUrl?: string;
-    replyMarkup?: TelegramReplyMarkup;
-  },
-): TelegramBatch<T>[] {
-  const maxChars = opts.maxChars ?? 3800;
-  const maxItems = opts.maxItems ?? 7;
-  const batches: TelegramBatch<T>[] = [];
-  let batchItems: T[] = [];
-  let body = '';
-
-  const flush = (attachHero: boolean) => {
-    if (!batchItems.length) return;
-    const text = `${opts.header}${body}${opts.footer}`;
-    const hero = attachHero ? normalizeTelegramPhotoUrl(opts.heroPhotoUrl) : undefined;
-    const canAttachHero = Boolean(hero && text.length <= 1000);
-    batches.push({
-      items: batchItems,
-      text,
-      ...(canAttachHero ? { photoUrl: hero } : {}),
-      ...(opts.replyMarkup ? { replyMarkup: opts.replyMarkup } : {}),
-    });
-    batchItems = [];
-    body = '';
-  };
-
-  items.forEach((item, index) => {
-    const rendered = `${opts.renderItem(item, index)}\n\n`;
-    const fits = opts.header.length + body.length + rendered.length + opts.footer.length <= maxChars;
-    if (batchItems.length && (!fits || batchItems.length >= maxItems)) {
-      flush(batches.length === 0);
-    }
-    if (opts.header.length + rendered.length + opts.footer.length > maxChars) {
-      throw new Error('Telegram item exceeds the safe message length');
-    }
-    batchItems.push(item);
-    body += rendered;
-  });
-
-  flush(batches.length === 0);
-  return batches;
-}
-
 /** Group complete rendered items without cutting HTML or dropping entries. */
 export function buildTelegramBatches<T>(
   items: T[],

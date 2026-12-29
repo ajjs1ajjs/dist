@@ -84,7 +84,7 @@ export function detectAppleSiliconSupport(macRequirements?: {
   // Avoid false positives when requirements explicitly say Apple Silicon is NOT supported.
   const negatedRe = /\b(?:not|no|un)\s*(?:yet\s*)?support(?:ed)?\s+(?:on\s+)?apple\s+(?:silicon|m[1-5])\b|\bapple\s+silicon\s+(?:is\s+)?not\s+supported\b|\bintel\s+only\b/i;
   if (negatedRe.test(text)) return 'macos';
-  const appleSiliconRe = /\b(?:apple\s+silicon|apple\s+m[1-5]\b|m[1-5]\s+(?:pro|max|ultra|chip|processor|or\s+later|and\s+later|series|mac)|arm64\b|universal\s+binary)\b/i;
+  const appleSiliconRe = /\b(?:apple\s+silicon|apple\s+m[1-5]\b|m[1-5]\s+(?:pro|max|ultra|chip|processor|or\s+later|and\s+later|series|mac)|requires\s+an\s+apple\s+processor|arm64\b|universal\s+binary)\b/i;
   return appleSiliconRe.test(text) ? 'apple_silicon' : 'macos';
 }
 
@@ -100,6 +100,27 @@ function resolvePlatforms(
     return out;
   }
   return existing && existing.length > 0 ? existing : undefined;
+}
+
+const MAC_RECHECK_MS = 30 * 24 * 60 * 60 * 1000;
+
+/**
+ * Carry over what earlier runs learned about Mac games and return the ones to
+ * ask Steam about now: never checked first, then the longest unchecked. The
+ * per-run cap would otherwise leave everything past it unchecked forever.
+ */
+export function planMacChecks(games: SteamGame[], previous: SteamGame[], now: Date, maxChecks: number): SteamGame[] {
+  const known = new Map(previous.map((game) => [game.id, game]));
+  const due: { game: SteamGame; checkedAt: number }[] = [];
+  for (const game of games) {
+    if (!game.platforms?.includes('mac') || !/^\d+$/.test(game.id)) continue;
+    const before = known.get(game.id);
+    game.macSupport = before?.macSupport ?? game.macSupport ?? 'macos';
+    if (before?.macCheckedAt) game.macCheckedAt = before.macCheckedAt;
+    const checkedAt = Date.parse(before?.macCheckedAt ?? '') || 0;
+    if (now.getTime() - checkedAt >= MAC_RECHECK_MS) due.push({ game, checkedAt });
+  }
+  return due.sort((a, b) => a.checkedAt - b.checkedAt).slice(0, maxChecks).map((entry) => entry.game);
 }
 
 export interface SteamQualityOptions {

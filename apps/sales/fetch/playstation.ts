@@ -281,7 +281,7 @@ function extractRssPostGames(
       .replace(/^Close\s+Download (?:the|this) image\s*/i, '')
       .trim();
 
-    const titleMatch = /^(.{2,140}?)\s*\|\s*(PS5(?:\s*,\s*PS[45]|,\s*PSVR2)?|PS4\s*,\s*PS5)\s*$/i.exec(
+    const titleMatch = /^(.{2,140}?)\s*\|\s*((?:PS5|PS4|PS\s?VR2)(?:\s*,\s*(?:PS5|PS4|PS\s?VR2))*)\s*$/i.exec(
       cleanedCandidate,
     );
     if (!titleMatch) continue;
