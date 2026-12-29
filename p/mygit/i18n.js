@@ -3,7 +3,7 @@ window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-mygit.title": "MyGit — Self-hosted Git-платформа — альтернатива GitLab і Gitea на Go",
-    "meta.p-mygit.desc": "MyGit — self-hosted Git-платформа для команд, які хочуть тримати код і CI на власному залізі. Git smart HTTP працює через стандартний протокол: clone, push і pull з логіном, паролем або Personal Access Token. Репозиторії — це звичайні bare-репо на диску, тож доступ і бекапи лишаються прозорими. У…",
+    "meta.p-mygit.desc": "MyGit — self-hosted Git-платформа для команд, які хочуть тримати код і CI на власному залізі.",
     "p.name": "MyGit",
     "p.cat": "Debian/Ubuntu · multiarch",
     "p.badgeLine": "DIST ecosystem · Debian/Ubuntu · multiarch",
@@ -46,7 +46,7 @@ Object.assign(window.SITE_I18N, {
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-mygit.title": "MyGit — Self-hosted Git platform — a GitLab and Gitea alternative in Go",
-    "meta.p-mygit.desc": "MyGit is a self-hosted Git platform for teams that want their code and CI on their own hardware. Git smart HTTP speaks the standard protocol: clone, push and pull with a login and password or a Personal Access Token. Repositories are plain bare repos on disk, so access and backups stay transparent.…",
+    "meta.p-mygit.desc": "MyGit is a self-hosted Git platform for teams that want their code and CI on their own hardware.",
     "p.name": "MyGit",
     "p.cat": "Debian/Ubuntu · multiarch",
     "p.badgeLine": "DIST ecosystem · Debian/Ubuntu · multiarch",

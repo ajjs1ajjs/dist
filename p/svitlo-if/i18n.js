@@ -3,7 +3,7 @@ window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-svitlo-if.title": "Світло ІФ — Telegram-бот графіків відключень світла в Івано-Франківську та області",
-    "meta.p-svitlo-if.desc": "Світло ІФ (@svitloifif_bot) показує графіки погодинних відключень електроенергії в Івано-Франківську та області за даними АТ «Прикарпаттяобленерго». Оберіть одну з 12 черг або знайдіть свою за адресою. Графіки на сьогодні й завтра доступні текстом у чаті та в інтерактивному мінізастосунку Telegram.…",
+    "meta.p-svitlo-if.desc": "Світло ІФ (@svitloifif_bot) показує графіки погодинних відключень електроенергії в Івано-Франківську та області за даними АТ «Прикарпаттяобленерго».",
     "p.name": "Світло ІФ",
     "p.cat": "Telegram · Workers",
     "p.badgeLine": "DIST ecosystem · Telegram · Workers",
@@ -42,7 +42,7 @@ Object.assign(window.SITE_I18N, {
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-svitlo-if.title": "Svitlo IF — Telegram bot for power outage schedules in Ivano-Frankivsk and the surrounding region",
-    "meta.p-svitlo-if.desc": "Svitlo IF (@svitloifif_bot) shows planned power outage schedules in Ivano-Frankivsk and the surrounding region using data from Prykarpattiaoblenergo. Choose one of 12 outage groups or find yours by address. Today's and tomorrow's schedules are available as text in chat and in an interactive…",
+    "meta.p-svitlo-if.desc": "Svitlo IF (@svitloifif_bot) shows planned power outage schedules in Ivano-Frankivsk and the surrounding region using data from Prykarpattiaoblenergo.",
     "p.name": "Svitlo IF",
     "p.cat": "Telegram · Workers",
     "p.badgeLine": "DIST ecosystem · Telegram · Workers",

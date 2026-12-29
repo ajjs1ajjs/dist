@@ -3,7 +3,7 @@ window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-codex-switch.title": "Codex Switch — Нативний перемикач акаунтів Codex Desktop для Windows і macOS",
-    "meta.p-codex-switch.desc": "Codex Switch — десктопна утиліта для перемикання особистих, робочих і клієнтських акаунтів у Codex Desktop без команд у терміналі чи редагування auth.json. Програма додає акаунти через браузер, стежить за 5-годинними та тижневими лімітами й підтверджує кожне перемикання. Форк v0.1.28 отримав нову…",
+    "meta.p-codex-switch.desc": "Codex Switch — десктопна утиліта для перемикання особистих, робочих і клієнтських акаунтів у Codex Desktop без команд у терміналі чи редагування auth.json.",
     "p.name": "Codex Switch",
     "p.cat": "Windows · macOS",
     "p.badgeLine": "DIST ecosystem · Windows · macOS",
@@ -43,7 +43,7 @@ Object.assign(window.SITE_I18N, {
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-codex-switch.title": "Codex Switch — Native Codex Desktop account switcher for Windows and macOS",
-    "meta.p-codex-switch.desc": "Codex Switch is a native desktop utility for switching personal, work, and client accounts in Codex Desktop without Terminal commands or manual auth.json edits. Add accounts through browser sign-in, track 5-hour and weekly limits, and switch with confirmation. Fork v0.1.28 introduces a custom icon…",
+    "meta.p-codex-switch.desc": "Codex Switch is a native desktop utility for switching personal, work, and client accounts in Codex Desktop without Terminal commands or manual auth.json…",
     "p.name": "Codex Switch",
     "p.cat": "Windows · macOS",
     "p.badgeLine": "DIST ecosystem · Windows · macOS",

@@ -162,4 +162,9 @@ test('buy modal opens via HTMLDialogElement and filter counts populate without {
   nodes.buyerEmail.value = 'not-an-email';
   assert.equal(pay(), true);
   assert.equal(nodes.buyerEmailError.hidden, false);
+
+  const onceBtn = { dataset: { name: 'CustomApp', once: '490' } };
+  const onceEvent = { target: { closest: (sel) => sel === '[data-buy]' ? onceBtn : null }, preventDefault: noop };
+  for (const listener of listeners) listener(onceEvent);
+  assert.match(decodeURIComponent(nodes.buyEmail.href), /490 грн разово/);
 });

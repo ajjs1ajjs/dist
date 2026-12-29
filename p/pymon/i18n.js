@@ -3,7 +3,7 @@ window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-pymon.title": "PyMon NOC — Моніторинг інфраструктури та NOC-дашборд — легка платформа для Ubuntu",
-    "meta.p-pymon.desc": "PyMon NOC — легка платформа моніторингу інфраструктури для Ubuntu з панеллю у стилі Grafana. Сервери збираються через node_exporter (CPU, RAM, диски, мережа), а сервіси — зовнішніми перевірками HTTP, TCP, Ping і SSL. Метрики надходять у реальному часі через WebSocket, історія лежить у SQLite, а…",
+    "meta.p-pymon.desc": "PyMon NOC — легка платформа моніторингу інфраструктури для Ubuntu з панеллю у стилі Grafana.",
     "p.name": "PyMon NOC",
     "p.cat": "Ubuntu · amd64/arm64",
     "p.badgeLine": "DIST ecosystem · Ubuntu · amd64/arm64",
@@ -46,7 +46,7 @@ Object.assign(window.SITE_I18N, {
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-pymon.title": "PyMon NOC — Infrastructure monitoring and NOC dashboard — a lightweight platform for Ubuntu",
-    "meta.p-pymon.desc": "PyMon NOC is a lightweight infrastructure monitoring platform for Ubuntu with a Grafana-style dashboard. Servers are scraped through node_exporter (CPU, RAM, disks, network) and services are checked externally over HTTP, TCP, Ping and SSL. Metrics stream in real time over WebSocket, history lives…",
+    "meta.p-pymon.desc": "PyMon NOC is a lightweight infrastructure monitoring platform for Ubuntu with a Grafana-style dashboard.",
     "p.name": "PyMon NOC",
     "p.cat": "Ubuntu · amd64/arm64",
     "p.badgeLine": "DIST ecosystem · Ubuntu · amd64/arm64",

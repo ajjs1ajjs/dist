@@ -3,7 +3,7 @@ window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-tidyring.title": "Tidyring — Очищення Mac: кеші, великі файли, програми й автозавантаження",
-    "meta.p-tidyring.desc": "Tidyring — нативна програма для macOS (SwiftUI), яка показує, що саме займає місце, і прибирає лише те, що ви підтвердили. Кеші й журнали, кеші інструментів розробки, файли понад 100 МБ та програми разом із їхніми даними в Бібліотеці. А ще керує тим, що стартує разом із macOS, і оновлюється сама.…",
+    "meta.p-tidyring.desc": "Tidyring — нативна програма для macOS (SwiftUI), яка показує, що саме займає місце, і прибирає лише те, що ви підтвердили.",
     "p.name": "Tidyring",
     "p.cat": "macOS · Apple Silicon",
     "p.badgeLine": "DIST ecosystem · macOS · Apple Silicon",
@@ -48,7 +48,7 @@ Object.assign(window.SITE_I18N, {
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-tidyring.title": "Tidyring — Mac cleanup: caches, large files, app removal and startup items",
-    "meta.p-tidyring.desc": "Tidyring is a native macOS app (SwiftUI) that shows what takes up space and removes only what you confirm: caches and logs, developer tool caches, files over 100 MB, and apps together with their Library data. It also manages what starts with macOS, and it updates itself. Removed items go to the…",
+    "meta.p-tidyring.desc": "Tidyring is a native macOS app (SwiftUI) that shows what takes up space and removes only what you confirm: caches and logs, developer tool caches, files…",
     "p.name": "Tidyring",
     "p.cat": "macOS · Apple Silicon",
     "p.badgeLine": "DIST ecosystem · macOS · Apple Silicon",

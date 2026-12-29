@@ -3,7 +3,7 @@ window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-macscrean.title": "MacScrean — Швидкі скріншоти для macOS у 2 клавіші (⌃ S)",
-    "meta.p-macscrean.desc": "MacScrean — легка нативна програма для скріншотів на macOS (SwiftUI + AppKit + ScreenCaptureKit) із керуванням двома клавішами: Control + S відкриває єдиний заморожений оверлей для кількох Retina-моніторів, де можна клікнути по вікну, виділити область або натиснути 2×/Enter для всього екрана.…",
+    "meta.p-macscrean.desc": "MacScrean — легка нативна програма для скріншотів на macOS (SwiftUI + AppKit + ScreenCaptureKit) із керуванням двома клавішами: Control + S відкриває єдиний…",
     "p.name": "MacScrean",
     "p.cat": "macOS · Apple Silicon",
     "p.badgeLine": "DIST ecosystem · macOS · Apple Silicon",
@@ -46,7 +46,7 @@ Object.assign(window.SITE_I18N, {
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-macscrean.title": "MacScrean — Fast 2-key screenshot utility for macOS (⌃ S)",
-    "meta.p-macscrean.desc": "MacScrean is a lightweight native macOS screenshot app (SwiftUI + AppKit + ScreenCaptureKit) controlled by two keys: press Control + S to open a frozen multi-monitor Retina overlay where you can click a window, drag a region, or double-click/Enter for full screen. Includes a pixel loupe with HEX…",
+    "meta.p-macscrean.desc": "MacScrean is a lightweight native macOS screenshot app (SwiftUI + AppKit + ScreenCaptureKit) controlled by two keys: press Control + S to open a frozen…",
     "p.name": "MacScrean",
     "p.cat": "macOS · Apple Silicon",
     "p.badgeLine": "DIST ecosystem · macOS · Apple Silicon",

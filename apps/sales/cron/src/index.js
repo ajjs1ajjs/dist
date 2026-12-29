@@ -9,6 +9,9 @@
 // ajjs1ajjs/dist, permissions = Actions: Read and write. Більше нічого.
 export default {
   async scheduled(event, env, ctx) {
+    if (!env.GITHUB_TOKEN) {
+      throw new Error('GITHUB_TOKEN secret is not configured');
+    }
     const res = await fetch(
       'https://api.github.com/repos/ajjs1ajjs/dist/actions/workflows/sales-scheduler.yml/dispatches',
       {

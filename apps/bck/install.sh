@@ -208,7 +208,7 @@ ensure_rust() {
     fi
     test -s "$TMPDIR/rustup.sh"
     # Verify rustup.sh is a shell script (starts with #!) and looks like rustup, not an error page
-    head -n1 "$TMPDIR/rustup.sh" | grep -q "^#!" || fail "rustup.sh download integrity check failed"
+    grep -q "^#!" < <(head -n1 "$TMPDIR/rustup.sh") || fail "rustup.sh download integrity check failed"
     grep -q "rustup-init" "$TMPDIR/rustup.sh" || fail "rustup.sh content check failed"
     if [ -n "${BCK_RUSTUP_SHA256:-}" ]; then
         printf '%s  %s\n' "$BCK_RUSTUP_SHA256" "$TMPDIR/rustup.sh" | sha256sum -c - || fail "rustup.sh SHA256 mismatch (BCK_RUSTUP_SHA256)"
@@ -482,7 +482,7 @@ if [ "$MODE" = "source" ]; then
         log "Building web UI..."
         (cd web-ui && npm ci --silent && npm run build)
         mkdir -p "$TMPDIR/web-ui"
-        cp -r web-ui/dist "$TMPDIR/web-ui/"
+        cp -R web-ui/dist "$TMPDIR/web-ui/"
     elif [ -d web-ui ]; then
         warn "npm not found — skipping web UI build. Install Node.js (nodejs + npm) for the web console."
     fi
@@ -605,9 +605,7 @@ if [ -L "$BCK_HOME/current" ]; then
     else
         fail "Current release points outside the managed releases directory: $CURRENT_RELATIVE"
     fi
-    CURRENT_TARGET="$BCK_HOME/$CURRENT_RELATIVE"
 else
-    CURRENT_TARGET=""
     if [ -d "$BCK_HOME/bin" ] || [ -d "$BCK_HOME/web-ui" ]; then
         LEGACY_ID="legacy-$(date -u +%Y%m%dT%H%M%SZ)-$$"
         LEGACY_STAGE="$(mktemp -d "$BCK_HOME/releases/.stage-${LEGACY_ID}.XXXXXX")"
@@ -625,7 +623,6 @@ else
         chmod 0755 "$BCK_HOME/releases/$LEGACY_ID" "$BCK_HOME/releases/$LEGACY_ID/bin"
         ln -s "releases/$LEGACY_ID" "$BCK_HOME/.current-legacy.$$"
         mv -Tf "$BCK_HOME/.current-legacy.$$" "$BCK_HOME/current"
-        CURRENT_TARGET="$BCK_HOME/releases/$LEGACY_ID"
     fi
 fi
 
@@ -1086,7 +1083,6 @@ activate_release() {
     local link_tmp="$BCK_HOME/.current-new.$$"
     ln -s "releases/$RELEASE_ID" "$link_tmp"
     mv -Tf "$link_tmp" "$BCK_HOME/current"
-    CURRENT_TARGET="$RELEASE_DIR"
 }
 
 configure_health_settings() {

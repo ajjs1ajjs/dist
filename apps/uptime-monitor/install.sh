@@ -3,9 +3,9 @@
 # The SAME command installs on first run and safely UPDATES on subsequent runs:
 #   - keeps config, database, users and admin password
 #   - replaces only the binary and restarts the service
-# Usage: curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-monitor/install.sh | sudo bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-monitor/install.sh | sudo bash
 
-set -e
+set -eo pipefail
 
 INSTALL_DIR="/opt/uptime-monitor"
 CONFIG_DIR="/etc/uptime-monitor"
@@ -116,7 +116,7 @@ else
         *)              TAG="${TAG_PREFIX}${UM_VERSION}" ;;
     esac
 fi
-printf '%s\n' "$TAG" | grep -Eq "^${TAG_PREFIX}[0-9]+\\.[0-9]+\\.[0-9]+$" || { echo "ERROR: invalid stable release tag '$TAG'"; exit 1; }
+grep -Eq "^${TAG_PREFIX}[0-9]+\\.[0-9]+\\.[0-9]+$" <<< "$TAG" || { echo "ERROR: invalid stable release tag '$TAG'"; exit 1; }
 BASE_URL="https://github.com/${DIST_REPO}/releases/download/${TAG}"
 DOWNLOAD_URL="${BASE_URL}/${BINARY_NAME}"
 CHECKSUMS_URL="${BASE_URL}/checksums.txt"
@@ -140,7 +140,7 @@ fi
 # do NOT fall back to installing unverified. UPTIME_MONITOR_SKIP_CHECKSUM=1 is
 # an explicit, documented opt-out for air-gapped/legacy scenarios only.
 echo "Verifying checksum..."
-if [ "$UPTIME_MONITOR_SKIP_CHECKSUM" = "1" ]; then
+if [ "${UPTIME_MONITOR_SKIP_CHECKSUM:-0}" = "1" ]; then
     echo "WARNING: checksum verification explicitly skipped (UPTIME_MONITOR_SKIP_CHECKSUM=1). Installing unverified binary."
 else
     # CHECKSUMS_URL already resolved above (dist release for $TAG).
@@ -469,7 +469,7 @@ else
         sudo -u uptime UPTIME_MONITOR_ADMIN_PASSWORD="$ADMIN_PW" DB_PATH="$DATA_DIR/sites.db" \
             "$INSTALL_DIR/uptime-monitor" reset-admin --config "$CONFIG_FILE"
         # Optional on-disk copy for headless/scripted installs (opt-in).
-        if [ -n "$UPTIME_MONITOR_WRITE_PASSWORD_FILE" ]; then
+        if [ -n "${UPTIME_MONITOR_WRITE_PASSWORD_FILE:-}" ]; then
             echo "$ADMIN_PW" > "$DATA_DIR/admin_password.txt"
             chown uptime:uptime "$DATA_DIR/admin_password.txt"
             chmod 600 "$DATA_DIR/admin_password.txt"
@@ -504,7 +504,7 @@ if [ -f "$CONFIG_FILE" ]; then
 fi
 
 UM_NATIVE_HEALTHCHECK=0
-if "$INSTALL_DIR/uptime-monitor" --help 2>/dev/null | grep -q 'uptime-monitor healthcheck'; then
+if grep -q 'uptime-monitor healthcheck' < <("$INSTALL_DIR/uptime-monitor" --help 2>/dev/null); then
     UM_NATIVE_HEALTHCHECK=1
 fi
 
@@ -556,7 +556,7 @@ if [ "$HEALTHY" != "1" ]; then
         echo "--- last log lines ---"
         journalctl -u $SERVICE_NAME -n 30 --no-pager 2>&1 || true
         echo ""
-        if journalctl -u $SERVICE_NAME -n 30 --no-pager 2>/dev/null | grep -q 'ЛІЦЕНЗІЯ'; then
+        if grep -q 'ЛІЦЕНЗІЯ' < <(journalctl -u $SERVICE_NAME -n 30 --no-pager 2>/dev/null); then
             echo "Причина схожа на ліцензію (див. [ЛІЦЕНЗІЯ] вище). Активуйте та повторіть:"
             echo "  sudo uptime-monitor license activate <key>"
             echo "  sudo systemctl restart $SERVICE_NAME"
@@ -609,7 +609,7 @@ if [ "$ADMIN_SET" = "1" ]; then
     echo "===================================="
     echo "При вході система попросить змінити пароль."
     echo "Пароль більше не зберігається на диску — запишіть його."
-    if [ -n "$UPTIME_MONITOR_WRITE_PASSWORD_FILE" ]; then
+    if [ -n "${UPTIME_MONITOR_WRITE_PASSWORD_FILE:-}" ]; then
         echo "Копія пароля: $DATA_DIR/admin_password.txt (видаліть після входу)"
     fi
 else

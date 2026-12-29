@@ -485,8 +485,8 @@
       const subj = (currentLang === 'en' ? 'License — ' : 'Ліцензія — ') + name;
       const body = once
         ? (currentLang === 'en'
-            ? `Hello! I want to buy a lifetime license for ${name} (250 UAH).\n`
-            : `Вітаю! Хочу придбати довічну ліцензію на ${name} (250 грн разово).\n`)
+            ? `Hello! I want to buy a lifetime license for ${name} (${fmtNum(once)} UAH).\n`
+            : `Вітаю! Хочу придбати довічну ліцензію на ${name} (${fmtNum(once)} грн разово).\n`)
         : (currentLang === 'en'
             ? `Hello! I want to buy a license for ${name}.\nPlan: monthly/yearly.\n`
             : `Вітаю! Хочу придбати ліцензію на ${name}.\nПлан: місяць / рік.\n`);
@@ -505,16 +505,20 @@
       prev = document.createElement('button');
       prev.type = 'button';
       prev.className = 'shot-nav shot-nav--prev';
-      prev.setAttribute('aria-label', currentLang === 'en' ? 'Previous screenshot' : 'Попередній знімок');
+      prev.dataset.i18nAttr = 'aria-label:modal.prevShot';
+      prev.setAttribute('aria-label', t('modal.prevShot') || (currentLang === 'en' ? 'Previous screenshot' : 'Попередній знімок'));
       prev.textContent = '‹';
       next = document.createElement('button');
       next.type = 'button';
       next.className = 'shot-nav shot-nav--next';
-      next.setAttribute('aria-label', currentLang === 'en' ? 'Next screenshot' : 'Наступний знімок');
+      next.dataset.i18nAttr = 'aria-label:modal.nextShot';
+      next.setAttribute('aria-label', t('modal.nextShot') || (currentLang === 'en' ? 'Next screenshot' : 'Наступний знімок'));
       next.textContent = '›';
       modalCard.append(prev, next);
     }
     if (prev && next) {
+      prev.setAttribute('aria-label', t('modal.prevShot') || (currentLang === 'en' ? 'Previous screenshot' : 'Попередній знімок'));
+      next.setAttribute('aria-label', t('modal.nextShot') || (currentLang === 'en' ? 'Next screenshot' : 'Наступний знімок'));
       prev.hidden = total <= 1;
       next.hidden = total <= 1;
     }
@@ -596,9 +600,10 @@
     u.searchParams.set('utm_medium', kind);
     if (currentLang === 'en') u.searchParams.set('lang', 'en');
     const url = u.toString();
+    const count = cards.length || 27;
     const text = currentLang === 'en'
-      ? 'DIST Ecosystem · 25 projects, cases, services'
-      : 'DIST Ecosystem · 25 проєктів, кейси, послуги';
+      ? `DIST Ecosystem · ${count} projects, cases, services`
+      : `DIST Ecosystem · ${count} проєктів, кейси, послуги`;
     if (kind === 'copy') {
       try { await navigator.clipboard.writeText(url); toast(t('toast.linkCopied')); } catch { toast(url); }
       return;

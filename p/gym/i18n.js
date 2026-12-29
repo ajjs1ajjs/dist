@@ -3,7 +3,7 @@ window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-gym.title": "Gym Tracker — Офлайн-first трекер тренувань і прогресу тіла (PWA)",
-    "meta.p-gym.desc": "Gym Tracker — приватний PWA-застосунок для тренувань у залі: ваги, підходи, таймер відпочинку та заміри тіла. 19 вправ зібрані в 4 блоки — сила, інтенсивний фінішер, кор і кардіо. Дані зберігаються локально в браузері та нікуди не надсилаються, а застосунок працює офлайн і встановлюється на телефон…",
+    "meta.p-gym.desc": "Gym Tracker — приватний PWA-застосунок для тренувань у залі: ваги, підходи, таймер відпочинку та заміри тіла.",
     "p.name": "Gym Tracker",
     "p.cat": "Web · PWA · офлайн",
     "p.badgeLine": "DIST ecosystem · Web · PWA · офлайн",
@@ -45,7 +45,7 @@ Object.assign(window.SITE_I18N, {
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-gym.title": "Gym Tracker — Offline-first workout and body progress tracker (PWA)",
-    "meta.p-gym.desc": "Gym Tracker is a private PWA for gym workouts: weights, sets, a rest timer and body measurements. Its 19 exercises are grouped into four blocks — strength, an intense finisher, core and cardio. Everything is stored locally in the browser and never sent anywhere, while the app works offline and…",
+    "meta.p-gym.desc": "Gym Tracker is a private PWA for gym workouts: weights, sets, a rest timer and body measurements.",
     "p.name": "Gym Tracker",
     "p.cat": "Web · PWA · offline",
     "p.badgeLine": "DIST ecosystem · Web · PWA · offline",

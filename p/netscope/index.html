@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:; font-src https://fonts.gstatic.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
   <meta name="color-scheme" content="dark">
   <title>NetScope Enterprise — Карта топології корпоративної мережі — офлайн, без встановлення · DIST</title>
-  <meta name="description" content="NetScope Enterprise — портативний десктоп-застосунок для Windows, який картографує корпоративну інфраструктуру: кілька доменів Active Directory, VPN-тунелі, сайти, підмережі, контролери домену та сервери. Уся програма — нативний автономний exe: Chromium WebEngine, Vis-Network, Tailwind та іконки…">
+  <meta name="description" content="NetScope Enterprise — портативний десктоп-застосунок для Windows, який картографує корпоративну інфраструктуру: кілька доменів Active Directory, VPN-тунелі…">
   <meta name="theme-color" content="#0c0c0e">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:title" content="NetScope Enterprise — Карта топології корпоративної мережі — офлайн, без встановлення">
-  <meta property="og:description" content="NetScope Enterprise — портативний десктоп-застосунок для Windows, який картографує корпоративну інфраструктуру: кілька доменів Active Directory, VPN-тунелі, сайти, підмережі, контролери домену та сервери. Уся програма — нативний автономний exe…">
+  <meta property="og:description" content="NetScope Enterprise — портативний десктоп-застосунок для Windows, який картографує корпоративну інфраструктуру: кілька доменів Active Directory, VPN-тунелі…">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://andreichuk.dev/p/netscope/">
   <meta property="og:image" content="https://andreichuk.dev/og/netscope.png">
@@ -19,7 +20,7 @@
   <meta property="og:image:alt" content="NetScope Enterprise — Карта топології корпоративної мережі — офлайн, без встановлення">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="NetScope Enterprise — Карта топології корпоративної мережі — офлайн, без встановлення">
-  <meta name="twitter:description" content="NetScope Enterprise — портативний десктоп-застосунок для Windows, який картографує корпоративну інфраструктуру: кілька доменів Active Directory, VPN-тунелі, сайти, підмережі, контролери домену та…">
+  <meta name="twitter:description" content="NetScope Enterprise — портативний десктоп-застосунок для Windows, який картографує корпоративну інфраструктуру: кілька доменів Active Directory, VPN-тунелі…">
   <meta name="twitter:image" content="https://andreichuk.dev/og/netscope.png">
   <meta name="twitter:image:alt" content="NetScope Enterprise — Карта топології корпоративної мережі — офлайн, без встановлення">
   <link rel="canonical" href="https://andreichuk.dev/p/netscope/">
@@ -72,7 +73,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css?v=f25ab9456a">
+  <link rel="stylesheet" href="../../styles.css?v=7616b8a11e">
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
 </head>
 <body data-page="p-netscope">
@@ -293,7 +294,8 @@
           <p data-i18n="pd.cta.desc">Вкажіть email, оберіть тариф і оплатіть через Monobank — ключ надійде на email автоматично.</p>
         </div>
         <div class="prod-cta-btns">
-          <a class="btn btn-primary" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="pd.cta.contact">Обговорити задачу</a>
+          <button class="btn btn-primary" type="button" data-buy data-name="NetScope Enterprise" data-month="500" data-year="5000" data-i18n="prod.buy">Купити ліцензію</button>
+          <a class="btn" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="pd.cta.contact">Обговорити задачу</a>
           <a class="btn" href="../../#products" data-i18n="pd.cta.products">Усі продукти</a>
         </div>
       </div>
@@ -355,9 +357,9 @@
 
   <div class="toast" id="toast" role="status"></div>
 
-<script src="../../translations.js?v=f25ab9456a" defer></script>
-  <script src="./i18n.js?v=e9871f692f" defer></script>
-  <script src="../../app.js?v=f25ab9456a" defer></script>
+<script src="../../translations.js?v=7616b8a11e" defer></script>
+  <script src="./i18n.js?v=bb87bf40b7" defer></script>
+  <script src="../../app.js?v=7616b8a11e" defer></script>
 
 </body>
 </html>

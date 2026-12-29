@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:; font-src https://fonts.gstatic.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
   <meta name="color-scheme" content="dark">
   <title>Tidyring — Очищення Mac: кеші, великі файли, програми й автозавантаження · DIST</title>
-  <meta name="description" content="Tidyring — нативна програма для macOS (SwiftUI), яка показує, що саме займає місце, і прибирає лише те, що ви підтвердили. Кеші й журнали, кеші інструментів розробки, файли понад 100 МБ та програми разом із їхніми даними в Бібліотеці. А ще керує тим, що стартує разом із macOS, і оновлюється сама.…">
+  <meta name="description" content="Tidyring — нативна програма для macOS (SwiftUI), яка показує, що саме займає місце, і прибирає лише те, що ви підтвердили.">
   <meta name="theme-color" content="#0c0c0e">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:title" content="Tidyring — Очищення Mac: кеші, великі файли, програми й автозавантаження">
-  <meta property="og:description" content="Tidyring — нативна програма для macOS (SwiftUI), яка показує, що саме займає місце, і прибирає лише те, що ви підтвердили. Кеші й журнали, кеші інструментів розробки, файли понад 100 МБ та програми разом із їхніми даними в Бібліотеці. А ще керує…">
+  <meta property="og:description" content="Tidyring — нативна програма для macOS (SwiftUI), яка показує, що саме займає місце, і прибирає лише те, що ви підтвердили.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://andreichuk.dev/p/tidyring/">
   <meta property="og:image" content="https://andreichuk.dev/og/tidyring.png">
@@ -19,7 +20,7 @@
   <meta property="og:image:alt" content="Tidyring — Очищення Mac: кеші, великі файли, програми й автозавантаження">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Tidyring — Очищення Mac: кеші, великі файли, програми й автозавантаження">
-  <meta name="twitter:description" content="Tidyring — нативна програма для macOS (SwiftUI), яка показує, що саме займає місце, і прибирає лише те, що ви підтвердили. Кеші й журнали, кеші інструментів розробки, файли понад 100 МБ та програми…">
+  <meta name="twitter:description" content="Tidyring — нативна програма для macOS (SwiftUI), яка показує, що саме займає місце, і прибирає лише те, що ви підтвердили.">
   <meta name="twitter:image" content="https://andreichuk.dev/og/tidyring.png">
   <meta name="twitter:image:alt" content="Tidyring — Очищення Mac: кеші, великі файли, програми й автозавантаження">
   <link rel="canonical" href="https://andreichuk.dev/p/tidyring/">
@@ -31,8 +32,8 @@
     "name": "Tidyring",
     "description": "Tidyring — нативна програма для macOS (SwiftUI), яка показує, що саме займає місце, і прибирає лише те, що ви підтвердили. Кеші й журнали, кеші інструментів розробки, файли понад 100 МБ та програми разом із їхніми даними в Бібліотеці. А ще керує тим, що стартує разом із macOS, і оновлюється сама.",
     "inLanguage": "uk",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Linux",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "macOS",
     "url": "https://andreichuk.dev/p/tidyring/",
     "image": "https://andreichuk.dev/og/tidyring.png",
     "softwareVersion": "1.1.3",
@@ -72,7 +73,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css?v=f25ab9456a">
+  <link rel="stylesheet" href="../../styles.css?v=7616b8a11e">
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
 </head>
 <body data-page="p-tidyring">
@@ -130,15 +131,16 @@
           <span class="license-note" data-i18n="prod.license">За ключем</span>
         </div>
         <div class="card-actions">
-          <div class="cmd"><code>xattr -cr /Applications/Tidyring.app</code><a class="copybtn" data-latest-href="tidyring-v" data-i18n="prod.download" href="https://github.com/ajjs1ajjs/dist/releases/download/tidyring-v1.1.3/Tidyring-1.1.3.dmg">завантажити</a></div>
+          <div class="cmd"><code data-latest-code="tidyring-v">Tidyring-1.1.3.dmg</code><a class="copybtn" data-latest-href="tidyring-v" data-i18n="prod.download" href="https://github.com/ajjs1ajjs/dist/releases/download/tidyring-v1.1.3/Tidyring-1.1.3.dmg">завантажити</a></div>
+          <div class="cmd"><code>xattr -cr /Applications/Tidyring.app</code><button type="button" data-copy="xattr -cr /Applications/Tidyring.app" data-i18n="prod.copyCmd">копіювати команду</button></div>
           <div class="links"><a href="https://github.com/ajjs1ajjs/dist/releases?q=tidyring" target="_blank" rel="noopener" data-i18n="prod.releases">релізи ↗</a><span class="mono">DMG · ad-hoc · SHA-256</span></div>
         </div>
       </div>
       <div class="prod-hero-shot">
         <div class="frame">
           <span class="frame-bar"><i></i><i></i><i></i><em data-i18n="p.tidyring.shots.0.cap">Tidyring — очищення кешів і журналів</em></span>
-          <button class="prod-shot-btn" type="button" data-shot="../../shots/tidyring.png" data-shot-alt="Tidyring — очищення кешів і журналів" aria-label="Tidyring — очищення кешів і журналів" data-i18n-attr="aria-label:p.tidyring.shots.0.cap|data-shot-alt:p.tidyring.shots.0.cap">
-            <img src="../../shots/tidyring.png" alt="Tidyring — очищення кешів і журналів" data-i18n-attr="alt:p.tidyring.shots.0.cap" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async">
+          <button class="prod-shot-btn" type="button" data-shot="../../shots/tidyring.jpg" data-shot-alt="Tidyring — очищення кешів і журналів" aria-label="Tidyring — очищення кешів і журналів" data-i18n-attr="aria-label:p.tidyring.shots.0.cap|data-shot-alt:p.tidyring.shots.0.cap">
+            <img src="../../shots/tidyring.jpg" alt="Tidyring — очищення кешів і журналів" data-i18n-attr="alt:p.tidyring.shots.0.cap" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async">
           </button>
         </div>
       </div>
@@ -151,26 +153,26 @@
       </div>
       <div class="gallery">
         <figure>
-          <button type="button" data-shot="../../shots/tidyring/startup.png" data-shot-alt="Автозавантаження: що стартує разом із macOS" aria-label="Автозавантаження: що стартує разом із macOS" data-i18n-attr="aria-label:p.tidyring.shots.1.cap|data-shot-alt:p.tidyring.shots.1.cap">
-            <img src="../../shots/tidyring/startup.png" alt="Автозавантаження: що стартує разом із macOS" data-i18n-attr="alt:p.tidyring.shots.1.cap" width="1200" height="675" loading="lazy" decoding="async">
+          <button type="button" data-shot="../../shots/tidyring/startup.jpg" data-shot-alt="Автозавантаження: що стартує разом із macOS" aria-label="Автозавантаження: що стартує разом із macOS" data-i18n-attr="aria-label:p.tidyring.shots.1.cap|data-shot-alt:p.tidyring.shots.1.cap">
+            <img src="../../shots/tidyring/startup.jpg" alt="Автозавантаження: що стартує разом із macOS" data-i18n-attr="alt:p.tidyring.shots.1.cap" width="1200" height="675" loading="lazy" decoding="async">
           </button>
           <figcaption data-i18n="p.tidyring.shots.1.cap">Автозавантаження: що стартує разом із macOS</figcaption>
         </figure>
         <figure>
-          <button type="button" data-shot="../../shots/tidyring/developer.png" data-shot-alt="Кеші розробника: нічого не позначено наперед" aria-label="Кеші розробника: нічого не позначено наперед" data-i18n-attr="aria-label:p.tidyring.shots.2.cap|data-shot-alt:p.tidyring.shots.2.cap">
-            <img src="../../shots/tidyring/developer.png" alt="Кеші розробника: нічого не позначено наперед" data-i18n-attr="alt:p.tidyring.shots.2.cap" width="1200" height="675" loading="lazy" decoding="async">
+          <button type="button" data-shot="../../shots/tidyring/developer.jpg" data-shot-alt="Кеші розробника: нічого не позначено наперед" aria-label="Кеші розробника: нічого не позначено наперед" data-i18n-attr="aria-label:p.tidyring.shots.2.cap|data-shot-alt:p.tidyring.shots.2.cap">
+            <img src="../../shots/tidyring/developer.jpg" alt="Кеші розробника: нічого не позначено наперед" data-i18n-attr="alt:p.tidyring.shots.2.cap" width="1200" height="675" loading="lazy" decoding="async">
           </button>
           <figcaption data-i18n="p.tidyring.shots.2.cap">Кеші розробника: нічого не позначено наперед</figcaption>
         </figure>
         <figure>
-          <button type="button" data-shot="../../shots/tidyring/apps.png" data-shot-alt="Видалення програми разом із її даними" aria-label="Видалення програми разом із її даними" data-i18n-attr="aria-label:p.tidyring.shots.3.cap|data-shot-alt:p.tidyring.shots.3.cap">
-            <img src="../../shots/tidyring/apps.png" alt="Видалення програми разом із її даними" data-i18n-attr="alt:p.tidyring.shots.3.cap" width="1200" height="675" loading="lazy" decoding="async">
+          <button type="button" data-shot="../../shots/tidyring/apps.jpg" data-shot-alt="Видалення програми разом із її даними" aria-label="Видалення програми разом із її даними" data-i18n-attr="aria-label:p.tidyring.shots.3.cap|data-shot-alt:p.tidyring.shots.3.cap">
+            <img src="../../shots/tidyring/apps.jpg" alt="Видалення програми разом із її даними" data-i18n-attr="alt:p.tidyring.shots.3.cap" width="1200" height="675" loading="lazy" decoding="async">
           </button>
           <figcaption data-i18n="p.tidyring.shots.3.cap">Видалення програми разом із її даними</figcaption>
         </figure>
         <figure>
-          <button type="button" data-shot="../../shots/tidyring/settings.png" data-shot-alt="Налаштування: запуск при вході, фон і оновлення" aria-label="Налаштування: запуск при вході, фон і оновлення" data-i18n-attr="aria-label:p.tidyring.shots.4.cap|data-shot-alt:p.tidyring.shots.4.cap">
-            <img src="../../shots/tidyring/settings.png" alt="Налаштування: запуск при вході, фон і оновлення" data-i18n-attr="alt:p.tidyring.shots.4.cap" width="1200" height="675" loading="lazy" decoding="async">
+          <button type="button" data-shot="../../shots/tidyring/settings.jpg" data-shot-alt="Налаштування: запуск при вході, фон і оновлення" aria-label="Налаштування: запуск при вході, фон і оновлення" data-i18n-attr="aria-label:p.tidyring.shots.4.cap|data-shot-alt:p.tidyring.shots.4.cap">
+            <img src="../../shots/tidyring/settings.jpg" alt="Налаштування: запуск при вході, фон і оновлення" data-i18n-attr="alt:p.tidyring.shots.4.cap" width="1200" height="675" loading="lazy" decoding="async">
           </button>
           <figcaption data-i18n="p.tidyring.shots.4.cap">Налаштування: запуск при вході, фон і оновлення</figcaption>
         </figure>
@@ -280,7 +282,8 @@
       <div class="prod-cols">
         <div>
           <div class="card-actions">
-            <div class="cmd"><code>xattr -cr /Applications/Tidyring.app</code><a class="copybtn" data-latest-href="tidyring-v" data-i18n="prod.download" href="https://github.com/ajjs1ajjs/dist/releases/download/tidyring-v1.1.3/Tidyring-1.1.3.dmg">завантажити</a></div>
+            <div class="cmd"><code data-latest-code="tidyring-v">Tidyring-1.1.3.dmg</code><a class="copybtn" data-latest-href="tidyring-v" data-i18n="prod.download" href="https://github.com/ajjs1ajjs/dist/releases/download/tidyring-v1.1.3/Tidyring-1.1.3.dmg">завантажити</a></div>
+          <div class="cmd"><code>xattr -cr /Applications/Tidyring.app</code><button type="button" data-copy="xattr -cr /Applications/Tidyring.app" data-i18n="prod.copyCmd">копіювати команду</button></div>
           </div>
           <p class="prod-note" data-i18n="p.tidyring.install.note">Після перенесення Tidyring.app у Applications виконайте один раз: xattr -cr /Applications/Tidyring.app</p>
           <p class="prod-links">
@@ -304,7 +307,8 @@
           <p data-i18n="pd.cta.desc">Вкажіть email, оберіть тариф і оплатіть через Monobank — ключ надійде на email автоматично.</p>
         </div>
         <div class="prod-cta-btns">
-          <a class="btn btn-primary" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="pd.cta.contact">Обговорити задачу</a>
+          <button class="btn btn-primary" type="button" data-buy data-name="Tidyring" data-month="250" data-year="2500" data-i18n="prod.buy">Купити ліцензію</button>
+          <a class="btn" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="pd.cta.contact">Обговорити задачу</a>
           <a class="btn" href="../../#products" data-i18n="pd.cta.products">Усі продукти</a>
         </div>
       </div>
@@ -366,9 +370,9 @@
 
   <div class="toast" id="toast" role="status"></div>
 
-<script src="../../translations.js?v=f25ab9456a" defer></script>
-  <script src="./i18n.js?v=6a6a7c80d9" defer></script>
-  <script src="../../app.js?v=f25ab9456a" defer></script>
+<script src="../../translations.js?v=7616b8a11e" defer></script>
+  <script src="./i18n.js?v=ae339e55b8" defer></script>
+  <script src="../../app.js?v=7616b8a11e" defer></script>
 
 </body>
 </html>

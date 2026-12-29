@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:; font-src https://fonts.gstatic.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
   <meta name="color-scheme" content="dark">
   <title>@film_uabot — Агрегатор легальних кіноплатформ України в Telegram · DIST</title>
-  <meta name="description" content="@film_uabot — Telegram-бот 24/7 на Cloudflare Workers + D1, що щодня об'єднує новинки й топи фільмів і серіалів із 11 легальних кіноплатформ України (MEGOGO, SWEET.TV, Netflix, HBO Max, Apple TV+, Takflix та інших), обирає найкраще посилання за скорингом і відкриває перегляд у Google Chrome.">
+  <meta name="description" content="@film_uabot — Telegram-бот 24/7 на Cloudflare Workers + D1, що щодня об'єднує новинки й топи фільмів і серіалів із 11 легальних кіноплатформ України…">
   <meta name="theme-color" content="#0c0c0e">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:title" content="@film_uabot — Агрегатор легальних кіноплатформ України в Telegram">
-  <meta property="og:description" content="Telegram-бот 24/7 на Cloudflare Workers + D1: дедуплікація 11 легальних платформ (MEGOGO, SWEET.TV, Netflix, HBO Max, Takflix), рейтинг найкращого посилання та Smart-Redirect у Google Chrome.">
+  <meta property="og:description" content="Telegram-бот 24/7 на Cloudflare Workers + D1: дедуплікація 11 легальних платформ (MEGOGO, SWEET.TV, Netflix, HBO Max, Takflix), рейтинг найкращого посилання…">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://andreichuk.dev/p/film-uabot/">
   <meta property="og:image" content="https://andreichuk.dev/og/film-uabot.png">
@@ -72,7 +73,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css?v=ca04481137">
+  <link rel="stylesheet" href="../../styles.css?v=7616b8a11e">
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
 </head>
 <body data-page="p-film-uabot">
@@ -136,8 +137,8 @@
       <div class="prod-hero-shot">
         <div class="frame">
           <span class="frame-bar"><i></i><i></i><i></i><em data-i18n="p.film-uabot.shots.0.cap">Картка фільму у @film_uabot зі скорингом платформ</em></span>
-          <button class="prod-shot-btn" type="button" data-shot="../../shots/film-uabot.webp" data-shot-alt="Картка фільму у @film_uabot зі скорингом платформ" aria-label="Картка фільму у @film_uabot зі скорингом платформ">
-            <img src="../../shots/film-uabot.webp" alt="Картка фільму у @film_uabot зі скорингом платформ" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async">
+          <button class="prod-shot-btn" type="button" data-shot="../../shots/film-uabot.webp" data-shot-alt="Картка фільму у @film_uabot зі скорингом платформ" aria-label="Картка фільму у @film_uabot зі скорингом платформ" data-i18n-attr="aria-label:p.film-uabot.shots.0.cap|data-shot-alt:p.film-uabot.shots.0.cap">
+            <img src="../../shots/film-uabot.webp" alt="Картка фільму у @film_uabot зі скорингом платформ" data-i18n-attr="alt:p.film-uabot.shots.0.cap" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async">
           </button>
         </div>
       </div>
@@ -150,14 +151,14 @@
       </div>
       <div class="gallery">
         <figure>
-          <button type="button" data-shot="../../shots/film-uabot/platforms.webp" data-shot-alt="Аудит 11 легальних кіноплатформ та Smart-Redirect" aria-label="Аудит 11 легальних кіноплатформ та Smart-Redirect">
-            <img src="../../shots/film-uabot/platforms.webp" alt="Аудит 11 легальних кіноплатформ та Smart-Redirect" width="1200" height="675" loading="lazy" decoding="async">
+          <button type="button" data-shot="../../shots/film-uabot/platforms.webp" data-shot-alt="Аудит 11 легальних кіноплатформ та Smart-Redirect" aria-label="Аудит 11 легальних кіноплатформ та Smart-Redirect" data-i18n-attr="aria-label:p.film-uabot.shots.1.cap|data-shot-alt:p.film-uabot.shots.1.cap">
+            <img src="../../shots/film-uabot/platforms.webp" alt="Аудит 11 легальних кіноплатформ та Smart-Redirect" data-i18n-attr="alt:p.film-uabot.shots.1.cap" width="1200" height="675" loading="lazy" decoding="async">
           </button>
           <figcaption data-i18n="p.film-uabot.shots.1.cap">Аудит 11 легальних кіноплатформ та Smart-Redirect</figcaption>
         </figure>
         <figure>
-          <button type="button" data-shot="../../shots/film-uabot/menu.webp" data-shot-alt="Меню бота та архітектура на Cloudflare Free Tier" aria-label="Меню бота та архітектура на Cloudflare Free Tier">
-            <img src="../../shots/film-uabot/menu.webp" alt="Меню бота та архітектура на Cloudflare Free Tier" width="1200" height="675" loading="lazy" decoding="async">
+          <button type="button" data-shot="../../shots/film-uabot/menu.webp" data-shot-alt="Меню бота та архітектура на Cloudflare Free Tier" aria-label="Меню бота та архітектура на Cloudflare Free Tier" data-i18n-attr="aria-label:p.film-uabot.shots.2.cap|data-shot-alt:p.film-uabot.shots.2.cap">
+            <img src="../../shots/film-uabot/menu.webp" alt="Меню бота та архітектура на Cloudflare Free Tier" data-i18n-attr="alt:p.film-uabot.shots.2.cap" width="1200" height="675" loading="lazy" decoding="async">
           </button>
           <figcaption data-i18n="p.film-uabot.shots.2.cap">Меню бота та архітектура на Cloudflare Free Tier</figcaption>
         </figure>
@@ -179,7 +180,7 @@
           <ul class="facts">
             <li><b data-i18n="pd.facts.platform">Платформа</b><span data-i18n="p.cat">Telegram · Workers</span></li>
             <li><b data-i18n="pd.facts.license">Ліцензія</b><span data-i18n="pd.facts.license.free">Безкоштовно</span></li>
-            <li><b data-i18n="pd.facts.updates">Оновлення</b><span data-i18n="pd.facts.updates.releases">Щоденний Cron · D1</span></li>
+            <li><b data-i18n="pd.facts.updates">Оновлення</b><span data-i18n="pd.facts.updates.cron">Щоденний Cron · D1</span></li>
             <li><b data-i18n="pd.facts.telemetry">Телеметрія</b><span data-i18n="pd.facts.telemetry.none">Нуль</span></li>
           </ul>
         </aside>
@@ -200,7 +201,7 @@
         <div class="how-step">
           <span class="how-num mono">02</span>
           <h3 data-i18n="p.film-uabot.how.1.t">Дедуплікація та скоринг</h3>
-          <p data-i18n="p.film-uabot.how.1.d">Одинакові тайтли склеюються в одну картку, а алгоритм Score = Q + M + L_UA + P + U обирає найкраще джерело.</p>
+          <p data-i18n="p.film-uabot.how.1.d">Однакові тайтли склеюються в одну картку, а алгоритм Score = Q + M + L_UA + P + U обирає найкраще джерело.</p>
         </div>
         <div class="how-step">
           <span class="how-num mono">03</span>
@@ -347,9 +348,9 @@
 
   <div class="toast" id="toast" role="status"></div>
 
-  <script src="../../translations.js?v=ca04481137" defer></script>
-  <script src="./i18n.js?v=dbac3cbcc1" defer></script>
-  <script src="../../app.js?v=ca04481137" defer></script>
+  <script src="../../translations.js?v=7616b8a11e" defer></script>
+  <script src="./i18n.js?v=a64edcaa9f" defer></script>
+  <script src="../../app.js?v=7616b8a11e" defer></script>
 
 </body>
 </html>

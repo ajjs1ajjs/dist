@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:; font-src https://fonts.gstatic.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
   <meta name="color-scheme" content="dark">
   <title>DiskCleaner — Портативний очищувач диска C: — один .exe без встановлення · DIST</title>
-  <meta name="description" content="DiskCleaner — портативна програма для чистки диска C: на Windows. Один .exe без встановлення: темне вікно, галочки з розмірами, кнопка очистки з підтвердженням і шукач великих папок. Прибирає тимчасові файли, кеші Windows, браузерів і NVIDIA, логи, дев-кеші та кошик. Пункти з позначкою «потрібен…">
+  <meta name="description" content="DiskCleaner — портативна програма для чистки диска C: на Windows. Один .exe без встановлення: темне вікно, галочки з розмірами, кнопка очистки з…">
   <meta name="theme-color" content="#0c0c0e">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:title" content="DiskCleaner — Портативний очищувач диска C: — один .exe без встановлення">
-  <meta property="og:description" content="DiskCleaner — портативна програма для чистки диска C: на Windows. Один .exe без встановлення: темне вікно, галочки з розмірами, кнопка очистки з підтвердженням і шукач великих папок. Прибирає тимчасові файли, кеші Windows, браузерів і NVIDIA, логи…">
+  <meta property="og:description" content="DiskCleaner — портативна програма для чистки диска C: на Windows. Один .exe без встановлення: темне вікно, галочки з розмірами, кнопка очистки з…">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://andreichuk.dev/p/diskcleaner/">
   <meta property="og:image" content="https://andreichuk.dev/og/diskcleaner.png">
@@ -19,7 +20,7 @@
   <meta property="og:image:alt" content="DiskCleaner — Портативний очищувач диска C: — один .exe без встановлення">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="DiskCleaner — Портативний очищувач диска C: — один .exe без встановлення">
-  <meta name="twitter:description" content="DiskCleaner — портативна програма для чистки диска C: на Windows. Один .exe без встановлення: темне вікно, галочки з розмірами, кнопка очистки з підтвердженням і шукач великих папок. Прибирає…">
+  <meta name="twitter:description" content="DiskCleaner — портативна програма для чистки диска C: на Windows. Один .exe без встановлення: темне вікно, галочки з розмірами, кнопка очистки з…">
   <meta name="twitter:image" content="https://andreichuk.dev/og/diskcleaner.png">
   <meta name="twitter:image:alt" content="DiskCleaner — Портативний очищувач диска C: — один .exe без встановлення">
   <link rel="canonical" href="https://andreichuk.dev/p/diskcleaner/">
@@ -31,7 +32,7 @@
     "name": "DiskCleaner",
     "description": "DiskCleaner — портативна програма для чистки диска C: на Windows. Один .exe без встановлення: темне вікно, галочки з розмірами, кнопка очистки з підтвердженням і шукач великих папок. Прибирає тимчасові файли, кеші Windows, браузерів і NVIDIA, логи, дев-кеші та кошик.",
     "inLanguage": "uk",
-    "applicationCategory": "BusinessApplication",
+    "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Windows 10/11",
     "url": "https://andreichuk.dev/p/diskcleaner/",
     "image": "https://andreichuk.dev/og/diskcleaner.png",
@@ -72,7 +73,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css?v=f25ab9456a">
+  <link rel="stylesheet" href="../../styles.css?v=7616b8a11e">
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
 </head>
 <body data-page="p-diskcleaner">
@@ -290,7 +291,8 @@
           <p data-i18n="pd.cta.desc">Вкажіть email, оберіть тариф і оплатіть через Monobank — ключ надійде на email автоматично.</p>
         </div>
         <div class="prod-cta-btns">
-          <a class="btn btn-primary" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="pd.cta.contact">Обговорити задачу</a>
+          <button class="btn btn-primary" type="button" data-buy data-name="DiskCleaner" data-month="250" data-year="2500" data-i18n="prod.buy">Купити ліцензію</button>
+          <a class="btn" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="pd.cta.contact">Обговорити задачу</a>
           <a class="btn" href="../../#products" data-i18n="pd.cta.products">Усі продукти</a>
         </div>
       </div>
@@ -352,9 +354,9 @@
 
   <div class="toast" id="toast" role="status"></div>
 
-<script src="../../translations.js?v=f25ab9456a" defer></script>
-  <script src="./i18n.js?v=e87f81dd3d" defer></script>
-  <script src="../../app.js?v=f25ab9456a" defer></script>
+<script src="../../translations.js?v=7616b8a11e" defer></script>
+  <script src="./i18n.js?v=6143bc1bfd" defer></script>
+  <script src="../../app.js?v=7616b8a11e" defer></script>
 
 </body>
 </html>

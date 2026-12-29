@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:; font-src https://fonts.gstatic.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
   <meta name="color-scheme" content="dark">
   <title>Vilno VPN — VPN-клієнт для Windows на OpenVPN і VPN Gate · DIST</title>
-  <meta name="description" content="Vilno VPN — настільний VPN-клієнт для Windows: завантажує каталог публічних серверів VPN Gate, перевіряє профілі та керує OpenVPN Community через Windows Interactive Service. Для підключення потрібна активна ліцензія: ключ вводиться в налаштуваннях і зберігається в Windows Credential Manager.…">
+  <meta name="description" content="Vilno VPN — настільний VPN-клієнт для Windows: завантажує каталог публічних серверів VPN Gate, перевіряє профілі та керує OpenVPN Community через Windows…">
   <meta name="theme-color" content="#0c0c0e">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:title" content="Vilno VPN — VPN-клієнт для Windows на OpenVPN і VPN Gate">
-  <meta property="og:description" content="Vilno VPN — настільний VPN-клієнт для Windows: завантажує каталог публічних серверів VPN Gate, перевіряє профілі та керує OpenVPN Community через Windows Interactive Service. Для підключення потрібна активна ліцензія: ключ вводиться в налаштуваннях…">
+  <meta property="og:description" content="Vilno VPN — настільний VPN-клієнт для Windows: завантажує каталог публічних серверів VPN Gate, перевіряє профілі та керує OpenVPN Community через Windows…">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://andreichuk.dev/p/vilno/">
   <meta property="og:image" content="https://andreichuk.dev/og/vilno.png">
@@ -19,7 +20,7 @@
   <meta property="og:image:alt" content="Vilno VPN — VPN-клієнт для Windows на OpenVPN і VPN Gate">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Vilno VPN — VPN-клієнт для Windows на OpenVPN і VPN Gate">
-  <meta name="twitter:description" content="Vilno VPN — настільний VPN-клієнт для Windows: завантажує каталог публічних серверів VPN Gate, перевіряє профілі та керує OpenVPN Community через Windows Interactive Service. Для підключення потрібна…">
+  <meta name="twitter:description" content="Vilno VPN — настільний VPN-клієнт для Windows: завантажує каталог публічних серверів VPN Gate, перевіряє профілі та керує OpenVPN Community через Windows…">
   <meta name="twitter:image" content="https://andreichuk.dev/og/vilno.png">
   <meta name="twitter:image:alt" content="Vilno VPN — VPN-клієнт для Windows на OpenVPN і VPN Gate">
   <link rel="canonical" href="https://andreichuk.dev/p/vilno/">
@@ -31,7 +32,7 @@
     "name": "Vilno VPN",
     "description": "Vilno VPN — настільний VPN-клієнт для Windows: завантажує каталог публічних серверів VPN Gate, перевіряє профілі та керує OpenVPN Community через Windows Interactive Service. Для підключення потрібна активна ліцензія: ключ вводиться в налаштуваннях і зберігається в Windows Credential Manager.",
     "inLanguage": "uk",
-    "applicationCategory": "BusinessApplication",
+    "applicationCategory": "SecurityApplication",
     "operatingSystem": "Windows 10/11",
     "url": "https://andreichuk.dev/p/vilno/",
     "image": "https://andreichuk.dev/og/vilno.png",
@@ -72,7 +73,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css?v=f25ab9456a">
+  <link rel="stylesheet" href="../../styles.css?v=7616b8a11e">
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
 </head>
 <body data-page="p-vilno">
@@ -291,7 +292,8 @@
           <p data-i18n="pd.cta.desc">Вкажіть email, оберіть тариф і оплатіть через Monobank — ключ надійде на email автоматично.</p>
         </div>
         <div class="prod-cta-btns">
-          <a class="btn btn-primary" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="pd.cta.contact">Обговорити задачу</a>
+          <button class="btn btn-primary" type="button" data-buy data-name="Vilno VPN" data-month="250" data-year="2500" data-i18n="prod.buy">Купити ліцензію</button>
+          <a class="btn" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="pd.cta.contact">Обговорити задачу</a>
           <a class="btn" href="../../#products" data-i18n="pd.cta.products">Усі продукти</a>
         </div>
       </div>
@@ -353,9 +355,9 @@
 
   <div class="toast" id="toast" role="status"></div>
 
-<script src="../../translations.js?v=f25ab9456a" defer></script>
-  <script src="./i18n.js?v=973ad35206" defer></script>
-  <script src="../../app.js?v=f25ab9456a" defer></script>
+<script src="../../translations.js?v=7616b8a11e" defer></script>
+  <script src="./i18n.js?v=69a36c69b5" defer></script>
+  <script src="../../app.js?v=7616b8a11e" defer></script>
 
 </body>
 </html>

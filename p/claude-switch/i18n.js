@@ -3,7 +3,7 @@ window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-claude-switch.title": "Claude Switch — Швидке перемикання акаунтів Claude Desktop в один клік із трею",
-    "meta.p-claude-switch.desc": "Claude Switch — легка утиліта для системного трею, яка дозволяє перемикати авторизовані акаунти у десктопному застосунку Claude без повторного входу та кодів на email. Токени залишаються зашифрованими ключем самого Claude (DPAPI на Windows, Keychain на macOS). Форк версії v0.5.0 з мінімалістичним…",
+    "meta.p-claude-switch.desc": "Claude Switch — легка утиліта для системного трею, яка дозволяє перемикати авторизовані акаунти у десктопному застосунку Claude без повторного входу та…",
     "p.name": "Claude Switch",
     "p.cat": "Windows · macOS",
     "p.badgeLine": "DIST ecosystem · Windows · macOS",
@@ -46,7 +46,7 @@ Object.assign(window.SITE_I18N, {
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-claude-switch.title": "Claude Switch — One-click Claude Desktop account switcher in your system tray",
-    "meta.p-claude-switch.desc": "Claude Switch is a lightweight system tray utility that swaps signed-in accounts in the Claude desktop app without re-entering email codes. Tokens stay encrypted with Claude's own key (DPAPI on Windows, Keychain on macOS). Fork v0.5.0 features a minimal tray menu (accounts, Add account, Check for…",
+    "meta.p-claude-switch.desc": "Claude Switch is a lightweight system tray utility that swaps signed-in accounts in the Claude desktop app without re-entering email codes.",
     "p.name": "Claude Switch",
     "p.cat": "Windows · macOS",
     "p.badgeLine": "DIST ecosystem · Windows · macOS",

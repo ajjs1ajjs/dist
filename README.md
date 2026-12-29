@@ -41,8 +41,12 @@
 <a href="https://t.me/film_uabot"><img src="https://img.shields.io/badge/film__uabot-Telegram_Bot-E11D48?style=for-the-badge&logo=telegram&logoColor=white" alt="@film_uabot"></a>
 <a href="./five-dates-till-dawn/"><img src="https://img.shields.io/badge/Five_Dates-HTML5-BA8C3D?style=for-the-badge&logo=html5&logoColor=white" alt="П'ять побачень до світанку"></a>
 <a href="./p/slovakia/"><img src="https://img.shields.io/badge/Slovak_0→B2-Free_PDF-007ACC?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Slovak 0→B2"></a>
+<a href="./p/english-b2/"><img src="https://img.shields.io/badge/English_B2-Course-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="English B2"></a>
+<a href="./p/nocturne/"><img src="https://img.shields.io/badge/Nocturne-Chrome_MV3-18181B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Nocturne"></a>
+<a href="./p/macscrean/"><img src="https://img.shields.io/badge/MacScrean-macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="MacScrean"></a>
+<a href="./p/tidyring/"><img src="https://img.shields.io/badge/Tidyring-macOS-0D9488?style=for-the-badge&logo=apple&logoColor=white" alt="Tidyring"></a>
 
-<sub><b>27 проєктів у каталозі</b> &nbsp;·&nbsp; 11 автоматизованих релізних каналів &nbsp;·&nbsp; Linux &nbsp;·&nbsp; Windows &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Web / PWA · Games</sub>
+<sub><b>27 проєктів у каталозі</b> &nbsp;·&nbsp; 15 автоматизованих релізних каналів &nbsp;·&nbsp; Linux &nbsp;·&nbsp; Windows &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Web / PWA · Games</sub>
 
 </div>
 
@@ -77,7 +81,7 @@ Enterprise backup &amp; disaster recovery — Veeam-альтернатива
 <br>
 <a href="./p/netscope/"><img src="https://img.shields.io/badge/NetScope_Enterprise--0EA5E9?style=for-the-badge&logo=windows&logoColor=white" alt="NetScope Enterprise"></a>
 <br>
-<sub>Windows 10 / 11 · x64 · Ed25519</sub>
+<sub>Windows 10 / 11 (x64) · macOS ARM · Ed25519</sub>
 <br><br>
 Офлайн-карта мережі та інфраструктури: AD/LDAP, сайти, топологія
 <br><br>
@@ -162,7 +166,7 @@ GravityShift — браузерний 3D endless runner зі щитами, ма�
 <br>
 <a href="#kubelens"><img src="https://img.shields.io/badge/KubeLens--24C8DB?style=for-the-badge&logo=kubernetes&logoColor=white" alt="KubeLens"></a>
 <br>
-<sub>Windows 10 / 11 · x64</sub>
+<sub>Windows 10 / 11 (x64) · macOS ARM</sub>
 <br><br>
 Kubernetes desktop IDE — workloads, логи, Helm, топологія
 <br><br>
@@ -197,7 +201,7 @@ Self-hosted Git-платформа — GitLab/Gitea-альтернатива
 <br>
 <a href="#rdm"><img src="https://img.shields.io/badge/RDM_Manager--6366F1?style=for-the-badge&logo=windows&logoColor=white" alt="RDM Manager"></a>
 <br>
-<sub>Windows 10 / 11 · x64</sub>
+<sub>Windows 10 / 11 (x64) · macOS ARM</sub>
 <br><br>
 Менеджер віддалених підключень (SSH / RDP / SFTP)
 <br><br>
@@ -210,9 +214,9 @@ Self-hosted Git-платформа — GitLab/Gitea-альтернатива
 <br>
 <a href="#sales"><img src="https://img.shields.io/badge/Game_Sales--C084FC?style=for-the-badge&logo=steam&logoColor=white" alt="Game Sales"></a>
 <br>
-<sub>Web · PWA</sub>
+<sub>Web · PWA · Telegram</sub>
 <br><br>
-Радар знижок і безкоштовних ігор (Steam)
+Радар знижок і безкоштовних ігор (Steam · PlayStation 5)
 <br><br>
 <a href="#sales">▶️ <b>Відкрити</b></a>
 <br><br>
@@ -256,7 +260,7 @@ Self-hosted Git-платформа — GitLab/Gitea-альтернатива
 <tr>
 <td align="center" width="50%">
 <br>
-<a href="https://github.com/ajjs1ajjs/claude-account-switcher/releases/latest"><img src="https://img.shields.io/badge/Claude_Switch-v0.4.0-D97757?style=for-the-badge&logo=windows&logoColor=white" alt="Claude Switch"></a>
+<a href="https://github.com/ajjs1ajjs/claude-account-switcher/releases/latest"><img src="https://img.shields.io/badge/Claude_Switch-v0.5.0-D97757?style=for-the-badge&logo=windows&logoColor=white" alt="Claude Switch"></a>
 <br>
 <sub>Windows · macOS · Apache 2.0</sub>
 <br><br>
@@ -302,7 +306,7 @@ Self-hosted Git-платформа — GitLab/Gitea-альтернатива
 </td>
 </tr>
 <tr>
-<td align="center" colspan="2">
+<td align="center" width="50%">
 <br>
 <a href="./five-dates-till-dawn/"><img src="https://img.shields.io/badge/П'ять_побачень_до_світанку-v1.0.0-BA8C3D?style=for-the-badge&logo=html5&logoColor=white" alt="П'ять побачень до світанку"></a>
 <br>
@@ -311,6 +315,65 @@ Self-hosted Git-платформа — GitLab/Gitea-альтернатива
 Українська візуальна новела з пошуком деталей: нічна зміна в Кривому Броді (23:00–06:00), 20 деталей і 4 кінцівки
 <br><br>
 <a href="./five-dates-till-dawn/game/">▶️ <b>Грати у браузері</b></a>
+<br><br>
+</td>
+<td align="center" width="50%">
+<br>
+<a href="./p/nocturne/"><img src="https://img.shields.io/badge/Nocturne-v0.3.0-18181B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Nocturne"></a>
+<br>
+<sub>Web · Chrome MV3 · OKLab</sub>
+<br><br>
+Zero-flash темний режим для Chrome, Edge, Brave, Opera та Vivaldi з локальним кешем і WCAG-захистом контрасту
+<br><br>
+<a href="https://github.com/ajjs1ajjs/dist/releases?q=nocturne">⬇️ <b>Завантажити Nocturne</b></a>
+<br><br>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<br>
+<a href="./p/macscrean/"><img src="https://img.shields.io/badge/MacScrean-v1.0.3-000000?style=for-the-badge&logo=apple&logoColor=white" alt="MacScrean"></a>
+<br>
+<sub>macOS 14+ · Apple Silicon</sub>
+<br><br>
+Швидкі скріншоти для macOS у 2 клавіші (⌃ S): заморожений оверлей, лупа HEX, OCR, редактор і пін поверх вікон
+<br><br>
+<a href="https://github.com/ajjs1ajjs/dist/releases?q=macscrean">⬇️ <b>Завантажити MacScrean</b></a>
+<br><br>
+</td>
+<td align="center" width="50%">
+<br>
+<a href="./p/tidyring/"><img src="https://img.shields.io/badge/Tidyring-v1.1.3-0D9488?style=for-the-badge&logo=apple&logoColor=white" alt="Tidyring"></a>
+<br>
+<sub>macOS 14+ · Apple Silicon</sub>
+<br><br>
+Очищення Mac: кеші, журнали, кеші розробника, великі файли, видалення програм і автозавантаження
+<br><br>
+<a href="https://github.com/ajjs1ajjs/dist/releases?q=tidyring">⬇️ <b>Завантажити Tidyring</b></a>
+<br><br>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<br>
+<a href="./p/english-b2/"><img src="https://img.shields.io/badge/English_B2-v1.7.1-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="English B2"></a>
+<br>
+<sub>Windows · PDF · Anki</sub>
+<br><br>
+Курс англійської до рівня B2 за 12 тижнів: 11 модулів, 583 вправи, PDF-зошит та 242 картки Anki
+<br><br>
+<a href="https://github.com/ajjs1ajjs/b2-english-course/releases/latest">⬇️ <b>Завантажити English B2</b></a>
+<br><br>
+</td>
+<td align="center" width="50%">
+<br>
+<a href="https://www.ppu-protection.com/"><img src="https://img.shields.io/badge/PPU_Protection_%26_UNIS_SUN-Client_Sites-14B8A6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Клієнтські сайти"></a>
+<br>
+<sub>Web · Production · SEO</sub>
+<br><br>
+Клієнтські сайти під ключ: <a href="https://www.ppu-protection.com/">PPU Protection</a> (корпоративний) та <a href="https://unis.com.ua/">UNIS SUN</a> (лендінг)
+<br><br>
+<a href="https://ajjs1ajjs.github.io/dist/#products">🌐 <b>Дивитись у каталозі</b></a>
 <br><br>
 </td>
 </tr>
@@ -330,9 +393,9 @@ Self-hosted Git-платформа — GitLab/Gitea-альтернатива
 | Продукт | Команда |
 |---|---|
 | 🗄️ **BCK** | `curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/bck/install.sh \| sudo bash` |
-| 📡 **PyMon NOC** | `curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/monitoring/install.sh \| sudo bash` |
-| 🐙 **MyGit** | `curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/mygit/install.sh \| sudo bash` |
-| ⏱️ **Uptime Monitor** | `curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-monitor/install.sh \| sudo bash` |
+| 📡 **PyMon NOC** | `curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/monitoring/install.sh \| sudo bash` |
+| 🐙 **MyGit** | `curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/mygit/install.sh \| sudo bash` |
+| ⏱️ **Uptime Monitor** | `curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-monitor/install.sh \| sudo bash` |
 
 ---
 
@@ -401,7 +464,7 @@ curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/bck/instal
 
 <a href="https://github.com/ajjs1ajjs/dist/releases?q=kubelens"><img src="https://img.shields.io/badge/KubeLens--24C8DB?style=for-the-badge&logo=kubernetes&logoColor=white" alt="KubeLens"></a>
 
-**Windows 10 / 11 · x64** — Kubernetes desktop IDE, **один інсталятор NSIS**, оновлюється всередині.
+**Windows 10 / 11 (x64) · macOS ARM** — Kubernetes desktop IDE, **один інсталятор NSIS / DMG**, оновлюється всередині.
 
 <a href="https://github.com/ajjs1ajjs/dist/releases?q=kubelens">
   <img src="https://img.shields.io/badge/Download-latest-24C8DB?style=for-the-badge" alt="Завантажити останню версію">
@@ -423,7 +486,7 @@ curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/bck/instal
 **Ubuntu 24 / 25 / 26 · amd64/arm64** — сервер моніторингу інфраструктури.
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/monitoring/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/monitoring/install.sh | sudo bash
 ```
 
 - Ставить systemd-сервіс; конфіг, база й користувачі зберігаються при оновленні.
@@ -439,10 +502,10 @@ curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/monitoring/
 
 <a href="https://github.com/ajjs1ajjs/dist/releases?q=mygit"><img src="https://img.shields.io/badge/MyGit--181717?style=for-the-badge&logo=git&logoColor=white" alt="MyGit"></a>
 
-**Ubuntu 24 / 25 / 26 · amd64/arm64** — self-hosted Git-платформа.
+**Ubuntu / Debian 24 / 25 / 26 · amd64/arm64** — self-hosted Git-платформа.
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/mygit/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/mygit/install.sh | sudo bash
 ```
 
 - Ставить systemd-сервіс; дані, репозиторії й користувачі зберігаються при оновленні.
@@ -458,7 +521,7 @@ curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/mygit/insta
 
 <a href="https://github.com/ajjs1ajjs/dist/releases?q=rdm"><img src="https://img.shields.io/badge/RDM_Manager--6366F1?style=for-the-badge&logo=windows&logoColor=white" alt="RDM Manager"></a>
 
-**Windows 10 / 11 · x64** — **NSIS-інсталятор** або portable ZIP, оновлюється всередині.
+**Windows 10 / 11 (x64) · macOS ARM** — **NSIS-інсталятор**, DMG або portable ZIP, оновлюється всередині.
 
 <a href="https://github.com/ajjs1ajjs/dist/releases?q=rdm">
   <img src="https://img.shields.io/badge/Download-latest-6366F1?style=for-the-badge" alt="Завантажити останню версію">
@@ -477,7 +540,7 @@ curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/mygit/insta
 
 <a href="https://ajjs1ajjs.github.io/dist/sales/"><img src="https://img.shields.io/badge/Game_Sales--C084FC?style=for-the-badge&logo=steam&logoColor=white" alt="Game Sales"></a>
 
-**Web · PWA** — радар знижок і безкоштовних ігор (Steam), оновлюється щодня.
+**Web · PWA** — радар знижок і безкоштовних ігор (Steam та PlayStation 5), оновлюється щогодини.
 
 <a href="https://ajjs1ajjs.github.io/dist/sales/">
   <img src="https://img.shields.io/badge/Open-live_site-C084FC?style=for-the-badge" alt="Відкрити сайт">
@@ -500,7 +563,7 @@ curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/mygit/insta
 **Ubuntu / Debian 24 / 25 / 26 · amd64/arm64** — моніторинг доступності сайтів, сервісів і SSL.
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-monitor/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-monitor/install.sh | sudo bash
 ```
 
 - Ставить systemd-сервіс; конфіг, БД, користувачі та пароль зберігаються при оновленні.
@@ -519,8 +582,8 @@ curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-moni
 
 **Windows 10 / 11 · x64** — VPN-клієнт на OpenVPN Community та каталозі публічних серверів VPN Gate.
 
-<a href="https://github.com/ajjs1ajjs/dist/releases/download/vilno-v0.5.3/Vilno.VPN_0.5.3_x64-setup.exe">
-⬇️ <b>Завантажити NSIS-інсталятор</b>
+<a href="https://github.com/ajjs1ajjs/dist/releases/download/vilno-v0.5.4/Vilno.VPN_0.5.4_x64-setup.exe">
+⬇️ <b>Завантажити NSIS-інсталятор (v0.5.4)</b>
 </a>
 
 - Один найкращий сервер на країну з TCP-перевіркою доступності.

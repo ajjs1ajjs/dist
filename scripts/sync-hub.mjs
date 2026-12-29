@@ -257,11 +257,11 @@ function checkCatalog() {
   const catalog = JSON.parse(readFileSync(CATALOG, 'utf8')).products.map(p => p.prefix).sort();
   const problems = [];
   const hubHtml = readFileSync(INDEX, 'utf8');
-  const hub = [...new Set([...hubHtml.matchAll(/data-latest-ver="([a-z]+-v)"/g)].map(m => m[1]))].sort();
+  const hub = [...new Set([...hubHtml.matchAll(/data-latest-ver="([a-z0-9-]+-v)"/g)].map(m => m[1]))].sort();
   const checks = [['hub', hub]];
   try {
     const siteHtml = readFileSync(SITE_INDEX, 'utf8');
-    checks.push(['site', [...new Set([...siteHtml.matchAll(/data-latest-ver="([a-z]+-v)"/g)].map(m => m[1]))].sort()]);
+    checks.push(['site', [...new Set([...siteHtml.matchAll(/data-latest-ver="([a-z0-9-]+-v)"/g)].map(m => m[1]))].sort()]);
   } catch {
     console.log('(SITE недоступний тут — звірка тільки hub/retention; повна — локально з SITE_DIR)');
   }

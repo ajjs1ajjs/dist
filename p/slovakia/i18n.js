@@ -3,7 +3,7 @@ window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
     "meta.p-slovakia.title": "Slovenčina 0→B2 — Словацька з нуля до вільного спілкування (B2)",
-    "meta.p-slovakia.desc": "Повний комплексний самовчитель та підручник словацької мови від абсолютного нуля до рівня B2 (CEFR), спеціально розроблений для україномовних учнів. Курс містить 111 повноцінних лекцій на 467 сторінках, охоплюючи ~3000 найуживаніших слів для побутового, робочого та офіційного спілкування. Головна…",
+    "meta.p-slovakia.desc": "Повний комплексний самовчитель та підручник словацької мови від абсолютного нуля до рівня B2 (CEFR), спеціально розроблений для україномовних учнів.",
     "p.name": "Slovenčina 0→B2",
     "p.cat": "Курс · Інтерактивний PDF",
     "p.badgeLine": "DIST ecosystem · Курс · Інтерактивний PDF",
@@ -48,7 +48,7 @@ Object.assign(window.SITE_I18N, {
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-slovakia.title": "Slovenčina 0→B2 — Slovak language from zero to B2 fluency",
-    "meta.p-slovakia.desc": "A complete self-study textbook and course of Slovak from absolute zero to CEFR level B2, tailored for Ukrainian speakers. The course features 111 comprehensive lessons across 467 pages, covering approximately 3,000 high-frequency words for everyday life, work, and official procedures. Its key…",
+    "meta.p-slovakia.desc": "A complete self-study textbook and course of Slovak from absolute zero to CEFR level B2, tailored for Ukrainian speakers.",
     "p.name": "Slovenčina 0→B2",
     "p.cat": "Course · Interactive PDF",
     "p.badgeLine": "DIST ecosystem · Course · Interactive PDF",

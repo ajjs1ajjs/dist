@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:; font-src https://fonts.gstatic.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
   <meta name="color-scheme" content="dark">
   <title>BCK — Enterprise Backup &amp; Disaster Recovery — альтернатива Veeam · DIST</title>
-  <meta name="description" content="BCK Enterprise — система резервного копіювання та аварійного відновлення для сучасної інфраструктури, написана повністю на Rust. Один стек закриває весь шлях даних: потоковий сканер, чанкінг XXH3, дедуплікація SHA-256, стиснення LZ4/Zstd і шифрування AES-256-GCM або ChaCha20-Poly1305 — з керуванням…">
+  <meta name="description" content="BCK Enterprise — система резервного копіювання та аварійного відновлення для сучасної інфраструктури, написана повністю на Rust.">
   <meta name="theme-color" content="#0c0c0e">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:title" content="BCK — Enterprise Backup &amp; Disaster Recovery — альтернатива Veeam">
-  <meta property="og:description" content="BCK Enterprise — система резервного копіювання та аварійного відновлення для сучасної інфраструктури, написана повністю на Rust. Один стек закриває весь шлях даних: потоковий сканер, чанкінг XXH3, дедуплікація SHA-256, стиснення LZ4/Zstd і…">
+  <meta property="og:description" content="BCK Enterprise — система резервного копіювання та аварійного відновлення для сучасної інфраструктури, написана повністю на Rust.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://andreichuk.dev/p/bck/">
   <meta property="og:image" content="https://andreichuk.dev/og/bck.png">
@@ -19,7 +20,7 @@
   <meta property="og:image:alt" content="BCK — Enterprise Backup &amp; Disaster Recovery — альтернатива Veeam">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="BCK — Enterprise Backup &amp; Disaster Recovery — альтернатива Veeam">
-  <meta name="twitter:description" content="BCK Enterprise — система резервного копіювання та аварійного відновлення для сучасної інфраструктури, написана повністю на Rust. Один стек закриває весь шлях даних: потоковий сканер, чанкінг XXH3…">
+  <meta name="twitter:description" content="BCK Enterprise — система резервного копіювання та аварійного відновлення для сучасної інфраструктури, написана повністю на Rust.">
   <meta name="twitter:image" content="https://andreichuk.dev/og/bck.png">
   <meta name="twitter:image:alt" content="BCK — Enterprise Backup &amp; Disaster Recovery — альтернатива Veeam">
   <link rel="canonical" href="https://andreichuk.dev/p/bck/">
@@ -72,7 +73,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css?v=f25ab9456a">
+  <link rel="stylesheet" href="../../styles.css?v=7616b8a11e">
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
 </head>
 <body data-page="p-bck">
@@ -296,7 +297,8 @@
           <p data-i18n="pd.cta.desc">Вкажіть email, оберіть тариф і оплатіть через Monobank — ключ надійде на email автоматично.</p>
         </div>
         <div class="prod-cta-btns">
-          <a class="btn btn-primary" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="pd.cta.contact">Обговорити задачу</a>
+          <button class="btn btn-primary" type="button" data-buy data-name="BCK" data-month="2500" data-year="28000" data-i18n="prod.buy">Купити ліцензію</button>
+          <a class="btn" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="pd.cta.contact">Обговорити задачу</a>
           <a class="btn" href="../../#products" data-i18n="pd.cta.products">Усі продукти</a>
         </div>
       </div>
@@ -358,9 +360,9 @@
 
   <div class="toast" id="toast" role="status"></div>
 
-<script src="../../translations.js?v=f25ab9456a" defer></script>
-  <script src="./i18n.js?v=1611f7e404" defer></script>
-  <script src="../../app.js?v=f25ab9456a" defer></script>
+<script src="../../translations.js?v=7616b8a11e" defer></script>
+  <script src="./i18n.js?v=7ac0ab0a45" defer></script>
+  <script src="../../app.js?v=7616b8a11e" defer></script>
 
 </body>
 </html>

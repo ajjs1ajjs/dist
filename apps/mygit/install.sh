@@ -1,9 +1,9 @@
 #!/bin/bash
 # MyGit (Go) - one-line installer/updater (Linux)
 # The SAME command installs on first run and safely UPDATES on subsequent runs.
-# Usage: curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/mygit/install.sh | sudo bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/mygit/install.sh | sudo bash
 
-set -e
+set -eo pipefail
 
 INSTALL_DIR="/opt/mygit"
 DATA_DIR="/var/lib/mygit"
@@ -51,7 +51,7 @@ find_free_port() {
     local p="$1"
     if command -v ss >/dev/null 2>&1; then
         for i in $(seq 0 30); do
-            if ! ss -tln 2>/dev/null | grep -q ":$p "; then
+            if ! grep -q ":$p " < <(ss -tln 2>/dev/null); then
                 echo "$p"
                 return 0
             fi
@@ -69,12 +69,18 @@ fi
 # --- OS version check -------------------------------------------------------
 if [ -f /etc/os-release ]; then
     . /etc/os-release
-    if [ "$ID" != "ubuntu" ]; then
-        echo "ERROR: This installer supports Ubuntu only. Detected: $ID"
+    if [ "$ID" != "ubuntu" ] && [ "$ID" != "debian" ]; then
+        echo "ERROR: This installer supports Ubuntu and Debian only. Detected: $ID"
         exit 1
     fi
     ver="${VERSION_ID%%.*}"
-    supported="24 25 26"
+    if [ "$ID" = "ubuntu" ]; then
+        supported="24 25 26"
+        supported_desc="Ubuntu 24, 25, 26"
+    else
+        supported="11 12 13"
+        supported_desc="Debian 11, 12, 13 (Bullseye, Bookworm, Trixie)"
+    fi
     is_supported=0
     for s in $supported; do
         if [ "$ver" = "$s" ]; then
@@ -83,7 +89,7 @@ if [ -f /etc/os-release ]; then
         fi
     done
     if [ "$is_supported" -eq 0 ]; then
-        echo "ERROR: Unsupported $ID version: $VERSION_ID. Supported: Ubuntu 24, 25, 26."
+        echo "ERROR: Unsupported $ID version: $VERSION_ID. Supported: $supported_desc."
         exit 1
     fi
     echo "[OK] Detected $ID $VERSION_ID ($PRETTY_NAME) — supported."
@@ -142,7 +148,7 @@ else
         *)              TAG="${TAG_PREFIX}${MYGIT_VER}" ;;
     esac
 fi
-printf '%s\n' "$TAG" | grep -Eq "^${TAG_PREFIX}[0-9]+\\.[0-9]+\\.[0-9]+$" || { echo "ERROR: invalid stable release tag '$TAG'"; exit 1; }
+grep -Eq "^${TAG_PREFIX}[0-9]+\\.[0-9]+\\.[0-9]+$" <<< "$TAG" || { echo "ERROR: invalid stable release tag '$TAG'"; exit 1; }
 DOWNLOAD_URL="https://github.com/${DIST_REPO}/releases/download/${TAG}/${BINARY_NAME}"
 
 echo "[1/4] Downloading MyGit ${TAG} (${BINARY_NAME})..."
@@ -366,7 +372,7 @@ LICENSE_OK=0
 if lic_valid; then
     LICENSE_OK=1
     echo "[i] Ліцензія: активна."
-elif [ -n "$MYGIT_LICENSE_KEY" ]; then
+elif [ -n "${MYGIT_LICENSE_KEY:-}" ]; then
     echo "[i] Активація ліцензії з MYGIT_LICENSE_KEY..."
     if license_activate_key "$MYGIT_LICENSE_KEY"; then LICENSE_OK=1; fi
 elif { true </dev/tty; } 2>/dev/null; then
@@ -442,7 +448,7 @@ if [ "$LICENSE_OK" != "1" ]; then
     echo "  sudo mygit license activate <key>         # придбаний ключ"
     echo "  sudo systemctl enable --now $SERVICE_NAME          # якщо автозапуск вимкнено"
     echo "Або просто запустіть інсталятор ще раз — він запитає ключ сам:"
-    echo "  curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/mygit/install.sh | sudo bash"
+    echo "  curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/mygit/install.sh | sudo bash"
     echo ""
     echo "Не звітую про успіх: сервіс не працює на новій версії."
     exit 1
@@ -469,7 +475,7 @@ for i in $(seq 1 15); do
         journalctl -u "$SERVICE_NAME" -n 30 --no-pager 2>&1 || true
         echo "--- port $PORT in use? ---"
         ss -ltnp 2>/dev/null | grep ":$PORT " || echo "(nothing listening on $PORT)"
-        if journalctl -u "$SERVICE_NAME" -n 30 --no-pager 2>/dev/null | grep -q 'ЛІЦЕНЗІЯ'; then
+        if grep -q 'ЛІЦЕНЗІЯ' < <(journalctl -u "$SERVICE_NAME" -n 30 --no-pager 2>/dev/null); then
             echo "--- ліцензія ---"
             echo "Схоже, сервіс не піднявся через ліцензію (див. [ЛІЦЕНЗІЯ] вище). Активуйте та повторіть:"
             echo "  sudo mygit license activate <key>"
@@ -520,17 +526,21 @@ fi
 echo "[4/4] Done."
 echo ""
 if [ "$IS_UPDATE" = "1" ]; then
-    NEW_VERSION="$("$INSTALL_DIR/mygit" --version 2>/dev/null || echo "$MYGIT_VER")"
-    echo "MyGit updated: ${OLD_VERSION} -> ${NEW_VERSION}"
+    NEW_VERSION="$("$INSTALL_DIR/mygit" --version 2>/dev/null || echo "$TAG")"
+    if [ -n "$OLD_VERSION" ]; then
+        echo "MyGit updated: ${OLD_VERSION} -> ${NEW_VERSION}"
+    else
+        echo "MyGit updated: ${NEW_VERSION} (${TAG})"
+    fi
     echo "Config, repositories and users preserved."
 else
-    echo "MyGit installed. Version: ${MYGIT_VER}"
+    echo "MyGit installed. Version: ${TAG}"
 fi
 echo ""
 echo "Dashboard: http://localhost:$PORT/"
 echo "Ліцензія:   sudo mygit license status   (activate)"
 if [ "$IS_UPDATE" = "0" ]; then
-    if curl -fsS --max-time 3 "http://localhost:$PORT/api/v1/auth/registration/" 2>/dev/null | grep -q 'requires_setup_token'; then
+    if grep -q 'requires_setup_token' < <(curl -fsS --max-time 3 "http://localhost:$PORT/api/v1/auth/registration/" 2>/dev/null); then
         echo "Для першого адміністратора потрібен токен налаштування з $ENV_FILE."
         echo "Переглянути тільки токен на сервері: sudo sed -n 's/^MYGIT_BOOTSTRAP_TOKEN=//p' $ENV_FILE"
     else

@@ -37,6 +37,7 @@ const OS_LABELS = {
 };
 
 const TG_TIMEOUT_MS = 8_000;
+let schemaReady = false;
 
 function jsonResponse(body, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(body), {
@@ -94,6 +95,7 @@ function normalizeRow(row) {
 }
 
 async function ensureSettingsTable(db) {
+  if (schemaReady) return;
   await db
     .prepare(
       `CREATE TABLE IF NOT EXISTS notification_settings (
@@ -107,6 +109,7 @@ async function ensureSettingsTable(db) {
       )`,
     )
     .run();
+  schemaReady = true;
 }
 
 async function getSettings(db) {

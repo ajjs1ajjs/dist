@@ -3,9 +3,9 @@
 # The SAME command installs on first run and safely UPDATES on subsequent runs:
 #   - keeps config (/etc/pymon/config.yml), database, users and admin password
 #   - replaces only the binary and restarts the service
-# Usage: curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/monitoring/install.sh | sudo bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/monitoring/install.sh | sudo bash
 
-set -e
+set -eo pipefail
 
 INSTALL_DIR="/opt/pymon"
 CONFIG_DIR="/etc/pymon"
@@ -13,7 +13,7 @@ DATA_DIR="/var/lib/pymon"
 LOG_DIR="/var/log/pymon"
 SERVICE_NAME="pymon"
 PYMON_VER="${PYMON_VERSION:-latest}"
-VERIFY_ONLY="${PYMON_VERIFY_ONLY:-0}"
+VERIFY_ONLY="${DIST_VERIFY_ONLY:-${PYMON_VERIFY_ONLY:-0}}"
 # Релізи живуть у публічному dist (кодовий репозиторій приватний), тег monitoring-v<version>.
 DIST_REPO="ajjs1ajjs/dist"
 TAG_PREFIX="monitoring-v"
@@ -60,14 +60,14 @@ if [ -z "$PG_DB_NAME" ] || [ -z "$PG_DB_USER" ]; then
 fi
 PG_DB_HOST="${PYMON_PG_HOST:-127.0.0.1}"
 PG_DB_PORT="${PYMON_PG_PORT:-5432}"
-if ! printf '%s' "$PG_DB_PORT" | grep -qE '^[0-9]+$' || [ "$PG_DB_PORT" -lt 1 ] || [ "$PG_DB_PORT" -gt 65535 ]; then
+if ! grep -qE '^[0-9]+$' <<< "$PG_DB_PORT" || [ "$PG_DB_PORT" -lt 1 ] || [ "$PG_DB_PORT" -gt 65535 ]; then
     echo "ERROR: Invalid PYMON_PG_PORT '$PG_DB_PORT'."
     exit 1
 fi
 PG_PASSWORD="${PYMON_PG_PASSWORD:-}"
 PG_PASSWORD_FILE="$CONFIG_DIR/postgres_password.txt"
 
-if [ "$PYMON_VER" != "latest" ] && ! echo "$PYMON_VER" | grep -qE '^([0-9]|v[0-9]|monitoring-v[0-9])'; then
+if [ "$PYMON_VER" != "latest" ] && ! grep -qE '^([0-9]|v[0-9]|monitoring-v[0-9])' <<< "$PYMON_VER"; then
     echo "ERROR: Invalid PYMON_VERSION '$PYMON_VER'. Must be 'latest' or a version like 3.3.0 / v3.3.0"
     exit 1
 fi
@@ -301,13 +301,13 @@ else
         *)              TAG="${TAG_PREFIX}${PYMON_VER}" ;;
     esac
 fi
-printf '%s\n' "$TAG" | grep -Eq "^${TAG_PREFIX}[0-9]+\\.[0-9]+\\.[0-9]+$" || { echo "ERROR: invalid stable release tag '$TAG'"; exit 1; }
+grep -Eq "^${TAG_PREFIX}[0-9]+\\.[0-9]+\\.[0-9]+$" <<< "$TAG" || { echo "ERROR: invalid stable release tag '$TAG'"; exit 1; }
 
 BASE_URL="https://github.com/${DIST_REPO}/releases/download/${TAG}"
 DOWNLOAD_URL="${BASE_URL}/${BINARY_NAME}"
 CHECKSUM_URL="${BASE_URL}/checksums.txt"
 
-if ! echo "$DOWNLOAD_URL" | grep -qE '^https://github\.com/[^/]+/[^/]+/releases/download/'; then
+if ! grep -qE '^https://github\.com/[^/]+/[^/]+/releases/download/' <<< "$DOWNLOAD_URL"; then
     echo "ERROR: Invalid download URL generated"
     echo "TAG='$TAG' BINARY_NAME='$BINARY_NAME' DOWNLOAD_URL='$DOWNLOAD_URL'"
     exit 1
@@ -739,7 +739,7 @@ for i in $(seq 1 15); do
     if [ "$i" = "15" ]; then
         echo " FAILED"
         echo "Check the service log: journalctl -u $SERVICE_NAME"
-        if journalctl -u $SERVICE_NAME -n 30 --no-pager 2>/dev/null | grep -q 'ЛІЦЕНЗІЯ'; then
+        if grep -q 'ЛІЦЕНЗІЯ' < <(journalctl -u $SERVICE_NAME -n 30 --no-pager 2>/dev/null); then
             echo "--- ліцензія ---"
             echo "Схоже, сервіс не піднявся через ліцензію (див. [ЛІЦЕНЗІЯ] вище). Активуйте та повторіть:"
             echo "  sudo pymon license activate <key>"
