@@ -42,6 +42,8 @@ jobs:
             bash -n "$file"
           done
           shellcheck -S warning apps/bck/install.sh apps/mygit/install.sh apps/monitoring/install.sh apps/uptime-monitor/install.sh apps/uptime-monitor/subnet-seed.sh
+      - name: Test PyMon installer health check and admin password
+        run: bash scripts/test-monitoring-installer.sh
       - name: Test BCK checksum and signature failures
         run: bash scripts/test-bck-checksum.sh
       - name: Test BCK rollback in a disposable Ubuntu container

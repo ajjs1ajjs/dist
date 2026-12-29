@@ -109,6 +109,57 @@ if [ -f /etc/os-release ]; then
     echo "[OK] Detected Ubuntu $VERSION_ID ($PRETTY_NAME) — supported."
 fi
 
+# --- Service helpers ---------------------------------------------------------
+# Value of a key inside the top-level `server:` block of the config, without
+# quotes or a trailing comment.
+server_setting() {
+    awk -v key="$1" '
+        /^[^[:space:]#]/ { in_server = ($0 ~ /^server:[[:space:]]*(#.*)?$/); next }
+        in_server {
+            line = $0
+            sub(/^[[:space:]]+/, "", line)
+            if (index(line, key ":") == 1) {
+                value = substr(line, length(key) + 2)
+                sub(/[[:space:]]#.*$/, "", value)
+                gsub(/^[[:space:]]+|[[:space:]]+$/, "", value)
+                gsub(/^["\047]|["\047]$/, "", value)
+                print value
+                exit
+            }
+        }
+    ' "$2" 2>/dev/null || true
+}
+
+# Address the installed service answers on. Port, TLS and bind address are all
+# operator settings: probing a fixed URL would roll back a healthy update.
+service_url() {
+    local port host scheme=http
+    port="$(server_setting port "$1")"
+    host="$(server_setting host "$1")"
+    case "$port" in ''|*[!0-9]*) port=10000 ;; esac
+    case "$host" in ''|0.0.0.0|::|'[::]') host=localhost ;; esac
+    if [ -n "$(server_setting tls_cert "$1")" ] && [ -n "$(server_setting tls_key "$1")" ]; then
+        scheme=https
+    fi
+    printf '%s://%s:%s\n' "$scheme" "$host" "$port"
+}
+
+# The generated password goes back in through PYMON_ADMIN_PASSWORD, so it must
+# satisfy the application's own policy (12+ chars, upper, lower, digit).
+generate_admin_password() {
+    local cand
+    for _ in $(seq 1 50); do
+        cand="$(head -c 48 /dev/urandom | base64 | tr -dc 'A-Za-z0-9')"
+        cand="${cand:0:18}"
+        if [ "${#cand}" -ge 16 ] && [[ "$cand" =~ [[:upper:]] ]] &&
+            [[ "$cand" =~ [[:lower:]] ]] && [[ "$cand" =~ [[:digit:]] ]]; then
+            printf '%s\n' "$cand"
+            return 0
+        fi
+    done
+    return 1
+}
+
 # --- Database helpers --------------------------------------------------------
 existing_backend() {
     [ -f "$CONFIG_FILE" ] || return 0
@@ -710,7 +761,7 @@ else
         if [ -n "$PYMON_ADMIN_PASSWORD" ]; then
             ADMIN_PW="$PYMON_ADMIN_PASSWORD"
         else
-            ADMIN_PW="$(head -c 18 /dev/urandom | base64 | tr -dc 'A-Za-z0-9' | head -c 18)"
+            ADMIN_PW="$(generate_admin_password)" || ADMIN_PW=""
             if [ -z "$ADMIN_PW" ]; then
                 echo "ERROR: failed to generate random admin password (/dev/urandom unavailable)."
                 echo "Set PYMON_ADMIN_PASSWORD explicitly and re-run the installer."
@@ -730,9 +781,13 @@ fi
 systemctl restart $SERVICE_NAME
 
 # --- Health check -----------------------------------------------------------
+HEALTH_BASE="$(service_url "$CONFIG_FILE")"
+# The certificate is issued for the public name, not for this local probe.
+HEALTH_CURL_ARGS=(-fsS --max-time 5 --noproxy '*')
+case "$HEALTH_BASE" in https://*) HEALTH_CURL_ARGS+=(-k) ;; esac
 echo -n "Waiting for the service to become healthy..."
 for i in $(seq 1 15); do
-    if curl -fsS "http://localhost:10000/api/v1/health" >/dev/null 2>&1; then
+    if curl "${HEALTH_CURL_ARGS[@]}" "$HEALTH_BASE/api/v1/health" >/dev/null 2>&1; then
         echo " OK"
         break
     fi
@@ -790,8 +845,8 @@ else
     echo "  Service:  systemctl status $SERVICE_NAME"
 fi
 echo ""
-echo "Dashboard: http://localhost:10000/"
-echo "Ліцензія:   sudo pymon license status   (activate)"
+echo "Dashboard: $HEALTH_BASE/"
+echo "Ліцензія:   sudo pymon license status   (активація: license activate <key>)"
 echo ""
 if [ "$ADMIN_SET" = "1" ]; then
     echo "===================================="
