@@ -2,8 +2,8 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-sales.title": "Game Sales Radar — Радар знижок Steam і PlayStation 5 з миттєвими сповіщеннями в Telegram",
-    "meta.p-sales.desc": "Персональний радар знижок Steam (Win/Mac) і PlayStation 5 (PS Plus Extra, PS Store): щогодинне оновлення, PWA та сповіщення в Telegram.",
+    "meta.p-sales.title": "Game Sales Radar — Радар знижок Steam та PlayStation 5 з миттєвими сповіщеннями в Telegram",
+    "meta.p-sales.desc": "Game Sales Radar — персональний радар знижок і безкоштовних ігор. Він автоматично збирає актуальні пропозиції Steam (із підтримкою Windows і Mac): роздачі…",
     "p.name": "Game Sales Radar",
     "p.cat": "Web · PWA · Telegram",
     "p.badgeLine": "DIST ecosystem · Web · PWA · Telegram",
@@ -47,7 +47,7 @@ Object.assign(window.SITE_I18N, {
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
     "meta.p-sales.title": "Game Sales Radar — Steam & PlayStation 5 deals radar with instant Telegram alerts",
-    "meta.p-sales.desc": "Personal Steam (Win/Mac) and PlayStation 5 (PS Plus Extra, PS Store) deals radar: hourly updates, offline PWA and Telegram alerts.",
+    "meta.p-sales.desc": "Game Sales Radar is a personal radar for discounts and free games. It automatically collects current Steam offers (Windows and Mac) — giveaways, hot deals…",
     "p.name": "Game Sales Radar",
     "p.cat": "Web · PWA · Telegram",
     "p.badgeLine": "DIST ecosystem · Web · PWA · Telegram",
