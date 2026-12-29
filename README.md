@@ -42,7 +42,7 @@
 <a href="./five-dates-till-dawn/"><img src="https://img.shields.io/badge/Five_Dates-HTML5-BA8C3D?style=for-the-badge&logo=html5&logoColor=white" alt="П'ять побачень до світанку"></a>
 <a href="./p/slovakia/"><img src="https://img.shields.io/badge/Slovak_0→B2-Free_PDF-007ACC?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Slovak 0→B2"></a>
 
-<sub><b>21 позиція каталогу</b> &nbsp;·&nbsp; 11 автоматизованих релізних каналів &nbsp;·&nbsp; Linux &nbsp;·&nbsp; Windows &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Web / PWA · Games</sub>
+<sub><b>27 проєктів у каталозі</b> &nbsp;·&nbsp; 11 автоматизованих релізних каналів &nbsp;·&nbsp; Linux &nbsp;·&nbsp; Windows &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Web / PWA · Games</sub>
 
 </div>
 
@@ -545,7 +545,7 @@ curl -sSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-moni
 
 ## 📦 Контакти
 
-Проєктую й супроводжую backup, моніторинг, self-hosted сервіси та десктоп-застосунки. DIST — власна екосистема з 21 продукту для Linux, Windows і Web.
+Проєктую й супроводжую backup, моніторинг, self-hosted сервіси та десктоп-застосунки. DIST — власна екосистема з 27 проєктів для Linux, Windows, macOS і Web.
 
-- 🌐 [DIST Hub (основний сайт)](https://ajjs1ajjs.github.io/dist/) — 21 продукт зі скрінами, цінами, зведеною таблицею та інструкціями
-- 📩 yaroslav.andreichuk@gmail.com · ✈️ [Telegram](https://t.me/+380979454941)
+- 🌐 [DIST Hub (основний сайт)](https://ajjs1ajjs.github.io/dist/) — 27 проєктів зі скрінами, цінами, зведеною таблицею та інструкціями
+- 📩 yaroslav.andreichuk@gmail.com · ✈️ [Telegram](https://t.me/Andreichuk_Yaroslav)
