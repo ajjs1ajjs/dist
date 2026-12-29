@@ -77,6 +77,9 @@ jobs:
 
           checkpoint() {
             git add sales/data/deals.json sales/data/notified-history.json sales/data/notification-outbox.json
+            for f in price-history.json ps-sources-state.json; do
+              if [ -f "sales/data/$f" ]; then git add "sales/data/$f"; fi
+            done
             if git diff --cached --quiet; then return 0; fi
             git commit -m "chore(sales): checkpoint notification state"
             for attempt in 1 2 3; do
