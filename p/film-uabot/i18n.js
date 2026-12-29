@@ -1,9 +1,10 @@
-/* @film_uabot — рядки сторінки продукту (uk/en). */
+/* @film_uabot — рядки сторінки продукту (uk/en). Генерується: scripts/build-product-pages.mjs */
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-film-uabot.title": "@film_uabot — Агрегатор легальних кіноплатформ України в Telegram",
+    "meta.p-film-uabot.title": "@film_uabot — легальне кіно України в Telegram · DIST",
     "meta.p-film-uabot.desc": "@film_uabot — Telegram-бот 24/7 на Cloudflare Workers + D1, що щодня об'єднує новинки й топи фільмів і серіалів із 11 легальних кіноплатформ України, обирає найкраще посилання за скорингом і відкриває перегляд у Google Chrome.",
+    "p.name": "@film_uabot",
     "p.cat": "Telegram · Workers",
     "p.badgeLine": "DIST ecosystem · Telegram · Cloudflare Workers",
     "p.film-uabot.sub": "Агрегатор легальних кіноплатформ України в Telegram (Cloudflare Workers + D1)",
@@ -39,8 +40,9 @@ Object.assign(window.SITE_I18N, {
     "p.film-uabot.install.note": "Встановлення не потрібне — відкрийте @film_uabot у Telegram і натисніть Start."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-film-uabot.title": "@film_uabot — Legal Ukrainian movie & series aggregator in Telegram",
+    "meta.p-film-uabot.title": "@film_uabot — legal movies in Telegram · DIST",
     "meta.p-film-uabot.desc": "@film_uabot is a 24/7 Telegram bot running on Cloudflare Workers + D1 that aggregates new releases and top movies/series from 11 legal Ukrainian streaming platforms, picks the best link by score, and opens playback in Google Chrome.",
+    "p.name": "@film_uabot",
     "p.cat": "Telegram · Workers",
     "p.badgeLine": "DIST ecosystem · Telegram · Cloudflare Workers",
     "p.film-uabot.sub": "Legal Ukrainian streaming aggregator in Telegram (Cloudflare Workers + D1)",

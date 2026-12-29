@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-english-b2.title": "English B2 — Англійська від Upper-Intermediate до впевненого B2 за 12 тижнів",
+    "meta.p-english-b2.title": "English B2 — курс англійської до рівня B2 · DIST",
     "meta.p-english-b2.desc": "Самодостатній 12-тижневий курс загальної англійської для самостійного навчання: від Upper-Intermediate до впевненого рівня B2 (CEFR).",
     "p.name": "English B2",
     "p.cat": "Курс · Windows / PDF / Anki",
@@ -35,6 +35,7 @@ Object.assign(window.SITE_I18N, {
     "p.english-b2.feat.7": "Автоматична перевірка оновлень із GitHub Releases, 0% телеметрії, відкритий вихідний код",
     "p.english-b2.stack.0.g": "Застосунок",
     "p.english-b2.stack.1.g": "Формати курсу",
+    "p.english-b2.stack.1.tag0": "PDF (115 стор.)",
     "p.english-b2.stack.2.g": "Тренування",
     "p.english-b2.stack.3.g": "Поставка",
     "p.english-b2.reqs.0": "Windows 10/11 із Microsoft Edge або Google Chrome (для портативного B2-English-Course.exe Python не потрібен)",
@@ -47,7 +48,7 @@ Object.assign(window.SITE_I18N, {
     "p.english-b2.install.note": "Встановлення не потрібне: завантажте B2-English-Course.exe у будь-яку теку та запустіть. Прогрес зберігається поруч у data/."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-english-b2.title": "English B2 — Self-study English from Upper-Intermediate to confident B2 in 12 weeks",
+    "meta.p-english-b2.title": "English B2 — English course to B2 · DIST",
     "meta.p-english-b2.desc": "A self-contained 12-week general English course for independent learners moving from Upper-Intermediate to confident CEFR B2.",
     "p.name": "English B2",
     "p.cat": "Course · Windows / PDF / Anki",
@@ -80,6 +81,7 @@ Object.assign(window.SITE_I18N, {
     "p.english-b2.feat.7": "Built-in GitHub Releases updater, zero telemetry, public source code on GitHub",
     "p.english-b2.stack.0.g": "Desktop App",
     "p.english-b2.stack.1.g": "Course Formats",
+    "p.english-b2.stack.1.tag0": "PDF (115 pages)",
     "p.english-b2.stack.2.g": "Practice Engine",
     "p.english-b2.stack.3.g": "Delivery",
     "p.english-b2.reqs.0": "Windows 10/11 with Microsoft Edge or Google Chrome (no Python needed for portable B2-English-Course.exe)",

@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-gym.title": "Gym Tracker — Офлайн-first трекер тренувань і прогресу тіла (PWA)",
+    "meta.p-gym.title": "Gym Tracker — щоденник тренувань (PWA) · DIST",
     "meta.p-gym.desc": "Gym Tracker — приватний PWA-застосунок для тренувань у залі: ваги, підходи, таймер відпочинку та заміри тіла.",
     "p.name": "Gym Tracker",
     "p.cat": "Web · PWA · офлайн",
@@ -44,7 +44,7 @@ Object.assign(window.SITE_I18N, {
     "p.gym.install.note": "Встановлення не потрібне: відкрийте в браузері та додайте на головний екран — далі працює офлайн."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-gym.title": "Gym Tracker — Offline-first workout and body progress tracker (PWA)",
+    "meta.p-gym.title": "Gym Tracker — workout tracker (PWA) · DIST",
     "meta.p-gym.desc": "Gym Tracker is a private PWA for gym workouts: weights, sets, a rest timer and body measurements.",
     "p.name": "Gym Tracker",
     "p.cat": "Web · PWA · offline",

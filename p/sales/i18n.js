@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-sales.title": "Game Sales Radar — Радар знижок Steam та PlayStation 5 з миттєвими сповіщеннями в Telegram",
+    "meta.p-sales.title": "Game Sales Radar — знижки Steam і PS5 · DIST",
     "meta.p-sales.desc": "Game Sales Radar — персональний радар знижок і безкоштовних ігор. Він автоматично збирає актуальні пропозиції Steam (із підтримкою Windows і Mac): роздачі…",
     "p.name": "Game Sales Radar",
     "p.cat": "Web · PWA · Telegram",
@@ -46,7 +46,7 @@ Object.assign(window.SITE_I18N, {
     "p.sales.install.note": "Окремої команди немає: сайт ставиться як PWA прямо з браузера."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-sales.title": "Game Sales Radar — Steam & PlayStation 5 deals radar with instant Telegram alerts",
+    "meta.p-sales.title": "Game Sales Radar — Steam and PS5 deals · DIST",
     "meta.p-sales.desc": "Game Sales Radar is a personal radar for discounts and free games. It automatically collects current Steam offers (Windows and Mac) — giveaways, hot deals…",
     "p.name": "Game Sales Radar",
     "p.cat": "Web · PWA · Telegram",

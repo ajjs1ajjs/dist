@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-bck.title": "BCK — Enterprise Backup & Disaster Recovery — альтернатива Veeam",
+    "meta.p-bck.title": "BCK — бекап і відновлення Linux-серверів · DIST",
     "meta.p-bck.desc": "BCK Enterprise — система резервного копіювання та аварійного відновлення для сучасної інфраструктури, написана повністю на Rust.",
     "p.name": "BCK",
     "p.cat": "Ubuntu 24–26 · x86_64",
@@ -44,7 +44,7 @@ Object.assign(window.SITE_I18N, {
     "p.bck.install.note": "Та сама команда встановлює й оновлює — конфіг і бекап-дані зберігаються."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-bck.title": "BCK — Enterprise Backup & Disaster Recovery — a Veeam alternative",
+    "meta.p-bck.title": "BCK — Linux backup and disaster recovery · DIST",
     "meta.p-bck.desc": "BCK Enterprise is a backup and disaster recovery system for modern infrastructure, written entirely in Rust.",
     "p.name": "BCK",
     "p.cat": "Ubuntu 24–26 · x86_64",

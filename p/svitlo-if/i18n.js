@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-svitlo-if.title": "Світло ІФ — Telegram-бот графіків відключень світла в Івано-Франківську та області",
+    "meta.p-svitlo-if.title": "Світло ІФ — графіки відключень світла · DIST",
     "meta.p-svitlo-if.desc": "Світло ІФ (@svitloifif_bot) показує графіки погодинних відключень електроенергії в Івано-Франківську та області за даними АТ «Прикарпаттяобленерго».",
     "p.name": "Світло ІФ",
     "p.cat": "Telegram · Workers",
@@ -41,7 +41,7 @@ Object.assign(window.SITE_I18N, {
     "p.svitlo-if.install.note": "Відкрийте @svitloifif_bot у Telegram і оберіть свою чергу або адресу."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-svitlo-if.title": "Svitlo IF — Telegram bot for power outage schedules in Ivano-Frankivsk and the surrounding region",
+    "meta.p-svitlo-if.title": "Svitlo IF — power outage schedules · DIST",
     "meta.p-svitlo-if.desc": "Svitlo IF (@svitloifif_bot) shows planned power outage schedules in Ivano-Frankivsk and the surrounding region using data from Prykarpattiaoblenergo.",
     "p.name": "Svitlo IF",
     "p.cat": "Telegram · Workers",

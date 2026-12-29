@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-kubelens.title": "KubeLens — Kubernetes desktop IDE: ворклоади, логи, метрики, Helm і топологія в одному легкому застосунку",
+    "meta.p-kubelens.title": "KubeLens — десктопний клієнт Kubernetes · DIST",
     "meta.p-kubelens.desc": "KubeLens — настільний Kubernetes IDE для розробників і платформних інженерів, яким потрібен чіткий локальний робочий процес без важкої браузерної панелі…",
     "p.name": "KubeLens",
     "p.cat": "Windows 10/11 (x64) · macOS (Apple Silicon)",
@@ -45,7 +45,7 @@ Object.assign(window.SITE_I18N, {
     "p.kubelens.install.note": "Windows (setup.exe) та macOS Apple Silicon (aarch64.dmg, без підпису) з авто-оновленням — у релізах kubelens-v*"
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-kubelens.title": "KubeLens — Kubernetes desktop IDE: workloads, logs, metrics, Helm and topology in one lightweight app",
+    "meta.p-kubelens.title": "KubeLens — desktop Kubernetes client · DIST",
     "meta.p-kubelens.desc": "KubeLens is a desktop Kubernetes IDE for developers and platform engineers who want a clear local workflow instead of a heavy browser-based control plane.",
     "p.name": "KubeLens",
     "p.cat": "Windows 10/11 (x64) · macOS (Apple Silicon)",

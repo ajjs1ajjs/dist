@@ -1,9 +1,11 @@
 // Resolve dedicated release repositories before either storefront writes its manifest.
 export async function withDedicatedReleases(releases, products, fetchImpl = fetch) {
   const sources = products.filter(product => product.sourceRepository);
+  const headers = { Accept: 'application/vnd.github+json' };
+  if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
   const dedicated = await Promise.all(sources.map(async ({ prefix, sourceRepository }) => {
     const response = await fetchImpl(`https://api.github.com/repos/${sourceRepository}/releases/latest`, {
-      headers: { Accept: 'application/vnd.github+json' },
+      headers,
       signal: AbortSignal.timeout(15000),
     });
     if (!response.ok) throw new Error(`GitHub API ${response.status} for ${sourceRepository}`);

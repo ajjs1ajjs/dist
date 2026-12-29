@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-claude-switch.title": "Claude Switch — Швидке перемикання акаунтів Claude Desktop в один клік із трею",
+    "meta.p-claude-switch.title": "Claude Switch — перемикач акаунтів Claude · DIST",
     "meta.p-claude-switch.desc": "Claude Switch — легка утиліта для системного трею, яка дозволяє перемикати авторизовані акаунти у десктопному застосунку Claude без повторного входу та…",
     "p.name": "Claude Switch",
     "p.cat": "Windows · macOS",
@@ -11,7 +11,7 @@ Object.assign(window.SITE_I18N, {
     "p.claude-switch.cta.title": "Безкоштовно та з відкритим кодом",
     "p.claude-switch.cta.desc": "Один бінарник для Windows або .dmg для macOS Apple Silicon із перевіркою SHA-256 — Apache 2.0, без телеметрії.",
     "p.claude-switch.intro.0": "Claude Switch — легка утиліта для системного трею, яка дозволяє перемикати авторизовані акаунти у десктопному застосунку Claude без повторного входу та кодів на email. Токени залишаються зашифрованими ключем самого Claude (DPAPI на Windows, Keychain на macOS).",
-    "p.claude-switch.intro.1": "Форк версії v0.5.0 з мінімалістичним меню трею (акаунти, додавання, перевірка оновлень, автозапуск, вихід), фірмовою іконкою, нативною збіркою .dmg для macOS Apple Silicon (arm64), захищеним IPC екземпляра, бекапом пошкодженого стану та оновленнями з репозиторію ajjs1ajjs/claude-account-switcher.",
+    "p.claude-switch.intro.1": "Форк із мінімалістичним меню трею (акаунти, додавання, перевірка оновлень, автозапуск, вихід), фірмовою іконкою, нативною збіркою .dmg для macOS Apple Silicon (arm64), захищеним IPC екземпляра, бекапом пошкодженого стану та оновленнями з репозиторію ajjs1ajjs/claude-account-switcher.",
     "p.claude-switch.how.0.t": "Додайте акаунти",
     "p.claude-switch.how.0.d": "Натисніть Add account… у треї — поточний вхід збережеться, а Claude відкриється для входу в інший акаунт.",
     "p.claude-switch.how.1.t": "Контролюйте ліміти в треї",
@@ -42,10 +42,10 @@ Object.assign(window.SITE_I18N, {
     "p.claude-switch.links.2": "macOS Universal бінарник (без підпису) ↗",
     "p.claude-switch.links.3": "Релізи на GitHub ↗",
     "p.claude-switch.links.4": "Вихідний код (GitHub) ↗",
-    "p.claude-switch.install.note": "Для macOS Apple Silicon завантажте claude-account-switcher-macos-arm64.dmg із релізу v0.5.0, перетягніть Claude Switch.app у Applications та за потреби виконайте: xattr -cr \"/Applications/Claude Switch.app\". Для Windows запустіть claude-account-switcher-windows-amd64.exe."
+    "p.claude-switch.install.note": "Для macOS Apple Silicon завантажте claude-account-switcher-macos-arm64.dmg з останнього релізу, перетягніть Claude Switch.app у Applications та за потреби виконайте: xattr -cr \"/Applications/Claude Switch.app\". Для Windows запустіть claude-account-switcher-windows-amd64.exe."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-claude-switch.title": "Claude Switch — One-click Claude Desktop account switcher in your system tray",
+    "meta.p-claude-switch.title": "Claude Switch — Claude account switcher · DIST",
     "meta.p-claude-switch.desc": "Claude Switch is a lightweight system tray utility that swaps signed-in accounts in the Claude desktop app without re-entering email codes.",
     "p.name": "Claude Switch",
     "p.cat": "Windows · macOS",
@@ -54,7 +54,7 @@ Object.assign(window.SITE_I18N, {
     "p.claude-switch.cta.title": "Free and open source",
     "p.claude-switch.cta.desc": "Single binary for Windows or Apple Silicon .dmg for macOS with SHA-256 verification — Apache 2.0, zero telemetry.",
     "p.claude-switch.intro.0": "Claude Switch is a lightweight system tray utility that swaps signed-in accounts in the Claude desktop app without re-entering email codes. Tokens stay encrypted with Claude's own key (DPAPI on Windows, Keychain on macOS).",
-    "p.claude-switch.intro.1": "Fork v0.5.0 features a minimal tray menu (accounts, Add account, Check for updates, Start at login, Quit), custom icon, native macOS Apple Silicon (arm64) .dmg bundle, authenticated instance IPC, corrupt state backup, and self-updates pointed to ajjs1ajjs/claude-account-switcher.",
+    "p.claude-switch.intro.1": "The fork features a minimal tray menu (accounts, Add account, Check for updates, Start at login, Quit), custom icon, native macOS Apple Silicon (arm64) .dmg bundle, authenticated instance IPC, corrupt state backup, and self-updates pointed to ajjs1ajjs/claude-account-switcher.",
     "p.claude-switch.how.0.t": "Add your accounts",
     "p.claude-switch.how.0.d": "Click Add account… in the tray — your current sign-in is preserved while Claude opens its login screen.",
     "p.claude-switch.how.1.t": "Monitor limits live",
@@ -85,6 +85,6 @@ Object.assign(window.SITE_I18N, {
     "p.claude-switch.links.2": "macOS Universal binary (unsigned) ↗",
     "p.claude-switch.links.3": "GitHub releases ↗",
     "p.claude-switch.links.4": "Source code (GitHub) ↗",
-    "p.claude-switch.install.note": "For macOS Apple Silicon, download claude-account-switcher-macos-arm64.dmg from release v0.5.0, drag Claude Switch.app to Applications, and run: xattr -cr \"/Applications/Claude Switch.app\" if needed. For Windows, run claude-account-switcher-windows-amd64.exe."
+    "p.claude-switch.install.note": "For macOS Apple Silicon, download claude-account-switcher-macos-arm64.dmg from the latest release, drag Claude Switch.app to Applications, and run: xattr -cr \"/Applications/Claude Switch.app\" if needed. For Windows, run claude-account-switcher-windows-amd64.exe."
   })
 });

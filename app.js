@@ -24,43 +24,9 @@
   let currentLang = 'uk';
   const DICT = () => window.SITE_I18N?.[currentLang] || window.SITE_I18N?.uk || {};
   const t = (k) => DICT()[k] ?? window.SITE_I18N?.uk?.[k] ?? '';
-  const HTML_I18N_KEYS = new Set([
-    'case.ppu.list', 'case.unis.list',
-    'faq.a1', 'faq.a4', 'faq.a5', 'faq.a6',
-    'contact.note',
-  ]);
-  function sanitizeHtml(html) {
-    if (typeof DOMParser === 'undefined') return html;
-    const doc = new DOMParser().parseFromString(String(html), 'text/html');
-    const allowedTags = new Set(['A', 'LI', 'STRONG', 'BR', 'UL', 'OL', 'P']);
-    const allowedAttrs = { A: new Set(['href', 'target', 'rel']) };
-    const walk = (node) => {
-      for (const child of [...node.childNodes]) {
-        if (child.nodeType === 1) {
-          if (!allowedTags.has(child.nodeName)) {
-            node.replaceChild(document.createTextNode(child.textContent || ''), child);
-          } else {
-            for (const attr of [...child.attributes]) {
-              if (!allowedAttrs[child.nodeName]?.has(attr.name)) child.removeAttribute(attr.name);
-            }
-            if (child.nodeName === 'A') {
-              const href = child.getAttribute('href') || '';
-              if (!/^(https?:|mailto:|tel:|#)/i.test(href)) child.removeAttribute('href');
-              if (child.getAttribute('target') === '_blank' && child.getAttribute('rel') !== 'noopener') {
-                child.setAttribute('rel', 'noopener');
-              }
-            }
-            walk(child);
-          }
-        }
-      }
-    };
-    walk(doc.body);
-    return doc.body.innerHTML;
-  }
   const interpolate = (value, el) => String(value)
     .replace(/\{year\}/g, String(new Date().getFullYear()))
-    .replace(/\{name\}/g, el?.dataset?.i18nName || '');
+    .replace(/\{name\}/g, (currentLang === 'en' && el?.dataset?.i18nNameEn) || el?.dataset?.i18nName || '');
 
   function applyLang(lang) {
     currentLang = lang === 'en' ? 'en' : 'uk';
@@ -92,9 +58,7 @@
     $$('[data-i18n]').forEach((el) => {
       const k = el.dataset.i18n;
       if (dict[k] !== undefined) {
-        const val = interpolate(dict[k], el);
-        if (HTML_I18N_KEYS.has(k)) el.innerHTML = sanitizeHtml(val);
-        else el.textContent = val;
+        el.textContent = interpolate(dict[k], el);
       }
     });
     $$('[data-i18n-attr]').forEach((el) => {
@@ -139,6 +103,7 @@
         if (subEl) subEl.textContent = t('buy.sub');
         if (yearLink) yearLink.hidden = false;
       }
+      updateMailLink();
     }
   }
 
@@ -162,8 +127,21 @@
       try { localStorage.setItem('site_lang', b.dataset.lang); } catch {}
       return;
     }
-    if (b.dataset.lang) applyLang(b.dataset.lang);
+    if (!b.dataset.lang) return;
+    applyLang(b.dataset.lang);
+    syncLangUrl();
   });
+
+  /** ?lang=en у адресі — посилання відкриється тією ж мовою. */
+  function syncLangUrl() {
+    try {
+      const params = new URLSearchParams(location.search);
+      if (currentLang === 'en') params.set('lang', 'en');
+      else params.delete('lang');
+      const qs = params.toString();
+      history.replaceState(null, '', (location.pathname || '/') + (qs ? `?${qs}` : '') + (location.hash || ''));
+    } catch {}
+  }
 
   /* ---------- Mobile menu ---------- */
   const burger = $('#burger');
@@ -414,11 +392,15 @@
     const value = ($('#buyerEmail')?.value || '').trim();
     return BUYER_EMAIL.test(value) ? value : '';
   }
+  const EMAIL_KEY = 'buyer_email';
+  const paymentComment = () => `${$('#buyModal').dataset.name} ${buyerEmail()}`;
   function updatePayLinks() {
-    const { name, once, month, year } = $('#buyModal').dataset;
-    const comment = encodeURIComponent(`${name} ${buyerEmail()}`.trim());
+    const { once, month, year } = $('#buyModal').dataset;
+    const email = buyerEmail();
+    const comment = email && encodeURIComponent(paymentComment());
+    // Без email платіж неможливо прив'язати до ліцензії, тож посилання веде на поле вводу.
     const setLink = (link, price) => {
-      if (link) link.href = price ? `${MONO_JAR}?a=${price}&t=${comment}` : MONO_JAR;
+      if (link) link.href = email && price ? `${MONO_JAR}?a=${price}&t=${comment}` : '#buyerEmail';
     };
     setLink($('#buyMonthLink'), once || month);
     setLink($('#buyYearLink'), year);
@@ -432,8 +414,38 @@
   document.addEventListener('input', (e) => {
     if (e.target.id !== 'buyerEmail') return;
     updatePayLinks();
-    if (buyerEmail()) showEmailError(false);
+    if (!buyerEmail()) return;
+    showEmailError(false);
+    try { sessionStorage.setItem(EMAIL_KEY, buyerEmail()); } catch {}
   });
+  document.addEventListener('click', async (e) => {
+    if (!e.target.closest('#buyCopy')) return;
+    if (!buyerEmail()) {
+      showEmailError(true);
+      $('#buyerEmail')?.focus();
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(paymentComment());
+      toast(t('toast.commentCopied'));
+    } catch {
+      toast(paymentComment());
+    }
+  });
+  function updateMailLink() {
+    const mail = $('#buyEmail');
+    if (!mail) return;
+    const { name, once } = $('#buyModal').dataset;
+    const subj = (currentLang === 'en' ? 'License — ' : 'Ліцензія — ') + name;
+    const body = once
+      ? (currentLang === 'en'
+          ? `Hello! I want to buy a lifetime license for ${name} (${fmtNum(once)} UAH).\n`
+          : `Вітаю! Хочу придбати довічну ліцензію на ${name} (${fmtNum(once)} грн разово).\n`)
+      : (currentLang === 'en'
+          ? `Hello! I want to buy a license for ${name}.\nPlan: monthly/yearly.\n`
+          : `Вітаю! Хочу придбати ліцензію на ${name}.\nПлан: місяць / рік.\n`);
+    mail.href = 'mailto:yaroslav.andreichuk@gmail.com?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
+  }
   document.addEventListener('click', (e) => {
     if (!e.target.closest('#buyMonthLink, #buyYearLink')) return;
     updatePayLinks(); // browser autofill does not always fire "input"
@@ -478,20 +490,13 @@
       if (subEl) subEl.textContent = t('buy.sub') || 'Оформлення підписки за 3 кроки.';
       if (yearLink) yearLink.hidden = false;
     }
+    const emailInput = $('#buyerEmail');
+    if (emailInput && !emailInput.value) {
+      try { emailInput.value = sessionStorage.getItem(EMAIL_KEY) || ''; } catch {}
+    }
     updatePayLinks();
     showEmailError(false);
-    const mail = $('#buyEmail');
-    if (mail) {
-      const subj = (currentLang === 'en' ? 'License — ' : 'Ліцензія — ') + name;
-      const body = once
-        ? (currentLang === 'en'
-            ? `Hello! I want to buy a lifetime license for ${name} (${fmtNum(once)} UAH).\n`
-            : `Вітаю! Хочу придбати довічну ліцензію на ${name} (${fmtNum(once)} грн разово).\n`)
-        : (currentLang === 'en'
-            ? `Hello! I want to buy a license for ${name}.\nPlan: monthly/yearly.\n`
-            : `Вітаю! Хочу придбати ліцензію на ${name}.\nПлан: місяць / рік.\n`);
-      mail.href = 'mailto:yaroslav.andreichuk@gmail.com?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
-    }
+    updateMailLink();
     openModal('buyModal');
   });
 
@@ -555,73 +560,6 @@
     if (e.key === 'ArrowLeft') { e.preventDefault(); openShotAt(currentShotIdx - 1); }
   });
 
-  /* ---------- Lead form (SITE only) ---------- */
-  function leadPayload() {
-    const f = $('#leadForm');
-    if (!f?.lfName || !f?.lfContact || !f?.lfMsg) return null;
-    const name = f.lfName.value.trim();
-    const contact = f.lfContact.value.trim();
-    const msg = f.lfMsg.value.trim();
-    const isEn = currentLang === 'en';
-    const subject = (isEn ? 'Inquiry from the website — ' : 'Заявка з сайту — ') + name;
-    const body = isEn
-      ? `Name: ${name}\nContact: ${contact}\n\nProject:\n${msg}`
-      : `Ім'я: ${name}\nКуди відповісти: ${contact}\n\nЗадача:\n${msg}`;
-    return { subject, body };
-  }
-
-  $('#leadForm')?.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const payload = leadPayload();
-    if (!payload) return;
-    toast(t('toast.openMail'));
-    location.href = `mailto:yaroslav.andreichuk@gmail.com?subject=${encodeURIComponent(payload.subject)}&body=${encodeURIComponent(payload.body)}`;
-  });
-
-  $('#copyLead')?.addEventListener('click', async () => {
-    const payload = leadPayload();
-    if (!payload) return;
-    const text = `${payload.subject}\n\n${payload.body}`;
-    try {
-      await navigator.clipboard.writeText(text);
-      toast(t('toast.leadCopied'));
-    } catch {
-      toast(text);
-    }
-  });
-
-  /* ---------- Share (SITE only) ---------- */
-  document.addEventListener('click', async (e) => {
-    const b = e.target.closest('[data-share]');
-    if (!b) return;
-    const kind = b.dataset.share;
-    const u = new URL(location.href);
-    u.searchParams.set('utm_source', 'share');
-    u.searchParams.set('utm_medium', kind);
-    if (currentLang === 'en') u.searchParams.set('lang', 'en');
-    const url = u.toString();
-    const count = cards.length || 27;
-    const text = currentLang === 'en'
-      ? `DIST Ecosystem · ${count} projects, cases, services`
-      : `DIST Ecosystem · ${count} проєктів, кейси, послуги`;
-    if (kind === 'copy') {
-      try { await navigator.clipboard.writeText(url); toast(t('toast.linkCopied')); } catch { toast(url); }
-      return;
-    }
-    if (kind === 'native') {
-      if (navigator.share) { try { await navigator.share({ title: document.title, text, url }); } catch {} }
-      else { try { await navigator.clipboard.writeText(url); toast(t('toast.linkCopied')); } catch { toast(url); } }
-      return;
-    }
-    const links = {
-      telegram: 'https://t.me/share/url?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(text),
-      facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url),
-      x: 'https://twitter.com/intent/tweet?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(text),
-      linkedin: 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url),
-    };
-    if (links[kind]) open(links[kind], '_blank', 'noopener,width=640,height=540');
-  });
-
   /* ---------- Same-origin release manifest ---------- */
   function compareVersions(a, b) {
     const parse = (value) => {
@@ -647,6 +585,9 @@
     if (typeof location !== 'undefined' && location.href) return new URL(rel, location.href).href;
     return rel;
   }
+
+  const isReleaseAsset = (url) => typeof url === 'string'
+    && /^https:\/\/(?:github\.com\/ajjs1ajjs\/[\w.-]+\/releases\/download\/|objects\.githubusercontent\.com\/)/.test(url);
 
   async function syncLatestReleases() {
     const manifestUrl = resolveManifestUrl();
@@ -688,9 +629,7 @@
     $$('[data-latest-href]').forEach((el) => {
       if (accepted.get(el.dataset.latestHref) === false) return;
       const item = latest[el.dataset.latestHref];
-      const coursePdf = el.dataset.latestHref === 'slovakia-v'
-        && /^https:\/\/github\.com\/ajjs1ajjs\/Slovakia_Language\/releases\/download\/v\d+\.\d+\.\d+\/Slovak-0-B2-full\.pdf$/.test(item?.downloadUrl);
-      if (coursePdf || (item?.downloadUrl && /^https:\/\/(?:github\.com\/ajjs1ajjs\/dist\/releases\/download\/|objects\.githubusercontent\.com\/)/.test(item.downloadUrl))) el.href = item.downloadUrl;
+      if (isReleaseAsset(item?.downloadUrl)) el.href = item.downloadUrl;
     });
     $$('[data-latest-code]').forEach((el) => {
       if (accepted.get(el.dataset.latestCode) === false) return;
@@ -700,7 +639,7 @@
     $$('[data-latest-mac-href]').forEach((el) => {
       if (accepted.get(el.dataset.latestMacHref) === false) return;
       const item = latest[el.dataset.latestMacHref];
-      if (item?.macosDownloadUrl && /^https:\/\/(?:github\.com\/ajjs1ajjs\/dist\/releases\/download\/|objects\.githubusercontent\.com\/)/.test(item.macosDownloadUrl)) el.href = item.macosDownloadUrl;
+      if (isReleaseAsset(item?.macosDownloadUrl)) el.href = item.macosDownloadUrl;
     });
     $$('[data-latest-mac-code]').forEach((el) => {
       if (accepted.get(el.dataset.latestMacCode) === false) return;

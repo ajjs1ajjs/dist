@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-rdm.title": "RDM Manager — Remote Connection Manager — SSH, RDP і SFTP з шифрованим сейфом облікових даних",
+    "meta.p-rdm.title": "RDM Manager — менеджер віддалених підключень · DIST",
     "meta.p-rdm.desc": "RDM Manager — легкий менеджер віддалених підключень, побудований на Tauri v2, Rust, React і SQLite.",
     "p.name": "RDM Manager",
     "p.cat": "Windows 10/11 (x64) · macOS (Apple Silicon)",
@@ -46,7 +46,7 @@ Object.assign(window.SITE_I18N, {
     "p.rdm.install.note": "Windows (setup.exe) та macOS Apple Silicon (aarch64.dmg, без підпису) — у релізах rdm-v*"
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-rdm.title": "RDM Manager — Remote connection manager — SSH, RDP and SFTP with an encrypted credential vault",
+    "meta.p-rdm.title": "RDM Manager — remote connection manager · DIST",
     "meta.p-rdm.desc": "RDM Manager is a lightweight remote connection manager built on Tauri v2, Rust, React and SQLite.",
     "p.name": "RDM Manager",
     "p.cat": "Windows 10/11 (x64) · macOS (Apple Silicon)",

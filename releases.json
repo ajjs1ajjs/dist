@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T22:20:09.074Z",
+  "generatedAt": "2026-12-29T22:31:14.652Z",
   "latest": {
     "vilno-v": {
       "version": "v0.5.5",
@@ -72,6 +72,30 @@
       "version": "v1.5.0",
       "name": "Slovak-0-B2-full.pdf",
       "downloadUrl": "https://github.com/ajjs1ajjs/Slovakia_Language/releases/download/v1.5.0/Slovak-0-B2-full.pdf"
+    },
+    "wpods-v": {
+      "version": "v0.4.7",
+      "name": "WPods-Setup.exe",
+      "downloadUrl": "https://github.com/ajjs1ajjs/wpods/releases/download/v0.4.7/WPods-Setup.exe"
+    },
+    "claudeswitch-v": {
+      "version": "v0.8.0",
+      "name": "claude-account-switcher-windows-amd64.exe",
+      "downloadUrl": "https://github.com/ajjs1ajjs/claude-account-switcher/releases/download/v0.8.0/claude-account-switcher-windows-amd64.exe",
+      "macosName": "claude-account-switcher-macos-arm64.dmg",
+      "macosDownloadUrl": "https://github.com/ajjs1ajjs/claude-account-switcher/releases/download/v0.8.0/claude-account-switcher-macos-arm64.dmg"
+    },
+    "codexswitch-v": {
+      "version": "v0.1.32",
+      "name": "Codex-Account-Switcher-windows-x64.exe",
+      "downloadUrl": "https://github.com/ajjs1ajjs/codex-account-switcher/releases/download/v0.1.32/Codex-Account-Switcher-windows-x64.exe",
+      "macosName": "Codex-Account-Switcher-macos-arm64.dmg",
+      "macosDownloadUrl": "https://github.com/ajjs1ajjs/codex-account-switcher/releases/download/v0.1.32/Codex-Account-Switcher-macos-arm64.dmg"
+    },
+    "englishcourse-v": {
+      "version": "v1.8.0",
+      "name": "B2-English-Course.exe",
+      "downloadUrl": "https://github.com/ajjs1ajjs/b2-english-course/releases/download/v1.8.0/B2-English-Course.exe"
     }
   }
 }

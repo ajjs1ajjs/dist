@@ -1,8 +1,8 @@
-/* П'ять побачень до світанку — рядки сторінки продукту (uk/en). */
+/* Five Dates Till Dawn — рядки сторінки продукту (uk/en). Генерується: scripts/build-product-pages.mjs */
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-five-dates-till-dawn.title": "П'ять побачень до світанку — Українська HTML5 візуальна новела",
+    "meta.p-five-dates-till-dawn.title": "П'ять побачень до світанку — візуальна новела в браузері · DIST",
     "meta.p-five-dates-till-dawn.desc": "«П'ять побачень до світанку» (Five Dates Till Dawn) — українська браузерна візуальна новела на Phaser 4 та inkjs: нічна зміна в Кривому Броді (23:00–06:00), п'ять побачень, 20 підозрілих деталей і 4 кінцівки.",
     "p.name": "П'ять побачень до світанку",
     "p.cat": "Browser · HTML5",
@@ -44,7 +44,7 @@ Object.assign(window.SITE_I18N, {
     "p.five-dates-till-dawn.install.note": "Встановлення не потрібне — гра запускається одразу у браузері (перший клік увімкає звук)."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-five-dates-till-dawn.title": "Five Dates Till Dawn — Ukrainian HTML5 visual novel",
+    "meta.p-five-dates-till-dawn.title": "Five Dates Till Dawn — browser visual novel · DIST",
     "meta.p-five-dates-till-dawn.desc": "Five Dates Till Dawn is a Ukrainian browser visual novel built with Phaser 4 and inkjs: a night shift in Kryvyi Brid (23:00–06:00), five dates, 20 suspicious details and 4 endings.",
     "p.name": "Five Dates Till Dawn",
     "p.cat": "Browser · HTML5",

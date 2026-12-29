@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-vilno.title": "Vilno VPN — VPN-клієнт для Windows на OpenVPN і VPN Gate",
+    "meta.p-vilno.title": "Vilno VPN — VPN-клієнт для Windows · DIST",
     "meta.p-vilno.desc": "Vilno VPN — настільний VPN-клієнт для Windows: завантажує каталог публічних серверів VPN Gate, перевіряє профілі та керує OpenVPN Community через Windows…",
     "p.name": "Vilno VPN",
     "p.cat": "Windows 10/11 · x64",
@@ -44,7 +44,7 @@ Object.assign(window.SITE_I18N, {
     "p.vilno.install.note": "Windows 10/11 x64 — скачай Vilno.VPN_*_x64-setup.exe з релізу. Вбудований автоапдейтер з криптографічним підписом (minisign) сам підтягує свіжі версії."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-vilno.title": "Vilno VPN — Windows VPN client powered by OpenVPN and VPN Gate",
+    "meta.p-vilno.title": "Vilno VPN — VPN client for Windows · DIST",
     "meta.p-vilno.desc": "Vilno VPN is a Windows desktop VPN client: it downloads the public VPN Gate server catalog, validates profiles and controls OpenVPN Community through the…",
     "p.name": "Vilno VPN",
     "p.cat": "Windows 10/11 · x64",

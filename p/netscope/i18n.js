@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-netscope.title": "NetScope Enterprise — Карта топології корпоративної мережі — офлайн, без встановлення",
+    "meta.p-netscope.title": "NetScope Enterprise — топологія корпоративної мережі · DIST",
     "meta.p-netscope.desc": "NetScope Enterprise — портативний десктоп-застосунок для Windows, який картографує корпоративну інфраструктуру: кілька доменів Active Directory, VPN-тунелі…",
     "p.name": "NetScope Enterprise",
     "p.cat": "Windows 10/11 (x64) · macOS (Apple Silicon)",
@@ -44,7 +44,7 @@ Object.assign(window.SITE_I18N, {
     "p.netscope.install.note": "Windows (portable zip / setup.exe) та macOS Apple Silicon (NetScope-v2.4.11-macos-arm64.dmg, без підпису) — Python та інтернет не потрібні."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-netscope.title": "NetScope Enterprise — Corporate network topology mapping — offline, no installation",
+    "meta.p-netscope.title": "NetScope Enterprise — corporate network topology · DIST",
     "meta.p-netscope.desc": "NetScope Enterprise is a portable Windows desktop app that maps corporate infrastructure: multiple Active Directory domains, VPN tunnels, sites, subnets…",
     "p.name": "NetScope Enterprise",
     "p.cat": "Windows 10/11 (x64) · macOS (Apple Silicon)",

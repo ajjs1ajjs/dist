@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:; font-src https://fonts.gstatic.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
   <meta name="color-scheme" content="dark">
-  <title>WPods — Функції AirPods на Windows 11 без Test Mode + фікс MediaTek MT7921 · DIST</title>
+  <title>WPods — AirPods на Windows 11 · DIST</title>
   <meta name="description" content="WPods — безкоштовна open-source утиліта для Windows 11, яка додає повноцінну підтримку AirPods: спливаюче вікно заряду навушників і кейса, виявлення в вусі…">
   <meta name="theme-color" content="#0c0c0e">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -36,6 +36,7 @@
     "operatingSystem": "Windows 10/11",
     "url": "https://andreichuk.dev/p/wpods/",
     "image": "https://andreichuk.dev/og/wpods.png",
+    "softwareVersion": "0.4.7",
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -69,10 +70,7 @@
     ]
   }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css?v=7616b8a11e">
+  <link rel="stylesheet" href="../../styles.css?v=e7603a449e">
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
 </head>
 <body data-page="p-wpods">
@@ -120,16 +118,16 @@
     <section class="wrap prod-hero">
       <div class="prod-hero-copy">
         <p class="badge-line" data-i18n="p.badgeLine">DIST ecosystem · Windows 11 · x64</p>
-        <h1><span data-i18n="p.name">WPods</span> <span class="ver">v0.3.4</span></h1>
+        <h1><span data-i18n="p.name">WPods</span> <span class="ver" data-latest-ver="wpods-v">v0.4.7</span></h1>
         <p class="prod-sub" data-i18n="p.wpods.sub">Функції AirPods на Windows 11 без Test Mode + фікс MediaTek MT7921</p>
         <div class="tags"><span>.NET 10</span><span>AirPods</span><span>No Test Mode</span><span>GPL-3.0</span></div>
         <div class="prod-buy">
-          <a class="buy buy--free" href="https://github.com/ajjs1ajjs/wpods/releases/download/v0.3.4/WPods-Setup.exe" target="_blank" rel="noopener">
-            <b data-i18n="prod.free">Безкоштовно</b><span data-i18n="prod.live">Відкрити ↗</span>
+          <a class="buy buy--free" data-latest-href="wpods-v" href="https://github.com/ajjs1ajjs/wpods/releases/download/v0.4.7/WPods-Setup.exe" target="_blank" rel="noopener">
+            <b data-i18n="prod.free">Безкоштовно</b><span data-i18n="prod.download">завантажити</span>
           </a>
         </div>
         <div class="card-actions">
-          <div class="cmd"><code>WPods-Setup.exe</code><a class="copybtn" href="https://github.com/ajjs1ajjs/wpods/releases/download/v0.3.4/WPods-Setup.exe" target="_blank" rel="noopener" data-i18n="prod.download">завантажити</a></div>
+          <div class="cmd"><code>WPods-Setup.exe</code><a class="copybtn" data-latest-href="wpods-v" href="https://github.com/ajjs1ajjs/wpods/releases/download/v0.4.7/WPods-Setup.exe" target="_blank" rel="noopener" data-i18n="prod.download">завантажити</a></div>
           <div class="links"><a href="https://github.com/ajjs1ajjs/wpods/releases" target="_blank" rel="noopener" data-i18n="prod.releases">релізи ↗</a><span class="mono">Inno Setup · GPL-3.0</span></div>
         </div>
       </div>
@@ -172,13 +170,14 @@
       <div class="prod-cols">
         <div class="prod-prose">
           <p data-i18n="p.wpods.intro.0">WPods — безкоштовна open-source утиліта для Windows 11, яка додає повноцінну підтримку AirPods: спливаюче вікно заряду навушників і кейса, виявлення в вусі, перемикання режимів шумопоглинання (ANC / Прозорість / Адаптивний), режим низької затримки для ігор і стереозвук навіть при ввімкненому мікрофоні.</p>
-          <p data-i18n="p.wpods.intro.1">Цей форк (v0.3.4) виправляє роботу на вбудованих комбінованих адаптерах MediaTek Bluetooth MT7921 без вимкнення Secure Boot чи переведення Windows у Test Mode, а також повністю переводить оновлення і release notes на репозиторій ajjs1ajjs/wpods.</p>
+          <p data-i18n="p.wpods.intro.1">Цей форк виправляє роботу на вбудованих комбінованих адаптерах MediaTek Bluetooth MT7921 без вимкнення Secure Boot чи переведення Windows у Test Mode, а також повністю переводить оновлення і release notes на репозиторій ajjs1ajjs/wpods.</p>
         </div>
         <aside class="prod-facts">
           <h3 data-i18n="pd.facts.title">Коротко</h3>
           <ul class="facts">
             <li><b data-i18n="pd.facts.platform">Платформа</b><span data-i18n="p.cat">Windows 11 · x64</span></li>
             <li><b data-i18n="pd.facts.license">Ліцензія</b><span data-i18n="pd.facts.license.free">Безкоштовно</span></li>
+            <li><b data-i18n="pd.facts.updates">Оновлення</b><span data-i18n="pd.facts.updates.releases">GitHub Releases · SHA-256</span></li>
           </ul>
         </aside>
       </div>
@@ -193,7 +192,7 @@
         <div class="how-step">
           <span class="how-num mono">01</span>
           <h3 data-i18n="p.wpods.how.0.t">Завантажте інсталятор</h3>
-          <p data-i18n="p.wpods.how.0.d">Скачайте WPods-Setup.exe (v0.3.4) із GitHub Releases і перевірте SHA256SUMS.txt.</p>
+          <p data-i18n="p.wpods.how.0.d">Скачайте WPods-Setup.exe із GitHub Releases і перевірте SHA256SUMS.txt.</p>
         </div>
         <div class="how-step">
           <span class="how-num mono">02</span>
@@ -261,11 +260,11 @@
       <div class="prod-cols">
         <div>
           <div class="card-actions">
-            <div class="cmd"><code>WPods-Setup.exe</code><a class="copybtn" href="https://github.com/ajjs1ajjs/wpods/releases/download/v0.3.4/WPods-Setup.exe" target="_blank" rel="noopener" data-i18n="prod.download">завантажити</a></div>
+            <div class="cmd"><code>WPods-Setup.exe</code><a class="copybtn" data-latest-href="wpods-v" href="https://github.com/ajjs1ajjs/wpods/releases/download/v0.4.7/WPods-Setup.exe" target="_blank" rel="noopener" data-i18n="prod.download">завантажити</a></div>
           </div>
-          <p class="prod-note" data-i18n="p.wpods.install.note">Завантажте WPods-Setup.exe із релізу v0.3.4 та встановіть без переведення Windows у Test Mode.</p>
+          <p class="prod-note" data-i18n="p.wpods.install.note">Завантажте WPods-Setup.exe з останнього релізу та встановіть без переведення Windows у Test Mode.</p>
           <p class="prod-links">
-            <a href="https://github.com/ajjs1ajjs/wpods/releases/download/v0.3.4/WPods-Setup.exe" target="_blank" rel="noopener" data-i18n="p.wpods.links.0">Завантажити WPods-Setup.exe (v0.3.4) ↗</a>
+            <a data-latest-href="wpods-v" href="https://github.com/ajjs1ajjs/wpods/releases/download/v0.4.7/WPods-Setup.exe" target="_blank" rel="noopener" data-i18n="p.wpods.links.0">Завантажити WPods-Setup.exe ↗</a>
             <a href="https://github.com/ajjs1ajjs/wpods/releases" target="_blank" rel="noopener" data-i18n="p.wpods.links.1">Релізи на GitHub ↗</a>
             <a href="https://github.com/ajjs1ajjs/wpods" target="_blank" rel="noopener" data-i18n="p.wpods.links.2">Вихідний код (GitHub) ↗</a>
           </p>
@@ -278,6 +277,30 @@
       </div>
     </section>
 
+    <section class="wrap prod-sec" id="related">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.related">Ще в каталозі</p>
+        <h2 data-i18n="pd.title.related">Схожі продукти</h2>
+      </div>
+      <div class="related-grid">
+        <a class="related-card" href="../../p/claude-switch/">
+          <img src="../../shots/claude-switch.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="related-name">Claude Switch</span>
+          <span class="related-sub" data-i18n="p.claude-switch.sub">Перемикач акаунтів Claude Desktop із трею</span>
+        </a>
+        <a class="related-card" href="../../p/codex-switch/">
+          <img src="../../shots/codex-switch.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="related-name">Codex Switch</span>
+          <span class="related-sub" data-i18n="p.codex-switch.sub">Перемикач акаунтів Codex Desktop для Windows і macOS</span>
+        </a>
+        <a class="related-card" href="../../p/english-b2/">
+          <img src="../../shots/cards/english-b2.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="related-name">English B2</span>
+          <span class="related-sub" data-i18n="p.english-b2.sub">Англійська до рівня B2 за 12 тижнів (PDF + HTML + Anki)</span>
+        </a>
+      </div>
+    </section>
+
     <section class="wrap prod-cta">
       <div class="prod-cta-box">
         <div>
@@ -285,7 +308,7 @@
           <p data-i18n="p.wpods.cta.desc">Встановіть WPods-Setup.exe на Windows 11 — Secure Boot залишається увімкненим, ліцензія GPL-3.0.</p>
         </div>
         <div class="prod-cta-btns">
-          <a class="btn btn-primary" href="https://github.com/ajjs1ajjs/wpods/releases/download/v0.3.4/WPods-Setup.exe" target="_blank" rel="noopener" data-i18n="prod.live">Відкрити ↗</a>
+          <a class="btn btn-primary" data-latest-href="wpods-v" href="https://github.com/ajjs1ajjs/wpods/releases/download/v0.4.7/WPods-Setup.exe" target="_blank" rel="noopener" data-i18n="prod.download">завантажити</a>
           <a class="btn" href="../../#products" data-i18n="pd.cta.products">Усі продукти</a>
         </div>
       </div>
@@ -318,19 +341,20 @@
         <p id="buyerEmailError" role="alert" data-i18n="buy.emailError" hidden>Вкажіть правильний email — на нього прийде ключ.</p>
       </div>
       <div class="price-pair">
-        <a class="price-opt" id="buyMonthLink" href="https://send.monobank.ua/jar/89iqM1LmXv" target="_blank" rel="noopener">
+        <a class="price-opt" id="buyMonthLink" href="#buyerEmail" target="_blank" rel="noopener">
           <b id="buyMonth">—</b><span data-i18n="buy.month">за місяць</span><em data-i18n="buy.payHint">оплатити ↗</em>
         </a>
-        <a class="price-opt hot" id="buyYearLink" href="https://send.monobank.ua/jar/89iqM1LmXv" target="_blank" rel="noopener">
+        <a class="price-opt hot" id="buyYearLink" href="#buyerEmail" target="_blank" rel="noopener">
           <b id="buyYear">—</b><span data-i18n="buy.year">за рік</span><em data-i18n="buy.payHint">оплатити ↗</em>
         </a>
       </div>
       <div class="buy-steps">
         <div class="buy-step"><b data-i18n="buy.step1.t">1 · Встановіть програму</b><p data-i18n="buy.step1.d">Завантажте й встановіть програму. Ліцензія не потрібна для встановлення.</p></div>
-        <div class="buy-step"><b data-i18n="buy.step2.t">2 · Оплата</b><p id="buyStep2Desc" data-i18n="buy.step2.d" data-i18n-name="BCK">Вкажіть email і натисніть суму — банка Monobank відкриється з готовою сумою та коментарем. Не змінюйте їх: за ними визначаються програма й термін ліцензії. Якщо коментар порожній, впишіть «BCK» і ваш email.</p></div>
+        <div class="buy-step"><b data-i18n="buy.step2.t">2 · Оплата</b><p id="buyStep2Desc" data-i18n="buy.step2.d" data-i18n-name="BCK">Вкажіть email і натисніть суму — банка Monobank відкриється з готовою сумою та коментарем. Не змінюйте їх: за ними визначаються програма й термін ліцензії. Якщо коментар порожній, впишіть «BCK» і ваш email — кнопка нижче копіює готовий коментар.</p></div>
         <div class="buy-step"><b data-i18n="buy.step3.t">3 · Активація</b><p data-i18n="buy.step3.d">Після підтвердження платежу ключ надійде на email автоматично (зазвичай до 5 хвилин). Введіть його в програмі.</p></div>
       </div>
       <div class="modal-actions">
+        <button class="btn btn-primary" id="buyCopy" type="button" data-i18n="buy.copy">Скопіювати коментар платежу</button>
         <a class="btn" id="buyEmail" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="buy.email">Написати на email</a>
       </div>
       <p class="modal-note" data-i18n="buy.note">Для команд — безкоштовні корпоративні ліцензії, напишіть на email.</p>
@@ -347,9 +371,9 @@
 
   <div class="toast" id="toast" role="status"></div>
 
-<script src="../../translations.js?v=7616b8a11e" defer></script>
-  <script src="./i18n.js?v=35a19d47de" defer></script>
-  <script src="../../app.js?v=7616b8a11e" defer></script>
+<script src="../../translations.js?v=e7603a449e" defer></script>
+  <script src="./i18n.js?v=83d658b76a" defer></script>
+  <script src="../../app.js?v=e7603a449e" defer></script>
 
 </body>
 </html>

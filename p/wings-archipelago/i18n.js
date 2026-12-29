@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-wings-archipelago.title": "Крила архіпелагу — 3D-гра про острівну авіацію, доставку вантажів та порятунок у шторм",
+    "meta.p-wings-archipelago.title": "Крила архіпелагу — 3D-гра про острівну авіацію · DIST",
     "meta.p-wings-archipelago.desc": "«Крила архіпелагу» (Wings of the Archipelago) — 3D-аркада про пілота малої авіації на Godot 4.7.2.",
     "p.name": "Крила архіпелагу",
     "p.cat": "Windows x64 · Godot",
@@ -42,7 +42,7 @@ Object.assign(window.SITE_I18N, {
     "p.wings-archipelago.install.note": "Портативний Windows x64 ZIP — розпакуйте та запустіть wings-archipelago.exe."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-wings-archipelago.title": "Wings of the Archipelago — 3D island flight-delivery and storm rescue game",
+    "meta.p-wings-archipelago.title": "Wings of the Archipelago — 3D island aviation game · DIST",
     "meta.p-wings-archipelago.desc": "Wings of the Archipelago (Крила архіпелагу) is a free 3D island flight-delivery and rescue game built with Godot 4.7.2.",
     "p.name": "Wings of the Archipelago",
     "p.cat": "Windows x64 · Godot",

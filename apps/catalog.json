@@ -94,6 +94,36 @@
       "name": "Vilno VPN",
       "assetPattern": "setup\\.exe$",
       "slug": "vilno"
+    },
+    {
+      "prefix": "wpods-v",
+      "sourceRepository": "ajjs1ajjs/wpods",
+      "name": "WPods",
+      "assetPattern": "^WPods-Setup\\.exe$",
+      "slug": "wpods"
+    },
+    {
+      "prefix": "claudeswitch-v",
+      "sourceRepository": "ajjs1ajjs/claude-account-switcher",
+      "name": "Claude Switch",
+      "assetPattern": "windows-amd64\\.exe$",
+      "macosAssetPattern": "macos-arm64\\.dmg$",
+      "slug": "claude-switch"
+    },
+    {
+      "prefix": "codexswitch-v",
+      "sourceRepository": "ajjs1ajjs/codex-account-switcher",
+      "name": "Codex Switch",
+      "assetPattern": "windows-x64\\.exe$",
+      "macosAssetPattern": "macos-arm64\\.dmg$",
+      "slug": "codex-switch"
+    },
+    {
+      "prefix": "englishcourse-v",
+      "sourceRepository": "ajjs1ajjs/b2-english-course",
+      "name": "English B2",
+      "assetPattern": "^B2-English-Course\\.exe$",
+      "slug": "english-b2"
     }
   ]
 }

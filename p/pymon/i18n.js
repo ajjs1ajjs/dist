@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-pymon.title": "PyMon NOC — Моніторинг інфраструктури та NOC-дашборд — легка платформа для Ubuntu",
+    "meta.p-pymon.title": "PyMon NOC — моніторинг інфраструктури · DIST",
     "meta.p-pymon.desc": "PyMon NOC — легка платформа моніторингу інфраструктури для Ubuntu з панеллю у стилі Grafana.",
     "p.name": "PyMon NOC",
     "p.cat": "Ubuntu · amd64/arm64",
@@ -45,7 +45,7 @@ Object.assign(window.SITE_I18N, {
     "p.pymon.install.note": "Та сама команда оновлює: конфіг, база й користувачі зберігаються, старий бінарник — для відкату."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-pymon.title": "PyMon NOC — Infrastructure monitoring and NOC dashboard — a lightweight platform for Ubuntu",
+    "meta.p-pymon.title": "PyMon NOC — infrastructure monitoring · DIST",
     "meta.p-pymon.desc": "PyMon NOC is a lightweight infrastructure monitoring platform for Ubuntu with a Grafana-style dashboard.",
     "p.name": "PyMon NOC",
     "p.cat": "Ubuntu · amd64/arm64",

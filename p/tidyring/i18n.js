@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-tidyring.title": "Tidyring — Очищення Mac: кеші, великі файли, програми й автозавантаження",
+    "meta.p-tidyring.title": "Tidyring — очищення Mac · DIST",
     "meta.p-tidyring.desc": "Tidyring — нативна програма для macOS (SwiftUI), яка показує, що саме займає місце, і прибирає лише те, що ви підтвердили.",
     "p.name": "Tidyring",
     "p.cat": "macOS · Apple Silicon",
@@ -47,7 +47,7 @@ Object.assign(window.SITE_I18N, {
     "p.tidyring.install.note": "Після перенесення Tidyring.app у Applications виконайте один раз: xattr -cr /Applications/Tidyring.app"
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-tidyring.title": "Tidyring — Mac cleanup: caches, large files, app removal and startup items",
+    "meta.p-tidyring.title": "Tidyring — Mac cleaner · DIST",
     "meta.p-tidyring.desc": "Tidyring is a native macOS app (SwiftUI) that shows what takes up space and removes only what you confirm: caches and logs, developer tool caches, files…",
     "p.name": "Tidyring",
     "p.cat": "macOS · Apple Silicon",

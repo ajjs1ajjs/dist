@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-codex-switch.title": "Codex Switch — Нативний перемикач акаунтів Codex Desktop для Windows і macOS",
+    "meta.p-codex-switch.title": "Codex Switch — перемикач акаунтів Codex · DIST",
     "meta.p-codex-switch.desc": "Codex Switch — десктопна утиліта для перемикання особистих, робочих і клієнтських акаунтів у Codex Desktop без команд у терміналі чи редагування auth.json.",
     "p.name": "Codex Switch",
     "p.cat": "Windows · macOS",
@@ -11,7 +11,7 @@ Object.assign(window.SITE_I18N, {
     "p.codex-switch.cta.title": "Безкоштовно та з відкритим кодом",
     "p.codex-switch.cta.desc": "Автономний .exe для Windows або .dmg для macOS — ліцензія MIT, спільне ядро Swift + WPF.",
     "p.codex-switch.intro.0": "Codex Switch — десктопна утиліта для перемикання особистих, робочих і клієнтських акаунтів у Codex Desktop без команд у терміналі чи редагування auth.json. Програма додає акаунти через браузер, стежить за 5-годинними та тижневими лімітами й підтверджує кожне перемикання.",
-    "p.codex-switch.intro.1": "Форк v0.1.28 отримав нову іконку, спрощений інтерфейс без експериментального візуального шуму (прибрано зайві блоки прогнозу та автоскидання) і перевірку оновлень із репозиторію ajjs1ajjs/codex-account-switcher.",
+    "p.codex-switch.intro.1": "Форк отримав нову іконку, спрощений інтерфейс без експериментального візуального шуму (прибрано зайві блоки прогнозу та автоскидання) і перевірку оновлень із репозиторію ajjs1ajjs/codex-account-switcher.",
     "p.codex-switch.how.0.t": "Додайте профілі",
     "p.codex-switch.how.0.d": "Відкрийте Manage та пройдіть вхід у браузері — кожен профіль зберігається ізольовано локально.",
     "p.codex-switch.how.1.t": "Відстежуйте ліміти",
@@ -39,10 +39,10 @@ Object.assign(window.SITE_I18N, {
     "p.codex-switch.links.1": "Завантажити для macOS (.dmg, без підпису) ↗",
     "p.codex-switch.links.2": "Релізи на GitHub ↗",
     "p.codex-switch.links.3": "Вихідний код (GitHub) ↗",
-    "p.codex-switch.install.note": "Завантажте Codex-Account-Switcher-windows-x64.exe (або .dmg без підпису для macOS) із релізу v0.1.31 — усі залежності вже вбудовані."
+    "p.codex-switch.install.note": "Завантажте Codex-Account-Switcher-windows-x64.exe (або .dmg без підпису для macOS) з останнього релізу — усі залежності вже вбудовані."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-codex-switch.title": "Codex Switch — Native Codex Desktop account switcher for Windows and macOS",
+    "meta.p-codex-switch.title": "Codex Switch — Codex account switcher · DIST",
     "meta.p-codex-switch.desc": "Codex Switch is a native desktop utility for switching personal, work, and client accounts in Codex Desktop without Terminal commands or manual auth.json…",
     "p.name": "Codex Switch",
     "p.cat": "Windows · macOS",
@@ -51,7 +51,7 @@ Object.assign(window.SITE_I18N, {
     "p.codex-switch.cta.title": "Free and open source",
     "p.codex-switch.cta.desc": "Self-contained Windows .exe or macOS .dmg — MIT licensed, shared Swift core + native UI.",
     "p.codex-switch.intro.0": "Codex Switch is a native desktop utility for switching personal, work, and client accounts in Codex Desktop without Terminal commands or manual auth.json edits. Add accounts through browser sign-in, track 5-hour and weekly limits, and switch with confirmation.",
-    "p.codex-switch.intro.1": "Fork v0.1.28 introduces a custom icon, a simplified interface free of experimental clutter (removing forecast/auto-reset panels), and update checks pointed to ajjs1ajjs/codex-account-switcher.",
+    "p.codex-switch.intro.1": "The fork introduces a custom icon, a simplified interface free of experimental clutter (removing forecast/auto-reset panels), and update checks pointed to ajjs1ajjs/codex-account-switcher.",
     "p.codex-switch.how.0.t": "Add accounts",
     "p.codex-switch.how.0.d": "Open Manage and sign in via browser — each profile is stored locally in isolation.",
     "p.codex-switch.how.1.t": "Watch limits",
@@ -79,6 +79,6 @@ Object.assign(window.SITE_I18N, {
     "p.codex-switch.links.1": "Download for macOS (.dmg, unsigned) ↗",
     "p.codex-switch.links.2": "GitHub releases ↗",
     "p.codex-switch.links.3": "Source code (GitHub) ↗",
-    "p.codex-switch.install.note": "Download Codex-Account-Switcher-windows-x64.exe (or the unsigned .dmg for macOS) from release v0.1.31 — all dependencies are bundled."
+    "p.codex-switch.install.note": "Download Codex-Account-Switcher-windows-x64.exe (or the unsigned .dmg for macOS) from the latest release — all dependencies are bundled."
   })
 });

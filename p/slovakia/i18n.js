@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-slovakia.title": "Slovenčina 0→B2 — Словацька з нуля до вільного спілкування (B2)",
+    "meta.p-slovakia.title": "Slovenčina 0→B2 — курс словацької 0→B2 · DIST",
     "meta.p-slovakia.desc": "Повний комплексний самовчитель та підручник словацької мови від абсолютного нуля до рівня B2 (CEFR), спеціально розроблений для україномовних учнів.",
     "p.name": "Slovenčina 0→B2",
     "p.cat": "Курс · Інтерактивний PDF",
@@ -32,6 +32,7 @@ Object.assign(window.SITE_I18N, {
     "p.slovakia.stack.1.g": "Аудіоядро",
     "p.slovakia.stack.2.g": "Озвучка",
     "p.slovakia.stack.3.g": "Методологія",
+    "p.slovakia.stack.3.tag2": "Ключі до вправ",
     "p.slovakia.reqs.0": "Adobe Acrobat Reader (Windows / macOS) для відтворення інтерактивного звуку по кліку",
     "p.slovakia.reqs.1": "Будь-який стандартний переглядач PDF для читання тексту та вправ",
     "p.slovakia.reqs.2": "270 МБ вільного місця на диску",
@@ -47,7 +48,7 @@ Object.assign(window.SITE_I18N, {
     "p.slovakia.install.note": "Встановлення не потрібне: завантажте PDF-файл і відкрийте його в безкоштовному Adobe Acrobat Reader."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-slovakia.title": "Slovenčina 0→B2 — Slovak language from zero to B2 fluency",
+    "meta.p-slovakia.title": "Slovenčina 0→B2 — Slovak course 0→B2 · DIST",
     "meta.p-slovakia.desc": "A complete self-study textbook and course of Slovak from absolute zero to CEFR level B2, tailored for Ukrainian speakers.",
     "p.name": "Slovenčina 0→B2",
     "p.cat": "Course · Interactive PDF",
@@ -77,6 +78,7 @@ Object.assign(window.SITE_I18N, {
     "p.slovakia.stack.1.g": "Audio Engine",
     "p.slovakia.stack.2.g": "Voice Synth",
     "p.slovakia.stack.3.g": "Methodology",
+    "p.slovakia.stack.3.tag2": "Self-study Keys",
     "p.slovakia.reqs.0": "Adobe Acrobat Reader (Windows / macOS) to play interactive sound on click",
     "p.slovakia.reqs.1": "Any PDF viewer for reading text and exercises",
     "p.slovakia.reqs.2": "270 MB free disk space",

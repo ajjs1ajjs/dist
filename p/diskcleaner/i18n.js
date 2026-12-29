@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-diskcleaner.title": "DiskCleaner — Портативний очищувач диска C: — один .exe без встановлення",
+    "meta.p-diskcleaner.title": "DiskCleaner — очищення диска для Windows · DIST",
     "meta.p-diskcleaner.desc": "DiskCleaner — портативна програма для чистки диска C: на Windows. Один .exe без встановлення: темне вікно, галочки з розмірами, кнопка очистки з…",
     "p.name": "DiskCleaner",
     "p.cat": "Windows · Portable",
@@ -43,7 +43,7 @@ Object.assign(window.SITE_I18N, {
     "p.diskcleaner.install.note": "Один .exe — завантажте з релізів diskcleaner-v* і запустіть"
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-diskcleaner.title": "DiskCleaner — Portable C: drive cleaner — a single .exe with no installation",
+    "meta.p-diskcleaner.title": "DiskCleaner — disk cleaner for Windows · DIST",
     "meta.p-diskcleaner.desc": "DiskCleaner is a portable cleaner for the C: drive on Windows. One .exe, no installation: a dark window with checkboxes and sizes, a delete button with…",
     "p.name": "DiskCleaner",
     "p.cat": "Windows · Portable",

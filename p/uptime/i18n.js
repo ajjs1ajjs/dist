@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-uptime.title": "Uptime Monitor — Моніторинг доступності, підмереж і SSL — алерти та SLA-звіти",
+    "meta.p-uptime.title": "Uptime Monitor — моніторинг доступності сайтів · DIST",
     "meta.p-uptime.desc": "Uptime Monitor — Go-сервер моніторингу сайтів, сервісів, підмереж і строків дії SSL-сертифікатів.",
     "p.name": "Uptime Monitor",
     "p.cat": "Debian/Ubuntu · multiarch",
@@ -44,7 +44,7 @@ Object.assign(window.SITE_I18N, {
     "p.uptime.install.note": "Одна команда і встановлює, і оновлює; дані зберігаються. Ліцензія — ключ AK-… (Paid після оплати або Work/Admin/Test вручну)."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-uptime.title": "Uptime Monitor — Uptime, subnet and SSL monitoring — alerts and SLA reports",
+    "meta.p-uptime.title": "Uptime Monitor — website uptime monitoring · DIST",
     "meta.p-uptime.desc": "Uptime Monitor is a Go server that monitors sites, services, subnets and SSL certificate expiry.",
     "p.name": "Uptime Monitor",
     "p.cat": "Debian/Ubuntu · multiarch",

@@ -2,7 +2,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 Object.assign(window.SITE_I18N, {
   uk: Object.assign(window.SITE_I18N.uk || {}, {
-    "meta.p-games.title": "GravityShift — 3D endless runner зі зміною смуг, щитами та енергобрамами",
+    "meta.p-games.title": "GravityShift — 3D-раннер у браузері · DIST",
     "meta.p-games.desc": "GravityShift — браузерний 3D endless runner на Three.js: ведіть робота Sentinel трасою, змінюйте смуги, проходьте крізь енергетичні брами, збирайте кристали…",
     "p.name": "GravityShift",
     "p.cat": "Browser · 3D · itch.io",
@@ -44,7 +44,7 @@ Object.assign(window.SITE_I18N, {
     "p.games.install.note": "Встановлення не потрібне — гра запускається в браузері."
   }),
   en: Object.assign(window.SITE_I18N.en || {}, {
-    "meta.p-games.title": "GravityShift — 3D endless runner with lane switching, shields and energy gates",
+    "meta.p-games.title": "GravityShift — 3D runner in the browser · DIST",
     "meta.p-games.desc": "GravityShift is a browser-based 3D endless runner built with Three.js: guide the Sentinel robot down the track, switch lanes, fly through energy gates…",
     "p.name": "GravityShift",
     "p.cat": "Browser · 3D · itch.io",
