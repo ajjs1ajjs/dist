@@ -1,10 +1,10 @@
 {
-    "version":  "2.4.11",
-    "notes":  "NetScope 2.4.11. **Full Changelog**: https://github.com/ajjs1ajjs/dist/compare/netscope-v2.4.10...netscope-v2.4.11",
-    "pubkey":  "/glRZ7Haj1p+DzVlqrFkteJ8TglE4q7g6yjmPV+WhKQ=",
-    "portable":  {
-                     "url":  "https://github.com/ajjs1ajjs/dist/releases/download/netscope-v2.4.11/NetScope-v2.4.11-update.zip",
-                     "sha256":  "93ed405e05e3cebea35e4b90a17f3fe4fcc70d1f4cb76088fbc54bad3a061b26",
-                     "signature":  "qcqwfjSrDi0iMNFslqA9n0cV1V5jvudzq0us/5sepTF0FkkQhYxhm92HVXZGDLMvYtwipGLJLM8mfcTNrt5EAw=="
-                 }
+  "version": "2.5.0",
+  "notes": "Безпека\nAPI-токен більше не дає прав понад власні: діють обидві межі (scope і роль власника), новий токен не можна створити з токена, скидання пароля й «вийти всюди» відкликають токени.\nВидалення історії сканів пишеться в аудит; очистити всю базу в Team Server може лише admin.\n/docs, /redoc, /openapi.json вимкнені в серверному режимі; десктоп відхиляє запити з чужим заголовком Host.\nВідхилена сервером ліцензія більше не вважається дійсною з кешу.\nЗбір AD на macOS перевіряє TLS-сертифікат контролера домену (довірені CA з Keychain) і не передає пароль без шифрування.\nЗбереження налаштувань оновлень більше не повертає у відповіді збережені паролі й токени.\ncryptography оновлено до 51.0.1.\nТочність даних\nЗбій читання AD не виглядає як «зникли всі машини»; DC і комп'ютери з каталогу мають статус «невідомо», а не «online».\nОбрізаний sweep підмережі позначається як неповний.\nL2: вузол прив'язується до access-порту, а не до uplink.\nДовірчі відносини доменів знову збираються.\nЗатримка <1 ms у моніторингу записується коректно.\nНове\nОбліковий запис домену для планового скану.\nТермін зберігання історії сканів (за замовчуванням без обмежень).\nEmail/Telegram, коли вузол статус-борду впав або піднявся.\nВхід LDAP лише для членів вказаної групи (з вкладеними).\nmacOS: налаштування зберігаються поза .app, розклад через LaunchAgent, PDF-звіти, перезапуск, оновлення через завантаження DMG.\nЛог десктоп-застосунку більше не стирається при кожному запуску.\nПрибрано вкладку Trial.\nУвага під час оновлення\nmacOS: з 2.4.x завантажте DMG вручну. Налаштування, збережені всередині старого .app, при заміні застосунку зникають.\nОчищення історії в інтерфейсі Team Server тепер стосується лише активного проєкту.",
+  "pubkey": "/glRZ7Haj1p+DzVlqrFkteJ8TglE4q7g6yjmPV+WhKQ=",
+  "portable": {
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/netscope-v2.5.0/NetScope-v2.5.0-update.zip",
+    "sha256": "860f13a39e8e9cf72665b828c0c03c0f98b684ac13279f48ccb28987ebd4680e",
+    "signature": "ms+UXmwUHKxsvhpWyJpmZZtOkggvNMIX4jhD5fpGvUPu2t0PWTjpEPVt84WXR+7yS/B523ZwRNy++LY/9ZHlBA=="
+  }
 }
