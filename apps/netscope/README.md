@@ -8,21 +8,21 @@
 ## Завантажити
 
 - [⬇️ Усі релізи NetScope](https://github.com/ajjs1ajjs/dist/releases?q=netscope)
-- **Windows (x64):** `NetScope-v2.4.11-portable.zip` (розпакувати в будь-яку теку, запуск `NetScope.exe` в 1 клік) або `NetScope-v2.4.11-setup.exe`
-- **macOS (Apple Silicon ARM64):** `NetScope-v2.4.11-macos-arm64.dmg` — перетягніть **NetScope** у `Applications` (для сканування AD вкажіть доменні облікові дані у вікні «Доступ»; для першого запуску непідписаної збірки виконайте `xattr -cr "/Applications/NetScope.app"`)
-- `NetScope-v2.4.11-update.zip` — службовий архів **внутрішнього апдейтера** (качається самим застосунком).
+- **Windows (x64):** `NetScope-v2.5.0-portable.zip` (розпакувати в будь-яку теку, запуск `NetScope.exe` в 1 клік) або `NetScope-v2.5.0-setup.exe`
+- **macOS (Apple Silicon ARM64):** `NetScope-v2.5.0-macos-arm64.dmg` — перетягніть **NetScope** у `Applications` (для сканування AD вкажіть доменні облікові дані у вікні «Доступ»; для першого запуску непідписаної збірки виконайте `xattr -cr "/Applications/NetScope.app"`)
+- `NetScope-v2.5.0-update.zip` — службовий архів **внутрішнього апдейтера** (качається самим застосунком).
 
 Поруч публікується `SHA256SUMS.txt` для перевірки цілісності:
 
 ```powershell
-(Get-FileHash .\NetScope-v2.4.11-portable.zip -Algorithm SHA256).Hash
+(Get-FileHash .\NetScope-v2.5.0-portable.zip -Algorithm SHA256).Hash
 ```
 
 ---
 
 ## Оновлення та цифрові підписи
 
-Застосунок перевіряє оновлення при старті і ставить їх сам, без токенів:
+Застосунок перевіряє оновлення при старті, без токенів. Windows ставить їх сам; на macOS кнопка оновлення відкриває завантаження нового DMG.
 
 1. **Джерело перевірки**: маніфест [`latest.json`](latest.json) у цій теці (віддається через GitHub Pages, читається анонімно).
 2. **Підпис каналу оновлень (Ed25519)**: zip підписується відокремленим підписом, публічний ключ вшито в exe — непідписані файли або підміна блокуються кодом (fail-closed).
