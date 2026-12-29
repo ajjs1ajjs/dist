@@ -8,14 +8,14 @@
 ## Завантажити
 
 - [⬇️ Усі релізи NetScope](https://github.com/ajjs1ajjs/dist/releases?q=netscope)
-- **Windows (x64):** `NetScope-v2.5.0-portable.zip` (розпакувати в будь-яку теку, запуск `NetScope.exe` в 1 клік) або `NetScope-v2.5.0-setup.exe`
-- **macOS (Apple Silicon ARM64):** `NetScope-v2.5.0-macos-arm64.dmg` — перетягніть **NetScope** у `Applications` (для сканування AD вкажіть доменні облікові дані у вікні «Доступ»; для першого запуску непідписаної збірки виконайте `xattr -cr "/Applications/NetScope.app"`)
-- `NetScope-v2.5.0-update.zip` — службовий архів **внутрішнього апдейтера** (качається самим застосунком).
+- **Windows (x64):** `NetScope-v2.5.1-portable.zip` (розпакувати в будь-яку теку, запуск `NetScope.exe` в 1 клік) або `NetScope-v2.5.1-setup.exe`
+- **macOS (Apple Silicon ARM64):** `NetScope-v2.5.1-macos-arm64.dmg` — перетягніть **NetScope** у `Applications` (для сканування AD вкажіть доменні облікові дані у вікні «Доступ»; для першого запуску непідписаної збірки виконайте `xattr -cr "/Applications/NetScope.app"`)
+- `NetScope-v2.5.1-update.zip` — службовий архів **внутрішнього апдейтера** (качається самим застосунком).
 
 Поруч публікується `SHA256SUMS.txt` для перевірки цілісності:
 
 ```powershell
-(Get-FileHash .\NetScope-v2.5.0-portable.zip -Algorithm SHA256).Hash
+(Get-FileHash .\NetScope-v2.5.1-portable.zip -Algorithm SHA256).Hash
 ```
 
 ---
