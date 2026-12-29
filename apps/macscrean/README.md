@@ -6,20 +6,20 @@
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=macscrean)
-- Пряме посилання на версію `v1.0.1`:
-  `https://github.com/ajjs1ajjs/dist/releases/download/macscrean-v1.0.2/MacScrean-1.0.2.dmg`
+- Пряме посилання на версію `v1.0.3`:
+  `https://github.com/ajjs1ajjs/dist/releases/download/macscrean-v1.0.3/MacScrean-1.0.3.dmg`
 
 ## Перевірка цілісності (SHA-256)
 
 ```bash
-shasum -a 256 MacScrean-1.0.2.dmg
+shasum -a 256 MacScrean-1.0.3.dmg
 ```
 
-Очікуваний хеш (`SHA256SUMS.txt`): `c3d622c16c7056a35dcc635aaf0d4ee5626a3b02c3c7ce77ebcf78c3d37f3fca`
+Очікуваний хеш (`SHA256SUMS.txt`): `a6b894b08528b8439d51255350ac99c54f4d1e519761f12b978011b5b5f89238`
 
 ## Встановлення на macOS (збірка без сертифіката Apple)
 
-1. Відкрийте `MacScrean-1.0.2.dmg` і перетягніть **MacScrean.app** у папку **Applications**.
+1. Відкрийте `MacScrean-1.0.3.dmg` і перетягніть **MacScrean.app** у папку **Applications**.
 2. Оскільки збірка підписана **ad-hoc** (без платного сертифіката Apple Developer ID), виконайте один раз у Терміналі:
 
 ```bash
@@ -32,6 +32,6 @@ xattr -cr /Applications/MacScrean.app
 ## Активація ліцензії (250 ₴/міс • 2500 ₴/рік)
 
 1. Натисніть **Купити ліцензію** на [andreichuk.dev/p/macscrean/](https://andreichuk.dev/p/macscrean/) або в *Налаштування → Ліцензія*.
-2. У коментарі до платежу Monobank вкажіть **ваш email і слово `MacScrean`**, наприклад: `user@example.com MacScrean`.
+2. Впишіть **email** і натисніть суму: Monobank відкриється з готовими сумою й коментарем. Не змінюйте їх. Якщо коментар порожній (або у вас старіша версія), впишіть `MacScrean` і свій email.
 3. Ключ `AK-XXXX-XXXX-XXXX` надійде на email автоматично.
 4. Вставте ключ у вікні *Налаштування → Ліцензія* і натисніть **Активувати**.

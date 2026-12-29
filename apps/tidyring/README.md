@@ -6,20 +6,20 @@
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=tidyring)
-- Пряме посилання на версію `v1.1.2`:
-  `https://github.com/ajjs1ajjs/dist/releases/download/tidyring-v1.1.2/Tidyring-1.1.2.dmg`
+- Пряме посилання на версію `v1.1.3`:
+  `https://github.com/ajjs1ajjs/dist/releases/download/tidyring-v1.1.3/Tidyring-1.1.3.dmg`
 
 ## Перевірка цілісності (SHA-256)
 
 ```bash
-shasum -a 256 Tidyring-1.1.2.dmg
+shasum -a 256 Tidyring-1.1.3.dmg
 ```
 
-Очікуваний хеш (`SHA256SUMS.txt`): `db331a7d80924aefb3bf073e6f03b7a45edab2ff991357865905c3268ed16e08`
+Очікуваний хеш (`SHA256SUMS.txt`): `9022d126ef7edcc2b7d4e56fb3a0319062b1fbdf423200c4a90848a759d65648`
 
 ## Встановлення на macOS 14+ (Apple Silicon, збірка без сертифіката Apple)
 
-1. Відкрийте `Tidyring-1.1.2.dmg` і перетягніть **Tidyring.app** у папку **Applications**.
+1. Відкрийте `Tidyring-1.1.3.dmg` і перетягніть **Tidyring.app** у папку **Applications**.
 2. Відкрийте **Термінал** (`⌘ Пробіл` → «Термінал» → `Enter`) і один раз виконайте:
 
 ```bash
@@ -48,6 +48,6 @@ xattr -cr /Applications/Tidyring.app
 ## Активація ліцензії (250 ₴/міс • 2500 ₴/рік)
 
 1. Натисніть **Купити ліцензію** на [andreichuk.dev/p/tidyring/](https://andreichuk.dev/p/tidyring/) або відкрийте вікно ліцензії в програмі (**Ввести ключ** внизу бічної панелі).
-2. У коментарі до платежу Monobank вкажіть **ваш email і слово `Tidyring`**, наприклад: `user@example.com Tidyring`.
+2. Впишіть **email** і натисніть «Оплатити»: Monobank відкриється з готовими сумою й коментарем. Не змінюйте їх. Якщо коментар порожній (або у вас старіша версія), впишіть `Tidyring` і свій email.
 3. Ключ `AK-XXXX-XXXX-XXXX` надійде на email автоматично.
 4. Вставте ключ у вікні ліцензії та натисніть **Активувати**.

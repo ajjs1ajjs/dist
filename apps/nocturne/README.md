@@ -6,22 +6,22 @@ Zero-flash, перцепційний темний режим для Chrome, Edge
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=nocturne)
-- Пряме посилання на версію `v0.2.3`:
-  `https://github.com/ajjs1ajjs/dist/releases/download/nocturne-v0.2.3/Nocturne-v0.2.3.zip`
+- Пряме посилання на версію `v0.2.4`:
+  `https://github.com/ajjs1ajjs/dist/releases/download/nocturne-v0.2.4/Nocturne-v0.2.4.zip`
 
 ## Перевірка цілісності (SHA-256)
 
 Кожен реліз містить `SHA256SUMS.txt`. Перевірка у PowerShell:
 
 ```powershell
-Get-FileHash .\Nocturne-v0.2.3.zip -Algorithm SHA256
+Get-FileHash .\Nocturne-v0.2.4.zip -Algorithm SHA256
 ```
 
-Порівняйте хеш із файлом `SHA256SUMS.txt` у релізі (`df68a641b74fc431ad9407d073c7fc19ca7cb92c37194e069f674bf1a384bd4d`).
+Порівняйте хеш із файлом `SHA256SUMS.txt` у релізі (`391bbcd0bda114c177199f77e650cb080c730966a5dad774721b3f4a1f931345`).
 
 ## Встановлення в Chrome / Chromium
 
-1. Завантажте `Nocturne-v0.2.3.zip` і розпакуйте в окрему папку (наприклад, `C:\Tools\Nocturne`).
+1. Завантажте `Nocturne-v0.2.4.zip` і розпакуйте в окрему папку (наприклад, `C:\Tools\Nocturne`).
 2. Відкрийте `chrome://extensions` (або `edge://extensions`) і увімкніть **Developer mode** (Режим розробника).
 3. Натисніть **Load unpacked** (Завантажити розпаковане розширення) і оберіть розпаковану папку (де лежить `manifest.json`).
 4. Закріпіть іконку **Nocturne** на панелі браузера — 7-денний безкоштовний тріал стартує одразу.
@@ -30,6 +30,6 @@ Get-FileHash .\Nocturne-v0.2.3.zip -Algorithm SHA256
 ## Активація ліцензії (250 ₴ / ~$6 разово)
 
 1. Натисніть **Купити ліцензію** на [andreichuk.dev/p/nocturne/](https://andreichuk.dev/p/nocturne/) або відкрийте попап розширення й натисніть **Buy Lifetime — 250 UAH (~$6)**.
-2. У коментарі до платежу Monobank вкажіть **ваш email і слово `Nocturne`**, наприклад: `user@example.com Nocturne`.
+2. Впишіть **email** і натисніть кнопку купівлі: Monobank відкриється з готовими сумою й коментарем. Не змінюйте їх. Якщо коментар порожній (або у вас старіша версія), впишіть `Nocturne` і свій email.
 3. Після підтвердження платежу ключ `AK-XXXX-XXXX-XXXX` надійде на email автоматично.
 4. Вставте ключ у вікні розширення **Nocturne** та натисніть **Activate License**.
