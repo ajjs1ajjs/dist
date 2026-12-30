@@ -1,14 +1,14 @@
 {
-  "version": "0.1.1",
-  "notes": "VilnoDesk v0.1.1 — 60 FPS, повноекранний перегляд, плаваючі вікна Чату/Файлів, білінійне масштабування, 9-значний ID, іконка Windows.",
+  "version": "0.2.0",
+  "notes": "VilnoDesk v0.2.0 — DXGI/ScreenCaptureKit стрімінг, ABR 3.5–14 Мбіт/с, 2K QHD, crisp-text refresh, zero-copy рендер, drag-and-drop, Cmd→Ctrl, жива телеметрія FPS/RTT/Direct.",
   "macos": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.1.1/VilnoDesk-0.1.1-macos-arm64.dmg",
-    "sha256": "cac6dff8d9316942eb7f4c3c9418d005af9ecfcd2de8e8b4743a3486c796aafa",
-    "signature": "K+TL3MBpQa7nAPuQivfQA1d3RFVTR4PBJBZdVothodeJPzjWkd8HESiOoskPKzpzmCm/wgDhjWOtsKCjMe97CQ=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.0/VilnoDesk-0.2.0-macos-arm64.dmg",
+    "sha256": "0245bd8185beaf94152977bb3fc9790b9621d9e963db1a330f96a642fcb9ea18",
+    "signature": "sTYcy26SSxUFWpuUa6Ku7rB9xZAe6FqqOtycx+nEHcTcP6eBPNDIPHXhBVZ7NN1NRunFYKrAJDOPOGfQ3uW+BQ=="
   },
   "windows": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.1.1/VilnoDesk-0.1.1-windows-x64-portable.zip",
-    "sha256": "0a684b48813a4aca966f1a6eacd6726beda1de2606301138d2234429d807765e",
-    "signature": "5L1YF5VyJSF+EPWbmirmNMBHZ8JswHJc0xeYNy4q5BePzwRzA74f2X6I2ne52DyHEU1i97euY6rcnaQMQhf0BA=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.0/VilnoDesk-0.2.0-windows-x64-portable.zip",
+    "sha256": "a1fe159e6c9d5fceb2fbfdd287abbd267f5ae30b871bc191b85a21139e7b9701",
+    "signature": "3rGwsHp+KfOfgeuJu01tX4Fu6+75woimtaB1anLUo7iBJtddZ7K1NgEgfYAQgFsT84FgEKepLYwdQ2jBsH1bCQ=="
   }
 }
