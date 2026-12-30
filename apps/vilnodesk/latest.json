@@ -1,14 +1,14 @@
 {
-  "version": "0.2.4",
-  "notes": "VilnoDesk v0.2.4 — виправлено переглядач: віддалений екран знову з’являється (у v0.2.1–v0.2.3 він не показувався).",
+  "version": "0.2.5",
+  "notes": "VilnoDesk v0.2.5 — стійкіший прийом підключень і обмеження на спроби пароля. Оновіть насамперед ПК, до яких підключаються.",
   "macos": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.4/VilnoDesk-0.2.4-macos-arm64.dmg",
-    "sha256": "54aa15d822f70d68620c4ddbcb36a69ad0606fe61eb31030793faeb1de2983ee",
-    "signature": "02U3zoNQgFs+d7Z6Cwocf7wjr0AGoN3OfcqH3as+OROQv8z13leoIXx4pVzZPuJuq9JYGsWySag48C5ZNB6eBA=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.5/VilnoDesk-0.2.5-macos-arm64.dmg",
+    "sha256": "44314bc4483c3c2899a048f3582a28e97c3eb700b59c19eb8a1752c792c31548",
+    "signature": "yNSNaxvWpfnLyLN/Z7roV6B6x255pGJHQXDS67Za91b76SKjKyapam89tqZEQz2iKb/mwPu67pn0LKnsgmtXDA=="
   },
   "windows": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.4/VilnoDesk-0.2.4-windows-x64-portable.zip",
-    "sha256": "11d3cf1c8e7f8dc701008b2b58e397d64cc84fa468d5819c4e7876800b39c9eb",
-    "signature": "MZepFl8ugjWmEzKT6ygpuKCOtjgXAEQgRSuEqpHRcDqxs+rsiKPy7I3E7HrrdHIINCtrN6K6AAWzUDDJXg9cAg=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.5/VilnoDesk-0.2.5-windows-x64-portable.zip",
+    "sha256": "da7dde65c9f2e3a1e2421e9352d904382679bf5f1a59f5506471ce881592dfd6",
+    "signature": "fOJJxxxP24RRQP8z4WUCdwYwsWQW/uDOaI+JS592sU0hu64gobjpS3s17ri/oWyeFmXuV45MOib4DLPMySB/DA=="
   }
 }
