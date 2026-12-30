@@ -3,8 +3,8 @@
 window.SITE_I18N = {
   uk: {
     /* --- meta --- */
-    'meta.hub.title': 'DIST — канал релізів: 27 проєктів, ігри та PWA',
-    'meta.hub.desc': 'Публічний каталог 27 проєктів DIST: десктопні утиліти, серверні сервіси, Telegram-боти, ігри, курси та PWA.',
+    'meta.hub.title': 'DIST — канал релізів: 28 проєктів, ігри та PWA',
+    'meta.hub.desc': 'Публічний каталог 28 проєктів DIST: десктопні утиліти, серверні сервіси, Telegram-боти, ігри, курси та PWA.',
     'skip': 'Перейти до контенту',
     'modal.close': 'Закрити',
     'modal.preview': 'Перегляд знімка',
@@ -32,9 +32,9 @@ window.SITE_I18N = {
     /* --- hero (site) --- */
     'hero.frame': 'kubelens · live',
     'hero.tabsAria': 'Прев’ю продуктів',
-    'hero.float.b': '27 проєктів у каталозі',
+    'hero.float.b': '28 проєктів у каталозі',
     'hero.float.s': 'Інсталятори · боти · ігри',
-    'hero.stat1b': '27', 'hero.stat1': 'проєктів у каталозі',
+    'hero.stat1b': '28', 'hero.stat1': 'проєктів у каталозі',
     'hero.stat2b': '4', 'hero.stat2': 'платформи: Linux / Win / macOS / Web',
     'hero.stat3b': 'SHA-256', 'hero.stat3': 'контрольні суми релізів DIST',
     'hero.stat4b': 'PWA', 'hero.stat4': 'офлайн-застосунки',
@@ -49,7 +49,7 @@ window.SITE_I18N = {
     'hub.note': 'Ключ ліцензії після оплати · SHA-256 для збірок DIST · цифрові підписи для окремих оновлень',
 
     /* --- products --- */
-    'prod.eyebrow': '01 / Каталог · 27 проєктів',
+    'prod.eyebrow': '01 / Каталог · 28 проєктів',
     'prod.title': 'Продукти DIST',
     'prod.sub': 'Кожен продукт — з реальним скріном інтерфейсу, ціною та актуальним релізом. Фільтруйте за платформою або шукайте за назвою.',
     'prod.filterAria': 'Фільтр продуктів',
@@ -176,7 +176,7 @@ window.SITE_I18N = {
     'hub.sec.4.desc': 'Офлайн-застосунки, як-от Gym Tracker, зберігають робочі дані на пристрої. Платні програми перевіряють ліцензію онлайн.',
     'hub.mat.eyebrow': '03 / Сумісність',
     'hub.mat.title': 'Зведена таблиця продуктів',
-    'hub.mat.sub': '27 проєктів · гортайте → на мобільному',
+    'hub.mat.sub': '28 проєктів · гортайте → на мобільному',
     'hub.mat.th.product': 'Продукт',
     'hub.mat.th.platform': 'Платформа',
     'hub.mat.th.delivery': 'Поставка',
@@ -211,6 +211,7 @@ window.SITE_I18N = {
     'hub.mat.update.nocturne': 'GitHub Releases · SHA-256',
     'hub.mat.update.macscrean': 'GitHub Releases · SHA-256',
     'hub.mat.update.tidyring': 'Автооновлення · підпис',
+    'hub.mat.update.vilnodesk': 'GitHub Releases · SHA-256',
     'hub.mat.update.slovakia': 'GitHub Releases',
     'hub.mat.update.english-b2': 'In-App · GitHub Releases',
     'hub.mat.update.ppu': 'Production · SEO',
@@ -220,7 +221,7 @@ window.SITE_I18N = {
     /* --- author & freelance services --- */
     'hub.serv.eyebrow': '04 / Автор і послуги',
     'hub.serv.title': 'Ярослав Андрейчук — SRE / DevOps & Full-Stack інженер',
-    'hub.serv.sub': 'Усі 27 проєктів вище створені мною від архітектури до релізу. Окрім готових ліцензій DIST, беру комерційні задачі під ключ — напряму або через Сейф на Freelancehunt.',
+    'hub.serv.sub': 'Усі 28 проєктів вище створені мною від архітектури до релізу. Окрім готових ліцензій DIST, беру комерційні задачі під ключ — напряму або через Сейф на Freelancehunt.',
     'hub.serv.1.t': 'DevOps / SRE та Linux',
     'hub.serv.1.d': 'Сервери Debian/Ubuntu, Docker, Kubernetes, CI/CD, бекапи, моніторинг (PyMon / Uptime), алерти та безпечні апгрейди з rollback.',
     'hub.serv.2.t': 'Нативні десктопні додатки',
@@ -334,6 +335,9 @@ window.SITE_I18N = {
     'p.tidyring.sub': 'Очищення Mac: кеші, великі файли, програми й автозавантаження',
     'p.tidyring.desc': 'Показує, що займає місце, прибирає в кошик лише підтверджене й керує автозавантаженням. 7 днів безкоштовно; далі 250 ₴/міс.',
     'p.tidyring.alt': 'Tidyring — очищення Mac',
+    'p.vilnodesk.sub': 'P2P віддалений робочий стіл без серверів (QUIC + E2EE)',
+    'p.vilnodesk.desc': 'LAN mDNS, прямий інтернет P2P (iroh), OpenH264, мультимонітор, файли, звук і чат. 7 днів безкоштовно; далі 450 ₴/міс.',
+    'p.vilnodesk.alt': 'VilnoDesk — P2P віддалений робочий стіл без серверів',
     'p.ppu.cat': 'Корпоративний сайт',
     'p.ppu.sub': 'Утеплення пінополіуретаном (ППУ) — Івано-Франківськ',
     'p.ppu.desc': '10+ сторінок послуг, робіт і цін, галерея реальних об’єктів, база знань, форма розрахунку площі та SEO під регіон.',
@@ -350,8 +354,8 @@ window.SITE_I18N = {
 
   en: {
     /* --- meta --- */
-    'meta.hub.title': 'DIST — release channel: 27 projects, games and PWAs',
-    'meta.hub.desc': 'A public catalog of 27 DIST projects: desktop tools, server software, Telegram bots, games, courses and PWAs.',
+    'meta.hub.title': 'DIST — release channel: 28 projects, games and PWAs',
+    'meta.hub.desc': 'A public catalog of 28 DIST projects: desktop tools, server software, Telegram bots, games, courses and PWAs.',
     'skip': 'Skip to content',
     'modal.close': 'Close',
     'modal.preview': 'Screenshot preview',
@@ -379,9 +383,9 @@ window.SITE_I18N = {
     /* --- hero (site) --- */
     'hero.frame': 'kubelens · live',
     'hero.tabsAria': 'Product previews',
-    'hero.float.b': '27 projects in the catalog',
+    'hero.float.b': '28 projects in the catalog',
     'hero.float.s': 'Installers · bots · games',
-    'hero.stat1b': '27', 'hero.stat1': 'projects in the catalog',
+    'hero.stat1b': '28', 'hero.stat1': 'projects in the catalog',
     'hero.stat2b': '4', 'hero.stat2': 'platforms: Linux / Win / macOS / Web',
     'hero.stat3b': 'SHA-256', 'hero.stat3': 'checksums for DIST releases',
     'hero.stat4b': 'PWA', 'hero.stat4': 'offline apps',
@@ -396,7 +400,7 @@ window.SITE_I18N = {
     'hub.note': 'License key after payment · SHA-256 for DIST builds · digital signatures for selected updates',
 
     /* --- products --- */
-    'prod.eyebrow': '01 / Catalog · 27 projects',
+    'prod.eyebrow': '01 / Catalog · 28 projects',
     'prod.title': 'DIST products',
     'prod.sub': 'Every product comes with a real UI screenshot, a price and its current release. Filter by platform or search by name.',
     'prod.filterAria': 'Product filter',
@@ -523,7 +527,7 @@ window.SITE_I18N = {
     'hub.sec.4.desc': 'Offline apps such as Gym Tracker store their working data on your device. Paid apps verify their license online.',
     'hub.mat.eyebrow': '03 / Compatibility',
     'hub.mat.title': 'Product matrix',
-    'hub.mat.sub': '27 projects · scroll → on mobile',
+    'hub.mat.sub': '28 projects · scroll → on mobile',
     'hub.mat.th.product': 'Product',
     'hub.mat.th.platform': 'Platform',
     'hub.mat.th.delivery': 'Delivery',
@@ -558,6 +562,7 @@ window.SITE_I18N = {
     'hub.mat.update.nocturne': 'GitHub Releases · SHA-256',
     'hub.mat.update.macscrean': 'GitHub Releases · SHA-256',
     'hub.mat.update.tidyring': 'Auto-update · signed',
+    'hub.mat.update.vilnodesk': 'GitHub Releases · SHA-256',
     'hub.mat.update.slovakia': 'GitHub Releases',
     'hub.mat.update.english-b2': 'In-App · GitHub Releases',
     'hub.mat.update.ppu': 'Production · SEO',
@@ -567,7 +572,7 @@ window.SITE_I18N = {
     /* --- author & freelance services --- */
     'hub.serv.eyebrow': '04 / Author & Services',
     'hub.serv.title': 'Yaroslav Andreichuk — SRE / DevOps & Full-Stack Engineer',
-    'hub.serv.sub': 'All 27 projects above were built by me from architecture to release. Beyond ready-made DIST licenses, I take on turnkey freelance projects — directly or via Safe on Freelancehunt.',
+    'hub.serv.sub': 'All 28 projects above were built by me from architecture to release. Beyond ready-made DIST licenses, I take on turnkey freelance projects — directly or via Safe on Freelancehunt.',
     'hub.serv.1.t': 'DevOps / SRE & Linux',
     'hub.serv.1.d': 'Debian/Ubuntu servers, Docker, Kubernetes, CI/CD, backups, monitoring (PyMon / Uptime), alerting and safe upgrades with rollback.',
     'hub.serv.2.t': 'Native Desktop Apps',
@@ -681,6 +686,9 @@ window.SITE_I18N = {
     'p.tidyring.sub': 'Mac cleanup: caches, large files, app removal and startup items',
     'p.tidyring.desc': 'Shows what takes up space and moves only what you confirm to the Trash, and manages startup items. 7-day free trial; then 250 UAH/mo.',
     'p.tidyring.alt': 'Tidyring — Mac cleanup',
+    'p.vilnodesk.sub': 'Serverless P2P remote desktop (QUIC + E2EE)',
+    'p.vilnodesk.desc': 'LAN mDNS, direct internet P2P (iroh), OpenH264, multi-monitor, files, audio and chat. 7-day free trial; then 450 UAH/mo.',
+    'p.vilnodesk.alt': 'VilnoDesk — serverless P2P remote desktop',
     'p.ppu.cat': 'Corporate website',
     'p.ppu.sub': 'Polyurethane spray foam insulation — Ivano-Frankivsk',
     'p.ppu.desc': '10+ service, portfolio and pricing pages, real project gallery, knowledge base, area estimate form and local SEO.',

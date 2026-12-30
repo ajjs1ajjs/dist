@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <meta name="color-scheme" content="dark">
+  <title>VilnoDesk — P2P віддалений робочий стіл · DIST</title>
+  <meta name="description" content="VilnoDesk — комерційний застосунок віддаленого доступу на чистому Rust (iroh QUIC P2P + egui/wgpu + OpenH264).">
+  <meta name="theme-color" content="#0c0c0e">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:title" content="VilnoDesk — P2P віддалений робочий стіл без серверів: LAN mDNS, QUIC + E2EE, OpenH264, файли, звук і чат">
+  <meta property="og:description" content="VilnoDesk — комерційний застосунок віддаленого доступу на чистому Rust (iroh QUIC P2P + egui/wgpu + OpenH264).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://andreichuk.dev/p/vilnodesk/">
+  <meta property="og:image" content="https://andreichuk.dev/og/vilnodesk.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VilnoDesk — P2P віддалений робочий стіл без серверів: LAN mDNS, QUIC + E2EE, OpenH264, файли, звук і чат">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VilnoDesk — P2P віддалений робочий стіл без серверів: LAN mDNS, QUIC + E2EE, OpenH264, файли, звук і чат">
+  <meta name="twitter:description" content="VilnoDesk — комерційний застосунок віддаленого доступу на чистому Rust (iroh QUIC P2P + egui/wgpu + OpenH264).">
+  <meta name="twitter:image" content="https://andreichuk.dev/og/vilnodesk.png">
+  <meta name="twitter:image:alt" content="VilnoDesk — P2P віддалений робочий стіл без серверів: LAN mDNS, QUIC + E2EE, OpenH264, файли, звук і чат">
+  <link rel="canonical" href="https://andreichuk.dev/p/vilnodesk/">
+  <meta property="og:locale" content="uk_UA">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "VilnoDesk",
+    "description": "VilnoDesk — комерційний застосунок віддаленого доступу на чистому Rust (iroh QUIC P2P + egui/wgpu + OpenH264). Працює напряму між ПК на власних ресурсах: локальний mDNS-пошук у LAN без зовнішнього трафіку та прямий P2P через інтернет із резервним E2EE-relay (вимикається перемикачем «Тільки пряме P2P»).",
+    "inLanguage": "uk",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Windows 10/11, macOS",
+    "url": "https://andreichuk.dev/p/vilnodesk/",
+    "image": "https://andreichuk.dev/og/vilnodesk.png",
+    "softwareVersion": "0.1.0",
+    "offers": {
+      "@type": "Offer",
+      "price": "450",
+      "priceCurrency": "UAH",
+      "description": "Місячна підписка; ключ після оплати"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "DIST Ecosystem",
+      "url": "https://andreichuk.dev/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Продукти",
+        "item": "https://andreichuk.dev/#products"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "VilnoDesk",
+        "item": "https://andreichuk.dev/p/vilnodesk/"
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../../styles.css?v=00ef64a9b2">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+</head>
+<body data-page="p-vilnodesk">
+  <a class="skip" href="#main" data-i18n="skip">Перейти до контенту</a>
+
+<header class="site-head">
+    <div class="wrap head-in">
+      <a class="brand" href="../../#hero"><span class="b-mark">◢</span> DIST <em>release hub</em></a>
+      <nav class="nav-links" aria-label="Головна навігація" data-i18n-attr="aria-label:nav.aria">
+        <a href="../../#products" data-i18n="nav.products">Продукти</a>
+        <a href="../../#security" data-i18n="nav.security">Безпека</a>
+        <a href="../../#matrix" data-i18n="nav.matrix">Таблиця</a>
+        <a href="../../#services" data-i18n="nav.services">Послуги</a>
+        <div class="lang" role="group" aria-label="Мова сайту" data-i18n-attr="aria-label:nav.langAria">
+          <button type="button" class="active" data-lang="uk" aria-pressed="true">UA</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-sm btn-primary nav-cta" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="nav.contact">Написати</a>
+      </nav>
+      <div class="head-mobile">
+        <div class="lang" role="group" aria-label="Мова сайту" data-i18n-attr="aria-label:nav.langAria">
+          <button type="button" class="active" data-lang="uk" aria-pressed="true">UA</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" data-i18n-attr="aria-label:nav.menuAria" aria-controls="mobileMenu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="../../#hero" data-i18n="nav.m.home">Головна</a>
+      <a href="../../#products" data-i18n="nav.products">Продукти</a>
+      <a href="../../#security" data-i18n="nav.security">Безпека</a>
+      <a href="../../#matrix" data-i18n="nav.matrix">Таблиця</a>
+      <a href="../../#services" data-i18n="nav.services">Послуги</a>
+      <a href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="nav.contact">Написати</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="wrap crumbs" aria-label="Навігаційний ланцюжок" data-i18n-attr="aria-label:pd.crumbsAria">
+      <a href="../../#products" data-i18n="pd.crumbs">Продукти</a>
+      <span aria-hidden="true">›</span>
+      <span class="crumbs-cur" data-i18n="p.name">VilnoDesk</span>
+    </nav>
+
+    <section class="wrap prod-hero">
+      <div class="prod-hero-copy">
+        <p class="badge-line" data-i18n="p.badgeLine">DIST ecosystem · macOS (Apple Silicon) · Windows 10/11 (x64)</p>
+        <h1><span data-i18n="p.name">VilnoDesk</span> <span class="ver" data-latest-ver="vilnodesk-v">v0.1.0</span></h1>
+        <p class="prod-sub" data-i18n="p.vilnodesk.sub">P2P віддалений робочий стіл без серверів: LAN mDNS, QUIC + E2EE, OpenH264, файли, звук і чат</p>
+        <div class="tags"><span>Rust</span><span>QUIC P2P</span><span>OpenH264</span><span>Argon2id</span></div>
+        <div class="prod-buy">
+          <button class="buy" type="button" data-buy data-name="VilnoDesk" data-month="450" data-year="4200">
+                <b>450 ₴/міс</b><span data-i18n="prod.buy">Купити ліцензію</span>
+              </button>
+          <span class="license-note" data-i18n="prod.license">За ключем</span>
+        </div>
+        <div class="card-actions">
+          <div class="cmd"><code data-latest-code="vilnodesk-v">VilnoDesk-0.1.0-macos-arm64.dmg</code><a class="copybtn" data-latest-href="vilnodesk-v" data-i18n="prod.downloadMac" href="https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.1.0/VilnoDesk-0.1.0-macos-arm64.dmg">macOS</a></div>
+          <div class="cmd"><code>xattr -cr /Applications/VilnoDesk.app</code><button type="button" data-copy="xattr -cr /Applications/VilnoDesk.app" data-i18n="prod.copyCmd">копіювати команду</button></div>
+          <div class="links"><a href="https://github.com/ajjs1ajjs/dist/releases?q=vilnodesk" target="_blank" rel="noopener" data-i18n="prod.releases">релізи ↗</a><span class="mono">DMG · ad-hoc · SHA-256</span></div>
+        </div>
+      </div>
+      <div class="prod-hero-shot">
+        <div class="frame">
+          <span class="frame-bar"><i></i><i></i><i></i><em data-i18n="p.vilnodesk.shots.0.cap">VilnoDesk — P2P віддалений робочий стіл без серверів</em></span>
+          <button class="prod-shot-btn" type="button" data-shot="../../shots/cards/vilnodesk.png" data-shot-alt="VilnoDesk — P2P віддалений робочий стіл без серверів" aria-label="VilnoDesk — P2P віддалений робочий стіл без серверів" data-i18n-attr="aria-label:p.vilnodesk.shots.0.cap|data-shot-alt:p.vilnodesk.shots.0.cap">
+            <img src="../../shots/cards/vilnodesk.png" alt="VilnoDesk — P2P віддалений робочий стіл без серверів" data-i18n-attr="alt:p.vilnodesk.shots.0.cap" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async">
+          </button>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="wrap prod-sec" id="about">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.about">01 / Опис</p>
+        <h2 data-i18n="pd.title.about">Що це</h2>
+      </div>
+      <div class="prod-cols">
+        <div class="prod-prose">
+          <p data-i18n="p.vilnodesk.intro.0">VilnoDesk — комерційний застосунок віддаленого доступу на чистому Rust (iroh QUIC P2P + egui/wgpu + OpenH264). Працює напряму між ПК на власних ресурсах: локальний mDNS-пошук у LAN без зовнішнього трафіку та прямий P2P через інтернет із резервним E2EE-relay (вимикається перемикачем «Тільки пряме P2P»).</p>
+          <p data-i18n="p.vilnodesk.intro.1">Повний набір функцій із коробки: мультимонітор, буфер обміну, двостороння передача файлів із SHA-256, передача звуку, чат, системний трей і автозапуск. Постійний доступ захищений Argon2id-паролем і списком довірених Ed25519-ключів; на хості завжди видно червону кнопку «Розірвати» та перемикачі прав. 7 днів безкоштовного тріалу, далі — 450 ₴/міс або 4 200 ₴/рік.</p>
+        </div>
+        <aside class="prod-facts">
+          <h3 data-i18n="pd.facts.title">Коротко</h3>
+          <ul class="facts">
+            <li><b data-i18n="pd.facts.platform">Платформа</b><span data-i18n="p.cat">macOS (Apple Silicon) · Windows 10/11 (x64)</span></li>
+            <li><b data-i18n="pd.facts.license">Ліцензія</b><span data-i18n="pd.facts.license.paid">Підписка · ключ після оплати</span></li>
+            <li><b data-i18n="pd.facts.updates">Оновлення</b><span data-i18n="pd.facts.updates.releases">GitHub Releases · SHA-256</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="wrap prod-sec" id="how">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.how">02 / Як працює</p>
+        <h2 data-i18n="pd.title.how">Принцип роботи</h2>
+      </div>
+      <div class="how-grid">
+        <div class="how-step">
+          <span class="how-num mono">01</span>
+          <h3 data-i18n="p.vilnodesk.how.0.t">Завантажте VilnoDesk</h3>
+          <p data-i18n="p.vilnodesk.how.0.d">Скачайте DMG для macOS (Apple Silicon) із релізів vilnodesk-v*, перевірте SHA-256 і перетягніть VilnoDesk.app у папку Applications.</p>
+        </div>
+        <div class="how-step">
+          <span class="how-num mono">02</span>
+          <h3 data-i18n="p.vilnodesk.how.1.t">Зніміть карантин macOS (1 команда)</h3>
+          <p data-i18n="p.vilnodesk.how.1.d">Збірка підписана ad-hoc без сертифіката Apple — один раз виконайте в Терміналі: xattr -cr /Applications/VilnoDesk.app</p>
+        </div>
+        <div class="how-step">
+          <span class="how-num mono">03</span>
+          <h3 data-i18n="p.vilnodesk.how.2.t">Надайте дозволи macOS</h3>
+          <p data-i18n="p.vilnodesk.how.2.d">Системні параметри → Конфіденційність і безпека: увімкніть Запис екрана, Універсальний доступ (Accessibility) і доступ до локальної мережі.</p>
+        </div>
+        <div class="how-step">
+          <span class="how-num mono">04</span>
+          <h3 data-i18n="p.vilnodesk.how.3.t">7 днів безкоштовно, далі 450 ₴/міс або 4 200 ₴/рік</h3>
+          <p data-i18n="p.vilnodesk.how.3.d">Тріал стартує автоматично. Для ліцензії вкажіть email і перейдіть до оплати Monobank (коментар VilnoDesk + ваш email) — ключ надійде на пошту.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap prod-sec" id="feat">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.feat">03 / Можливості</p>
+        <h2 data-i18n="pd.title.feat">Що вміє</h2>
+      </div>
+      <ul class="feat-list">
+          <li data-i18n="p.vilnodesk.feat.0">Гібридний QUIC P2P (iroh): автопошук у LAN (mDNS) + DHT/hole punching + перемикач «Тільки пряме P2P»</li>
+          <li data-i18n="p.vilnodesk.feat.1">Наскрізне шифрування TLS 1.3 із постійною крипто-ідентифікацією Ed25519 на кожному ПК</li>
+          <li data-i18n="p.vilnodesk.feat.2">Кодек OpenH264 (з fallback на zstd RGBA) і режими «Швидкість / Баланс / Якість»</li>
+          <li data-i18n="p.vilnodesk.feat.3">Мультимонітор, синхронізація буфера обміну, передача файлів із SHA-256, звук і текстовий чат</li>
+          <li data-i18n="p.vilnodesk.feat.4">Безпека хоста: Argon2id-пароль, білий список довірених ПК, інтерактивне «Прийняти / Відхилити»</li>
+          <li data-i18n="p.vilnodesk.feat.5">Гранулярні права (миша/клавіатура, буфер, файли, звук) і червона кнопка «Розірвати»</li>
+          <li data-i18n="p.vilnodesk.feat.6">Один портативний бінарник (~12 МБ DMG) із українською та англійською мовами, темна/світла тема</li>
+          <li data-i18n="p.vilnodesk.feat.7">7-денний HMAC-захищений тріал, далі обов’язкова ліцензія (450 ₴/міс або 4 200 ₴/рік)</li>
+      </ul>
+    </section>
+
+    <section class="wrap prod-sec" id="stack">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.stack">04 / Стек</p>
+        <h2 data-i18n="pd.title.stack">Технології</h2>
+      </div>
+      <div class="stack-grid">
+        <div class="stack-card">
+          <span class="stack-g" data-i18n="p.vilnodesk.stack.0.g">Ядро та UI</span>
+          <div class="tags"><span>Rust</span><span>egui 0.38</span><span>wgpu</span><span>Tokio</span></div>
+        </div>
+        <div class="stack-card">
+          <span class="stack-g" data-i18n="p.vilnodesk.stack.1.g">Мережа P2P</span>
+          <div class="tags"><span>iroh 1.7 (QUIC)</span><span>mDNS-SD</span><span>Ed25519</span><span>TLS 1.3</span></div>
+        </div>
+        <div class="stack-card">
+          <span class="stack-g" data-i18n="p.vilnodesk.stack.2.g">Медіа</span>
+          <div class="tags"><span>OpenH264</span><span>xcap</span><span>cpal</span><span>zstd</span></div>
+        </div>
+        <div class="stack-card">
+          <span class="stack-g" data-i18n="p.vilnodesk.stack.3.g">Безпека і ліцензії</span>
+          <div class="tags"><span>Argon2id</span><span>HMAC-SHA256</span><span>license-api</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap prod-sec" id="install">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.install">05 / Встановлення</p>
+        <h2 data-i18n="pd.title.install">Як почати</h2>
+      </div>
+      <div class="prod-cols">
+        <div>
+          <div class="card-actions">
+            <div class="cmd"><code data-latest-code="vilnodesk-v">VilnoDesk-0.1.0-macos-arm64.dmg</code><a class="copybtn" data-latest-href="vilnodesk-v" data-i18n="prod.downloadMac" href="https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.1.0/VilnoDesk-0.1.0-macos-arm64.dmg">macOS</a></div>
+          <div class="cmd"><code>xattr -cr /Applications/VilnoDesk.app</code><button type="button" data-copy="xattr -cr /Applications/VilnoDesk.app" data-i18n="prod.copyCmd">копіювати команду</button></div>
+          </div>
+          <p class="prod-note" data-i18n="p.vilnodesk.install.note">Після перенесення VilnoDesk.app у Applications виконайте один раз: xattr -cr /Applications/VilnoDesk.app</p>
+          <p class="prod-links">
+            <a href="https://github.com/ajjs1ajjs/dist/releases?q=vilnodesk" target="_blank" rel="noopener" data-i18n="p.vilnodesk.links.0">релізи ↗</a>
+            <a href="https://github.com/ajjs1ajjs/dist/tree/main/apps/vilnodesk" target="_blank" rel="noopener" data-i18n="p.vilnodesk.links.1">інструкція встановлення ↗</a>
+          </p>
+        </div>
+        <ul class="reqs">
+          <li data-i18n="p.vilnodesk.reqs.0">macOS 13+ (Apple Silicon arm64) або Windows 10/11 (x64, через GitHub Actions release.yml)</li>
+          <li data-i18n="p.vilnodesk.reqs.1">На macOS: xattr -cr /Applications/VilnoDesk.app + Запис екрана, Універсальний доступ і Локальна мережа</li>
+          <li data-i18n="p.vilnodesk.reqs.2">7 днів безкоштовного локального тріалу; далі 450 ₴/міс або 4 200 ₴/рік на кожному ПК</li>
+          <li data-i18n="p.vilnodesk.reqs.3">100% пермісивні залежності (MIT / Apache-2.0 / BSD), без власних медіасерверів</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap prod-sec" id="related">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.related">Ще в каталозі</p>
+        <h2 data-i18n="pd.title.related">Схожі продукти</h2>
+      </div>
+      <div class="related-grid">
+        <a class="related-card" href="../../p/kubelens/">
+          <img src="../../shots/cards/kubelens.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="related-name">KubeLens</span>
+          <span class="related-sub" data-i18n="p.kubelens.sub">Kubernetes Desktop IDE</span>
+        </a>
+        <a class="related-card" href="../../p/rdm/">
+          <img src="../../shots/cards/rdm.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="related-name">RDM Manager</span>
+          <span class="related-sub" data-i18n="p.rdm.sub">Remote Connection Manager — SSH, RDP і тунелі</span>
+        </a>
+        <a class="related-card" href="../../p/claude-switch/">
+          <img src="../../shots/claude-switch.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="related-name">Claude Switch</span>
+          <span class="related-sub" data-i18n="p.claude-switch.sub">Перемикач акаунтів Claude Desktop із трею</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="wrap prod-cta">
+      <div class="prod-cta-box">
+        <div>
+          <h2 data-i18n="pd.cta.title">Придбайте ліцензію</h2>
+          <p data-i18n="pd.cta.desc">Вкажіть email, оберіть тариф і оплатіть через Monobank — ключ надійде на email автоматично.</p>
+        </div>
+        <div class="prod-cta-btns">
+          <button class="btn btn-primary" type="button" data-buy data-name="VilnoDesk" data-month="450" data-year="4200" data-i18n="prod.buy">Купити ліцензію</button>
+          <a class="btn" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="pd.cta.contact">Обговорити задачу</a>
+          <a class="btn" href="../../#products" data-i18n="pd.cta.products">Усі продукти</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="footer">
+    <div class="wrap footer-in">
+      <p><span data-i18n="footer.tagline">DIST Ecosystem · Ярослав Андрейчук · Інфраструктура, десктоп і веб</span> · <span data-i18n="footer.note">Чистий HTML/CSS/JS · без трекерів і cookies</span> · <span data-i18n="footer.rights">© {year} · Всі права захищені</span></p>
+      <nav aria-label="Футер" data-i18n-attr="aria-label:footer.navAria">
+        <a href="https://freelancehunt.com/freelancer/kuberk8s.html" target="_blank" rel="noopener">Freelancehunt</a>
+        <a href="https://github.com/ajjs1ajjs/dist" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://t.me/Andreichuk_Yaroslav" target="_blank" rel="noopener">Telegram</a>
+        <a href="mailto:yaroslav.andreichuk@gmail.com">Email</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="totop" id="toTop" type="button" aria-label="Догори" data-i18n-attr="aria-label:footer.toTop">↑</button>
+
+<!-- BUY MODAL -->
+  <dialog class="modal" id="buyModal" aria-labelledby="buyTitle">
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Закрити" data-i18n-attr="aria-label:modal.close">✕</button>
+      <h3 id="buyTitle"><span data-i18n="buy.title">Ліцензія</span> · <span id="buyName">—</span></h3>
+      <p class="modal-sub" data-i18n="buy.sub">Оформлення підписки за 3 кроки.</p>
+      <div class="buyer-email">
+        <label for="buyerEmail" data-i18n="buy.emailLabel">Email, на який надіслати ключ</label>
+        <input id="buyerEmail" type="email" inputmode="email" autocomplete="email" maxlength="254" required placeholder="name@example.com" aria-describedby="buyerEmailError">
+        <p id="buyerEmailError" role="alert" data-i18n="buy.emailError" hidden>Вкажіть правильний email — на нього прийде ключ.</p>
+      </div>
+      <div class="price-pair">
+        <a class="price-opt" id="buyMonthLink" href="#buyerEmail" target="_blank" rel="noopener">
+          <b id="buyMonth">—</b><span data-i18n="buy.month">за місяць</span><em data-i18n="buy.payHint">оплатити ↗</em>
+        </a>
+        <a class="price-opt hot" id="buyYearLink" href="#buyerEmail" target="_blank" rel="noopener">
+          <b id="buyYear">—</b><span data-i18n="buy.year">за рік</span><em data-i18n="buy.payHint">оплатити ↗</em>
+        </a>
+      </div>
+      <div class="buy-steps">
+        <div class="buy-step"><b data-i18n="buy.step1.t">1 · Встановіть програму</b><p data-i18n="buy.step1.d">Завантажте й встановіть програму. Ліцензія не потрібна для встановлення.</p></div>
+        <div class="buy-step"><b data-i18n="buy.step2.t">2 · Оплата</b><p id="buyStep2Desc" data-i18n="buy.step2.d" data-i18n-name="BCK">Вкажіть email і натисніть суму — банка Monobank відкриється з готовою сумою та коментарем. Не змінюйте їх: за ними визначаються програма й термін ліцензії. Якщо коментар порожній, впишіть «BCK» і ваш email — кнопка нижче копіює готовий коментар.</p></div>
+        <div class="buy-step"><b data-i18n="buy.step3.t">3 · Активація</b><p data-i18n="buy.step3.d">Після підтвердження платежу ключ надійде на email автоматично (зазвичай до 5 хвилин). Введіть його в програмі.</p></div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="buyCopy" type="button" data-i18n="buy.copy">Скопіювати коментар платежу</button>
+        <a class="btn" id="buyEmail" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="buy.email">Написати на email</a>
+      </div>
+      <p class="modal-note" data-i18n="buy.note">Для команд — безкоштовні корпоративні ліцензії, напишіть на email.</p>
+    </div>
+  </dialog>
+
+<!-- SCREENSHOT MODAL -->
+  <dialog class="modal modal--shot" id="shotModal" aria-label="Перегляд знімка" data-i18n-attr="aria-label:modal.preview">
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Закрити" data-i18n-attr="aria-label:modal.close">✕</button>
+      <img id="shotImg" alt="">
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+
+<script src="../../translations.js?v=00ef64a9b2" defer></script>
+  <script src="./i18n.js?v=ac9ca92211" defer></script>
+  <script src="../../app.js?v=00ef64a9b2" defer></script>
+
+</body>
+</html>
