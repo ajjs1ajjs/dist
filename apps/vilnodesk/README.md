@@ -7,28 +7,28 @@
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=vilnodesk)
-- **Windows 10/11 (x64 portable, `v0.2.2`):**
-  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.2/VilnoDesk-0.2.2-windows-x64-portable.zip`
-- **macOS Apple Silicon (`v0.2.2`):**
-  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.2/VilnoDesk-0.2.2-macos-arm64.dmg`
+- **Windows 10/11 (x64 portable, `v0.2.3`):**
+  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.3/VilnoDesk-0.2.3-windows-x64-portable.zip`
+- **macOS Apple Silicon (`v0.2.3`):**
+  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.3/VilnoDesk-0.2.3-macos-arm64.dmg`
 
 ## Перевірка цілісності (SHA-256)
 
 ```bash
 # macOS
-shasum -a 256 VilnoDesk-0.2.2-macos-arm64.dmg
+shasum -a 256 VilnoDesk-0.2.3-macos-arm64.dmg
 
 # Windows (PowerShell)
-Get-FileHash .\VilnoDesk-0.2.2-windows-x64-portable.zip -Algorithm SHA256
+Get-FileHash .\VilnoDesk-0.2.3-windows-x64-portable.zip -Algorithm SHA256
 ```
 
-Контрольні суми з [SHA256SUMS.txt](https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.2/SHA256SUMS.txt)
+Контрольні суми з [SHA256SUMS.txt](https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.3/SHA256SUMS.txt)
 
 ```text
-c1ae21c42d2387bb7727cd8bf2acbcfa23a19294ca55955911f9afb417f5a0a9  VilnoDesk-0.2.2-macos-arm64.dmg
-db01b341c21f7b9890279d8f91d5438a6cced267b3a75ef2989004f51fc5cb77  VilnoDesk-0.2.2-macos-arm64.dmg.sig
-f442192a42fbe0ef2b985d25f5b70ec6b1eaf7057f7a1f5d63d14c2a1b14ee15  VilnoDesk-0.2.2-windows-x64-portable.zip
-d9a925e0b7e79eafd7a653bdf6b67714dc3c5ba2a5084499756cae0a31435a2c  VilnoDesk-0.2.2-windows-x64-portable.zip.sig
+23cd7b4fdc56ff950d4f08d98507094cc918e18d273c213caac07113da4b52c2  VilnoDesk-0.2.3-macos-arm64.dmg
+2b645987838539b13ec83a5a3a86c73059e02a40ab1e41def9eb81454dc8e379  VilnoDesk-0.2.3-macos-arm64.dmg.sig
+82d94f01009bc89c5283bfca705564721fd59ed832187d549c4ddc51a85333ce  VilnoDesk-0.2.3-windows-x64-portable.zip
+a77aab047bf4197ff6fdc74b5dd91f2ce74fae22ea0546cabfc3fd0a90443cfb  VilnoDesk-0.2.3-windows-x64-portable.zip.sig
 ```
 
 ## Оновлення
@@ -37,18 +37,25 @@ d9a925e0b7e79eafd7a653bdf6b67714dc3c5ba2a5084499756cae0a31435a2c  VilnoDesk-0.2.
 
 Починаючи з v0.2.1 VilnoDesk перевіряє наявність оновлень під час запуску і кожні 30 хвилин. Натисніть системне сповіщення або **Оновити і перезапустити** вгорі вікна. Якщо триває сеанс, завершіть його й натисніть кнопку. Для ручної перевірки відкрийте налаштування.
 
-Якщо пряме з’єднання встановлюється, але зображення не з’являється, спочатку оновіть до v0.2.2 ПК, який транслює екран. У цій версії хост використовує резервний знімок, якщо нативне захоплення затримує перший кадр. Під навантаженням роздільність зменшується, щоб зберегти плавність.
+Якщо пряме з’єднання встановлюється, але зображення не з’являється, спочатку оновіть ПК, який транслює екран, і перевірте, що він розблокований, а його вікно віддаленого робочого столу (RDP) не згорнуте й не відключене.
+
+## Файл логу
+
+Починаючи з v0.2.3 VilnoDesk записує помилки захоплення екрана, відмітки про перший кадр і падіння програми:
+
+- Windows: `%APPDATA%\andreichuk\VilnoDesk\config\logs\vilnodesk.log`
+- macOS: `~/Library/Application Support/dev.andreichuk.VilnoDesk/logs/vilnodesk.log`
 
 Маніфест автооновлень (Ed25519): `https://ajjs1ajjs.github.io/dist/apps/vilnodesk/latest.json`
 
 ## Встановлення на Windows 10/11 (x64 portable)
 
-1. Завантажте `VilnoDesk-0.2.1-windows-x64-portable.zip` і розпакуйте `VilnoDesk.exe` у зручну папку.
+1. Завантажте `VilnoDesk-0.2.3-windows-x64-portable.zip` і розпакуйте `VilnoDesk.exe` у зручну папку.
 2. Запустіть `VilnoDesk.exe` — 7-денний тріал стартує автоматично. Якщо Windows SmartScreen покаже попередження (без EV-сертифіката), натисніть **Докладніше → Все одно запустити**.
 
 ## Встановлення на macOS (постійний самопідписаний сертифікат, без Apple Developer ID)
 
-1. Відкрийте `VilnoDesk-0.2.1-macos-arm64.dmg` і перетягніть **VilnoDesk.app** у папку **Applications**.
+1. Відкрийте `VilnoDesk-0.2.3-macos-arm64.dmg` і перетягніть **VilnoDesk.app** у папку **Applications**.
 2. Один раз виконайте в **Терміналі** (`⌘ Пробіл` → «Термінал» → `Enter`):
 
 ```bash

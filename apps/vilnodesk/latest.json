@@ -1,14 +1,14 @@
 {
-  "version": "0.2.2",
-  "notes": "VilnoDesk v0.2.2 — резервний перший кадр і пріоритет плавності. Роздільність автоматично знижується під навантаженням та відновлюється, коли є запас продуктивності.",
+  "version": "0.2.3",
+  "notes": "VilnoDesk v0.2.3 — файл логу з помилками захоплення екрана та панель, що більше не накладає кнопки одна на одну у вузькому вікні.",
   "macos": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.2/VilnoDesk-0.2.2-macos-arm64.dmg",
-    "sha256": "c1ae21c42d2387bb7727cd8bf2acbcfa23a19294ca55955911f9afb417f5a0a9",
-    "signature": "KMCIKTHkTt8N1LVHlak7os0aopoHx+RN5ZJDR4TrpGn+leoAbNB04t+/b9F7a3uzWvXjnLtt5MI4fX82DbEtCA=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.3/VilnoDesk-0.2.3-macos-arm64.dmg",
+    "sha256": "23cd7b4fdc56ff950d4f08d98507094cc918e18d273c213caac07113da4b52c2",
+    "signature": "m3jTEAhWDJMF0wb2a6260ejaCzg+PsJyxwjX51iw8ap1gZlVDp4Ple9hKC7toms/tDL3PBeHn1YQt85b4d4YAg=="
   },
   "windows": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.2/VilnoDesk-0.2.2-windows-x64-portable.zip",
-    "sha256": "f442192a42fbe0ef2b985d25f5b70ec6b1eaf7057f7a1f5d63d14c2a1b14ee15",
-    "signature": "XfC4J83no4l/Gc7Pv4XKOos4WPx019Ia6/kuHbSomTkQIYbaTZT0Aqq3McVVLaqHMg6/aW/jVmWhV1njbqL0Aw=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.3/VilnoDesk-0.2.3-windows-x64-portable.zip",
+    "sha256": "82d94f01009bc89c5283bfca705564721fd59ed832187d549c4ddc51a85333ce",
+    "signature": "kYXEtu4xjmgR5liS/wg5RAyX0AhRtx0/fKy8WGhV516BtLGiSFxuvyA5I50bQN98a6zZvvTG4JLWrglKjgF5DQ=="
   }
 }
