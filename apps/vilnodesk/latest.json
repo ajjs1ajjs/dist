@@ -1,14 +1,14 @@
 {
-  "version": "0.2.3",
-  "notes": "VilnoDesk v0.2.3 — файл логу з помилками захоплення екрана та панель, що більше не накладає кнопки одна на одну у вузькому вікні.",
+  "version": "0.2.4",
+  "notes": "VilnoDesk v0.2.4 — виправлено переглядач: віддалений екран знову з’являється (у v0.2.1–v0.2.3 він не показувався).",
   "macos": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.3/VilnoDesk-0.2.3-macos-arm64.dmg",
-    "sha256": "23cd7b4fdc56ff950d4f08d98507094cc918e18d273c213caac07113da4b52c2",
-    "signature": "m3jTEAhWDJMF0wb2a6260ejaCzg+PsJyxwjX51iw8ap1gZlVDp4Ple9hKC7toms/tDL3PBeHn1YQt85b4d4YAg=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.4/VilnoDesk-0.2.4-macos-arm64.dmg",
+    "sha256": "54aa15d822f70d68620c4ddbcb36a69ad0606fe61eb31030793faeb1de2983ee",
+    "signature": "02U3zoNQgFs+d7Z6Cwocf7wjr0AGoN3OfcqH3as+OROQv8z13leoIXx4pVzZPuJuq9JYGsWySag48C5ZNB6eBA=="
   },
   "windows": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.3/VilnoDesk-0.2.3-windows-x64-portable.zip",
-    "sha256": "82d94f01009bc89c5283bfca705564721fd59ed832187d549c4ddc51a85333ce",
-    "signature": "kYXEtu4xjmgR5liS/wg5RAyX0AhRtx0/fKy8WGhV516BtLGiSFxuvyA5I50bQN98a6zZvvTG4JLWrglKjgF5DQ=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.4/VilnoDesk-0.2.4-windows-x64-portable.zip",
+    "sha256": "11d3cf1c8e7f8dc701008b2b58e397d64cc84fa468d5819c4e7876800b39c9eb",
+    "signature": "MZepFl8ugjWmEzKT6ygpuKCOtjgXAEQgRSuEqpHRcDqxs+rsiKPy7I3E7HrrdHIINCtrN6K6AAWzUDDJXg9cAg=="
   }
 }
