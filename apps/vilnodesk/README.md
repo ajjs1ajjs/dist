@@ -17,9 +17,10 @@
 shasum -a 256 VilnoDesk-0.1.0-macos-arm64.dmg
 ```
 
-Очікуваний хеш (`SHA256SUMS.txt`): `4915763d2f19fc037ea174df7055b89cc02d6d3e19c0b6bf174146f989054825`
+Очікуваний хеш (`SHA256SUMS.txt`): `2fe09640bab37b1d5c741e8db787834624345e8f94fb2a60e91d3d8cd9a6ff24`
+Підпис автооновлень (Ed25519): `VilnoDesk-0.1.0-macos-arm64.dmg.sig` (`latest.json`: `https://ajjs1ajjs.github.io/dist/apps/vilnodesk/latest.json`)
 
-## Встановлення на macOS (збірка без сертифіката Apple)
+## Встановлення на macOS (постійний самопідписаний сертифікат, без Apple Developer ID)
 
 1. Відкрийте `VilnoDesk-0.1.0-macos-arm64.dmg` і перетягніть **VilnoDesk.app** у папку **Applications**.
 2. Один раз виконайте в **Терміналі** (`⌘ Пробіл` → «Термінал» → `Enter`):
@@ -33,6 +34,8 @@ xattr -cr /Applications/VilnoDesk.app
    - **Запис екрана** (Screen Recording) — для трансляції вашого екрана.
    - **Універсальний доступ** (Accessibility) — для дистанційного керування мишею/клавіатурою.
    - **Локальна мережа** (Local Network) — для автоматичного пошуку ПК у LAN (mDNS).
+
+Завдяки постійному сертифікату підпису (`leaf SHA-1: C4:3B:FF:FC:CC:38:54:C5:6A:9C:18:58:0E:3F:16:3B:6A:9B:37:CF`) дозволи macOS зберігаються між оновленнями. Автооновлення всередині програми перевіряє SHA-256 та Ed25519-підпис перед заміною `VilnoDesk.app`.
 
 ## Активація ліцензії (450 ₴/міс • 4 200 ₴/рік)
 
