@@ -1,14 +1,14 @@
 {
-  "version": "0.2.0",
-  "notes": "VilnoDesk v0.2.0 — DXGI/ScreenCaptureKit стрімінг, ABR 3.5–14 Мбіт/с, 2K QHD, crisp-text refresh, zero-copy рендер, drag-and-drop, Cmd→Ctrl, жива телеметрія FPS/RTT/Direct.",
+  "version": "0.2.1",
+  "notes": "VilnoDesk v0.2.1 — системні сповіщення й оновлення одним натисканням, швидша обробка кадрів, чіткіший текст і адаптивний бітрейт до 16 Мбіт/с у QHD.",
   "macos": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.0/VilnoDesk-0.2.0-macos-arm64.dmg",
-    "sha256": "0245bd8185beaf94152977bb3fc9790b9621d9e963db1a330f96a642fcb9ea18",
-    "signature": "sTYcy26SSxUFWpuUa6Ku7rB9xZAe6FqqOtycx+nEHcTcP6eBPNDIPHXhBVZ7NN1NRunFYKrAJDOPOGfQ3uW+BQ=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.1/VilnoDesk-0.2.1-macos-arm64.dmg",
+    "sha256": "2811f27966a7e1465d3a99ab75716fb0bc8f25843947ee5cca6affafc503b877",
+    "signature": "Ix/IKWvDuCzzO+bdF/wD2qr4imewqVPX7lPi5HCsubhKQ1HcHu5PkhekYi8oZoveeTIIXqmttZQNWbHGzst8Bg=="
   },
   "windows": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.0/VilnoDesk-0.2.0-windows-x64-portable.zip",
-    "sha256": "a1fe159e6c9d5fceb2fbfdd287abbd267f5ae30b871bc191b85a21139e7b9701",
-    "signature": "3rGwsHp+KfOfgeuJu01tX4Fu6+75woimtaB1anLUo7iBJtddZ7K1NgEgfYAQgFsT84FgEKepLYwdQ2jBsH1bCQ=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.1/VilnoDesk-0.2.1-windows-x64-portable.zip",
+    "sha256": "02a4877bb58d9fc87594c75a6a654906c4f7bbe956bfa4bb9339dd2902dfd957",
+    "signature": "mTECMt6TBAjgiY57XBPKXg6c7D33bAJ+MkAPxwrMLO1nuBKYYzTXlTkctXoKQor7S+osTOgGkLWNvWl77i6dCw=="
   }
 }
