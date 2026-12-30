@@ -883,8 +883,8 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 760px; font-si
 .prod-cta-btns { display: flex; flex-wrap: wrap; gap: 10px; }
 
 @media (max-width: 1080px) {
-  .prod-hero { grid-template-columns: 1fr; gap: 32px; }
-  .prod-cols { grid-template-columns: 1fr; gap: 26px; }
+  .prod-hero { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .prod-cols { grid-template-columns: minmax(0, 1fr); gap: 26px; }
 }
 @media (max-width: 720px) {
   .prod-sec, .prod-cta { padding-top: 56px; }
