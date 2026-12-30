@@ -206,18 +206,6 @@
         "isPopular": false
       },
       {
-        "id": "EP4497-PPSA04027_00-00000000000000N1",
-        "title": "Cyberpunk 2077",
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/3013/UjQ1pWQiHwymgQQ6q4pWQkMC.png",
-        "url": "https://store.playstation.com/uk-ua/product/EP4497-PPSA04027_00-00000000000000N1",
-        "originalPrice": 1499,
-        "discountPrice": 599.6,
-        "discountPercent": 60,
-        "currency": "UAH",
-        "isDeal": true,
-        "isPopular": false
-      },
-      {
         "id": "EP1018-PPSA01603_00-HOGWARTSLEGACY01",
         "title": "Версія Hogwarts Legacy для PS5",
         "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/3XopdGAJGRy3xNQKnQDvaCRs.png",
@@ -225,6 +213,18 @@
         "originalPrice": 2099,
         "discountPrice": 209.9,
         "discountPercent": 90,
+        "currency": "UAH",
+        "isDeal": true,
+        "isPopular": false
+      },
+      {
+        "id": "EP4497-PPSA04027_00-00000000000000N1",
+        "title": "Cyberpunk 2077",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/3013/UjQ1pWQiHwymgQQ6q4pWQkMC.png",
+        "url": "https://store.playstation.com/uk-ua/product/EP4497-PPSA04027_00-00000000000000N1",
+        "originalPrice": 1499,
+        "discountPrice": 599.6,
+        "discountPercent": 60,
         "currency": "UAH",
         "isDeal": true,
         "isPopular": false
@@ -566,18 +566,6 @@
         "isPopular": false
       },
       {
-        "id": "EP6853-PPSA15247_00-TRDNBASE00000000",
-        "title": "Teardown",
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0415/c3cd8c5f3a76892683590d012970c7a001bc18bcb80957c0.jpg",
-        "url": "https://store.playstation.com/uk-ua/product/EP6853-PPSA15247_00-TRDNBASE00000000",
-        "originalPrice": 949,
-        "discountPrice": 474.5,
-        "discountPercent": 50,
-        "currency": "UAH",
-        "isDeal": true,
-        "isPopular": false
-      },
-      {
         "id": "EP0001-PPSA01532_00-GAME000000000000",
         "title": "Assassin's Creed Valhalla",
         "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/3023/PnqfxnHGmf9E826ECuEM9niQ.jpg",
@@ -621,6 +609,18 @@
         "originalPrice": 1499,
         "discountPrice": 899.4,
         "discountPercent": 40,
+        "currency": "UAH",
+        "isDeal": true,
+        "isPopular": false
+      },
+      {
+        "id": "EP6853-PPSA15247_00-TRDNBASE00000000",
+        "title": "Teardown",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0415/c3cd8c5f3a76892683590d012970c7a001bc18bcb80957c0.jpg",
+        "url": "https://store.playstation.com/uk-ua/product/EP6853-PPSA15247_00-TRDNBASE00000000",
+        "originalPrice": 949,
+        "discountPrice": 474.5,
+        "discountPercent": 50,
         "currency": "UAH",
         "isDeal": true,
         "isPopular": false
@@ -782,7 +782,7 @@
         "isPopular": false
       }
     ],
-    "updatedAt": "2026-12-30T00:00:34.319Z"
+    "updatedAt": "2026-12-30T01:00:37.917Z"
   },
   "top": {
     "games": [
@@ -826,19 +826,6 @@
         "popularRank": 3
       },
       {
-        "id": "EP4497-PPSA04027_00-00000000000000N1",
-        "title": "Cyberpunk 2077",
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/3013/UjQ1pWQiHwymgQQ6q4pWQkMC.png",
-        "url": "https://store.playstation.com/uk-ua/product/EP4497-PPSA04027_00-00000000000000N1",
-        "originalPrice": 1499,
-        "discountPrice": 599.6,
-        "discountPercent": 60,
-        "currency": "UAH",
-        "isDeal": true,
-        "isPopular": true,
-        "popularRank": 4
-      },
-      {
         "id": "EP1018-PPSA01603_00-HOGWARTSLEGACY01",
         "title": "Версія Hogwarts Legacy для PS5",
         "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/3XopdGAJGRy3xNQKnQDvaCRs.png",
@@ -846,6 +833,19 @@
         "originalPrice": 2099,
         "discountPrice": 209.9,
         "discountPercent": 90,
+        "currency": "UAH",
+        "isDeal": true,
+        "isPopular": true,
+        "popularRank": 4
+      },
+      {
+        "id": "EP4497-PPSA04027_00-00000000000000N1",
+        "title": "Cyberpunk 2077",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/3013/UjQ1pWQiHwymgQQ6q4pWQkMC.png",
+        "url": "https://store.playstation.com/uk-ua/product/EP4497-PPSA04027_00-00000000000000N1",
+        "originalPrice": 1499,
+        "discountPrice": 599.6,
+        "discountPercent": 60,
         "currency": "UAH",
         "isDeal": true,
         "isPopular": true,
@@ -1086,7 +1086,7 @@
         "popularRank": 24
       }
     ],
-    "updatedAt": "2026-12-30T00:00:34.319Z"
+    "updatedAt": "2026-12-30T01:00:37.917Z"
   },
   "extra": {
     "games": [
@@ -1157,6 +1157,6 @@
         "psPlusMonth": "December 2026"
       }
     ],
-    "updatedAt": "2026-12-30T00:00:34.319Z"
+    "updatedAt": "2026-12-30T01:00:37.917Z"
   }
 }
