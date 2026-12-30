@@ -25,8 +25,8 @@ Get-FileHash .\VilnoDesk-0.1.0-windows-x64-portable.zip -Algorithm SHA256
 Очікувані хеші (`SHA256SUMS.txt`):
 - `VilnoDesk-0.1.0-macos-arm64.dmg`: `ad35e78da60fc19fa721f978b7807b0ce455dbec048dac71027d7d7d6c4aa874`
 - `VilnoDesk-0.1.0-macos-arm64.dmg.sig`: `0130a91fc8d336070d3aef65350fe2f1813e087125c359ec22e0abb413c21414`
-- `VilnoDesk-0.1.0-windows-x64-portable.zip`: `f85efd85094582d1831cbb2865dc1a7a305b28d52377f29b18c78a91ee1fc0b0`
-- `VilnoDesk-0.1.0-windows-x64-portable.zip.sig`: `b95214ccc2b09b911dc7977a636a5843f9bfb86085a9369008d0cd705e9d22da`
+- `VilnoDesk-0.1.0-windows-x64-portable.zip`: `d7f3806531638973981e0331534dc2a8c14a01b5e9368186522abb5e83bb969e`
+- `VilnoDesk-0.1.0-windows-x64-portable.zip.sig`: `6e42f642ccb6ec4cfc08dee0816235ef172a462f95f1896059bdd18b4a1ce7df`
 
 Маніфест автооновлень (Ed25519): `https://ajjs1ajjs.github.io/dist/apps/vilnodesk/latest.json`
 
