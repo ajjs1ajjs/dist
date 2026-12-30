@@ -98,7 +98,8 @@
     {
       "prefix": "vilnodesk-v",
       "name": "VilnoDesk",
-      "assetPattern": "macos-arm64\\.dmg$",
+      "assetPattern": "windows-x64-portable\\.zip$",
+      "macosAssetPattern": "macos-arm64\\.dmg$",
       "slug": "vilnodesk"
     },
     {

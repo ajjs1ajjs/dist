@@ -1,9 +1,14 @@
 {
   "version": "0.1.0",
-  "notes": "VilnoDesk v0.1.0 — P2P віддалений робочий стіл без серверів, підписане автооновлення Ed25519.",
+  "notes": "VilnoDesk v0.1.0 — P2P віддалений робочий стіл без серверів, 9-значний ID, Windows x64 portable + macOS ARM64 DMG, підписане автооновлення Ed25519.",
   "macos": {
     "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.1.0/VilnoDesk-0.1.0-macos-arm64.dmg",
-    "sha256": "2fe09640bab37b1d5c741e8db787834624345e8f94fb2a60e91d3d8cd9a6ff24",
-    "signature": "EOnP49X5++/H9jcPBYXK8LkX8SLTKPsLd8uHrcK0z5wAmQ+85LBqAwlfXYpaLadjUFUE+nCHk9qAtSI/OMkNBg=="
+    "sha256": "915e96dcc54f20829f13d730c97ba59a2500b772fd3f8df0e46f5f5803524dc8",
+    "signature": "8B8FLgJVvyeqHquNYjSn8Zhypdbu4qS7HQ1lSG1pNua+fE+xSMf1djOJF73rHWZgvcBMH9oWH/vReQ8jTSeyAA=="
+  },
+  "windows": {
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.1.0/VilnoDesk-0.1.0-windows-x64-portable.zip",
+    "sha256": "c9271467b2acda62130e7bf80f8a775a9951ad674920cd8fba558296165f3d75",
+    "signature": "6OaSdZ5iUU3ulB4AZN6xt9WJj7DEkP4P0IfC5TWRgDuYey5Xmd/y+1JIdPxKASYAmCGCvN3LIyg9BcVL+N0eAw=="
   }
 }

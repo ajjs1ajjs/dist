@@ -1,24 +1,39 @@
 # VilnoDesk — P2P віддалений робочий стіл без серверів
 
-Швидкий комерційний застосунок віддаленого доступу для **macOS** та **Windows** на чистому Rust (`iroh` QUIC P2P + `egui`/`wgpu` + `OpenH264`). Відеотрафік іде напряму між ПК (LAN mDNS + інтернет DHT/hole punching; резервний E2EE-relay вимикається перемикачем «Тільки пряме P2P»).
+Швидкий комерційний застосунок віддаленого доступу для **Windows** та **macOS** на чистому Rust (`iroh` QUIC P2P + `egui`/`wgpu` + `OpenH264`). Відеотрафік іде напряму між ПК (9-значний ID як в AnyDesk, LAN mDNS + інтернет DHT/hole punching; резервний E2EE-relay вимикається перемикачем «Тільки пряме P2P»).
 
-**7 днів безкоштовного тріалу** без реєстрації; далі — **450 ₴/міс** або **4 200 ₴/рік** (прив’язка HWID через `https://license-api.yaroslav-andreichuk.workers.dev`).
+**7 днів безкоштовного тріалу** без реєстрації; далі — **450 ₴/міс** або **4 200 ₴/рік** (-22%) (прив’язка HWID через `https://license-api.yaroslav-andreichuk.workers.dev`).
 
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=vilnodesk)
-- macOS Apple Silicon (`v0.1.0`):
+- **Windows 10/11 (x64 portable, `v0.1.0`):**
+  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.1.0/VilnoDesk-0.1.0-windows-x64-portable.zip`
+- **macOS Apple Silicon (`v0.1.0`):**
   `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.1.0/VilnoDesk-0.1.0-macos-arm64.dmg`
-- Windows x64 portable: збирається вручну через GitHub Actions у приватному репозиторії (`vilnodesk-v*`).
 
 ## Перевірка цілісності (SHA-256)
 
 ```bash
+# macOS
 shasum -a 256 VilnoDesk-0.1.0-macos-arm64.dmg
+
+# Windows (PowerShell)
+Get-FileHash .\VilnoDesk-0.1.0-windows-x64-portable.zip -Algorithm SHA256
 ```
 
-Очікуваний хеш (`SHA256SUMS.txt`): `2fe09640bab37b1d5c741e8db787834624345e8f94fb2a60e91d3d8cd9a6ff24`
-Підпис автооновлень (Ed25519): `VilnoDesk-0.1.0-macos-arm64.dmg.sig` (`latest.json`: `https://ajjs1ajjs.github.io/dist/apps/vilnodesk/latest.json`)
+Очікувані хеші (`SHA256SUMS.txt`):
+- `VilnoDesk-0.1.0-macos-arm64.dmg`: `915e96dcc54f20829f13d730c97ba59a2500b772fd3f8df0e46f5f5803524dc8`
+- `VilnoDesk-0.1.0-macos-arm64.dmg.sig`: `a98a758ec894dcaf48356331df8c5c47e2d1ff351113808d4c3879fe5fb9aef9`
+- `VilnoDesk-0.1.0-windows-x64-portable.zip`: `c9271467b2acda62130e7bf80f8a775a9951ad674920cd8fba558296165f3d75`
+- `VilnoDesk-0.1.0-windows-x64-portable.zip.sig`: `d2af15604d2509142d05b90e6736c13cba7f1a3d90c890393770e6b947e0a193`
+
+Маніфест автооновлень (Ed25519): `https://ajjs1ajjs.github.io/dist/apps/vilnodesk/latest.json`
+
+## Встановлення на Windows 10/11 (x64 portable)
+
+1. Завантажте `VilnoDesk-0.1.0-windows-x64-portable.zip` і розпакуйте `VilnoDesk.exe` у зручну папку.
+2. Запустіть `VilnoDesk.exe` — 7-денний тріал стартує автоматично. Якщо Windows SmartScreen покаже попередження (без EV-сертифіката), натисніть **Докладніше → Все одно запустити**.
 
 ## Встановлення на macOS (постійний самопідписаний сертифікат, без Apple Developer ID)
 
@@ -39,7 +54,7 @@ xattr -cr /Applications/VilnoDesk.app
 
 ## Активація ліцензії (450 ₴/міс • 4 200 ₴/рік)
 
-1. Натисніть **Купити ліцензію** на [andreichuk.dev/p/vilnodesk/](https://andreichuk.dev/p/vilnodesk/) або відкрийте вікно ліцензії у програмі.
+1. Натисніть **Купити ліцензію** на [andreichuk.dev/p/vilnodesk/](https://andreichuk.dev/p/vilnodesk/) або відкрийте вікно ліцензії у програмі (доступні плани **Помісячно** та **На рік -22%**).
 2. Впишіть email і перейдіть до оплати Monobank (коментар `VilnoDesk` + ваш email).
 3. Ключ `AK-XXXX-XXXX-XXXX` надійде на email автоматично.
-4. Вставте ключ у вікні ліцензії VilnoDesk та натисніть **Активувати ключ**.
+4. Вставте ключ (Ctrl/Cmd+V або права кнопка → **Вставити**) у вікні ліцензії VilnoDesk та натисніть **Активувати**.
