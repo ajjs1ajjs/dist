@@ -7,28 +7,28 @@
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=vilnodesk)
-- **Windows 10/11 (x64 portable, `v0.2.1`):**
-  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.1/VilnoDesk-0.2.1-windows-x64-portable.zip`
-- **macOS Apple Silicon (`v0.2.1`):**
-  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.1/VilnoDesk-0.2.1-macos-arm64.dmg`
+- **Windows 10/11 (x64 portable, `v0.2.2`):**
+  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.2/VilnoDesk-0.2.2-windows-x64-portable.zip`
+- **macOS Apple Silicon (`v0.2.2`):**
+  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.2/VilnoDesk-0.2.2-macos-arm64.dmg`
 
 ## Перевірка цілісності (SHA-256)
 
 ```bash
 # macOS
-shasum -a 256 VilnoDesk-0.2.1-macos-arm64.dmg
+shasum -a 256 VilnoDesk-0.2.2-macos-arm64.dmg
 
 # Windows (PowerShell)
-Get-FileHash .\VilnoDesk-0.2.1-windows-x64-portable.zip -Algorithm SHA256
+Get-FileHash .\VilnoDesk-0.2.2-windows-x64-portable.zip -Algorithm SHA256
 ```
 
-Контрольні суми з [SHA256SUMS.txt](https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.1/SHA256SUMS.txt)
+Контрольні суми з [SHA256SUMS.txt](https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.2/SHA256SUMS.txt)
 
 ```text
-2811f27966a7e1465d3a99ab75716fb0bc8f25843947ee5cca6affafc503b877  VilnoDesk-0.2.1-macos-arm64.dmg
-dc0c609856b19c057d6034086612e41828f8a57ad01392d631b563bb63501447  VilnoDesk-0.2.1-macos-arm64.dmg.sig
-02a4877bb58d9fc87594c75a6a654906c4f7bbe956bfa4bb9339dd2902dfd957  VilnoDesk-0.2.1-windows-x64-portable.zip
-565a8e1c5c071b90fab8c487f16ffb1dde5b95fdc926b969f75914a392e16804  VilnoDesk-0.2.1-windows-x64-portable.zip.sig
+c1ae21c42d2387bb7727cd8bf2acbcfa23a19294ca55955911f9afb417f5a0a9  VilnoDesk-0.2.2-macos-arm64.dmg
+db01b341c21f7b9890279d8f91d5438a6cced267b3a75ef2989004f51fc5cb77  VilnoDesk-0.2.2-macos-arm64.dmg.sig
+f442192a42fbe0ef2b985d25f5b70ec6b1eaf7057f7a1f5d63d14c2a1b14ee15  VilnoDesk-0.2.2-windows-x64-portable.zip
+d9a925e0b7e79eafd7a653bdf6b67714dc3c5ba2a5084499756cae0a31435a2c  VilnoDesk-0.2.2-windows-x64-portable.zip.sig
 ```
 
 ## Оновлення
@@ -36,6 +36,8 @@ dc0c609856b19c057d6034086612e41828f8a57ad01392d631b563bb63501447  VilnoDesk-0.2.
 У v0.2.0 відкрийте **Налаштування → Оновлення програми** й натисніть **Оновити і перезапустити**.
 
 Починаючи з v0.2.1 VilnoDesk перевіряє наявність оновлень під час запуску і кожні 30 хвилин. Натисніть системне сповіщення або **Оновити і перезапустити** вгорі вікна. Якщо триває сеанс, завершіть його й натисніть кнопку. Для ручної перевірки відкрийте налаштування.
+
+Якщо пряме з’єднання встановлюється, але зображення не з’являється, спочатку оновіть до v0.2.2 ПК, який транслює екран. У цій версії хост використовує резервний знімок, якщо нативне захоплення затримує перший кадр. Під навантаженням роздільність зменшується, щоб зберегти плавність.
 
 Маніфест автооновлень (Ed25519): `https://ajjs1ajjs.github.io/dist/apps/vilnodesk/latest.json`
 
