@@ -27,6 +27,13 @@
       "slug": "kubelens"
     },
     {
+      "prefix": "lanka-v",
+      "name": "Lanka",
+      "assetPattern": "windows-x64\\.exe$",
+      "macosAssetPattern": "macos-arm64\\.dmg$",
+      "slug": "lanka"
+    },
+    {
       "prefix": "macscrean-v",
       "name": "MacScrean",
       "assetPattern": "\\.dmg$",

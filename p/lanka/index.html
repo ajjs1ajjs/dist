@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <meta name="color-scheme" content="dark">
+  <title>Lanka — локальна мережа через інтернет · DIST</title>
+  <meta name="description" content="Lanka з'єднує Windows-комп'ютери та Mac в одну локальну мережу, хоч де вони. Хто створює мережу, отримує номер і пароль; інші вводять їх і одразу бачать…">
+  <meta name="theme-color" content="#0c0c0e">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:title" content="Lanka — Віртуальна локальна мережа між вашими ПК через інтернет">
+  <meta property="og:description" content="Lanka з'єднує Windows-комп'ютери та Mac в одну локальну мережу, хоч де вони. Хто створює мережу, отримує номер і пароль; інші вводять їх і одразу бачать…">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://andreichuk.dev/p/lanka/">
+  <meta property="og:image" content="https://andreichuk.dev/og/lanka.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Lanka — Віртуальна локальна мережа між вашими ПК через інтернет">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lanka — Віртуальна локальна мережа між вашими ПК через інтернет">
+  <meta name="twitter:description" content="Lanka з'єднує Windows-комп'ютери та Mac в одну локальну мережу, хоч де вони. Хто створює мережу, отримує номер і пароль; інші вводять їх і одразу бачать…">
+  <meta name="twitter:image" content="https://andreichuk.dev/og/lanka.png">
+  <meta name="twitter:image:alt" content="Lanka — Віртуальна локальна мережа між вашими ПК через інтернет">
+  <link rel="canonical" href="https://andreichuk.dev/p/lanka/">
+  <meta property="og:locale" content="uk_UA">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Lanka",
+    "description": "Lanka з'єднує Windows-комп'ютери та Mac в одну локальну мережу, хоч де вони. Хто створює мережу, отримує номер і пароль; інші вводять їх і одразу бачать одне одного за адресами 10.x. Далі все як удома: локальні ігри, спільні папки, віддалений стіл.",
+    "inLanguage": "uk",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Windows 10/11, macOS",
+    "url": "https://andreichuk.dev/p/lanka/",
+    "image": "https://andreichuk.dev/og/lanka.png",
+    "softwareVersion": "0.2.0",
+    "offers": {
+      "@type": "Offer",
+      "price": "250",
+      "priceCurrency": "UAH",
+      "description": "Місячна підписка; ключ після оплати"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "DIST Ecosystem",
+      "url": "https://andreichuk.dev/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Продукти",
+        "item": "https://andreichuk.dev/#products"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Lanka",
+        "item": "https://andreichuk.dev/p/lanka/"
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../../styles.css?v=2f02bd6462">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+</head>
+<body data-page="p-lanka">
+  <a class="skip" href="#main" data-i18n="skip">Перейти до контенту</a>
+
+<header class="site-head">
+    <div class="wrap head-in">
+      <a class="brand" href="../../#hero"><span class="b-mark">◢</span> DIST <em>release hub</em></a>
+      <nav class="nav-links" aria-label="Головна навігація" data-i18n-attr="aria-label:nav.aria">
+        <a href="../../#products" data-i18n="nav.products">Продукти</a>
+        <a href="../../#security" data-i18n="nav.security">Безпека</a>
+        <a href="../../#matrix" data-i18n="nav.matrix">Таблиця</a>
+        <a href="../../#services" data-i18n="nav.services">Послуги</a>
+        <div class="lang" role="group" aria-label="Мова сайту" data-i18n-attr="aria-label:nav.langAria">
+          <button type="button" class="active" data-lang="uk" aria-pressed="true">UA</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-sm btn-primary nav-cta" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="nav.contact">Написати</a>
+      </nav>
+      <div class="head-mobile">
+        <div class="lang" role="group" aria-label="Мова сайту" data-i18n-attr="aria-label:nav.langAria">
+          <button type="button" class="active" data-lang="uk" aria-pressed="true">UA</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" data-i18n-attr="aria-label:nav.menuAria" aria-controls="mobileMenu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="../../#hero" data-i18n="nav.m.home">Головна</a>
+      <a href="../../#products" data-i18n="nav.products">Продукти</a>
+      <a href="../../#security" data-i18n="nav.security">Безпека</a>
+      <a href="../../#matrix" data-i18n="nav.matrix">Таблиця</a>
+      <a href="../../#services" data-i18n="nav.services">Послуги</a>
+      <a href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="nav.contact">Написати</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="wrap crumbs" aria-label="Навігаційний ланцюжок" data-i18n-attr="aria-label:pd.crumbsAria">
+      <a href="../../#products" data-i18n="pd.crumbs">Продукти</a>
+      <span aria-hidden="true">›</span>
+      <span class="crumbs-cur" data-i18n="p.name">Lanka</span>
+    </nav>
+
+    <section class="wrap prod-hero">
+      <div class="prod-hero-copy">
+        <p class="badge-line" data-i18n="p.badgeLine">DIST ecosystem · macOS · Windows</p>
+        <h1><span data-i18n="p.name">Lanka</span> <span class="ver" data-latest-ver="lanka-v">v0.2.0</span></h1>
+        <p class="prod-sub" data-i18n="p.lanka.sub">Віртуальна локальна мережа між вашими ПК через інтернет</p>
+        <div class="tags"><span>Rust</span><span>QUIC P2P</span><span>TUN</span><span>E2EE</span></div>
+        <div class="prod-buy">
+          <button class="buy" type="button" data-buy data-name="Lanka" data-month="250" data-year="2500">
+                <b>250 ₴/міс</b><span data-i18n="prod.buy">Купити ліцензію</span>
+              </button>
+          <span class="license-note" data-i18n="prod.license">За ключем</span>
+        </div>
+        <div class="card-actions">
+          <div class="cmd"><code data-latest-code="lanka-v">Lanka-0.2.0-windows-x64.exe</code><a class="copybtn" data-latest-href="lanka-v" data-i18n="prod.download" href="https://github.com/ajjs1ajjs/dist/releases/download/lanka-v0.2.0/Lanka-0.2.0-windows-x64.exe">завантажити</a></div>
+          <div class="cmd"><code data-latest-mac-code="lanka-v">Lanka-0.2.0-macos-arm64.dmg</code><a class="copybtn" data-latest-mac-href="lanka-v" data-i18n="prod.downloadMac" href="https://github.com/ajjs1ajjs/dist/releases/download/lanka-v0.2.0/Lanka-0.2.0-macos-arm64.dmg">macOS</a></div>
+          <div class="cmd"><code>xattr -cr /Applications/Lanka.app</code><button type="button" data-copy="xattr -cr /Applications/Lanka.app" data-i18n="prod.copyCmd">копіювати команду</button></div>
+          <div class="links"><a href="https://github.com/ajjs1ajjs/dist/releases?q=lanka" target="_blank" rel="noopener" data-i18n="prod.releases">релізи ↗</a><span class="mono">EXE · DMG · SHA-256</span></div>
+        </div>
+      </div>
+      <div class="prod-hero-shot">
+        <div class="frame">
+          <span class="frame-bar"><i></i><i></i><i></i><em data-i18n="p.lanka.shots.0.cap">Список ПК у мережі, номер і пароль</em></span>
+          <button class="prod-shot-btn" type="button" data-shot="../../shots/lanka/network.png" data-shot-alt="Список ПК у мережі, номер і пароль" aria-label="Список ПК у мережі, номер і пароль" data-i18n-attr="aria-label:p.lanka.shots.0.cap|data-shot-alt:p.lanka.shots.0.cap">
+            <img src="../../shots/lanka/network.png" alt="Список ПК у мережі, номер і пароль" data-i18n-attr="alt:p.lanka.shots.0.cap" width="640" height="1040" loading="eager" fetchpriority="high" decoding="async">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap prod-sec" id="shots">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.shots">01 / Скріни</p>
+        <h2 data-i18n="pd.title.shots">Інтерфейс</h2>
+      </div>
+      <div class="gallery">
+        <figure>
+          <button type="button" data-shot="../../shots/lanka/start.png" data-shot-alt="Створити мережу або приєднатися" aria-label="Створити мережу або приєднатися" data-i18n-attr="aria-label:p.lanka.shots.1.cap|data-shot-alt:p.lanka.shots.1.cap">
+            <img src="../../shots/lanka/start.png" alt="Створити мережу або приєднатися" data-i18n-attr="alt:p.lanka.shots.1.cap" width="640" height="1040" loading="lazy" decoding="async">
+          </button>
+          <figcaption data-i18n="p.lanka.shots.1.cap">Створити мережу або приєднатися</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-shot="../../shots/lanka/help.png" data-shot-alt="Вбудована довідка" aria-label="Вбудована довідка" data-i18n-attr="aria-label:p.lanka.shots.2.cap|data-shot-alt:p.lanka.shots.2.cap">
+            <img src="../../shots/lanka/help.png" alt="Вбудована довідка" data-i18n-attr="alt:p.lanka.shots.2.cap" width="640" height="1040" loading="lazy" decoding="async">
+          </button>
+          <figcaption data-i18n="p.lanka.shots.2.cap">Вбудована довідка</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-shot="../../shots/lanka/settings.png" data-shot-alt="Налаштування" aria-label="Налаштування" data-i18n-attr="aria-label:p.lanka.shots.3.cap|data-shot-alt:p.lanka.shots.3.cap">
+            <img src="../../shots/lanka/settings.png" alt="Налаштування" data-i18n-attr="alt:p.lanka.shots.3.cap" width="640" height="1040" loading="lazy" decoding="async">
+          </button>
+          <figcaption data-i18n="p.lanka.shots.3.cap">Налаштування</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-shot="../../shots/lanka/license.png" data-shot-alt="Ліцензія на цей ПК" aria-label="Ліцензія на цей ПК" data-i18n-attr="aria-label:p.lanka.shots.4.cap|data-shot-alt:p.lanka.shots.4.cap">
+            <img src="../../shots/lanka/license.png" alt="Ліцензія на цей ПК" data-i18n-attr="alt:p.lanka.shots.4.cap" width="640" height="1040" loading="lazy" decoding="async">
+          </button>
+          <figcaption data-i18n="p.lanka.shots.4.cap">Ліцензія на цей ПК</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap prod-sec" id="about">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.about">02 / Опис</p>
+        <h2 data-i18n="pd.title.about">Що це</h2>
+      </div>
+      <div class="prod-cols">
+        <div class="prod-prose">
+          <p data-i18n="p.lanka.intro.0">Lanka з'єднує Windows-комп'ютери та Mac в одну локальну мережу, хоч де вони. Хто створює мережу, отримує номер і пароль; інші вводять їх і одразу бачать одне одного за адресами 10.x. Далі все як удома: локальні ігри, спільні папки, віддалений стіл.</p>
+          <p data-i18n="p.lanka.intro.1">Власного сервера немає й не потрібно: ПК з'єднуються напряму, а коли мережа цього не дозволяє — через публічні посередники, і трафік у будь-якому разі зашифрований. 7 днів безкоштовно; далі 250 ₴/міс або 2500 ₴/рік за кожен ПК.</p>
+        </div>
+        <aside class="prod-facts">
+          <h3 data-i18n="pd.facts.title">Коротко</h3>
+          <ul class="facts">
+            <li><b data-i18n="pd.facts.platform">Платформа</b><span data-i18n="p.cat">macOS · Windows</span></li>
+            <li><b data-i18n="pd.facts.license">Ліцензія</b><span data-i18n="pd.facts.license.paid">Підписка · ключ після оплати</span></li>
+            <li><b data-i18n="pd.facts.updates">Оновлення</b><span data-i18n="pd.facts.updates.releases">GitHub Releases · SHA-256</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="wrap prod-sec" id="how">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.how">03 / Як працює</p>
+        <h2 data-i18n="pd.title.how">Принцип роботи</h2>
+      </div>
+      <div class="how-grid">
+        <div class="how-step">
+          <span class="how-num mono">01</span>
+          <h3 data-i18n="p.lanka.how.0.t">Встановіть на кожен ПК</h3>
+          <p data-i18n="p.lanka.how.0.d">Mac: перетягніть Lanka.app з DMG у Applications. Windows: запустіть завантажений exe. Натисніть «Встановити Lanka» — пароль адміністратора потрібен лише раз.</p>
+        </div>
+        <div class="how-step">
+          <span class="how-num mono">02</span>
+          <h3 data-i18n="p.lanka.how.1.t">Зніміть карантин macOS (1 команда)</h3>
+          <p data-i18n="p.lanka.how.1.d">Збірка без сертифіката Apple — один раз виконайте в Терміналі: xattr -cr /Applications/Lanka.app. У Windows SmartScreen натисніть «Докладніше» → «Однаково запустити».</p>
+        </div>
+        <div class="how-step">
+          <span class="how-num mono">03</span>
+          <h3 data-i18n="p.lanka.how.2.t">Створіть мережу або приєднайтесь</h3>
+          <p data-i18n="p.lanka.how.2.d">Один ПК створює мережу й показує номер і пароль. Решта натискають «Приєднатися». ПК, де мережу створено, має бути увімкнений, щоб приєднувались нові.</p>
+        </div>
+        <div class="how-step">
+          <span class="how-num mono">04</span>
+          <h3 data-i18n="p.lanka.how.3.t">Ліцензія — одна на кожен ПК</h3>
+          <p data-i18n="p.lanka.how.3.d">Оплатіть на сайті з email — ключ прийде листом. У програмі: Ліцензія → вставте ключ → «Активувати». Щоб перенести ключ, натисніть «Деактивувати» на старому ПК.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap prod-sec" id="feat">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.feat">04 / Можливості</p>
+        <h2 data-i18n="pd.title.feat">Що вміє</h2>
+      </div>
+      <ul class="feat-list">
+          <li data-i18n="p.lanka.feat.0">Windows і Mac в одній мережі</li>
+          <li data-i18n="p.lanka.feat.1">Номер і пароль замість налаштувань роутера й білої IP-адреси</li>
+          <li data-i18n="p.lanka.feat.2">Прямі зашифровані з'єднання (QUIC), посередник — лише коли напряму не виходить</li>
+          <li data-i18n="p.lanka.feat.3">Мережа повертається сама після перезавантаження, значок у треї</li>
+          <li data-i18n="p.lanka.feat.4">Творець мережі бачить, хто онлайн, і прибирає неактивні ПК</li>
+          <li data-i18n="p.lanka.feat.5">Вбудована довідка: ігри, файли, віддалений стіл</li>
+          <li data-i18n="p.lanka.feat.6">7 днів безкоштовно</li>
+      </ul>
+    </section>
+
+    <section class="wrap prod-sec" id="stack">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.stack">05 / Стек</p>
+        <h2 data-i18n="pd.title.stack">Технології</h2>
+      </div>
+      <div class="stack-grid">
+        <div class="stack-card">
+          <span class="stack-g" data-i18n="p.lanka.stack.0.g">Платформа</span>
+          <div class="tags"><span>macOS 12+ (Apple Silicon)</span><span>Windows 10/11 x64</span><span>Rust</span></div>
+        </div>
+        <div class="stack-card">
+          <span class="stack-g" data-i18n="p.lanka.stack.1.g">Мережа</span>
+          <div class="tags"><span>iroh</span><span>QUIC</span><span>TUN / Wintun</span><span>IPv4</span></div>
+        </div>
+        <div class="stack-card">
+          <span class="stack-g" data-i18n="p.lanka.stack.2.g">Ліцензія</span>
+          <div class="tags"><span>7d Trial</span><span>license-api</span><span>Ed25519</span><span>SHA-256</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap prod-sec" id="install">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.install">06 / Встановлення</p>
+        <h2 data-i18n="pd.title.install">Як почати</h2>
+      </div>
+      <div class="prod-cols">
+        <div>
+          <div class="card-actions">
+            <div class="cmd"><code data-latest-code="lanka-v">Lanka-0.2.0-windows-x64.exe</code><a class="copybtn" data-latest-href="lanka-v" data-i18n="prod.download" href="https://github.com/ajjs1ajjs/dist/releases/download/lanka-v0.2.0/Lanka-0.2.0-windows-x64.exe">завантажити</a></div>
+          <div class="cmd"><code data-latest-mac-code="lanka-v">Lanka-0.2.0-macos-arm64.dmg</code><a class="copybtn" data-latest-mac-href="lanka-v" data-i18n="prod.downloadMac" href="https://github.com/ajjs1ajjs/dist/releases/download/lanka-v0.2.0/Lanka-0.2.0-macos-arm64.dmg">macOS</a></div>
+          <div class="cmd"><code>xattr -cr /Applications/Lanka.app</code><button type="button" data-copy="xattr -cr /Applications/Lanka.app" data-i18n="prod.copyCmd">копіювати команду</button></div>
+          </div>
+          <p class="prod-note" data-i18n="p.lanka.install.note">На Mac після перенесення в Applications виконайте один раз: xattr -cr /Applications/Lanka.app</p>
+          <p class="prod-links">
+            <a href="https://github.com/ajjs1ajjs/dist/releases?q=lanka" target="_blank" rel="noopener" data-i18n="p.lanka.links.0">релізи ↗</a>
+            <a href="https://github.com/ajjs1ajjs/dist/tree/main/apps/lanka" target="_blank" rel="noopener" data-i18n="p.lanka.links.1">інструкція встановлення ↗</a>
+          </p>
+        </div>
+        <ul class="reqs">
+          <li data-i18n="p.lanka.reqs.0">macOS 12+ на Apple Silicon або Windows 10/11 x64; права адміністратора лише під час встановлення</li>
+          <li data-i18n="p.lanka.reqs.1">Лише IPv4 усередині мережі. Ігри, що шукають кімнати через 255.255.255.255, з Mac можуть їх не показувати — введіть адресу вручну</li>
+          <li data-i18n="p.lanka.reqs.2">Мережа дає доступ, як домашня: пароль давайте лише тим, кому довіряєте</li>
+          <li data-i18n="p.lanka.reqs.3">Одна ліцензія — один ПК; 250 ₴/міс або 2500 ₴/рік через Monobank</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap prod-sec" id="related">
+      <div class="prod-sec-head">
+        <p class="sec-eyebrow" data-i18n="pd.eyebrow.related">Ще в каталозі</p>
+        <h2 data-i18n="pd.title.related">Схожі продукти</h2>
+      </div>
+      <div class="related-grid">
+        <a class="related-card" href="../../p/kubelens/">
+          <img src="../../shots/cards/kubelens.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="related-name">KubeLens</span>
+          <span class="related-sub" data-i18n="p.kubelens.sub">Kubernetes Desktop IDE</span>
+        </a>
+        <a class="related-card" href="../../p/rdm/">
+          <img src="../../shots/cards/rdm.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="related-name">RDM Manager</span>
+          <span class="related-sub" data-i18n="p.rdm.sub">Remote Connection Manager — SSH, RDP і тунелі</span>
+        </a>
+        <a class="related-card" href="../../p/claude-switch/">
+          <img src="../../shots/claude-switch.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="related-name">Claude Switch</span>
+          <span class="related-sub" data-i18n="p.claude-switch.sub">Перемикач акаунтів Claude Desktop із трею</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="wrap prod-cta">
+      <div class="prod-cta-box">
+        <div>
+          <h2 data-i18n="pd.cta.title">Придбайте ліцензію</h2>
+          <p data-i18n="pd.cta.desc">Вкажіть email, оберіть тариф і оплатіть через Monobank — ключ надійде на email автоматично.</p>
+        </div>
+        <div class="prod-cta-btns">
+          <button class="btn btn-primary" type="button" data-buy data-name="Lanka" data-month="250" data-year="2500" data-i18n="prod.buy">Купити ліцензію</button>
+          <a class="btn" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="pd.cta.contact">Обговорити задачу</a>
+          <a class="btn" href="../../#products" data-i18n="pd.cta.products">Усі продукти</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="footer">
+    <div class="wrap footer-in">
+      <p><span data-i18n="footer.tagline">DIST Ecosystem · Ярослав Андрейчук · Інфраструктура, десктоп і веб</span> · <span data-i18n="footer.note">Чистий HTML/CSS/JS · без трекерів і cookies</span> · <span data-i18n="footer.rights">© {year} · Всі права захищені</span></p>
+      <nav aria-label="Футер" data-i18n-attr="aria-label:footer.navAria">
+        <a href="https://freelancehunt.com/freelancer/kuberk8s.html" target="_blank" rel="noopener">Freelancehunt</a>
+        <a href="https://github.com/ajjs1ajjs/dist" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://t.me/Andreichuk_Yaroslav" target="_blank" rel="noopener">Telegram</a>
+        <a href="mailto:yaroslav.andreichuk@gmail.com">Email</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="totop" id="toTop" type="button" aria-label="Догори" data-i18n-attr="aria-label:footer.toTop">↑</button>
+
+<!-- BUY MODAL -->
+  <dialog class="modal" id="buyModal" aria-labelledby="buyTitle">
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Закрити" data-i18n-attr="aria-label:modal.close">✕</button>
+      <h3 id="buyTitle"><span data-i18n="buy.title">Ліцензія</span> · <span id="buyName">—</span></h3>
+      <p class="modal-sub" data-i18n="buy.sub">Оформлення підписки за 3 кроки.</p>
+      <div class="buyer-email">
+        <label for="buyerEmail" data-i18n="buy.emailLabel">Email, на який надіслати ключ</label>
+        <input id="buyerEmail" type="email" inputmode="email" autocomplete="email" maxlength="254" required placeholder="name@example.com" aria-describedby="buyerEmailError">
+        <p id="buyerEmailError" role="alert" data-i18n="buy.emailError" hidden>Вкажіть правильний email — на нього прийде ключ.</p>
+      </div>
+      <div class="price-pair">
+        <a class="price-opt" id="buyMonthLink" href="#buyerEmail" target="_blank" rel="noopener">
+          <b id="buyMonth">—</b><span data-i18n="buy.month">за місяць</span><em data-i18n="buy.payHint">оплатити ↗</em>
+        </a>
+        <a class="price-opt hot" id="buyYearLink" href="#buyerEmail" target="_blank" rel="noopener">
+          <b id="buyYear">—</b><span data-i18n="buy.year">за рік</span><em data-i18n="buy.payHint">оплатити ↗</em>
+        </a>
+      </div>
+      <div class="buy-steps">
+        <div class="buy-step"><b data-i18n="buy.step1.t">1 · Встановіть програму</b><p data-i18n="buy.step1.d">Завантажте й встановіть програму. Ліцензія не потрібна для встановлення.</p></div>
+        <div class="buy-step"><b data-i18n="buy.step2.t">2 · Оплата</b><p id="buyStep2Desc" data-i18n="buy.step2.d" data-i18n-name="BCK">Вкажіть email і натисніть суму — банка Monobank відкриється з готовою сумою та коментарем. Не змінюйте їх: за ними визначаються програма й термін ліцензії. Якщо коментар порожній, впишіть «BCK» і ваш email — кнопка нижче копіює готовий коментар.</p></div>
+        <div class="buy-step"><b data-i18n="buy.step3.t">3 · Активація</b><p data-i18n="buy.step3.d">Після підтвердження платежу ключ надійде на email автоматично (зазвичай до 5 хвилин). Введіть його в програмі.</p></div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="buyCopy" type="button" data-i18n="buy.copy">Скопіювати коментар платежу</button>
+        <a class="btn" id="buyEmail" href="mailto:yaroslav.andreichuk@gmail.com" data-i18n="buy.email">Написати на email</a>
+      </div>
+      <p class="modal-note" data-i18n="buy.note">Для команд — безкоштовні корпоративні ліцензії, напишіть на email.</p>
+    </div>
+  </dialog>
+
+<!-- SCREENSHOT MODAL -->
+  <dialog class="modal modal--shot" id="shotModal" aria-label="Перегляд знімка" data-i18n-attr="aria-label:modal.preview">
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Закрити" data-i18n-attr="aria-label:modal.close">✕</button>
+      <img id="shotImg" alt="">
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+
+<script src="../../translations.js?v=2f02bd6462" defer></script>
+  <script src="./i18n.js?v=16d7a307fe" defer></script>
+  <script src="../../app.js?v=2f02bd6462" defer></script>
+
+</body>
+</html>
