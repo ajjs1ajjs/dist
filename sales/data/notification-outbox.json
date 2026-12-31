@@ -604,6 +604,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-31T15:00:50.203Z"
+    },
+    {
+      "id": "c156bb7eed58281e9cd96084",
+      "createdAt": "2026-12-31T15:06:13.667Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Super Bunny Man</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>320 грн</s> ➡️ <b>160 грн</b>\n👍 Відгуки: <b>85%</b> (10K)\n🍎 Mac: macOS\n📉 <b>Найнижча ціна за 90 днів</b>\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673750/d4ffbab2aadfdb40a8260960a6f53b122bf5a36d/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/673750"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_673750",
+          "entry": {
+            "title": "Super Bunny Man",
+            "price": 160,
+            "percent": 50,
+            "timestamp": "2026-12-31T15:06:13.667Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
