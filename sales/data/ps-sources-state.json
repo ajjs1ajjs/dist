@@ -86,18 +86,6 @@
         "isPopular": false
       },
       {
-        "id": "HP6545-PPSA23226_00-GAME000000000000",
-        "title": "Black Myth: Wukong",
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/98954d14c0d9c88ef33f74d4734ab5da03fab034ae37fcd1.png",
-        "url": "https://store.playstation.com/uk-ua/product/HP6545-PPSA23226_00-GAME000000000000",
-        "originalPrice": 1999,
-        "discountPrice": 1399.3,
-        "discountPercent": 30,
-        "currency": "UAH",
-        "isDeal": true,
-        "isPopular": false
-      },
-      {
         "id": "EP1018-PPSA07571_00-MKONE00000000000",
         "title": "Mortal Kombat™ 1",
         "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1515/c8388641302e1fd8f8f1044f13b398027f188eb695a0d652.jpg",
@@ -105,6 +93,18 @@
         "originalPrice": 1499,
         "discountPrice": 224.85,
         "discountPercent": 85,
+        "currency": "UAH",
+        "isDeal": true,
+        "isPopular": false
+      },
+      {
+        "id": "HP6545-PPSA23226_00-GAME000000000000",
+        "title": "Black Myth: Wukong",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/98954d14c0d9c88ef33f74d4734ab5da03fab034ae37fcd1.png",
+        "url": "https://store.playstation.com/uk-ua/product/HP6545-PPSA23226_00-GAME000000000000",
+        "originalPrice": 1999,
+        "discountPrice": 1399.3,
+        "discountPercent": 30,
         "currency": "UAH",
         "isDeal": true,
         "isPopular": false
@@ -578,18 +578,6 @@
         "isPopular": false
       },
       {
-        "id": "EP0001-PPSA01532_00-GAME000000000000",
-        "title": "Assassin's Creed Valhalla",
-        "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/3023/PnqfxnHGmf9E826ECuEM9niQ.jpg",
-        "url": "https://store.playstation.com/uk-ua/product/EP0001-PPSA01532_00-GAME000000000000",
-        "originalPrice": 1899,
-        "discountPrice": 284.85,
-        "discountPercent": 85,
-        "currency": "UAH",
-        "isDeal": true,
-        "isPopular": false
-      },
-      {
         "id": "EP6853-PPSA15247_00-TRDNBASE00000000",
         "title": "Teardown",
         "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0415/c3cd8c5f3a76892683590d012970c7a001bc18bcb80957c0.jpg",
@@ -609,6 +597,18 @@
         "originalPrice": 1699,
         "discountPrice": 1189.3,
         "discountPercent": 30,
+        "currency": "UAH",
+        "isDeal": true,
+        "isPopular": false
+      },
+      {
+        "id": "EP0001-PPSA01532_00-GAME000000000000",
+        "title": "Assassin's Creed Valhalla",
+        "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/3023/PnqfxnHGmf9E826ECuEM9niQ.jpg",
+        "url": "https://store.playstation.com/uk-ua/product/EP0001-PPSA01532_00-GAME000000000000",
+        "originalPrice": 1899,
+        "discountPrice": 284.85,
+        "discountPercent": 85,
         "currency": "UAH",
         "isDeal": true,
         "isPopular": false
@@ -770,7 +770,7 @@
         "isPopular": false
       }
     ],
-    "updatedAt": "2026-12-31T01:00:39.538Z"
+    "updatedAt": "2026-12-31T02:00:31.083Z"
   },
   "top": {
     "games": [
@@ -1048,6 +1048,19 @@
         "popularRank": 22
       },
       {
+        "id": "EP1003-PPSA03747_00-TESVSKYRIM000000",
+        "title": "The Elder Scrolls V: Skyrim Special Edition - PS5 & PS4",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2820/h12URI7MdswtFPFHpkppNh2z.png",
+        "url": "https://store.playstation.com/uk-ua/product/EP1003-PPSA03747_00-TESVSKYRIM000000",
+        "originalPrice": 1199,
+        "discountPrice": 239.8,
+        "discountPercent": 80,
+        "currency": "UAH",
+        "isDeal": true,
+        "isPopular": true,
+        "popularRank": 23
+      },
+      {
         "id": "EP2911-PPSA02262_00-DL2GAME0000000EU",
         "title": "Dying Light 2 Stay Human PS4&PS5",
         "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/3115/420630164b84387c4355bacfe7fbd3a684716e703d573876.png",
@@ -1058,23 +1071,10 @@
         "currency": "UAH",
         "isDeal": true,
         "isPopular": true,
-        "popularRank": 23
-      },
-      {
-        "id": "EP4040-PPSA01951_00-CONTROLUEPS50000",
-        "title": "CONTROL Ultimate Edition",
-        "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0615/3UWZHE8qN0kgnF6o74Ts4AC4.jpg",
-        "url": "https://store.playstation.com/uk-ua/product/EP4040-PPSA01951_00-CONTROLUEPS50000",
-        "originalPrice": 1199,
-        "discountPrice": 119.9,
-        "discountPercent": 90,
-        "currency": "UAH",
-        "isDeal": true,
-        "isPopular": true,
         "popularRank": 24
       }
     ],
-    "updatedAt": "2026-12-31T01:00:39.538Z"
+    "updatedAt": "2026-12-31T02:00:31.083Z"
   },
   "extra": {
     "games": [
@@ -1145,6 +1145,6 @@
         "psPlusMonth": "December 2026"
       }
     ],
-    "updatedAt": "2026-12-31T01:00:39.538Z"
+    "updatedAt": "2026-12-31T02:00:31.083Z"
   }
 }
