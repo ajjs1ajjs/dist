@@ -6,9 +6,9 @@
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=lanka)
-- Версія `v0.2.0`:
-  `https://github.com/ajjs1ajjs/dist/releases/download/lanka-v0.2.0/Lanka-0.2.0-macos-arm64.dmg`
-  `https://github.com/ajjs1ajjs/dist/releases/download/lanka-v0.2.0/Lanka-0.2.0-windows-x64.exe`
+- Версія `v0.2.1`:
+  `https://github.com/ajjs1ajjs/dist/releases/download/lanka-v0.2.1/Lanka-0.2.1-macos-arm64.dmg`
+  `https://github.com/ajjs1ajjs/dist/releases/download/lanka-v0.2.1/Lanka-0.2.1-windows-x64.exe`
 
 Хеші — у `SHA256SUMS.txt` релізу.
 
@@ -25,7 +25,7 @@ xattr -cr /Applications/Lanka.app
 
 ## Встановлення на Windows 10/11 x64
 
-1. Запустіть `Lanka-0.2.0-windows-x64.exe`. SmartScreen: **Докладніше → Однаково запустити**.
+1. Запустіть `Lanka-0.2.1-windows-x64.exe`. SmartScreen: **Докладніше → Однаково запустити**.
 2. Натисніть **Встановити Lanka** та дозвольте зміни (лише цього разу). Програма встановиться в `Program Files` і з'явиться в меню «Пуск».
 
 ## Перший запуск
@@ -42,6 +42,12 @@ xattr -cr /Applications/Lanka.app
 2. Ключ `AK-XXXX-XXXX-XXXX` прийде на email.
 3. У програмі: **Ліцензія** → вставте ключ → **Активувати**.
 4. Для кожного ПК — окрема ліцензія. Щоб продовжити, оплатіть знову, вписавши в коментар свій ключ. Щоб перенести на інший ПК — **Деактивувати** на старому.
+
+## Оновлення
+
+З версії 0.2.1 Lanka оновлюється сама: служба перевіряє релізи, ставить лише новішу версію з підписом і перезапускається (мережа переривається на кілька секунд). Пароль адміністратора більше не потрібен. Вимкнути: **Налаштування → Оновлювати автоматично**; там же **Перевірити оновлення**.
+
+**З 0.2.0 перейдіть вручну, один раз.** macOS: перетягніть нову Lanka.app у Applications поверх старої, виконайте `xattr -cr /Applications/Lanka.app`, відкрийте її та натисніть **Оновити службу**. Windows: вийдіть з Lanka у треї, закрийте вікно, запустіть новий exe та натисніть **Оновити службу**.
 
 ## Видалення
 

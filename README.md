@@ -381,7 +381,7 @@ Zero-flash темний режим для Chrome, Edge, Brave, Opera та Vivald
 <tr>
 <td align="center" width="50%">
 <br>
-<a href="./p/lanka/"><img src="https://img.shields.io/badge/Lanka-v0.2.0-16A34A?style=for-the-badge" alt="Lanka"></a>
+<a href="./p/lanka/"><img src="https://img.shields.io/badge/Lanka-v0.2.1-16A34A?style=for-the-badge" alt="Lanka"></a>
 <br>
 <sub>macOS 12+ (Apple Silicon) · Windows 10/11</sub>
 <br><br>
