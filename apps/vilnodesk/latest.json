@@ -1,14 +1,14 @@
 {
-  "version": "0.2.8",
-  "notes": "VilnoDesk v0.2.8 — відправник бачить, чи файл збережено на іншому комп’ютері. Оновіть обидва.",
+  "version": "0.2.9",
+  "notes": "VilnoDesk v0.2.9 — працює у фоні після закриття вікна та пояснює, чому немає зображення. Оновіть обидва комп’ютери.",
   "macos": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.8/VilnoDesk-0.2.8-macos-arm64.dmg",
-    "sha256": "0173f1f524761fd5344b6de20ff118b000db3930e4482df648a954677c8a64a0",
-    "signature": "LY/AeGmBOQ7ODeY8+287EaLZk8TGkfQ3hwXMyjYn1SWTOfkg6OXVryjwdR/U11Vs2dhHexNNwVwDQ5mhrg3+Ag=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.9/VilnoDesk-0.2.9-macos-arm64.dmg",
+    "sha256": "62d21d71b1e66c24aa7d8d6c4e36ddc3e894f7cb79f7fe0103362b0a2610d277",
+    "signature": "EDR36wPDaloowVoSAppJKi/X9Azlam0/b/4IvWA3oWkThRry9nbrVo5bOgnnzFwL6OxLSLx+VwLG+45THQxuAg=="
   },
   "windows": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.8/VilnoDesk-0.2.8-windows-x64-portable.zip",
-    "sha256": "cd0f84d55a14ade2f580f1c48d0db69998bab434467fad6f7f2e1d1042b7eac1",
-    "signature": "QmEjdZjkpDKyEWPWWcWQ8VJw3KkkFPUkhz2utEfSSEXqQOjn3Zj4vAwjtlt3IgQ4bRLdC8m477C1m166wfroCw=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.9/VilnoDesk-0.2.9-windows-x64-portable.zip",
+    "sha256": "2d8836bca9c8c91e70115f308994d2ab4ffb9cbbc5eb32c60cf5e77c6a50dcee",
+    "signature": "NE5EoFn6UOp73mFXuSqLTqz2xh0ZZZQgn/uUlTgsI0sD1Fn2M71z8+I3HiVeEkb5vTzCB/QHpQaOrLU28reVCw=="
   }
 }
