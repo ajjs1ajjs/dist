@@ -1,14 +1,14 @@
 {
-  "version": "0.2.5",
-  "notes": "VilnoDesk v0.2.5 — стійкіший прийом підключень і обмеження на спроби пароля. Оновіть насамперед ПК, до яких підключаються.",
+  "version": "0.2.6",
+  "notes": "VilnoDesk v0.2.6 — «Надіслати файл» більше не обвалює програму, вибір папки для отриманих файлів. Оновіть обидва комп’ютери.",
   "macos": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.5/VilnoDesk-0.2.5-macos-arm64.dmg",
-    "sha256": "44314bc4483c3c2899a048f3582a28e97c3eb700b59c19eb8a1752c792c31548",
-    "signature": "yNSNaxvWpfnLyLN/Z7roV6B6x255pGJHQXDS67Za91b76SKjKyapam89tqZEQz2iKb/mwPu67pn0LKnsgmtXDA=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.6/VilnoDesk-0.2.6-macos-arm64.dmg",
+    "sha256": "bb77697fe409528661f04f576003a2c6e0bf1357649cbadb528b40331018aa6f",
+    "signature": "r6OV7PyXRXFH2HpEx6TXEoH2llKrOXZ0bOEINnxo/k9lvpM2d4hD5URXk6Q8Ot5oVf6X7nOjJfCfqUUVd4RzBg=="
   },
   "windows": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.5/VilnoDesk-0.2.5-windows-x64-portable.zip",
-    "sha256": "da7dde65c9f2e3a1e2421e9352d904382679bf5f1a59f5506471ce881592dfd6",
-    "signature": "fOJJxxxP24RRQP8z4WUCdwYwsWQW/uDOaI+JS592sU0hu64gobjpS3s17ri/oWyeFmXuV45MOib4DLPMySB/DA=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.6/VilnoDesk-0.2.6-windows-x64-portable.zip",
+    "sha256": "3110c7ff5eb971c7c895ae2befed62d31eb4a4e6b587a7b73857129fa1aaa378",
+    "signature": "ML01KxOL4JWwstq/MP9NQvOF/yBcKmtk9rxcPWRWc2ukg/V+VaCxN9JV3Yo7Iw4/12XvBLmLVQINs3bSY72KBA=="
   }
 }
