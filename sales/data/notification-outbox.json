@@ -569,6 +569,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-30T20:00:49.628Z"
+    },
+    {
+      "id": "2614567a578c0bd3ac79c1c8",
+      "createdAt": "2026-12-31T15:00:43.255Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Party Animals</b>\n🏷️ Знижка: <b>-40%</b>\n💰 Ціна: <s>505 грн</s> ➡️ <b>303 грн</b>\n👍 Відгуки: <b>81%</b> (57K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/1564e5bf21718527e8faaba10c6fb5bf34686e58/capsule_616x353_alt_assets_11.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1260320"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1260320",
+          "entry": {
+            "title": "Party Animals",
+            "price": 303,
+            "percent": 40,
+            "timestamp": "2026-12-31T15:00:43.255Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
