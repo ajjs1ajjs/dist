@@ -319,7 +319,7 @@ Self-hosted Git-платформа — GitLab/Gitea-альтернатива
 </td>
 <td align="center" width="50%">
 <br>
-<a href="./p/nocturne/"><img src="https://img.shields.io/badge/Nocturne-v0.3.2-18181B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Nocturne"></a>
+<a href="./p/nocturne/"><img src="https://img.shields.io/badge/Nocturne-v0.3.3-18181B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Nocturne"></a>
 <br>
 <sub>Web · Chrome MV3 · OKLab</sub>
 <br><br>
