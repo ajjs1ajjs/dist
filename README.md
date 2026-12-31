@@ -45,8 +45,9 @@
 <a href="./p/nocturne/"><img src="https://img.shields.io/badge/Nocturne-Chrome_MV3-18181B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Nocturne"></a>
 <a href="./p/macscrean/"><img src="https://img.shields.io/badge/MacScrean-macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="MacScrean"></a>
 <a href="./p/tidyring/"><img src="https://img.shields.io/badge/Tidyring-macOS-0D9488?style=for-the-badge&logo=apple&logoColor=white" alt="Tidyring"></a>
+<a href="./p/lanka/"><img src="https://img.shields.io/badge/Lanka-macOS_%7C_Windows-16A34A?style=for-the-badge" alt="Lanka"></a>
 
-<sub><b>27 проєктів у каталозі</b> &nbsp;·&nbsp; 15 автоматизованих релізних каналів &nbsp;·&nbsp; Linux &nbsp;·&nbsp; Windows &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Web / PWA · Games</sub>
+<sub><b>28 проєктів у каталозі</b> &nbsp;·&nbsp; 16 автоматизованих релізних каналів &nbsp;·&nbsp; Linux &nbsp;·&nbsp; Windows &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Web / PWA · Games</sub>
 
 </div>
 
@@ -377,6 +378,19 @@ Zero-flash темний режим для Chrome, Edge, Brave, Opera та Vivald
 <br><br>
 </td>
 </tr>
+<tr>
+<td align="center" width="50%">
+<br>
+<a href="./p/lanka/"><img src="https://img.shields.io/badge/Lanka-v0.2.0-16A34A?style=for-the-badge" alt="Lanka"></a>
+<br>
+<sub>macOS 12+ (Apple Silicon) · Windows 10/11</sub>
+<br><br>
+Віртуальна локальна мережа між вашими ПК через інтернет: номер і пароль, без власного сервера
+<br><br>
+<a href="https://github.com/ajjs1ajjs/dist/releases?q=lanka">⬇️ <b>Завантажити Lanka</b></a>
+<br><br>
+</td>
+</tr>
 </table>
 
 ---
@@ -608,7 +622,7 @@ curl -fsSL https://raw.githubusercontent.com/ajjs1ajjs/dist/main/apps/uptime-mon
 
 ## 📦 Контакти
 
-Проєктую й супроводжую backup, моніторинг, self-hosted сервіси та десктоп-застосунки. DIST — власна екосистема з 27 проєктів для Linux, Windows, macOS і Web.
+Проєктую й супроводжую backup, моніторинг, self-hosted сервіси та десктоп-застосунки. DIST — власна екосистема з 28 проєктів для Linux, Windows, macOS і Web.
 
-- 🌐 [DIST Hub (основний сайт)](https://ajjs1ajjs.github.io/dist/) — 27 проєктів зі скрінами, цінами, зведеною таблицею та інструкціями
+- 🌐 [DIST Hub (основний сайт)](https://ajjs1ajjs.github.io/dist/) — 28 проєктів зі скрінами, цінами, зведеною таблицею та інструкціями
 - 📩 yaroslav.andreichuk@gmail.com · ✈️ [Telegram](https://t.me/Andreichuk_Yaroslav)
