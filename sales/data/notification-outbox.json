@@ -781,6 +781,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2027-01-01T19:00:47.367Z"
+    },
+    {
+      "id": "2788ae00f117391eb061b702",
+      "createdAt": "2027-01-01T20:00:30.949Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Fallout 76</b>\n🏷️ Знижка: <b>-80%</b>\n💰 Ціна: <s>533 грн</s> ➡️ <b>106 грн</b>\n👍 Відгуки: <b>74%</b> (80K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/64f49896bf91bf2ec5f424e0774b8f733e845a39/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1151340"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1151340",
+          "entry": {
+            "title": "Fallout 76",
+            "price": 106,
+            "percent": 80,
+            "timestamp": "2027-01-01T20:00:30.949Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
