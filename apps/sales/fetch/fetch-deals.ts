@@ -22,12 +22,13 @@ import {
   HISTORY_REMOTE_URL, PAGES_DATA_URL, loadNotificationSettings, loadNotifiedHistory, readStateObject,
 } from './state';
 import { fetchPlayStationSources, resolvePlayStationCatalog } from './playstation';
+import { fetchGamePassNew, fetchGeForceNowNew, planSubscriptionNotifications } from './subscriptions';
 import { writeJsonAtomically } from './persistence';
 import { buildTelegramBatches, isQuietHoursKyiv } from './telegram';
 import type { TelegramReplyMarkup } from './telegram';
 import { enqueueMessage, historyForSelection, pendingReceiptKeys, pruneFinalized } from './outbox';
 import type { OutboxReceipt } from './outbox';
-import type { SteamGame, PlayStationGame, DealsData, NotifiedItem } from './types';
+import type { SteamGame, PlayStationGame, DealsData, NotifiedItem, SubscriptionGame } from './types';
 import { formatPrice, formatReviewCount, escapeHtml, isObservedLowestPrice } from './format';
 
 export { fetchWithRetry } from './http';
@@ -54,6 +55,8 @@ export async function runPrepare() {
       ? {
           steam: typeof rawUpdates.steam === 'string' ? rawUpdates.steam : undefined,
           playstation: typeof rawUpdates.playstation === 'string' ? rawUpdates.playstation : undefined,
+          gamepass: typeof rawUpdates.gamepass === 'string' ? rawUpdates.gamepass : undefined,
+          geforcenow: typeof rawUpdates.geforcenow === 'string' ? rawUpdates.geforcenow : undefined,
         }
       : undefined;
     return {
@@ -63,6 +66,8 @@ export async function runPrepare() {
       steam: Array.isArray(p.steam) ? (p.steam as DealsData['steam']) : [],
       playstation: Array.isArray(p.playstation) ? (p.playstation as PlayStationGame[]) : [],
       playstationSources: p.playstationSources as DealsData['playstationSources'],
+      gamepass: Array.isArray(p.gamepass) ? (p.gamepass as SubscriptionGame[]) : [],
+      geforcenow: Array.isArray(p.geforcenow) ? (p.geforcenow as SubscriptionGame[]) : [],
       notifiedHistory: {},
     };
   };
@@ -121,8 +126,9 @@ export async function runPrepare() {
 
   for (const [key, value] of Object.entries(notifiedHistory)) {
     const notifiedTime = new Date(value.timestamp).getTime();
-    const isLongRetention = key.startsWith('ps_extra_');
-    const maxAgeMs = isLongRetention ? CONFIG.playstation.historyRetentionMs : CONFIG.historyRetentionMs;
+    const maxAgeMs = key.startsWith('sub_')
+      ? CONFIG.subscriptions.historyRetentionMs
+      : key.startsWith('ps_extra_') ? CONFIG.playstation.historyRetentionMs : CONFIG.historyRetentionMs;
     if (Number.isNaN(notifiedTime) || notifiedTime < now.getTime() - maxAgeMs) {
       delete notifiedHistory[key];
     }
@@ -161,6 +167,23 @@ export async function runPrepare() {
   const playstation = psCatalog.games;
   const freshPlayStation = psCatalog.freshGames;
   const playstationUpdated = psCatalog.updated;
+
+  // New arrivals of PC Game Pass and GeForce NOW; a failed source keeps its previous list.
+  const subscriptionFetch = (url: string, options?: RequestInit) =>
+    fetchWithRetry(url, options, CONFIG.fetchRetries, CONFIG.fetchRetryDelayMs, CONFIG.fetchTimeoutMs);
+  const refreshSubscription = async (name: string, load: () => Promise<SubscriptionGame[]>, previous: SubscriptionGame[] = []) => {
+    try {
+      return { games: await load(), updated: true };
+    } catch (err) {
+      logger.warn({ source: name, err: sanitizeLog(err) }, 'subscription source unavailable; keeping its previous snapshot');
+      if (process.env.GITHUB_ACTIONS === 'true') console.log(`::warning::Subscription source unavailable: ${name}`);
+      return { games: previous, updated: false };
+    }
+  };
+  const [gamepass, geforcenow] = await Promise.all([
+    refreshSubscription('PC Game Pass', () => fetchGamePassNew(subscriptionFetch), oldData.gamepass),
+    refreshSubscription('GeForce NOW', () => fetchGeForceNowNew(subscriptionFetch, now), oldData.geforcenow),
+  ]);
 
   // Update 90-day price history (Steam + PS5) before notifications so lowest-price badges are current.
   const priceHistory = updatePriceHistory(
@@ -225,6 +248,28 @@ export async function runPrepare() {
   const newPsExtraGames = notifySettings?.ps5Extra ? rawPsPlan.extra : [];
   const newPsPlusDeals = notifySettings?.ps5Deals ? rawPsPlan.psPlusDeals : [];
   const newPsDeals = notifySettings?.ps5Deals ? rawPsPlan.deals : [];
+
+  const subscriptionPlan = (
+    source: { games: SubscriptionGame[]; updated: boolean },
+    prefix: 'sub_gp_' | 'sub_gfn_',
+    type: 'sub_gamepass' | 'sub_gfn',
+    enabled: boolean,
+  ) => {
+    const entry = (game: SubscriptionGame): NotifiedItem => (
+      { title: game.title, price: 0, percent: 0, timestamp: now.toISOString(), type }
+    );
+    if (!source.updated) return { fresh: [] as SubscriptionGame[], entry };
+    const plan = planSubscriptionNotifications(source.games, prefix, selectionHistory, queuedKeys);
+    for (const game of plan.seed) markNotified(prefix + game.id, entry(game));
+    return { fresh: enabled ? plan.fresh : [], entry };
+  };
+  const gamepassPlan = subscriptionPlan(gamepass, 'sub_gp_', 'sub_gamepass', Boolean(notifySettings) && notifySettings?.gamepass !== false);
+  const gfnPlan = subscriptionPlan(geforcenow, 'sub_gfn_', 'sub_gfn', Boolean(notifySettings) && notifySettings?.geforcenow !== false);
+
+  logger.info(
+    `Subscriptions: ${gamepassPlan.fresh.length} new PC Game Pass (${gamepass.games.length}), ` +
+    `${gfnPlan.fresh.length} new GeForce NOW (${geforcenow.games.length}).`,
+  );
 
   logger.info(
     `Detected: ${newSteamFreeGames.length} free Steam, ${newSteamMegaDeals.length} mega + ${newSteamDigestDeals.length} Steam deals, ` +
@@ -485,12 +530,38 @@ export async function runPrepare() {
     );
   }
 
-  // Save updated data (PC Steam + PlayStation 5).
+  // 8. Subscription arrivals: one digest per service, so a weekly batch is not a card per game.
+  function sendDigest(
+    header: string,
+    footer: string,
+    games: SubscriptionGame[],
+    prefix: 'sub_gp_' | 'sub_gfn_',
+    entry: (game: SubscriptionGame) => NotifiedItem,
+  ) {
+    if (games.length === 0) return;
+    const line = (game: SubscriptionGame) => `🎮 <a href="${escapeHtml(game.url)}">${escapeHtml(truncateText(game.title, 100))}</a>`;
+    const batches = buildTelegramBatches(games, header, footer, line, TG_MESSAGE_LIMIT - 100, CONFIG.subscriptions.tgMaxPerMessage);
+    for (const batch of batches) {
+      const receipts = batch.items.map((game) => ({ key: prefix + game.id, entry: entry(game) }));
+      const queued = enqueueMessage(outbox, batch.text, receipts, now, undefined, {
+        replyMarkup: siteButtonRow('🌐 Всі новинки підписок', `${CONFIG.siteUrl}#/?platform=subs`),
+        disableNotification: quietHours,
+      });
+      if (!queued) continue;
+      for (const receipt of queued.receipts) queuedKeys.add(receipt.key);
+    }
+  }
+  sendDigest(`🟢 <b>НОВЕ У PC GAME PASS</b>\n\n`, `#pc #gamepass`, gamepassPlan.fresh, 'sub_gp_', gamepassPlan.entry);
+  sendDigest(`☁️ <b>НОВЕ У GEFORCE NOW (Performance)</b>\n\n`, `#geforcenow`, gfnPlan.fresh, 'sub_gfn_', gfnPlan.entry);
+
+  // Save updated data.
   const { lastUpdated, sourceUpdates } = resolveCatalogTimestamps({
     nowIso: now.toISOString(),
     oldData,
     steamUpdated,
     playstationUpdated,
+    gamepassUpdated: gamepass.updated,
+    geforcenowUpdated: geforcenow.updated,
   });
   if (psCatalog.updatedAt) sourceUpdates.playstation = psCatalog.updatedAt;
   else if (playstationUpdated) delete sourceUpdates.playstation;
@@ -500,6 +571,8 @@ export async function runPrepare() {
     sourceUpdates,
     steam,
     playstation,
+    gamepass: gamepass.games,
+    geforcenow: geforcenow.games,
     notifiedHistory,
   };
 
@@ -516,6 +589,8 @@ export async function runPrepare() {
 
   const catalogSources = [
     { name: 'Steam', count: steam.length, updatedAt: sourceUpdates.steam },
+    { name: 'PC Game Pass', count: gamepass.games.length, updatedAt: sourceUpdates.gamepass },
+    { name: 'GeForce NOW', count: geforcenow.games.length, updatedAt: sourceUpdates.geforcenow },
     ...Object.entries(psResults).map(([name, result]) => {
       const snapshot = psCatalog.sources[name as keyof typeof psCatalog.sources];
       return { name: `PS5 ${name}`, count: snapshot?.games.length, updatedAt: snapshot?.updatedAt, fetched: result.status === 'fulfilled' };

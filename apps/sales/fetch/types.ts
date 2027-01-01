@@ -46,6 +46,17 @@ export interface PlayStationGame {
   popularRank?: number;
 }
 
+/** A new arrival in a game subscription service (PC Game Pass, GeForce NOW). */
+export interface SubscriptionGame {
+  id: string;
+  title: string;
+  imageUrl: string;
+  url: string;
+  /** Day the game reached the service, when the source says (GeForce NOW). */
+  addedDate?: string;
+  stores?: string[];
+}
+
 export interface NotifiedItem {
   title: string;
   price: number;
@@ -57,12 +68,16 @@ export interface NotifiedItem {
     | 'popular'
     | 'dlc'
     | 'ps_deal'
-    | 'ps_extra';
+    | 'ps_extra'
+    | 'sub_gamepass'
+    | 'sub_gfn';
 }
 
 export interface SourceUpdates {
   steam?: string;
   playstation?: string;
+  gamepass?: string;
+  geforcenow?: string;
 }
 
 export type PlayStationSource = 'deals' | 'top' | 'extra';
@@ -85,10 +100,12 @@ export interface DealsData {
   /** PlayStation 5: PS Plus Extra, знижки з PS+ та звичайні знижки PS Store. */
   playstation?: PlayStationGame[];
   playstationSources?: PlayStationSources;
+  gamepass?: SubscriptionGame[];
+  geforcenow?: SubscriptionGame[];
   notifiedHistory?: Record<string, NotifiedItem>;
 }
 
-export type PlatformTab = 'all' | 'steam' | 'playstation' | 'wishlist';
+export type PlatformTab = 'all' | 'steam' | 'playstation' | 'subscriptions' | 'wishlist';
 export type SteamOsFilter = 'all' | 'windows' | 'mac' | 'apple_silicon' | 'linux';
 
 export type FilterType =
@@ -102,6 +119,9 @@ export type FilterType =
   | 'ps_extra'
   | 'ps_plus_deals'
   | 'ps_deals'
+  | 'sub_all'
+  | 'sub_gamepass'
+  | 'sub_gfn'
   | 'wishlist';
 
 export type SortType = 'default' | 'name-asc' | 'name-desc' | 'price-asc' | 'price-desc' | 'discount-desc' | 'rating-desc';

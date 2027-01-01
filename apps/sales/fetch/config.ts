@@ -47,6 +47,11 @@ export const CONFIG = {
     historyRetentionMs: 120 * 24 * 60 * 60 * 1000,
     tgMaxDealsPerRun: 7,
   },
+  subscriptions: {
+    // Long enough that a game sitting in a list is not announced twice.
+    historyRetentionMs: 365 * 24 * 60 * 60 * 1000,
+    tgMaxPerMessage: 15,
+  },
 } as const;
 
 export const DEALS_DIR = CONFIG.dealsDir;

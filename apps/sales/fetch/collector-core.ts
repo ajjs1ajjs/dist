@@ -1,4 +1,4 @@
-import type { MacSupport, NotifiedItem, PlayStationGame, PriceObservation, SteamGame, SteamPlatform } from './types';
+import type { MacSupport, NotifiedItem, PlayStationGame, PriceObservation, SourceUpdates, SteamGame, SteamPlatform } from './types';
 import { isPriceTrackedId } from './format';
 
 export interface NotificationSettings {
@@ -7,6 +7,9 @@ export interface NotificationSettings {
   steamDlc: boolean;
   ps5Extra: boolean;
   ps5Deals: boolean;
+  /** Absent in settings saved before the bot knew these sources: treated as on. */
+  gamepass?: boolean;
+  geforcenow?: boolean;
   updatedAt?: string;
 }
 
@@ -21,7 +24,7 @@ export const DEFAULT_NOTIFICATION_SETTINGS: NotificationSettings = {
 export function normalizeNotificationSettings(raw: unknown): NotificationSettings | undefined {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return undefined;
   const obj = raw as Record<string, unknown>;
-  const { steam, steamOs, steamDlc, ps5Extra, ps5Deals, updatedAt } = obj;
+  const { steam, steamOs, steamDlc, ps5Extra, ps5Deals, gamepass, geforcenow, updatedAt } = obj;
   if (typeof steam !== 'boolean' ||
     (steamOs !== 'windows' && steamOs !== 'mac' && steamOs !== 'all') ||
     typeof steamDlc !== 'boolean' || typeof ps5Extra !== 'boolean' || typeof ps5Deals !== 'boolean') {
@@ -33,6 +36,8 @@ export function normalizeNotificationSettings(raw: unknown): NotificationSetting
     steamDlc,
     ps5Extra,
     ps5Deals,
+    ...(typeof gamepass === 'boolean' ? { gamepass } : {}),
+    ...(typeof geforcenow === 'boolean' ? { geforcenow } : {}),
     ...(typeof updatedAt === 'string' && updatedAt ? { updatedAt } : {}),
   };
 }
@@ -459,22 +464,21 @@ export function planPlayStationNotifications(
 
 export interface CatalogUpdateTimestamps {
   lastUpdated: string;
-  sourceUpdates: {
-    steam?: string;
-    playstation?: string;
-  };
+  sourceUpdates: SourceUpdates;
 }
 
 export function resolveCatalogTimestamps(params: {
   nowIso: string;
   oldData: {
     lastUpdated?: string;
-    sourceUpdates?: { steam?: string; playstation?: string };
+    sourceUpdates?: SourceUpdates;
     steam?: unknown[];
     playstation?: unknown[];
   };
   steamUpdated: boolean;
   playstationUpdated?: boolean;
+  gamepassUpdated?: boolean;
+  geforcenowUpdated?: boolean;
 }): CatalogUpdateTimestamps {
   const oldSteam =
     params.oldData.sourceUpdates?.steam ||
@@ -488,15 +492,19 @@ export function resolveCatalogTimestamps(params: {
 
   // When all sources fail or keep previous catalogs, preserve old lastUpdated
   let lastUpdated = params.oldData.lastUpdated || '';
-  if (params.steamUpdated || params.playstationUpdated) {
+  if (params.steamUpdated || params.playstationUpdated || params.gamepassUpdated || params.geforcenowUpdated) {
     lastUpdated = params.nowIso;
   }
+  const gamepass = params.gamepassUpdated ? params.nowIso : params.oldData.sourceUpdates?.gamepass;
+  const geforcenow = params.geforcenowUpdated ? params.nowIso : params.oldData.sourceUpdates?.geforcenow;
 
   return {
     lastUpdated,
     sourceUpdates: {
       ...(steam ? { steam } : {}),
       ...(playstation ? { playstation } : {}),
+      ...(gamepass ? { gamepass } : {}),
+      ...(geforcenow ? { geforcenow } : {}),
     },
   };
 }
