@@ -458,18 +458,6 @@
         "isPopular": false
       },
       {
-        "id": "UP6312-PPSA17525_00-0219247498273183",
-        "title": "Gears of War: Reloaded",
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2818/0171e27b9115928a9f9276f00f7c65a0ba5a23e70b6f34d2.png",
-        "url": "https://store.playstation.com/uk-ua/product/UP6312-PPSA17525_00-0219247498273183",
-        "originalPrice": 1299,
-        "discountPrice": 324.75,
-        "discountPercent": 75,
-        "currency": "UAH",
-        "isDeal": true,
-        "isPopular": false
-      },
-      {
         "id": "EP0102-PPSA04289_00-BH2R000000000001",
         "title": "RESIDENT EVIL 2",
         "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/LHCbcu3PEOdWPN3htTlo9M43.png",
@@ -501,6 +489,18 @@
         "originalPrice": 1399,
         "discountPrice": 979.3,
         "discountPercent": 30,
+        "currency": "UAH",
+        "isDeal": true,
+        "isPopular": false
+      },
+      {
+        "id": "UP6312-PPSA17525_00-0219247498273183",
+        "title": "Gears of War: Reloaded",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2818/0171e27b9115928a9f9276f00f7c65a0ba5a23e70b6f34d2.png",
+        "url": "https://store.playstation.com/uk-ua/product/UP6312-PPSA17525_00-0219247498273183",
+        "originalPrice": 1299,
+        "discountPrice": 324.75,
+        "discountPercent": 75,
         "currency": "UAH",
         "isDeal": true,
         "isPopular": false
@@ -674,6 +674,30 @@
         "isPopular": false
       },
       {
+        "id": "EP0102-PPSA03953_00-BH3ROFF000000001",
+        "title": "RESIDENT EVIL 3",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0307/wIVJREWyBg8SyXvXYuBPG6je.png",
+        "url": "https://store.playstation.com/uk-ua/product/EP0102-PPSA03953_00-BH3ROFF000000001",
+        "originalPrice": 1199,
+        "discountPrice": 239.8,
+        "discountPercent": 80,
+        "currency": "UAH",
+        "isDeal": true,
+        "isPopular": false
+      },
+      {
+        "id": "EP1672-PPSA10621_00-9137597337715830",
+        "title": "Lies of P",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2308/d946b9bae05aad7d8b289a9bcee0fb9fd215090b85d34540.png",
+        "url": "https://store.playstation.com/uk-ua/product/EP1672-PPSA10621_00-9137597337715830",
+        "originalPrice": 1799,
+        "discountPrice": 899.5,
+        "discountPercent": 50,
+        "currency": "UAH",
+        "isDeal": true,
+        "isPopular": false
+      },
+      {
         "id": "UP8737-PPSA28416_00-SWGALACTICRACER1",
         "title": "STAR WARS: Galactic Racer™",
         "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1713/5fc03b676133c67cdbb2117f493fd0750b4f298ab05bca41.jpg",
@@ -698,18 +722,6 @@
         "isPopular": false
       },
       {
-        "id": "EP0102-PPSA03953_00-BH3ROFF000000001",
-        "title": "RESIDENT EVIL 3",
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0307/wIVJREWyBg8SyXvXYuBPG6je.png",
-        "url": "https://store.playstation.com/uk-ua/product/EP0102-PPSA03953_00-BH3ROFF000000001",
-        "originalPrice": 1199,
-        "discountPrice": 239.8,
-        "discountPercent": 80,
-        "currency": "UAH",
-        "isDeal": true,
-        "isPopular": false
-      },
-      {
         "id": "EP1833-PPSA02391_00-DUNEAWAKENING000",
         "title": "Dune: Awakening",
         "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2714/10ba7732085bcd127c975ba1a939096a189bf8c06f7f047d.jpg",
@@ -717,18 +729,6 @@
         "originalPrice": 1699,
         "discountPrice": 1189.3,
         "discountPercent": 30,
-        "currency": "UAH",
-        "isDeal": true,
-        "isPopular": false
-      },
-      {
-        "id": "EP1672-PPSA10621_00-9137597337715830",
-        "title": "Lies of P",
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2308/d946b9bae05aad7d8b289a9bcee0fb9fd215090b85d34540.png",
-        "url": "https://store.playstation.com/uk-ua/product/EP1672-PPSA10621_00-9137597337715830",
-        "originalPrice": 1799,
-        "discountPrice": 899.5,
-        "discountPercent": 50,
         "currency": "UAH",
         "isDeal": true,
         "isPopular": false
@@ -768,9 +768,21 @@
         "currency": "UAH",
         "isDeal": true,
         "isPopular": false
+      },
+      {
+        "id": "EP1003-PPSA03747_00-TESVSKYRIM000000",
+        "title": "The Elder Scrolls V: Skyrim Special Edition - PS5 & PS4",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2820/h12URI7MdswtFPFHpkppNh2z.png",
+        "url": "https://store.playstation.com/uk-ua/product/EP1003-PPSA03747_00-TESVSKYRIM000000",
+        "originalPrice": 1199,
+        "discountPrice": 239.8,
+        "discountPercent": 80,
+        "currency": "UAH",
+        "isDeal": true,
+        "isPopular": false
       }
     ],
-    "updatedAt": "2027-01-01T03:00:33.148Z"
+    "updatedAt": "2027-01-01T04:00:28.503Z"
   },
   "top": {
     "games": [
@@ -1061,7 +1073,7 @@
         "popularRank": 23
       }
     ],
-    "updatedAt": "2027-01-01T03:00:33.148Z"
+    "updatedAt": "2027-01-01T04:00:28.503Z"
   },
   "extra": {
     "games": [
@@ -1132,6 +1144,6 @@
         "psPlusMonth": "December 2026"
       }
     ],
-    "updatedAt": "2027-01-01T03:00:33.148Z"
+    "updatedAt": "2027-01-01T04:00:28.503Z"
   }
 }
