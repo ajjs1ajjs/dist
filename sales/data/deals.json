@@ -1,8 +1,10 @@
 {
-  "lastUpdated": "2027-01-01T21:00:34.613Z",
+  "lastUpdated": "2027-01-01T21:37:27.826Z",
   "sourceUpdates": {
-    "steam": "2027-01-01T21:00:34.613Z",
-    "playstation": "2027-01-01T21:00:34.613Z"
+    "steam": "2027-01-01T21:37:27.826Z",
+    "playstation": "2027-01-01T21:37:27.826Z",
+    "gamepass": "2027-01-01T21:37:27.826Z",
+    "geforcenow": "2027-01-01T21:37:27.826Z"
   },
   "steam": [
     {
@@ -140,6 +142,30 @@
       "reviewLabel": "змішані"
     },
     {
+      "id": "108600",
+      "title": "Project Zomboid",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/capsule_616x353.jpg?t=1794338497",
+      "originalPrice": 530,
+      "discountPrice": 355,
+      "discountPercent": 33,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/108600",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "popularRank": 7,
+      "reviewCount": 386188,
+      "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні",
+      "macSupport": "apple_silicon",
+      "macCheckedAt": "2026-12-29T22:33:14.273Z"
+    },
+    {
       "id": "1174180",
       "title": "Red Dead Redemption 2",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_616x353.jpg?t=1759502961",
@@ -158,30 +184,6 @@
       "reviewCount": 900496,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "108600",
-      "title": "Project Zomboid",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/capsule_616x353.jpg?t=1794338497",
-      "originalPrice": 530,
-      "discountPrice": 355,
-      "discountPercent": 33,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/108600",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "platforms": [
-        "windows",
-        "mac",
-        "linux"
-      ],
-      "popularRank": 8,
-      "reviewCount": 386188,
-      "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні",
-      "macSupport": "apple_silicon",
-      "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
       "id": "2483190",
@@ -204,6 +206,26 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "2406770",
+      "title": "Bodycam",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ac4a1da41b76d1949da9d68d0f372c47ba854959/capsule_616x353.jpg?t=1797531809",
+      "originalPrice": 700,
+      "discountPrice": 525,
+      "discountPercent": 25,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2406770",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 9,
+      "platforms": [
+        "windows"
+      ],
+      "reviewCount": 81228,
+      "reviewPercent": 81,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "381210",
       "title": "Dead by Daylight",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/capsule_616x353.jpg",
@@ -215,7 +237,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 10,
+      "popularRank": 11,
       "platforms": [
         "windows"
       ],
@@ -246,26 +268,6 @@
       "reviewLabel": "виключно схвальні",
       "macSupport": "macos",
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
-    },
-    {
-      "id": "2406770",
-      "title": "Bodycam",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ac4a1da41b76d1949da9d68d0f372c47ba854959/capsule_616x353.jpg",
-      "originalPrice": 700,
-      "discountPrice": 525,
-      "discountPercent": 25,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2406770",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 11,
-      "platforms": [
-        "windows"
-      ],
-      "reviewCount": 81228,
-      "reviewPercent": 81,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1142710",
@@ -336,23 +338,23 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
-      "id": "3240220",
-      "title": "Grand Theft Auto V Enhanced",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
-      "originalPrice": 1349,
-      "discountPrice": 674,
-      "discountPercent": 50,
+      "id": "1144200",
+      "title": "Ready or Not",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2f02a7f8e5458c9ac5f93f489a54dae3050742f9/capsule_616x353.jpg",
+      "originalPrice": 1200,
+      "discountPrice": 480,
+      "discountPercent": 60,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3240220",
+      "url": "https://store.steampowered.com/app/1144200",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
+      "popularRank": 14,
       "platforms": [
         "windows"
       ],
-      "popularRank": 13,
-      "reviewCount": 250588,
-      "reviewPercent": 85,
+      "reviewCount": 273361,
+      "reviewPercent": 80,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -379,23 +381,23 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
-      "id": "1144200",
-      "title": "Ready or Not",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2f02a7f8e5458c9ac5f93f489a54dae3050742f9/capsule_616x353.jpg",
-      "originalPrice": 1200,
-      "discountPrice": 480,
-      "discountPercent": 60,
+      "id": "3240220",
+      "title": "Grand Theft Auto V Enhanced",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
+      "originalPrice": 1349,
+      "discountPrice": 674,
+      "discountPercent": 50,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1144200",
+      "url": "https://store.steampowered.com/app/3240220",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 15,
       "platforms": [
         "windows"
       ],
-      "reviewCount": 273361,
-      "reviewPercent": 80,
+      "popularRank": 15,
+      "reviewCount": 250588,
+      "reviewPercent": 85,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -465,14 +467,14 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
-      "id": "1771300",
-      "title": "Kingdom Come: Deliverance II",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/687baec8d5e9c61be1e1cbd410b362bdfbf7666d/capsule_616x353.jpg",
-      "originalPrice": 1599,
-      "discountPrice": 479,
-      "discountPercent": 70,
+      "id": "553850",
+      "title": "HELLDIVERS™ 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/af30ddf125c4997404088a90af8a20def2ecfb57/capsule_616x353.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 899,
+      "discountPercent": 25,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1771300",
+      "url": "https://store.steampowered.com/app/553850",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
@@ -480,9 +482,9 @@
       "platforms": [
         "windows"
       ],
-      "reviewCount": 152448,
-      "reviewPercent": 93,
-      "reviewLabel": "дуже схвальні"
+      "reviewCount": 863964,
+      "reviewPercent": 73,
+      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "270880",
@@ -509,14 +511,14 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
-      "id": "553850",
-      "title": "HELLDIVERS™ 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/af30ddf125c4997404088a90af8a20def2ecfb57/capsule_616x353.jpg",
-      "originalPrice": 1199,
-      "discountPrice": 899,
-      "discountPercent": 25,
+      "id": "1771300",
+      "title": "Kingdom Come: Deliverance II",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/687baec8d5e9c61be1e1cbd410b362bdfbf7666d/capsule_616x353.jpg",
+      "originalPrice": 1599,
+      "discountPrice": 479,
+      "discountPercent": 70,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/553850",
+      "url": "https://store.steampowered.com/app/1771300",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
@@ -524,33 +526,9 @@
       "platforms": [
         "windows"
       ],
-      "reviewCount": 863964,
-      "reviewPercent": 73,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "1030300",
-      "title": "Hollow Knight: Silksong",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/0af0738a69eb4d07967944805033efc5b38f8595/capsule_616x353.jpg",
-      "originalPrice": 415,
-      "discountPrice": 311,
-      "discountPercent": 25,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1030300",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 19,
-      "platforms": [
-        "windows",
-        "mac",
-        "linux"
-      ],
-      "reviewCount": 413583,
-      "reviewPercent": 90,
-      "reviewLabel": "дуже схвальні",
-      "macSupport": "apple_silicon",
-      "macCheckedAt": "2026-12-29T22:33:14.273Z"
+      "reviewCount": 152448,
+      "reviewPercent": 93,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "281990",
@@ -569,11 +547,55 @@
         "mac",
         "linux"
       ],
-      "popularRank": 20,
+      "popularRank": 19,
       "reviewCount": 142615,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні",
       "macSupport": "macos",
+      "macCheckedAt": "2026-12-29T22:33:14.273Z"
+    },
+    {
+      "id": "1172710",
+      "title": "Dune: Awakening",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/20f5ad34f083d88f13d29b9a99b521c24206ea24/capsule_616x353.jpg",
+      "originalPrice": 1149,
+      "discountPrice": 574,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1172710",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 20,
+      "platforms": [
+        "windows"
+      ],
+      "reviewCount": 70862,
+      "reviewPercent": 73,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "1030300",
+      "title": "Hollow Knight: Silksong",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/0af0738a69eb4d07967944805033efc5b38f8595/capsule_616x353.jpg",
+      "originalPrice": 415,
+      "discountPrice": 311,
+      "discountPercent": 25,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1030300",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 20,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "reviewCount": 413583,
+      "reviewPercent": 90,
+      "reviewLabel": "дуже схвальні",
+      "macSupport": "apple_silicon",
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
@@ -600,24 +622,50 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
-      "id": "1172710",
-      "title": "Dune: Awakening",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/20f5ad34f083d88f13d29b9a99b521c24206ea24/capsule_616x353.jpg",
-      "originalPrice": 1149,
-      "discountPrice": 574,
-      "discountPercent": 50,
+      "id": "306130",
+      "title": "The Elder Scrolls® Online",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306130/4ae01020cb5053ee868a98537a60b138811f1b55/capsule_616x353.jpg",
+      "originalPrice": 599,
+      "discountPrice": 149,
+      "discountPercent": 75,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1172710",
+      "url": "https://store.steampowered.com/app/306130",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 21,
       "platforms": [
-        "windows"
+        "windows",
+        "mac"
       ],
-      "reviewCount": 70862,
-      "reviewPercent": 73,
-      "reviewLabel": "переважно схвальні"
+      "popularRank": 22,
+      "reviewCount": 135075,
+      "reviewPercent": 82,
+      "reviewLabel": "дуже схвальні",
+      "macSupport": "macos",
+      "macCheckedAt": "2026-12-29T22:33:14.273Z"
+    },
+    {
+      "id": "1313140",
+      "title": "Cult of the Lamb",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/cb5ff4e1c40adac0ea71aace62c3020a25f29d50/capsule_616x353.jpg",
+      "originalPrice": 499,
+      "discountPrice": 199,
+      "discountPercent": 60,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1313140",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "popularRank": 23,
+      "reviewCount": 115707,
+      "reviewPercent": 95,
+      "reviewLabel": "виключно схвальні",
+      "macSupport": "macos",
+      "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
       "id": "1145350",
@@ -635,34 +683,11 @@
         "windows",
         "mac"
       ],
-      "popularRank": 22,
+      "popularRank": 24,
       "reviewCount": 117941,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні",
       "macSupport": "apple_silicon",
-      "macCheckedAt": "2026-12-29T22:33:14.273Z"
-    },
-    {
-      "id": "306130",
-      "title": "The Elder Scrolls® Online",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306130/4ae01020cb5053ee868a98537a60b138811f1b55/capsule_616x353.jpg",
-      "originalPrice": 599,
-      "discountPrice": 149,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/306130",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "popularRank": 23,
-      "reviewCount": 135075,
-      "reviewPercent": 82,
-      "reviewLabel": "дуже схвальні",
-      "macSupport": "macos",
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
@@ -682,34 +707,11 @@
         "mac",
         "linux"
       ],
-      "popularRank": 24,
+      "popularRank": 25,
       "reviewCount": 100173,
       "reviewPercent": 85,
       "reviewLabel": "дуже схвальні",
       "macSupport": "apple_silicon",
-      "macCheckedAt": "2026-12-29T22:33:14.273Z"
-    },
-    {
-      "id": "1313140",
-      "title": "Cult of the Lamb",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/cb5ff4e1c40adac0ea71aace62c3020a25f29d50/capsule_616x353.jpg",
-      "originalPrice": 499,
-      "discountPrice": 199,
-      "discountPercent": 60,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1313140",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "popularRank": 25,
-      "reviewCount": 115707,
-      "reviewPercent": 95,
-      "reviewLabel": "виключно схвальні",
-      "macSupport": "macos",
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
@@ -776,26 +778,27 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
-      "id": "1659040",
-      "title": "HITMAN World of Assassination",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/capsule_616x353.jpg",
-      "originalPrice": 600,
-      "discountPrice": 60,
-      "discountPercent": 90,
+      "id": "250900",
+      "title": "The Binding of Isaac: Rebirth",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/capsule_616x353.jpg",
+      "originalPrice": 229,
+      "discountPrice": 75,
+      "discountPercent": 67,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1659040",
+      "url": "https://store.steampowered.com/app/250900",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
       "platforms": [
         "windows",
-        "mac"
+        "mac",
+        "linux"
       ],
       "popularRank": 27,
-      "reviewCount": 62789,
-      "reviewPercent": 87,
-      "reviewLabel": "дуже схвальні",
-      "macSupport": "apple_silicon",
+      "reviewCount": 434627,
+      "reviewPercent": 96,
+      "reviewLabel": "виключно схвальні",
+      "macSupport": "macos",
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
@@ -819,6 +822,29 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "1659040",
+      "title": "HITMAN World of Assassination",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/capsule_616x353.jpg",
+      "originalPrice": 600,
+      "discountPrice": 60,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1659040",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "popularRank": 28,
+      "reviewCount": 62789,
+      "reviewPercent": 87,
+      "reviewLabel": "дуже схвальні",
+      "macSupport": "apple_silicon",
+      "macCheckedAt": "2026-12-29T22:33:14.273Z"
+    },
+    {
       "id": "2183900",
       "title": "Warhammer 40,000: Space Marine 2",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/db611b4424c2b7799c943c0424ca82227300fd69/capsule_616x353.jpg",
@@ -839,50 +865,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "250900",
-      "title": "The Binding of Isaac: Rebirth",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/capsule_616x353.jpg",
-      "originalPrice": 229,
-      "discountPrice": 75,
-      "discountPercent": 67,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/250900",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "platforms": [
-        "windows",
-        "mac",
-        "linux"
-      ],
-      "popularRank": 28,
-      "reviewCount": 434627,
-      "reviewPercent": 96,
-      "reviewLabel": "виключно схвальні",
-      "macSupport": "macos",
-      "macCheckedAt": "2026-12-29T22:33:14.273Z"
-    },
-    {
-      "id": "2001120",
-      "title": "Split Fiction",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5a3209f496e911ff2fa6dccd58c682c89632d09b/capsule_616x353.jpg",
-      "originalPrice": 1299,
-      "discountPrice": 779,
-      "discountPercent": 40,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2001120",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 29,
-      "platforms": [
-        "windows"
-      ],
-      "reviewCount": 80628,
-      "reviewPercent": 97,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "105600",
       "title": "Terraria",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/capsule_616x353.jpg",
@@ -899,12 +881,32 @@
         "mac",
         "linux"
       ],
-      "popularRank": 30,
+      "popularRank": 29,
       "reviewCount": 1258051,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні",
       "macSupport": "macos",
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
+    },
+    {
+      "id": "2001120",
+      "title": "Split Fiction",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5a3209f496e911ff2fa6dccd58c682c89632d09b/capsule_616x353.jpg",
+      "originalPrice": 1299,
+      "discountPrice": 779,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2001120",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 30,
+      "platforms": [
+        "windows"
+      ],
+      "reviewCount": 80628,
+      "reviewPercent": 97,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "367520",
@@ -995,27 +997,28 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
-      "id": "275850",
-      "title": "No Man's Sky",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/974dcc1be690e64e9c9bdd8cf559bd5b8d5ce738/capsule_616x353.jpg",
-      "originalPrice": 1125,
-      "discountPrice": 450,
-      "discountPercent": 60,
+      "id": "251570",
+      "title": "7 Days to Die",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/capsule_616x353.jpg",
+      "originalPrice": 835,
+      "discountPrice": 459,
+      "discountPercent": 45,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/275850",
+      "url": "https://store.steampowered.com/app/251570",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
       "platforms": [
         "windows",
-        "mac"
+        "mac",
+        "linux"
       ],
       "popularRank": 34,
-      "reviewCount": 325054,
-      "reviewPercent": 84,
+      "reviewCount": 277067,
+      "reviewPercent": 87,
       "reviewLabel": "дуже схвальні",
       "macSupport": "macos",
-      "macCheckedAt": "2026-12-29T22:33:14.273Z"
+      "macCheckedAt": "2026-12-29T22:35:08.680Z"
     },
     {
       "id": "1326470",
@@ -1061,28 +1064,27 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
-      "id": "251570",
-      "title": "7 Days to Die",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/capsule_616x353.jpg",
-      "originalPrice": 835,
-      "discountPrice": 459,
-      "discountPercent": 45,
+      "id": "275850",
+      "title": "No Man's Sky",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/974dcc1be690e64e9c9bdd8cf559bd5b8d5ce738/capsule_616x353.jpg",
+      "originalPrice": 1125,
+      "discountPrice": 450,
+      "discountPercent": 60,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/251570",
+      "url": "https://store.steampowered.com/app/275850",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
       "platforms": [
         "windows",
-        "mac",
-        "linux"
+        "mac"
       ],
       "popularRank": 36,
-      "reviewCount": 277067,
-      "reviewPercent": 87,
+      "reviewCount": 325054,
+      "reviewPercent": 84,
       "reviewLabel": "дуже схвальні",
       "macSupport": "macos",
-      "macCheckedAt": "2026-12-29T22:35:08.680Z"
+      "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
       "id": "2185060",
@@ -1175,29 +1177,6 @@
       "reviewLabel": "виключно схвальні",
       "macSupport": "macos",
       "macCheckedAt": "2026-12-29T22:35:08.680Z"
-    },
-    {
-      "id": "1868140",
-      "title": "DAVE THE DIVER",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/890058df24a6b0c8a768ef2573a700c00ff67463/capsule_616x353.jpg",
-      "originalPrice": 415,
-      "discountPrice": 207,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1868140",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "popularRank": 40,
-      "reviewCount": 147304,
-      "reviewPercent": 96,
-      "reviewLabel": "виключно схвальні",
-      "macSupport": "apple_silicon",
-      "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
       "id": "239140",
@@ -1370,25 +1349,6 @@
       "macCheckedAt": "2026-12-29T22:35:08.680Z"
     },
     {
-      "id": "1336490",
-      "title": "Against the Storm",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/b1a59a2fe46cf25d8b49c188a6f03febe654be4a/capsule_616x353.jpg",
-      "originalPrice": 399,
-      "discountPrice": 39,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1336490",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "platforms": [
-        "windows"
-      ],
-      "reviewCount": 34485,
-      "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "534380",
       "title": "Dying Light 2 Stay Human: Reloaded Edition",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/bb99b9529e0585181f0c09fa6b9eff324dba0675/capsule_616x353.jpg",
@@ -1448,6 +1408,28 @@
       "reviewCount": 174330,
       "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "870780",
+      "title": "CONTROL Ultimate Edition",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/4276f1547eeda445312ef44655cf1b66c917a5e8/capsule_616x353.jpg",
+      "originalPrice": 675,
+      "discountPrice": 67,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/870780",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "reviewCount": 54225,
+      "reviewPercent": 86,
+      "reviewLabel": "дуже схвальні",
+      "macSupport": "apple_silicon",
+      "macCheckedAt": "2027-01-01T21:37:29.991Z"
     },
     {
       "id": "535930",
@@ -2336,25 +2318,6 @@
       "macCheckedAt": "2026-12-29T23:00:41.800Z"
     },
     {
-      "id": "2842040",
-      "title": "Star Wars Outlaws",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842040/5275d8f2b9395660b8c14d407651090f0e014587/capsule_616x353.jpg",
-      "originalPrice": 1519,
-      "discountPrice": 303,
-      "discountPercent": 80,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2842040",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "platforms": [
-        "windows"
-      ],
-      "reviewCount": 13505,
-      "reviewPercent": 71,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "1593500",
       "title": "God of War",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/capsule_616x353.jpg",
@@ -2770,6 +2733,28 @@
       "macCheckedAt": "2026-12-29T23:00:41.800Z"
     },
     {
+      "id": "1868140",
+      "title": "DAVE THE DIVER",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/890058df24a6b0c8a768ef2573a700c00ff67463/capsule_616x353.jpg",
+      "originalPrice": 415,
+      "discountPrice": 207,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1868140",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "reviewCount": 147304,
+      "reviewPercent": 96,
+      "reviewLabel": "виключно схвальні",
+      "macSupport": "apple_silicon",
+      "macCheckedAt": "2026-12-29T22:33:14.273Z"
+    },
+    {
       "id": "3008130",
       "title": "Dying Light: The Beast",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/119bb29dc3f137faade1948edb0a67df75f03718/capsule_616x353.jpg",
@@ -2787,6 +2772,25 @@
       "reviewCount": 63153,
       "reviewPercent": 86,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "753640",
+      "title": "Outer Wilds",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/d8d60759820aab1272090bb2edd60fde2b42dcf7/capsule_616x353.jpg",
+      "originalPrice": 499,
+      "discountPrice": 249,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/753640",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "platforms": [
+        "windows"
+      ],
+      "reviewCount": 93009,
+      "reviewPercent": 95,
+      "reviewLabel": "виключно схвальні"
     },
     {
       "id": "1284190",
@@ -3929,27 +3933,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "4224910",
-      "title": "Ready or Not: Boiling Point",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4224910/fe661496f400d7d873cdb337afc52f946f65ca6a/capsule_616x353.jpg",
-      "originalPrice": 225,
-      "discountPrice": 112,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/4224910",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "isDlc": true,
-      "platforms": [
-        "windows"
-      ],
-      "parentAppId": "1144200",
-      "reviewCount": 1916,
-      "reviewPercent": 78,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
       "id": "2552430",
       "title": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552430/capsule_616x353.jpg",
@@ -3964,8 +3947,8 @@
       "platforms": [
         "windows"
       ],
-      "reviewCount": 11733,
-      "reviewPercent": 86,
+      "reviewCount": 11777,
+      "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -4102,29 +4085,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1324780",
-      "title": "Easy Red 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324780/d5b4ffd28d46750691592a8920d92a8e75d9c7a8/capsule_616x353.jpg",
-      "originalPrice": 210,
-      "discountPrice": 136,
-      "discountPercent": 35,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1324780",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "platforms": [
-        "windows",
-        "mac",
-        "linux"
-      ],
-      "reviewCount": 16310,
-      "reviewPercent": 90,
-      "reviewLabel": "дуже схвальні",
-      "macSupport": "apple_silicon",
-      "macCheckedAt": "2027-01-01T21:00:36.842Z"
-    },
-    {
       "id": "2622380",
       "title": "ELDEN RING NIGHTREIGN",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/800a6d64a1685c303bf985f084fbf5c08ac2ae5c/capsule_616x353.jpg",
@@ -4166,25 +4126,6 @@
       "reviewLabel": "виключно схвальні",
       "macSupport": "apple_silicon",
       "macCheckedAt": "2026-12-29T23:00:41.800Z"
-    },
-    {
-      "id": "2536520",
-      "title": "Diablo II: Resurrected - Infernal Edition",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2536520/221061a6fab4d787dfa936d6f6b38b448b074a63/capsule_616x353.jpg",
-      "originalPrice": 1699,
-      "discountPrice": 1104,
-      "discountPercent": 35,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2536520",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "platforms": [
-        "windows"
-      ],
-      "reviewCount": 7453,
-      "reviewPercent": 87,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1371980",
@@ -4423,6 +4364,25 @@
       ],
       "reviewCount": 6624,
       "reviewPercent": 79,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "3010850",
+      "title": "Gears of War: E-Day",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/976e1a03f1dd94a80d962fdd734efe0d79b407f4/capsule_616x353.jpg",
+      "originalPrice": 2299,
+      "discountPrice": 1609,
+      "discountPercent": 30,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3010850",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "platforms": [
+        "windows"
+      ],
+      "reviewCount": 13620,
+      "reviewPercent": 72,
       "reviewLabel": "переважно схвальні"
     },
     {
@@ -5387,6 +5347,602 @@
       "psPlusMonth": "December 2026"
     }
   ],
+  "gamepass": [
+    {
+      "id": "9N77PDNB7CWZ",
+      "title": "Starfield: Shattered Space",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.45340.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.3c5e1329-c2cd-423d-94b4-c40786ae41e3?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/starfield-shattered-space/9N77PDNB7CWZ"
+    },
+    {
+      "id": "9MWQ4NQ5WX37",
+      "title": "Doki Doki Literature Club Plus!",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.50484.13839137676655214.0b01fff9-297b-4f4c-a938-ca189d72cc5b.2d3f9adc-0b4f-4b02-8ab6-74cdb11cbfd0?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/doki-doki-literature-club-plus/9MWQ4NQ5WX37"
+    },
+    {
+      "id": "BNCBCS5RJWH7",
+      "title": "BioShock: Legacy Edition",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.22309.67843716406394594.40c7cbec-b1dd-49d3-b179-44128c970fe2.8dfe249a-a6d0-4556-b96c-b209d9a585c7?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/bioshock-legacy-edition/BNCBCS5RJWH7"
+    },
+    {
+      "id": "BP8T903FZL2X",
+      "title": "BioShock 2: Legacy Edition",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.54745.68428394162202703.0dbea067-d60e-461d-93c4-1d77dea1cd2a.2d15dfb9-0aec-475d-b125-5df08535aac4?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/bioshock-2-legacy-edition/BP8T903FZL2X"
+    },
+    {
+      "id": "BTC8BR7V276X",
+      "title": "BioShock Infinite: Legacy Edition",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.18045.70803643320167611.124bf4f3-f51d-4a9a-8d86-d75f1b18776e.24e8f259-d286-46fb-871f-09b5dbcd4fba?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/bioshock-infinite-legacy-edition/BTC8BR7V276X"
+    },
+    {
+      "id": "9NJ383M4K6ZL",
+      "title": "Schedule I (Game Preview)",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.739.13684501202546767.ce050213-3a58-445d-abb8-2fc2d6a80480.62bb8813-d6fc-4e09-8f96-0363aa3006d8?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/schedule-i-game-preview/9NJ383M4K6ZL"
+    },
+    {
+      "id": "9P3K1NZWSGFS",
+      "title": "There are No Ghosts at the Grand (Game Preview)",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.42395.14537078577457345.0fcf6a73-a662-4389-b78d-b9ae8f713f76.f30d98e7-b55c-4561-b83a-4de3827a49d6?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/there-are-no-ghosts-at-the-grand-game-preview/9P3K1NZWSGFS"
+    },
+    {
+      "id": "9MVJTC8JZ348",
+      "title": "The Precinct",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.34202.13862545416472195.7aa0ee0d-eda1-4360-9b25-59e827b59fbc.592b20fb-cd09-47d1-9e0c-5c97611bfe79?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/the-precinct/9MVJTC8JZ348"
+    },
+    {
+      "id": "9NH5JM5SM6Z9",
+      "title": "Ґрінч 2: Рятуючи Різдво",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.43341.13636474461247080.898fe3d5-5a7d-4e05-aaf8-bff065df33d5.17240652-cfbb-4011-8412-347435f7a94f?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/2/9NH5JM5SM6Z9"
+    },
+    {
+      "id": "9NB9DVK9HXVF",
+      "title": "A Game About Digging A Hole™ Together",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.35923.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.f8b8e82f-9b0d-426a-99b2-fd5a248f501d?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/a-game-about-digging-a-hole-together/9NB9DVK9HXVF"
+    },
+    {
+      "id": "9NT0WK0QG9P2",
+      "title": "Dumpster Gang",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.10428.14357479651072427.5ecc0a29-e6a6-459e-aa9a-0e850ffdaeee.305e540f-6798-4838-a995-f7f6467b79f5?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/dumpster-gang/9NT0WK0QG9P2"
+    },
+    {
+      "id": "9N40V65R2R3R",
+      "title": "FreeStyle Football 2 - Standard Edition",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.45168.13997035844336362.b022fe76-c2a7-4e0c-b911-dc2780996a00.77d15ff7-33df-4f31-a5f0-3cc3d5b23a1d?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/freestyle-football-2-standard-edition/9N40V65R2R3R"
+    },
+    {
+      "id": "9NDF1F263RZ4",
+      "title": "ARC Raiders",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.35867.13550041517005289.7fadc0f3-d2fc-4247-87c6-e0770d2479e6.ba47a947-53ec-4c85-9e9c-abcc9ef19fe2?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/arc-raiders/9NDF1F263RZ4"
+    },
+    {
+      "id": "9MWBFDRGH1SW",
+      "title": "World of Tanks Blitz",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.13442.13842422706067856.e04b465c-87df-4ad2-bd48-ab36bf6c938e.b4246547-b460-4e48-b188-67add19b65ae?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/world-of-tanks-blitz/9MWBFDRGH1SW"
+    },
+    {
+      "id": "9NMBDPRKK1XF",
+      "title": "Hela: of Mice & Magic",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.15909.13695455777746470.b5065f12-4f24-419f-8748-b2862b4eb30c.b120e59b-3102-4c9c-af22-55fb71830f1c?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/hela-of-mice-magic/9NMBDPRKK1XF"
+    },
+    {
+      "id": "9MSVGC96BBHP",
+      "title": "Prey®: Mooncrash (Add-On)",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.33918.63767185039999944.b6dc0b4f-adad-40d8-acee-1b89ad960d0a.4be663e7-9ec3-4efe-8269-3c82da608cc9?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/prey-mooncrash-add-on/9MSVGC96BBHP"
+    },
+    {
+      "id": "9N9LXX68LKWF",
+      "title": "DOOM Eternal: The Ancient Gods - Part Two (PC)",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.37270.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.cf597e85-bf9e-45f8-955c-b053cd9a810d?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/doom-eternal-the-ancient-gods-part-two-pc/9N9LXX68LKWF"
+    },
+    {
+      "id": "9NQT9MRSFSZ5",
+      "title": "Wolfenstein II: The Freedom Chronicles Season Pass",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.11876.13763040652954020.d38ab74b-e18c-4964-9f46-0a5071953fab.0545d5a6-ef7e-46c8-8a30-eb65bee51c6a?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/wolfenstein-ii-the-freedom-chronicles-season-pass/9NQT9MRSFSZ5"
+    },
+    {
+      "id": "9NR13RF1V2WV",
+      "title": "The Outlast Trials",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.13364.13759164993259851.ca32dbce-4ad8-44c6-8fed-a1ac2755954f.5087b581-5e6e-4449-93f9-41bcbe3b4779?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/the-outlast-trials/9NR13RF1V2WV"
+    },
+    {
+      "id": "9PLHDCMXH1TL",
+      "title": "DOOM Eternal: The Ancient Gods - Part One (PC)",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.18642.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.b3f4b247-a1e6-41c6-a339-db0c07c4fe15?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/doom-eternal-the-ancient-gods-part-one-pc/9PLHDCMXH1TL"
+    },
+    {
+      "id": "9NV8BWGH15GN",
+      "title": "Sniper Ghost Warrior Contracts 2",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.39546.14403486953530579.6bfc3ab0-0fcb-4aba-afa5-8c49b9b8755d.35198801-8741-4302-8e1a-422d0a71aec2?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/sniper-ghost-warrior-contracts-2/9NV8BWGH15GN"
+    },
+    {
+      "id": "9N3P3TRJGWV0",
+      "title": "Щенячий патруль™: Диносвіт",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.29964.14003155671712527.e2286374-c296-44cb-8b6c-1bb5b97b583a.78463401-4b70-40c1-8a74-4368f5193a15?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/game/9N3P3TRJGWV0"
+    },
+    {
+      "id": "9MTGCZ84M503",
+      "title": "John Carpenter's Toxic Commando",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.37373.13813225504277272.60187aa7-cee5-4670-9406-da8555a77e6d.ca7375f0-57c2-42e3-9767-32f159ab339e?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/john-carpenter-s-toxic-commando/9MTGCZ84M503"
+    },
+    {
+      "id": "9P1S707BPW6W",
+      "title": "Hope in the City",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.22340.14501332661010356.1878bbae-b86e-4579-a4ee-b6e5b6f9498a.50f3e973-1034-466f-9b88-11366b7ede98?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/hope-in-the-city/9P1S707BPW6W"
+    },
+    {
+      "id": "9NWWL1CBWFCG",
+      "title": "Thronefall",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.2467.14441309410256211.99377474-23f3-49c1-b8b5-99ac2efbc206.313d8b59-83c1-4b6b-8174-5297631c4f27?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/thronefall/9NWWL1CBWFCG"
+    },
+    {
+      "id": "9N5DDTDLTWCL",
+      "title": "Football Manager 27 Console",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.14640.14035709193149319.c0b48782-5397-43ae-95b7-be2ecd468b49.f038dc70-1957-44da-b9d1-2e1c0297aad5?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/football-manager-27-console/9N5DDTDLTWCL"
+    },
+    {
+      "id": "9WZDNCRFHV60",
+      "title": "Microsoft Sudoku",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.13501.9007199266248115.9cbeff43-bb4e-48be-abec-06ddec39f69e.c39d5670-2879-4097-a569-bddff46d2389?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/microsoft-sudoku/9WZDNCRFHV60"
+    },
+    {
+      "id": "9MZZWGTF7V65",
+      "title": "Warhammer Survivors",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.24118.13865289401901694.ec4fd4fe-95aa-4110-a6b3-96d9a78df1a3.42e56de2-baa7-4e7b-b91f-b2803b377056?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/warhammer-survivors/9MZZWGTF7V65"
+    },
+    {
+      "id": "9NRBW3FJSJWT",
+      "title": "TANUKI: Pon's Summer",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.27416.14390224744653316.b8cfc87d-5763-4e3b-9506-f6dc3b4f7735.8b41019f-a717-4f11-8b79-ae5de920d42d?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/tanuki-pon-s-summer/9NRBW3FJSJWT"
+    },
+    {
+      "id": "9P743P6195Q5",
+      "title": "Escape Academy 2: Back 2 School",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.32631.14607328992338706.a7a9f492-6e2c-4b94-ab21-d3b4889e76fe.2e5926a3-35be-4a51-8be8-9ef169001222?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/escape-academy-2-back-2-school/9P743P6195Q5"
+    },
+    {
+      "id": "9N8RKWJT32L4",
+      "title": "Firefighting Simulator: Ignite",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.30093.14039390486448903.600abc2c-9f2a-489a-8d46-0eefc0946576.5daffa7b-9822-43a9-87dd-a8e6ee21249b?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/firefighting-simulator-ignite/9N8RKWJT32L4"
+    },
+    {
+      "id": "9N4NKMXDZCX6",
+      "title": "Football Manager 27",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.6012.13984136076613493.b5146129-a992-4e04-8b43-ffa40460c569.0b85ad89-d35d-4e98-834c-b6405dc97c5c?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/football-manager-27/9N4NKMXDZCX6"
+    },
+    {
+      "id": "9MW4MFG0192L",
+      "title": "PIT OF GOBLIN",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.15932.13846192334895629.23a9d00d-834c-4fd7-abe1-41b8b885b3ee.1600718d-2baa-46ec-ba2e-5c78a3531cb7?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/pit-of-goblin/9MW4MFG0192L"
+    },
+    {
+      "id": "9N9K5QP9G3GL",
+      "title": "VOID/BREAKER",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.35788.13536036111571877.6e9314d2-c36f-4ec9-ad65-425453b390bd.1881d5b2-6403-44a1-b8c0-a69741bf665a?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/void-breaker/9N9K5QP9G3GL"
+    },
+    {
+      "id": "9NNM7PKZN3JF",
+      "title": "9 Kings",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.56687.13735777332261166.ccc1adb2-25e3-4d4c-82ac-c5a7a8061a9f.33ba377a-4547-426f-8437-725f9a5b5ee2?w=600",
+      "url": "https://www.xbox.com/uk-UA/games/store/9-kings/9NNM7PKZN3JF"
+    }
+  ],
+  "geforcenow": [
+    {
+      "id": "2ca56c72-1cb1-4e4a-9ce6-dec481d81f7c",
+      "title": "Farmer's Dynasty 2",
+      "imageUrl": "https://img.nvidiagrid.net/apps/2ca56c72-1cb1-4e4a-9ce6-dec481d81f7c/ZZ/TV_BANNER_01_e22f5daf-6883-4fd1-bdb4-df76e3636803.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/2569670",
+      "addedDate": "2026-12-31",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "11d5acae-15fe-474b-9696-d019bed3465a",
+      "title": "Finals Week ✍🏻",
+      "imageUrl": "https://img.nvidiagrid.net/apps/11d5acae-15fe-474b-9696-d019bed3465a/ZZ/TV_BANNER_01_4face010-b17a-4e50-9944-6e887ff1f423.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/4715160",
+      "addedDate": "2026-12-31",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "2f657cdb-91a5-468c-9568-54cc76114f19",
+      "title": "Here Comes the Horde",
+      "imageUrl": "https://img.nvidiagrid.net/apps/2f657cdb-91a5-468c-9568-54cc76114f19/ZZ/TV_BANNER_01_db44558d-f22c-4abd-ad82-e117a9e57dae.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/5066010",
+      "addedDate": "2026-12-31",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "e2e5d4eb-6673-4b3b-858b-3f598b897d57",
+      "title": "Rejected Draft",
+      "imageUrl": "https://img.nvidiagrid.net/apps/e2e5d4eb-6673-4b3b-858b-3f598b897d57/ZZ/TV_BANNER_01_e216e6f4-97ce-4a22-aab9-64285317a250.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/4574820",
+      "addedDate": "2026-12-31",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "b33e8903-7a7b-4d0e-865d-6db56b49f1b9",
+      "title": "Ultimate Hunting®",
+      "imageUrl": "https://img.nvidiagrid.net/apps/b33e8903-7a7b-4d0e-865d-6db56b49f1b9/ZZ/TV_BANNER_01_bd1e2e3b-465b-4618-a480-b0f2d7c4f03e.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/1376880",
+      "addedDate": "2026-12-29",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "ea54e8f0-d3fd-412d-9734-a7d5e114be46",
+      "title": "Find The Needle",
+      "imageUrl": "https://img.nvidiagrid.net/apps/ea54e8f0-d3fd-412d-9734-a7d5e114be46/ZZ/TV_BANNER_01_f135ac8b-932c-47e3-8329-63630c522b58.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/5160800",
+      "addedDate": "2026-12-23",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "7bf26471-822a-4172-aae2-e07a068dcfbf",
+      "title": "Hood Warfare 2",
+      "imageUrl": "https://img.nvidiagrid.net/apps/7bf26471-822a-4172-aae2-e07a068dcfbf/ZZ/TV_BANNER_01_12ddcd4d-1157-4e56-9ca8-9e4c56c5c01d.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/5155360",
+      "addedDate": "2026-12-23",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "3bfb40b6-e945-485e-8639-9deb4490a1cd",
+      "title": "Reshine",
+      "imageUrl": "https://img.nvidiagrid.net/apps/3bfb40b6-e945-485e-8639-9deb4490a1cd/ZZ/TV_BANNER_01_64060f0d-5fa7-447f-a18d-7c1b7759bc8f.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/4253570",
+      "addedDate": "2026-12-23",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "30b544db-ddca-4b0c-8570-9c4a1445d09d",
+      "title": "SHRED A BILLION",
+      "imageUrl": "https://img.nvidiagrid.net/apps/30b544db-ddca-4b0c-8570-9c4a1445d09d/ZZ/TV_BANNER_01_c94dbf4d-c9a0-4389-98e6-5bf845fabd6f.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/5472080",
+      "addedDate": "2026-12-23",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "00e007e9-1251-4ba6-87a0-d92833dc10f4",
+      "title": "Trash Goblin",
+      "imageUrl": "https://img.nvidiagrid.net/apps/00e007e9-1251-4ba6-87a0-d92833dc10f4/ZZ/TV_BANNER_01_89ec8c47-41f5-4a4c-89f6-3865a68613eb.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/2407830",
+      "addedDate": "2026-12-23",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "774c8a48-41af-4a9c-b9e7-a65dbd76112a",
+      "title": "Underkeep",
+      "imageUrl": "https://img.nvidiagrid.net/apps/774c8a48-41af-4a9c-b9e7-a65dbd76112a/ZZ/TV_BANNER_01_c2576552-59f6-4fd3-b525-1143c15b99d7.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/2411200",
+      "addedDate": "2026-12-23",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "7e170bcd-aafd-4661-9764-5abd49618e8e",
+      "title": "Brick by Brick: Tidy Up the Small Town!",
+      "imageUrl": "https://img.nvidiagrid.net/apps/7e170bcd-aafd-4661-9764-5abd49618e8e/ZZ/TV_BANNER_01_a196c842-622d-4e77-a9bf-d7c0486b0458.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/5228920",
+      "addedDate": "2026-12-17",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "01ce71ca-51ef-4a3c-a985-226e97d73932",
+      "title": "Can 'Em All",
+      "imageUrl": "https://img.nvidiagrid.net/apps/01ce71ca-51ef-4a3c-a985-226e97d73932/ZZ/TV_BANNER_01_b96c1f1d-9fa9-4fa0-80c4-b0b85c086362.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/5133900",
+      "addedDate": "2026-12-17",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "02b8388e-0f75-4e1b-8573-f24f2dd23a5b",
+      "title": "CRACK",
+      "imageUrl": "https://img.nvidiagrid.net/apps/02b8388e-0f75-4e1b-8573-f24f2dd23a5b/ZZ/TV_BANNER_01_e71b1e10-e4ed-4d38-9525-c8cc38161962.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/4312190",
+      "addedDate": "2026-12-17",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "f4586651-8ad0-4005-841f-eb57568ab0ff",
+      "title": "Punishing: Gray Raven",
+      "imageUrl": "https://img.nvidiagrid.net/apps/f4586651-8ad0-4005-841f-eb57568ab0ff/ZZ/TV_BANNER_01_210091db-efec-446c-a990-3da14867f1e3.jpg;f=webp;w=600",
+      "url": "https://www.nvidia.com/en-eu/geforce-now/games/",
+      "addedDate": "2026-12-17"
+    },
+    {
+      "id": "9775950e-1fbf-4d08-be5e-e9b77cef6216",
+      "title": "ReStory: Chill Electronics Repairs",
+      "imageUrl": "https://img.nvidiagrid.net/apps/9775950e-1fbf-4d08-be5e-e9b77cef6216/ZZ/TV_BANNER_01_e7c15862-23dd-4482-9cfc-cc8b4cdc61fe.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/3812600",
+      "addedDate": "2026-12-17",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "3df66380-0c69-4f58-9553-cb37944b4ebb",
+      "title": "Stormforge",
+      "imageUrl": "https://img.nvidiagrid.net/apps/3df66380-0c69-4f58-9553-cb37944b4ebb/ZZ/TV_BANNER_01_dc5fb389-b71d-4b0a-9f2e-0471d66df664.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/2826790",
+      "addedDate": "2026-12-17",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "3228c41b-1beb-43f2-8093-ae3556ec5b30",
+      "title": "BioShock® 2",
+      "imageUrl": "https://img.nvidiagrid.net/apps/3228c41b-1beb-43f2-8093-ae3556ec5b30/ZZ/TV_BANNER_01_56d6acab-f811-4cfd-8a98-28f6f6f578a3.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/8850",
+      "addedDate": "2026-12-16",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "7ab5ab22-d565-41d3-bc69-fcc88524cef1",
+      "title": "Sandcastle",
+      "imageUrl": "https://img.nvidiagrid.net/apps/7ab5ab22-d565-41d3-bc69-fcc88524cef1/ZZ/TV_BANNER_01_9a428944-4049-4417-82f0-84d700a31076.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/3216520",
+      "addedDate": "2026-12-16",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "8cac61ee-2640-44b8-a063-28238048d9f5",
+      "title": "BioShock™",
+      "imageUrl": "https://img.nvidiagrid.net/apps/8cac61ee-2640-44b8-a063-28238048d9f5/ZZ/TV_BANNER_01_bf331d70-1305-42ab-87c8-fa786b2736d6.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/7670",
+      "addedDate": "2026-12-14",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "332e810a-5363-488b-b380-4f5a121f06d6",
+      "title": "CONTROL Resonant Demo",
+      "imageUrl": "https://img.nvidiagrid.net/apps/332e810a-5363-488b-b380-4f5a121f06d6/ZZ/TV_BANNER_01_c90d6454-10cd-41fe-a201-65e0ae3e3de4.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/5527720",
+      "addedDate": "2026-12-11",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "ca6b532e-ea3b-4632-8b91-5568ca9fa384",
+      "title": "EXODUS Demo",
+      "imageUrl": "https://img.nvidiagrid.net/apps/ca6b532e-ea3b-4632-8b91-5568ca9fa384/ZZ/TV_BANNER_01_67117c3e-c4b1-4c6b-ba31-7668d45e834c.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/5008520",
+      "addedDate": "2026-12-11",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "22f80039-e57c-4cf1-b9d7-6c328289dd5b",
+      "title": "BioShock™ Infinite: Legacy Edition",
+      "imageUrl": "https://img.nvidiagrid.net/apps/22f80039-e57c-4cf1-b9d7-6c328289dd5b/ZZ/TV_BANNER_01_df2bc3e6-3175-465a-b671-58270a449a3d.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/8870",
+      "addedDate": "2026-12-10",
+      "stores": [
+        "Epic",
+        "Steam"
+      ]
+    },
+    {
+      "id": "40dd37fd-6aca-4415-ba96-f083350a20e6",
+      "title": "BioShock™: 2: Legacy Edition",
+      "imageUrl": "https://img.nvidiagrid.net/apps/40dd37fd-6aca-4415-ba96-f083350a20e6/ZZ/TV_BANNER_01_4552407d-b51d-4c82-a291-04fa3d506c41.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/409720",
+      "addedDate": "2026-12-10",
+      "stores": [
+        "Epic",
+        "Steam"
+      ]
+    },
+    {
+      "id": "6b4a9a66-58c9-4a56-8081-f86a4ef21a1e",
+      "title": "BioShock™: Legacy Edition",
+      "imageUrl": "https://img.nvidiagrid.net/apps/6b4a9a66-58c9-4a56-8081-f86a4ef21a1e/ZZ/TV_BANNER_01_30a10e7a-dd9d-4001-bc2a-106142d89a05.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/409710",
+      "addedDate": "2026-12-10",
+      "stores": [
+        "Epic",
+        "Steam"
+      ]
+    },
+    {
+      "id": "fa5a8db6-fbf6-49dc-9886-6f837864054e",
+      "title": "Dice Hoarder",
+      "imageUrl": "https://img.nvidiagrid.net/apps/fa5a8db6-fbf6-49dc-9886-6f837864054e/ZZ/TV_BANNER_01_65c0ecf3-1d70-4e02-a44b-0eec18bb54f0.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/3687090",
+      "addedDate": "2026-12-10",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "237f2d4e-a785-487d-8015-bee505dd39b1",
+      "title": "Dirt Town",
+      "imageUrl": "https://img.nvidiagrid.net/apps/237f2d4e-a785-487d-8015-bee505dd39b1/ZZ/TV_BANNER_01_61dd11d1-91f2-4330-af60-5bc618b7a21e.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/5275590",
+      "addedDate": "2026-12-10",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "e0a613db-c676-4012-a24b-902a48980e8c",
+      "title": "No Asteroids",
+      "imageUrl": "https://img.nvidiagrid.net/apps/e0a613db-c676-4012-a24b-902a48980e8c/ZZ/TV_BANNER_01_8e3bba98-74aa-4005-aea0-e663cd4469c4.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/5527800",
+      "addedDate": "2026-12-10",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "0992c6e7-ef29-4935-80e7-00d46aa0fd48",
+      "title": "Noble Fates",
+      "imageUrl": "https://img.nvidiagrid.net/apps/0992c6e7-ef29-4935-80e7-00d46aa0fd48/ZZ/TV_BANNER_01_066d3cfa-078c-4e8a-9be7-9bf0af68718b.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/1769420",
+      "addedDate": "2026-12-10",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "2cbb2f71-2b15-4ee1-99cc-a8fd1b69d72a",
+      "title": "Guns of Eschaton",
+      "imageUrl": "https://img.nvidiagrid.net/apps/2cbb2f71-2b15-4ee1-99cc-a8fd1b69d72a/ZZ/TV_BANNER_01_526d2790-5b64-476e-a62b-c511efd115ed.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/3734220",
+      "addedDate": "2026-12-09",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "cca5aaaa-71a6-43bb-a469-0cd73336c3af",
+      "title": "AetherCycle",
+      "imageUrl": "https://img.nvidiagrid.net/apps/cca5aaaa-71a6-43bb-a469-0cd73336c3af/ZZ/TV_BANNER_01_1c82b966-38e2-4d22-b29b-a659c8e9b006.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/4504970",
+      "addedDate": "2026-12-06",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "abc8b653-3e84-4ea2-a3f6-e520a510a788",
+      "title": "Dumpster Gang",
+      "imageUrl": "https://img.nvidiagrid.net/apps/abc8b653-3e84-4ea2-a3f6-e520a510a788/ZZ/TV_BANNER_01_7bbfa7fc-ffd7-4e0d-b587-0207c9adcbdc.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/2870790",
+      "addedDate": "2026-12-04",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "7170c878-cf7a-48d3-a5f9-87f2650da21f",
+      "title": "Edge of Memories",
+      "imageUrl": "https://img.nvidiagrid.net/apps/7170c878-cf7a-48d3-a5f9-87f2650da21f/ZZ/TV_BANNER_01_5439dca3-82cf-407c-a156-2caa7b9caa60.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/2738170",
+      "addedDate": "2026-12-04",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "8bfb36c3-260a-439e-88ed-6cdbbbac71c1",
+      "title": "Thief: The Dark Project Remastered",
+      "imageUrl": "https://img.nvidiagrid.net/apps/8bfb36c3-260a-439e-88ed-6cdbbbac71c1/ZZ/TV_BANNER_01_7c233222-2348-49d6-bcd5-3221fc23dd1b.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/4200960",
+      "addedDate": "2026-12-04",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "494d9155-fe8b-4ec0-ae28-bdee8851c217",
+      "title": "Blind Descent",
+      "imageUrl": "https://img.nvidiagrid.net/apps/494d9155-fe8b-4ec0-ae28-bdee8851c217/ZZ/TV_BANNER_01_330bfbb3-fb47-480e-a3a9-72dbd59893af.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/1209970",
+      "addedDate": "2026-12-03",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "7fe1ca38-97ac-4701-a5a8-d73fcce861d8",
+      "title": "HUNGER",
+      "imageUrl": "https://img.nvidiagrid.net/apps/7fe1ca38-97ac-4701-a5a8-d73fcce861d8/ZZ/TV_BANNER_01_d9a90611-6348-4f01-a74b-b1c426b18e7a.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/1752080",
+      "addedDate": "2026-12-03",
+      "stores": [
+        "Steam"
+      ]
+    },
+    {
+      "id": "9b228aee-ef6b-4b7d-8936-5a791b9ab262",
+      "title": "Rayman Legends Retold",
+      "imageUrl": "https://img.nvidiagrid.net/apps/9b228aee-ef6b-4b7d-8936-5a791b9ab262/ZZ/TV_BANNER_01_9359b9cb-df9d-44bd-99b7-74b5d0c6d5cd.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/4084710",
+      "addedDate": "2026-12-03",
+      "stores": [
+        "Ubisoft",
+        "Steam"
+      ]
+    },
+    {
+      "id": "dbd7d806-e688-4311-a730-4f44cc613164",
+      "title": "Rayman Origins Enhanced Edition",
+      "imageUrl": "https://img.nvidiagrid.net/apps/dbd7d806-e688-4311-a730-4f44cc613164/ZZ/TV_BANNER_01_b09dda84-85db-4f3f-9f89-34dd8cf67adb.jpg;f=webp;w=600",
+      "url": "https://store.steampowered.com/app/4084710",
+      "addedDate": "2026-12-03",
+      "stores": [
+        "Ubisoft",
+        "Steam"
+      ]
+    }
+  ],
   "notifiedHistory": {
     "steam_discount_431240": {
       "title": "Golf With Your Friends",
@@ -5708,13 +6264,6 @@
       "price": 699,
       "percent": 50,
       "timestamp": "2026-12-03T15:00:32.329Z",
-      "type": "discount"
-    },
-    "steam_discount_1355090": {
-      "title": "RAILGRADE",
-      "price": 60,
-      "percent": 90,
-      "timestamp": "2026-12-02T21:00:42.887Z",
       "type": "discount"
     },
     "steam_discount_312520": {
@@ -9951,6 +10500,517 @@
       "percent": 80,
       "timestamp": "2027-01-01T21:00:34.613Z",
       "type": "discount"
+    },
+    "sub_gp_9N77PDNB7CWZ": {
+      "title": "Starfield: Shattered Space",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9MWQ4NQ5WX37": {
+      "title": "Doki Doki Literature Club Plus!",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_BNCBCS5RJWH7": {
+      "title": "BioShock: Legacy Edition",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_BP8T903FZL2X": {
+      "title": "BioShock 2: Legacy Edition",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_BTC8BR7V276X": {
+      "title": "BioShock Infinite: Legacy Edition",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9NJ383M4K6ZL": {
+      "title": "Schedule I (Game Preview)",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9P3K1NZWSGFS": {
+      "title": "There are No Ghosts at the Grand (Game Preview)",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9MVJTC8JZ348": {
+      "title": "The Precinct",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9NH5JM5SM6Z9": {
+      "title": "Ґрінч 2: Рятуючи Різдво",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9NB9DVK9HXVF": {
+      "title": "A Game About Digging A Hole™ Together",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9NT0WK0QG9P2": {
+      "title": "Dumpster Gang",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9N40V65R2R3R": {
+      "title": "FreeStyle Football 2 - Standard Edition",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9NDF1F263RZ4": {
+      "title": "ARC Raiders",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9MWBFDRGH1SW": {
+      "title": "World of Tanks Blitz",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9NMBDPRKK1XF": {
+      "title": "Hela: of Mice & Magic",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9MSVGC96BBHP": {
+      "title": "Prey®: Mooncrash (Add-On)",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9N9LXX68LKWF": {
+      "title": "DOOM Eternal: The Ancient Gods - Part Two (PC)",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9NQT9MRSFSZ5": {
+      "title": "Wolfenstein II: The Freedom Chronicles Season Pass",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9NR13RF1V2WV": {
+      "title": "The Outlast Trials",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9PLHDCMXH1TL": {
+      "title": "DOOM Eternal: The Ancient Gods - Part One (PC)",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9NV8BWGH15GN": {
+      "title": "Sniper Ghost Warrior Contracts 2",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9N3P3TRJGWV0": {
+      "title": "Щенячий патруль™: Диносвіт",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9MTGCZ84M503": {
+      "title": "John Carpenter's Toxic Commando",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9P1S707BPW6W": {
+      "title": "Hope in the City",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9NWWL1CBWFCG": {
+      "title": "Thronefall",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9N5DDTDLTWCL": {
+      "title": "Football Manager 27 Console",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9WZDNCRFHV60": {
+      "title": "Microsoft Sudoku",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9MZZWGTF7V65": {
+      "title": "Warhammer Survivors",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9NRBW3FJSJWT": {
+      "title": "TANUKI: Pon's Summer",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9P743P6195Q5": {
+      "title": "Escape Academy 2: Back 2 School",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9N8RKWJT32L4": {
+      "title": "Firefighting Simulator: Ignite",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9N4NKMXDZCX6": {
+      "title": "Football Manager 27",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9MW4MFG0192L": {
+      "title": "PIT OF GOBLIN",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9N9K5QP9G3GL": {
+      "title": "VOID/BREAKER",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gp_9NNM7PKZN3JF": {
+      "title": "9 Kings",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gamepass"
+    },
+    "sub_gfn_2ca56c72-1cb1-4e4a-9ce6-dec481d81f7c": {
+      "title": "Farmer's Dynasty 2",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_11d5acae-15fe-474b-9696-d019bed3465a": {
+      "title": "Finals Week ✍🏻",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_2f657cdb-91a5-468c-9568-54cc76114f19": {
+      "title": "Here Comes the Horde",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_e2e5d4eb-6673-4b3b-858b-3f598b897d57": {
+      "title": "Rejected Draft",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_b33e8903-7a7b-4d0e-865d-6db56b49f1b9": {
+      "title": "Ultimate Hunting®",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_ea54e8f0-d3fd-412d-9734-a7d5e114be46": {
+      "title": "Find The Needle",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_7bf26471-822a-4172-aae2-e07a068dcfbf": {
+      "title": "Hood Warfare 2",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_3bfb40b6-e945-485e-8639-9deb4490a1cd": {
+      "title": "Reshine",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_30b544db-ddca-4b0c-8570-9c4a1445d09d": {
+      "title": "SHRED A BILLION",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_00e007e9-1251-4ba6-87a0-d92833dc10f4": {
+      "title": "Trash Goblin",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_774c8a48-41af-4a9c-b9e7-a65dbd76112a": {
+      "title": "Underkeep",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_7e170bcd-aafd-4661-9764-5abd49618e8e": {
+      "title": "Brick by Brick: Tidy Up the Small Town!",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_01ce71ca-51ef-4a3c-a985-226e97d73932": {
+      "title": "Can 'Em All",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_02b8388e-0f75-4e1b-8573-f24f2dd23a5b": {
+      "title": "CRACK",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_f4586651-8ad0-4005-841f-eb57568ab0ff": {
+      "title": "Punishing: Gray Raven",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_9775950e-1fbf-4d08-be5e-e9b77cef6216": {
+      "title": "ReStory: Chill Electronics Repairs",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_3df66380-0c69-4f58-9553-cb37944b4ebb": {
+      "title": "Stormforge",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_3228c41b-1beb-43f2-8093-ae3556ec5b30": {
+      "title": "BioShock® 2",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_7ab5ab22-d565-41d3-bc69-fcc88524cef1": {
+      "title": "Sandcastle",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_8cac61ee-2640-44b8-a063-28238048d9f5": {
+      "title": "BioShock™",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_332e810a-5363-488b-b380-4f5a121f06d6": {
+      "title": "CONTROL Resonant Demo",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_ca6b532e-ea3b-4632-8b91-5568ca9fa384": {
+      "title": "EXODUS Demo",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_22f80039-e57c-4cf1-b9d7-6c328289dd5b": {
+      "title": "BioShock™ Infinite: Legacy Edition",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_40dd37fd-6aca-4415-ba96-f083350a20e6": {
+      "title": "BioShock™: 2: Legacy Edition",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_6b4a9a66-58c9-4a56-8081-f86a4ef21a1e": {
+      "title": "BioShock™: Legacy Edition",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_fa5a8db6-fbf6-49dc-9886-6f837864054e": {
+      "title": "Dice Hoarder",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_237f2d4e-a785-487d-8015-bee505dd39b1": {
+      "title": "Dirt Town",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_e0a613db-c676-4012-a24b-902a48980e8c": {
+      "title": "No Asteroids",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_0992c6e7-ef29-4935-80e7-00d46aa0fd48": {
+      "title": "Noble Fates",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_2cbb2f71-2b15-4ee1-99cc-a8fd1b69d72a": {
+      "title": "Guns of Eschaton",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_cca5aaaa-71a6-43bb-a469-0cd73336c3af": {
+      "title": "AetherCycle",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_abc8b653-3e84-4ea2-a3f6-e520a510a788": {
+      "title": "Dumpster Gang",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_7170c878-cf7a-48d3-a5f9-87f2650da21f": {
+      "title": "Edge of Memories",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_8bfb36c3-260a-439e-88ed-6cdbbbac71c1": {
+      "title": "Thief: The Dark Project Remastered",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_494d9155-fe8b-4ec0-ae28-bdee8851c217": {
+      "title": "Blind Descent",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_7fe1ca38-97ac-4701-a5a8-d73fcce861d8": {
+      "title": "HUNGER",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_9b228aee-ef6b-4b7d-8936-5a791b9ab262": {
+      "title": "Rayman Legends Retold",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
+    },
+    "sub_gfn_dbd7d806-e688-4311-a730-4f44cc613164": {
+      "title": "Rayman Origins Enhanced Edition",
+      "price": 0,
+      "percent": 0,
+      "timestamp": "2027-01-01T21:37:27.826Z",
+      "type": "sub_gfn"
     }
   }
 }
