@@ -1,30 +1,30 @@
 {
-  "lastUpdated": "2027-01-01T16:00:29.484Z",
+  "lastUpdated": "2027-01-01T17:00:35.298Z",
   "sourceUpdates": {
-    "steam": "2027-01-01T16:00:29.484Z",
-    "playstation": "2027-01-01T16:00:29.484Z"
+    "steam": "2027-01-01T17:00:35.298Z",
+    "playstation": "2027-01-01T17:00:35.298Z"
   },
   "steam": [
     {
-      "id": "1091500",
-      "title": "Cyberpunk 2077",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/a757b56d2078be8b09a04e2ad531f1fefafaa129/capsule_616x353.jpg?t=1794474878",
-      "originalPrice": 1399,
-      "discountPrice": 419,
-      "discountPercent": 70,
+      "id": "1086940",
+      "title": "Baldur's Gate 3",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
+      "originalPrice": 899,
+      "discountPrice": 584,
+      "discountPercent": 35,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1091500",
+      "url": "https://store.steampowered.com/app/1086940",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
+      "popularRank": 1,
       "platforms": [
         "windows",
         "mac"
       ],
-      "popularRank": 1,
-      "reviewCount": 920463,
-      "reviewPercent": 87,
-      "reviewLabel": "дуже схвальні",
+      "reviewCount": 773737,
+      "reviewPercent": 96,
+      "reviewLabel": "виключно схвальні",
       "macSupport": "apple_silicon",
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
@@ -49,25 +49,25 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1086940",
-      "title": "Baldur's Gate 3",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
-      "originalPrice": 899,
-      "discountPrice": 584,
-      "discountPercent": 35,
+      "id": "1091500",
+      "title": "Cyberpunk 2077",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/a757b56d2078be8b09a04e2ad531f1fefafaa129/capsule_616x353.jpg?t=1794474878",
+      "originalPrice": 1399,
+      "discountPrice": 419,
+      "discountPercent": 70,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1086940",
+      "url": "https://store.steampowered.com/app/1091500",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 2,
       "platforms": [
         "windows",
         "mac"
       ],
-      "reviewCount": 773737,
-      "reviewPercent": 96,
-      "reviewLabel": "виключно схвальні",
+      "popularRank": 2,
+      "reviewCount": 920463,
+      "reviewPercent": 87,
+      "reviewLabel": "дуже схвальні",
       "macSupport": "apple_silicon",
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
@@ -140,30 +140,6 @@
       "reviewLabel": "змішані"
     },
     {
-      "id": "413150",
-      "title": "Stardew Valley",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/capsule_616x353.jpg?t=1786554168",
-      "originalPrice": 229,
-      "discountPrice": 137,
-      "discountPercent": 40,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/413150",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "platforms": [
-        "windows",
-        "mac",
-        "linux"
-      ],
-      "popularRank": 7,
-      "reviewCount": 915348,
-      "reviewPercent": 98,
-      "reviewLabel": "виключно схвальні",
-      "macSupport": "macos",
-      "macCheckedAt": "2026-12-29T22:33:14.273Z"
-    },
-    {
       "id": "1174180",
       "title": "Red Dead Redemption 2",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_616x353.jpg?t=1759502961",
@@ -182,6 +158,30 @@
       "reviewCount": 900496,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "413150",
+      "title": "Stardew Valley",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/capsule_616x353.jpg",
+      "originalPrice": 229,
+      "discountPrice": 137,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/413150",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 8,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "reviewCount": 915348,
+      "reviewPercent": 98,
+      "reviewLabel": "виключно схвальні",
+      "macSupport": "macos",
+      "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
       "id": "3240220",
@@ -224,49 +224,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1478500",
-      "title": "Big Walk",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/fdcb59d7679058d65e9d5200ef696ffa6070c9a2/capsule_616x353.jpg",
-      "originalPrice": 449,
-      "discountPrice": 336,
-      "discountPercent": 25,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1478500",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 10,
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "reviewCount": 59218,
-      "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні",
-      "macSupport": "apple_silicon",
-      "macCheckedAt": "2026-12-29T22:33:14.273Z"
-    },
-    {
-      "id": "3764200",
-      "title": "Resident Evil Requiem",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg",
-      "originalPrice": 1999,
-      "discountPrice": 1139,
-      "discountPercent": 43,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3764200",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 11,
-      "platforms": [
-        "windows"
-      ],
-      "reviewCount": 121760,
-      "reviewPercent": 96,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "5099290",
       "title": "Dub Night Live",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/66405cf0712996bd92439c2cd52ac817f45131c5/capsule_616x353.jpg",
@@ -278,7 +235,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 11,
+      "popularRank": 10,
       "platforms": [
         "windows",
         "mac"
@@ -286,6 +243,50 @@
       "reviewCount": 2001,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні",
+      "macSupport": "apple_silicon",
+      "macCheckedAt": "2026-12-29T22:33:14.273Z"
+    },
+    {
+      "id": "3764200",
+      "title": "Resident Evil Requiem",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1798076642",
+      "originalPrice": 1999,
+      "discountPrice": 1139,
+      "discountPercent": 43,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3764200",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "platforms": [
+        "windows"
+      ],
+      "popularRank": 11,
+      "reviewCount": 121760,
+      "reviewPercent": 96,
+      "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "108600",
+      "title": "Project Zomboid",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/capsule_616x353.jpg",
+      "originalPrice": 530,
+      "discountPrice": 355,
+      "discountPercent": 33,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/108600",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "popularRank": 11,
+      "reviewCount": 386152,
+      "reviewPercent": 94,
+      "reviewLabel": "дуже схвальні",
       "macSupport": "apple_silicon",
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
@@ -310,24 +311,23 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "108600",
-      "title": "Project Zomboid",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/capsule_616x353.jpg",
-      "originalPrice": 530,
-      "discountPrice": 355,
-      "discountPercent": 33,
+      "id": "1478500",
+      "title": "Big Walk",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/fdcb59d7679058d65e9d5200ef696ffa6070c9a2/capsule_616x353.jpg",
+      "originalPrice": 449,
+      "discountPrice": 336,
+      "discountPercent": 25,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/108600",
+      "url": "https://store.steampowered.com/app/1478500",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
+      "popularRank": 12,
       "platforms": [
         "windows",
-        "mac",
-        "linux"
+        "mac"
       ],
-      "popularRank": 12,
-      "reviewCount": 386123,
+      "reviewCount": 59218,
       "reviewPercent": 94,
       "reviewLabel": "дуже схвальні",
       "macSupport": "apple_silicon",
@@ -358,26 +358,6 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
-      "id": "1771300",
-      "title": "Kingdom Come: Deliverance II",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/687baec8d5e9c61be1e1cbd410b362bdfbf7666d/capsule_616x353.jpg",
-      "originalPrice": 1599,
-      "discountPrice": 479,
-      "discountPercent": 70,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1771300",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 13,
-      "platforms": [
-        "windows"
-      ],
-      "reviewCount": 152448,
-      "reviewPercent": 93,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "1142710",
       "title": "Total War: WARHAMMER III",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/6e5231e780fd5c7db68a983e15c6846f44ca50ac/capsule_616x353.jpg",
@@ -402,6 +382,26 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
+      "id": "1771300",
+      "title": "Kingdom Come: Deliverance II",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/687baec8d5e9c61be1e1cbd410b362bdfbf7666d/capsule_616x353.jpg",
+      "originalPrice": 1599,
+      "discountPrice": 479,
+      "discountPercent": 70,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1771300",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 14,
+      "platforms": [
+        "windows"
+      ],
+      "reviewCount": 152448,
+      "reviewPercent": 93,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "1144200",
       "title": "Ready or Not",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2f02a7f8e5458c9ac5f93f489a54dae3050742f9/capsule_616x353.jpg",
@@ -413,7 +413,7 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 14,
+      "popularRank": 15,
       "platforms": [
         "windows"
       ],
@@ -465,26 +465,6 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "1426210",
-      "title": "It Takes Two",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_616x353.jpg?t=1796999535",
-      "originalPrice": 999,
-      "discountPrice": 199,
-      "discountPercent": 80,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1426210",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "platforms": [
-        "windows"
-      ],
-      "popularRank": 17,
-      "reviewCount": 225259,
-      "reviewPercent": 95,
-      "reviewLabel": "виключно схвальні"
-    },
-    {
       "id": "1030300",
       "title": "Hollow Knight: Silksong",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/0af0738a69eb4d07967944805033efc5b38f8595/capsule_616x353.jpg",
@@ -533,6 +513,26 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
+      "id": "1426210",
+      "title": "It Takes Two",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_616x353.jpg?t=1796999535",
+      "originalPrice": 999,
+      "discountPrice": 199,
+      "discountPercent": 80,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1426210",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "platforms": [
+        "windows"
+      ],
+      "popularRank": 19,
+      "reviewCount": 225259,
+      "reviewPercent": 95,
+      "reviewLabel": "виключно схвальні"
+    },
+    {
       "id": "728880",
       "title": "Overcooked! 2",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/d589548e5ab1c6fdbe74875dc558d14488399bd3/capsule_616x353.jpg",
@@ -549,7 +549,7 @@
         "mac",
         "linux"
       ],
-      "popularRank": 19,
+      "popularRank": 20,
       "reviewCount": 63507,
       "reviewPercent": 90,
       "reviewLabel": "дуже схвальні",
@@ -577,29 +577,6 @@
       "reviewLabel": "переважно схвальні"
     },
     {
-      "id": "1145350",
-      "title": "Hades II",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/65e1c51cf2950d70209d63e288d1c5ba3f86044b/capsule_616x353.jpg",
-      "originalPrice": 460,
-      "discountPrice": 276,
-      "discountPercent": 40,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1145350",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "popularRank": 21,
-      "reviewCount": 117941,
-      "reviewPercent": 95,
-      "reviewLabel": "виключно схвальні",
-      "macSupport": "apple_silicon",
-      "macCheckedAt": "2026-12-29T22:33:14.273Z"
-    },
-    {
       "id": "270880",
       "title": "American Truck Simulator",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/dbdd34f3a2fe8479c1b2758f6786cf861c3438cc/capsule_616x353.jpg",
@@ -616,7 +593,7 @@
         "mac",
         "linux"
       ],
-      "popularRank": 22,
+      "popularRank": 21,
       "reviewCount": 169819,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні",
@@ -624,24 +601,47 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
-      "id": "2001120",
-      "title": "Split Fiction",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5a3209f496e911ff2fa6dccd58c682c89632d09b/capsule_616x353.jpg",
-      "originalPrice": 1299,
-      "discountPrice": 779,
+      "id": "1145350",
+      "title": "Hades II",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/65e1c51cf2950d70209d63e288d1c5ba3f86044b/capsule_616x353.jpg",
+      "originalPrice": 460,
+      "discountPrice": 276,
       "discountPercent": 40,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2001120",
+      "url": "https://store.steampowered.com/app/1145350",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
       "popularRank": 22,
+      "reviewCount": 117941,
+      "reviewPercent": 95,
+      "reviewLabel": "виключно схвальні",
+      "macSupport": "apple_silicon",
+      "macCheckedAt": "2026-12-29T22:33:14.273Z"
+    },
+    {
+      "id": "1149460",
+      "title": "ICARUS",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/948f601041a519520c966ba0d5d43a6559ef1a59/capsule_616x353.jpg",
+      "originalPrice": 755,
+      "discountPrice": 75,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1149460",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 23,
       "platforms": [
         "windows"
       ],
-      "reviewCount": 80628,
-      "reviewPercent": 97,
-      "reviewLabel": "виключно схвальні"
+      "reviewCount": 59013,
+      "reviewPercent": 75,
+      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "1158310",
@@ -668,6 +668,49 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
+      "id": "306130",
+      "title": "The Elder Scrolls® Online",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306130/4ae01020cb5053ee868a98537a60b138811f1b55/capsule_616x353.jpg",
+      "originalPrice": 599,
+      "discountPrice": 149,
+      "discountPercent": 75,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/306130",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "popularRank": 24,
+      "reviewCount": 135075,
+      "reviewPercent": 82,
+      "reviewLabel": "дуже схвальні",
+      "macSupport": "macos",
+      "macCheckedAt": "2026-12-29T22:33:14.273Z"
+    },
+    {
+      "id": "2001120",
+      "title": "Split Fiction",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5a3209f496e911ff2fa6dccd58c682c89632d09b/capsule_616x353.jpg",
+      "originalPrice": 1299,
+      "discountPrice": 779,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2001120",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 24,
+      "platforms": [
+        "windows"
+      ],
+      "reviewCount": 80628,
+      "reviewPercent": 97,
+      "reviewLabel": "виключно схвальні"
+    },
+    {
       "id": "105600",
       "title": "Terraria",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/capsule_616x353.jpg",
@@ -684,7 +727,7 @@
         "mac",
         "linux"
       ],
-      "popularRank": 24,
+      "popularRank": 25,
       "reviewCount": 1258051,
       "reviewPercent": 97,
       "reviewLabel": "виключно схвальні",
@@ -703,55 +746,12 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 24,
+      "popularRank": 25,
       "platforms": [
         "windows"
       ],
       "reviewCount": 28116,
       "reviewPercent": 88,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "306130",
-      "title": "The Elder Scrolls® Online",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306130/4ae01020cb5053ee868a98537a60b138811f1b55/capsule_616x353.jpg",
-      "originalPrice": 599,
-      "discountPrice": 149,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/306130",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "popularRank": 25,
-      "reviewCount": 135075,
-      "reviewPercent": 82,
-      "reviewLabel": "дуже схвальні",
-      "macSupport": "macos",
-      "macCheckedAt": "2026-12-29T22:33:14.273Z"
-    },
-    {
-      "id": "3768760",
-      "title": "007 First Light",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/93f5c0de8db2d42413f8c1eb4bdb1ccb80f7de65/capsule_616x353.jpg",
-      "originalPrice": 1599,
-      "discountPrice": 799,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3768760",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 25,
-      "platforms": [
-        "windows"
-      ],
-      "reviewCount": 44276,
-      "reviewPercent": 90,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -778,14 +778,14 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
-      "id": "1172710",
-      "title": "Dune: Awakening",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/20f5ad34f083d88f13d29b9a99b521c24206ea24/capsule_616x353.jpg",
-      "originalPrice": 1149,
-      "discountPrice": 574,
+      "id": "3768760",
+      "title": "007 First Light",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/93f5c0de8db2d42413f8c1eb4bdb1ccb80f7de65/capsule_616x353.jpg",
+      "originalPrice": 1599,
+      "discountPrice": 799,
       "discountPercent": 50,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1172710",
+      "url": "https://store.steampowered.com/app/3768760",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
@@ -793,29 +793,9 @@
       "platforms": [
         "windows"
       ],
-      "reviewCount": 70862,
-      "reviewPercent": 73,
-      "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "1149460",
-      "title": "ICARUS",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/948f601041a519520c966ba0d5d43a6559ef1a59/capsule_616x353.jpg",
-      "originalPrice": 755,
-      "discountPrice": 75,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1149460",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 27,
-      "platforms": [
-        "windows"
-      ],
-      "reviewCount": 59013,
-      "reviewPercent": 75,
-      "reviewLabel": "переважно схвальні"
+      "reviewCount": 44276,
+      "reviewPercent": 90,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "367520",
@@ -842,6 +822,26 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
+      "id": "1172710",
+      "title": "Dune: Awakening",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/20f5ad34f083d88f13d29b9a99b521c24206ea24/capsule_616x353.jpg",
+      "originalPrice": 1149,
+      "discountPrice": 574,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1172710",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 27,
+      "platforms": [
+        "windows"
+      ],
+      "reviewCount": 70862,
+      "reviewPercent": 73,
+      "reviewLabel": "переважно схвальні"
+    },
+    {
       "id": "1659040",
       "title": "HITMAN World of Assassination",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/capsule_616x353.jpg",
@@ -865,14 +865,14 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
-      "id": "2183900",
-      "title": "Warhammer 40,000: Space Marine 2",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/db611b4424c2b7799c943c0424ca82227300fd69/capsule_616x353.jpg",
-      "originalPrice": 1559,
-      "discountPrice": 374,
-      "discountPercent": 76,
+      "id": "990080",
+      "title": "Hogwarts Legacy",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/3f795a6fba1a710110ad16aa80583ecdf42812f4/capsule_616x353.jpg",
+      "originalPrice": 1599,
+      "discountPrice": 159,
+      "discountPercent": 90,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2183900",
+      "url": "https://store.steampowered.com/app/990080",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
@@ -880,8 +880,8 @@
       "platforms": [
         "windows"
       ],
-      "reviewCount": 180351,
-      "reviewPercent": 84,
+      "reviewCount": 282266,
+      "reviewPercent": 89,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -908,6 +908,26 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
+      "id": "2183900",
+      "title": "Warhammer 40,000: Space Marine 2",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/db611b4424c2b7799c943c0424ca82227300fd69/capsule_616x353.jpg",
+      "originalPrice": 1559,
+      "discountPrice": 374,
+      "discountPercent": 76,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2183900",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 30,
+      "platforms": [
+        "windows"
+      ],
+      "reviewCount": 180351,
+      "reviewPercent": 84,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "250900",
       "title": "The Binding of Isaac: Rebirth",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/capsule_616x353.jpg",
@@ -932,23 +952,46 @@
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
-      "id": "990080",
-      "title": "Hogwarts Legacy",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/3f795a6fba1a710110ad16aa80583ecdf42812f4/capsule_616x353.jpg",
-      "originalPrice": 1599,
-      "discountPrice": 159,
-      "discountPercent": 90,
+      "id": "311210",
+      "title": "Call of Duty®: Black Ops III",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311210/capsule_616x353.jpg",
+      "originalPrice": 2552,
+      "discountPrice": 638,
+      "discountPercent": 75,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/990080",
+      "url": "https://store.steampowered.com/app/311210",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 31,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "popularRank": 32,
+      "reviewCount": 160154,
+      "reviewPercent": 88,
+      "reviewLabel": "дуже схвальні",
+      "macSupport": "macos",
+      "macCheckedAt": "2026-12-29T22:33:14.273Z"
+    },
+    {
+      "id": "1903340",
+      "title": "Clair Obscur: Expedition 33",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/eccd7fa054e32bed3213fb92f6089bebd9978215/capsule_616x353.jpg",
+      "originalPrice": 1499,
+      "discountPrice": 1049,
+      "discountPercent": 30,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1903340",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 32,
       "platforms": [
         "windows"
       ],
-      "reviewCount": 282266,
-      "reviewPercent": 89,
+      "reviewCount": 187117,
+      "reviewPercent": 94,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -967,34 +1010,11 @@
         "windows",
         "mac"
       ],
-      "popularRank": 31,
+      "popularRank": 34,
       "reviewCount": 147304,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні",
       "macSupport": "apple_silicon",
-      "macCheckedAt": "2026-12-29T22:33:14.273Z"
-    },
-    {
-      "id": "311210",
-      "title": "Call of Duty®: Black Ops III",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311210/capsule_616x353.jpg",
-      "originalPrice": 2552,
-      "discountPrice": 638,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/311210",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "popularRank": 33,
-      "reviewCount": 160154,
-      "reviewPercent": 88,
-      "reviewLabel": "дуже схвальні",
-      "macSupport": "macos",
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
@@ -1009,33 +1029,13 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 33,
+      "popularRank": 34,
       "platforms": [
         "windows"
       ],
       "reviewCount": 886622,
       "reviewPercent": 96,
       "reviewLabel": "виключно схвальні"
-    },
-    {
-      "id": "1903340",
-      "title": "Clair Obscur: Expedition 33",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/eccd7fa054e32bed3213fb92f6089bebd9978215/capsule_616x353.jpg",
-      "originalPrice": 1499,
-      "discountPrice": 1049,
-      "discountPercent": 30,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1903340",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 34,
-      "platforms": [
-        "windows"
-      ],
-      "reviewCount": 187117,
-      "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1326470",
@@ -1058,6 +1058,29 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "1627720",
+      "title": "Lies of P",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/capsule_616x353.jpg",
+      "originalPrice": 1625,
+      "discountPrice": 812,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1627720",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "popularRank": 35,
+      "reviewCount": 60408,
+      "reviewPercent": 91,
+      "reviewLabel": "дуже схвальні",
+      "macSupport": "apple_silicon",
+      "macCheckedAt": "2026-12-29T22:33:14.273Z"
+    },
+    {
       "id": "2185060",
       "title": "Two Point Museum",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185060/c4a0ecc4916b1a9a4f70e46535d35fa43833f206/capsule_616x353.jpg",
@@ -1074,35 +1097,12 @@
         "mac",
         "linux"
       ],
-      "popularRank": 35,
+      "popularRank": 36,
       "reviewCount": 10455,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні",
       "macSupport": "macos",
       "macCheckedAt": "2026-12-29T22:35:08.680Z"
-    },
-    {
-      "id": "1627720",
-      "title": "Lies of P",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/capsule_616x353.jpg",
-      "originalPrice": 1625,
-      "discountPrice": 812,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1627720",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "popularRank": 36,
-      "reviewCount": 60408,
-      "reviewPercent": 91,
-      "reviewLabel": "дуже схвальні",
-      "macSupport": "apple_silicon",
-      "macCheckedAt": "2026-12-29T22:33:14.273Z"
     },
     {
       "id": "251570",
@@ -1129,49 +1129,6 @@
       "macCheckedAt": "2026-12-29T22:35:08.680Z"
     },
     {
-      "id": "648800",
-      "title": "Raft",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/capsule_616x353.jpg",
-      "originalPrice": 430,
-      "discountPrice": 288,
-      "discountPercent": 33,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/648800",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 38,
-      "platforms": [
-        "windows"
-      ],
-      "reviewCount": 326559,
-      "reviewPercent": 93,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "4656000",
-      "title": "BOMBANANA!",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/5c8c9fb42a56e6fd25f2877053158fd207ffb028/capsule_616x353.jpg",
-      "originalPrice": 195,
-      "discountPrice": 117,
-      "discountPercent": 40,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/4656000",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "popularRank": 38,
-      "reviewCount": 10234,
-      "reviewPercent": 97,
-      "reviewLabel": "виключно схвальні",
-      "macSupport": "apple_silicon",
-      "macCheckedAt": "2026-12-29T23:00:41.800Z"
-    },
-    {
       "id": "433340",
       "title": "Slime Rancher",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/capsule_616x353.jpg",
@@ -1188,7 +1145,7 @@
         "mac",
         "linux"
       ],
-      "popularRank": 39,
+      "popularRank": 38,
       "reviewCount": 141720,
       "reviewPercent": 98,
       "reviewLabel": "виключно схвальні",
@@ -1211,7 +1168,7 @@
         "windows",
         "mac"
       ],
-      "popularRank": 40,
+      "popularRank": 39,
       "reviewCount": 325054,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні",
@@ -1230,13 +1187,37 @@
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
-      "popularRank": 40,
+      "popularRank": 39,
       "platforms": [
         "windows"
       ],
       "reviewCount": 36590,
       "reviewPercent": 84,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "289070",
+      "title": "Sid Meier’s Civilization® VI",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/e3dbc9f9cd39e532508508daa069b8ef05b340f7/capsule_616x353.jpg",
+      "originalPrice": 525,
+      "discountPrice": 52,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/289070",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "popularRank": 40,
+      "reviewCount": 278665,
+      "reviewPercent": 86,
+      "reviewLabel": "дуже схвальні",
+      "macSupport": "macos",
+      "macCheckedAt": "2026-12-29T22:35:08.680Z"
     },
     {
       "id": "239140",
@@ -1318,29 +1299,6 @@
       ],
       "reviewCount": 130689,
       "reviewPercent": 94,
-      "reviewLabel": "дуже схвальні",
-      "macSupport": "macos",
-      "macCheckedAt": "2026-12-29T22:35:08.680Z"
-    },
-    {
-      "id": "289070",
-      "title": "Sid Meier’s Civilization® VI",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/e3dbc9f9cd39e532508508daa069b8ef05b340f7/capsule_616x353.jpg",
-      "originalPrice": 525,
-      "discountPrice": 52,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/289070",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "platforms": [
-        "windows",
-        "mac",
-        "linux"
-      ],
-      "reviewCount": 278665,
-      "reviewPercent": 86,
       "reviewLabel": "дуже схвальні",
       "macSupport": "macos",
       "macCheckedAt": "2026-12-29T22:35:08.680Z"
@@ -1620,25 +1578,6 @@
       "macCheckedAt": "2026-12-29T22:35:08.680Z"
     },
     {
-      "id": "612880",
-      "title": "Wolfenstein II: The New Colossus",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/capsule_616x353.jpg",
-      "originalPrice": 1632,
-      "discountPrice": 130,
-      "discountPercent": 92,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/612880",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "platforms": [
-        "windows"
-      ],
-      "reviewCount": 35957,
-      "reviewPercent": 81,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
       "id": "489830",
       "title": "The Elder Scrolls V: Skyrim Special Edition",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489830/capsule_616x353.jpg",
@@ -1858,29 +1797,6 @@
       "reviewCount": 242166,
       "reviewPercent": 92,
       "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "1092790",
-      "title": "Inscryption",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/capsule_616x353.jpg",
-      "originalPrice": 349,
-      "discountPrice": 87,
-      "discountPercent": 75,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/1092790",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "platforms": [
-        "windows",
-        "mac",
-        "linux"
-      ],
-      "reviewCount": 137439,
-      "reviewPercent": 96,
-      "reviewLabel": "виключно схвальні",
-      "macSupport": "macos",
-      "macCheckedAt": "2027-01-01T06:00:33.832Z"
     },
     {
       "id": "1172620",
@@ -3102,6 +3018,29 @@
       "macCheckedAt": "2026-12-29T23:00:41.800Z"
     },
     {
+      "id": "1435790",
+      "title": "Escape Simulator",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1435790/fbeffe8a2f065bbeee38181a7d3f75be91355c2b/capsule_616x353.jpg",
+      "originalPrice": 399,
+      "discountPrice": 199,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/1435790",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "reviewCount": 16750,
+      "reviewPercent": 93,
+      "reviewLabel": "дуже схвальні",
+      "macSupport": "apple_silicon",
+      "macCheckedAt": "2027-01-01T17:00:36.722Z"
+    },
+    {
       "id": "2988580",
       "title": "Yakuza 0 Director's Cut",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988580/cd4801db60e667d95798120cc4e6e513695beeef/capsule_616x353.jpg",
@@ -3367,29 +3306,6 @@
       "macCheckedAt": "2027-01-01T12:00:31.512Z"
     },
     {
-      "id": "673750",
-      "title": "Super Bunny Man",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673750/d4ffbab2aadfdb40a8260960a6f53b122bf5a36d/capsule_616x353.jpg",
-      "originalPrice": 320,
-      "discountPrice": 160,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/673750",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "platforms": [
-        "windows",
-        "mac",
-        "linux"
-      ],
-      "reviewCount": 10394,
-      "reviewPercent": 85,
-      "reviewLabel": "дуже схвальні",
-      "macSupport": "macos",
-      "macCheckedAt": "2027-01-01T13:00:32.895Z"
-    },
-    {
       "id": "4001890",
       "title": "How to Fish",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/c5ccd85d2910a21019adb2581011ac186741d030/capsule_616x353.jpg",
@@ -3407,6 +3323,28 @@
       "reviewCount": 102981,
       "reviewPercent": 95,
       "reviewLabel": "виключно схвальні"
+    },
+    {
+      "id": "2670630",
+      "title": "Supermarket Simulator",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2670630/88bc3b48af8c5136e59e7d63cfbc37d14fad64f7/capsule_616x353.jpg",
+      "originalPrice": 429,
+      "discountPrice": 257,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2670630",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "reviewCount": 80591,
+      "reviewPercent": 92,
+      "reviewLabel": "дуже схвальні",
+      "macSupport": "apple_silicon",
+      "macCheckedAt": "2027-01-01T17:00:36.722Z"
     },
     {
       "id": "4704690",
@@ -3463,6 +3401,25 @@
       ],
       "reviewCount": 19821,
       "reviewPercent": 92,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "648800",
+      "title": "Raft",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/capsule_616x353.jpg",
+      "originalPrice": 430,
+      "discountPrice": 288,
+      "discountPercent": 33,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/648800",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "platforms": [
+        "windows"
+      ],
+      "reviewCount": 326559,
+      "reviewPercent": 93,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -3663,6 +3620,28 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "4656000",
+      "title": "BOMBANANA!",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/5c8c9fb42a56e6fd25f2877053158fd207ffb028/capsule_616x353.jpg",
+      "originalPrice": 195,
+      "discountPrice": 117,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/4656000",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "reviewCount": 10234,
+      "reviewPercent": 97,
+      "reviewLabel": "виключно схвальні",
+      "macSupport": "apple_silicon",
+      "macCheckedAt": "2026-12-29T23:00:41.800Z"
+    },
+    {
       "id": "268910",
       "title": "Cuphead",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/capsule_616x353.jpg",
@@ -3745,6 +3724,25 @@
       "reviewCount": 28037,
       "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
+    },
+    {
+      "id": "2399420",
+      "title": "Le Mans Ultimate",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399420/eefeee37cce081143c54630d2b29879499eba20e/capsule_616x353.jpg",
+      "originalPrice": 1450,
+      "discountPrice": 797,
+      "discountPercent": 45,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2399420",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "platforms": [
+        "windows"
+      ],
+      "reviewCount": 16596,
+      "reviewPercent": 79,
+      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "2215200",
@@ -3890,6 +3888,25 @@
       "reviewCount": 1916,
       "reviewPercent": 78,
       "reviewLabel": "переважно схвальні"
+    },
+    {
+      "id": "2552430",
+      "title": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552430/capsule_616x353.jpg",
+      "originalPrice": 1199,
+      "discountPrice": 719,
+      "discountPercent": 40,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2552430",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "platforms": [
+        "windows"
+      ],
+      "reviewCount": 11733,
+      "reviewPercent": 86,
+      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "1943950",
@@ -4392,30 +4409,6 @@
       "reviewCount": 1440,
       "reviewPercent": 70,
       "reviewLabel": "переважно схвальні"
-    },
-    {
-      "id": "2593750",
-      "title": "Muse Dash - Muse Plus",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593750/capsule_616x353.jpg",
-      "originalPrice": 771,
-      "discountPrice": 578,
-      "discountPercent": 25,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2593750",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "isDlc": true,
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "parentAppId": "774171",
-      "reviewCount": 781,
-      "reviewPercent": 75,
-      "reviewLabel": "переважно схвальні",
-      "macSupport": "macos",
-      "macCheckedAt": "2027-01-01T13:00:32.895Z"
     }
   ],
   "playstation": [
@@ -5602,13 +5595,6 @@
       "price": 549,
       "percent": 50,
       "timestamp": "2026-12-29T09:00:32.001Z",
-      "type": "discount"
-    },
-    "steam_discount_1385380": {
-      "title": "Across the Obelisk",
-      "price": 171,
-      "percent": 65,
-      "timestamp": "2026-12-02T16:00:44.438Z",
       "type": "discount"
     },
     "steam_discount_739630": {
