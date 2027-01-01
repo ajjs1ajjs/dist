@@ -816,6 +816,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2027-01-01T20:00:37.794Z"
+    },
+    {
+      "id": "19fc6b08c2d9e4b990d8da7e",
+      "createdAt": "2027-01-01T21:00:34.613Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Star Wars Outlaws</b>\n🏷️ Знижка: <b>-80%</b>\n💰 Ціна: <s>1 519 грн</s> ➡️ <b>303 грн</b>\n👍 Відгуки: <b>71%</b> (14K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842040/5275d8f2b9395660b8c14d407651090f0e014587/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/2842040"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_2842040",
+          "entry": {
+            "title": "Star Wars Outlaws",
+            "price": 303,
+            "percent": 80,
+            "timestamp": "2027-01-01T21:00:34.613Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
