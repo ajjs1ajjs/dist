@@ -708,8 +708,9 @@
           }
         }
       ],
-      "status": "pending",
-      "attempts": 0
+      "status": "sending",
+      "attempts": 1,
+      "claimedAt": "2027-01-01T15:38:59.954Z"
     }
   ],
   "notificationSettings": {
