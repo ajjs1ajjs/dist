@@ -7,6 +7,8 @@
  *   - steam_dlc (bool)
  *   - ps5_extra (bool)
  *   - ps5_deals (bool)
+ *   - gamepass (bool)
+ *   - geforcenow (bool)
  *
  * Endpoints:
  *   - POST /webhook                — Telegram bot updates (verified by WEBHOOK_SECRET + ADMIN_IDS)
@@ -25,8 +27,13 @@ const DEFAULT_SETTINGS = {
   steamDlc: true,
   ps5Extra: true,
   ps5Deals: true,
+  gamepass: true,
+  geforcenow: true,
   updatedAt: '',
 };
+
+const SUBSCRIPTIONS_OFF = { gamepass: false, geforcenow: false };
+const EVERYTHING = { steam: true, steamOs: 'all', steamDlc: true, ps5Extra: true, ps5Deals: true, gamepass: true, geforcenow: true };
 
 const VALID_STEAM_OS = new Set(['all', 'windows', 'mac']);
 const OS_CYCLE = ['all', 'windows', 'mac'];
@@ -90,6 +97,8 @@ function normalizeRow(row) {
     steamDlc: Boolean(row.steam_dlc),
     ps5Extra: Boolean(row.ps5_extra),
     ps5Deals: Boolean(row.ps5_deals),
+    gamepass: Boolean(row.gamepass),
+    geforcenow: Boolean(row.geforcenow),
     updatedAt: typeof row.updated_at === 'string' ? row.updated_at : '',
   };
 }
@@ -109,6 +118,14 @@ async function ensureSettingsTable(db) {
       )`,
     )
     .run();
+  // Columns added after the table first went live. SQLite has no ADD COLUMN IF NOT EXISTS.
+  for (const column of ['gamepass', 'geforcenow']) {
+    try {
+      await db.prepare(`ALTER TABLE notification_settings ADD COLUMN ${column} INTEGER NOT NULL DEFAULT 1`).run();
+    } catch (err) {
+      if (!/duplicate column/i.test(String(err?.message))) throw err;
+    }
+  }
   schemaReady = true;
 }
 
@@ -116,7 +133,7 @@ async function getSettings(db) {
   await ensureSettingsTable(db);
   const row = await db
     .prepare(
-      'SELECT steam, steam_os, steam_dlc, ps5_extra, ps5_deals, updated_at FROM notification_settings WHERE id = 1',
+      'SELECT steam, steam_os, steam_dlc, ps5_extra, ps5_deals, gamepass, geforcenow, updated_at FROM notification_settings WHERE id = 1',
     )
     .first();
   if (row) return normalizeRow(row);
@@ -140,18 +157,22 @@ async function saveSettings(db, next) {
     steamDlc: Boolean(next.steamDlc),
     ps5Extra: Boolean(next.ps5Extra),
     ps5Deals: Boolean(next.ps5Deals),
+    gamepass: Boolean(next.gamepass),
+    geforcenow: Boolean(next.geforcenow),
     updatedAt: now,
   };
   await db
     .prepare(
-      `INSERT INTO notification_settings (id, steam, steam_os, steam_dlc, ps5_extra, ps5_deals, updated_at)
-       VALUES (1, ?, ?, ?, ?, ?, ?)
+      `INSERT INTO notification_settings (id, steam, steam_os, steam_dlc, ps5_extra, ps5_deals, gamepass, geforcenow, updated_at)
+       VALUES (1, ?, ?, ?, ?, ?, ?, ?, ?)
        ON CONFLICT(id) DO UPDATE SET
          steam = excluded.steam,
          steam_os = excluded.steam_os,
          steam_dlc = excluded.steam_dlc,
          ps5_extra = excluded.ps5_extra,
          ps5_deals = excluded.ps5_deals,
+         gamepass = excluded.gamepass,
+         geforcenow = excluded.geforcenow,
          updated_at = excluded.updated_at`,
     )
     .bind(
@@ -160,6 +181,8 @@ async function saveSettings(db, next) {
       normalized.steamDlc ? 1 : 0,
       normalized.ps5Extra ? 1 : 0,
       normalized.ps5Deals ? 1 : 0,
+      normalized.gamepass ? 1 : 0,
+      normalized.geforcenow ? 1 : 0,
       normalized.updatedAt,
     )
     .run();
@@ -179,6 +202,8 @@ function formatSettingsText(settings) {
     `🧩 <b>Steam DLC:</b> ${flagIcon(settings.steamDlc)} ${settings.steamDlc ? 'Увімкнено' : 'Вимкнено'}`,
     `⭐ <b>PS5 · PS Plus Extra:</b> ${flagIcon(settings.ps5Extra)} ${settings.ps5Extra ? 'Увімкнено' : 'Вимкнено'}`,
     `🎮 <b>PS5 · Знижки:</b> ${flagIcon(settings.ps5Deals)} ${settings.ps5Deals ? 'Увімкнено' : 'Вимкнено'}`,
+    `🟢 <b>Новинки PC Game Pass:</b> ${flagIcon(settings.gamepass)} ${settings.gamepass ? 'Увімкнено' : 'Вимкнено'}`,
+    `☁️ <b>Новинки GeForce NOW:</b> ${flagIcon(settings.geforcenow)} ${settings.geforcenow ? 'Увімкнено' : 'Вимкнено'}`,
     '',
     '<i>Зміни зберігаються одразу і діють на наступному запуску збирача. Сайт завжди показує всі пропозиції.</i>',
   ];
@@ -205,6 +230,10 @@ function buildKeyboard(settings, publicBaseUrl) {
         { text: `${flagIcon(settings.ps5Deals)} PS5 знижки`, callback_data: 'toggle:ps5_deals' },
       ],
       [
+        { text: `${flagIcon(settings.gamepass)} Game Pass`, callback_data: 'toggle:gamepass' },
+        { text: `${flagIcon(settings.geforcenow)} GeForce NOW`, callback_data: 'toggle:geforcenow' },
+      ],
+      [
         { text: '🖥 Тільки Steam', callback_data: 'preset:steam_only' },
         { text: '🎮 Тільки PS5', callback_data: 'preset:ps5_only' },
         { text: '✅ Усе', callback_data: 'preset:all' },
@@ -226,17 +255,21 @@ function applyAction(current, action) {
       return { ...current, ps5Extra: !current.ps5Extra };
     case 'toggle:ps5_deals':
       return { ...current, ps5Deals: !current.ps5Deals };
+    case 'toggle:gamepass':
+      return { ...current, gamepass: !current.gamepass };
+    case 'toggle:geforcenow':
+      return { ...current, geforcenow: !current.geforcenow };
     case 'cycle:steam_os': {
       const idx = OS_CYCLE.indexOf(current.steamOs);
       const nextOs = OS_CYCLE[(idx + 1) % OS_CYCLE.length];
       return { ...current, steamOs: nextOs };
     }
     case 'preset:steam_only':
-      return { ...current, steam: true, ps5Extra: false, ps5Deals: false };
+      return { ...current, steam: true, ps5Extra: false, ps5Deals: false, ...SUBSCRIPTIONS_OFF };
     case 'preset:ps5_only':
-      return { ...current, steam: false, ps5Extra: true, ps5Deals: true };
+      return { ...current, steam: false, ps5Extra: true, ps5Deals: true, ...SUBSCRIPTIONS_OFF };
     case 'preset:all':
-      return { ...current, steam: true, steamOs: 'all', steamDlc: true, ps5Extra: true, ps5Deals: true };
+      return { ...current, ...EVERYTHING };
     default:
       return null;
   }
@@ -252,12 +285,12 @@ function parseTextCommand(rawText) {
   if (['/start', '/menu', '/filter', '/filters', '/status', '/settings', '/help'].includes(cmd)) {
     return { kind: 'show' };
   }
-  if (cmd === '/all') return { kind: 'update', apply: (s) => ({ ...s, steam: true, steamOs: 'all', steamDlc: true, ps5Extra: true, ps5Deals: true }) };
+  if (cmd === '/all') return { kind: 'update', apply: (s) => ({ ...s, ...EVERYTHING }) };
   if (cmd === '/only') {
-    if (arg === 'steam' || arg === 'pc') return { kind: 'update', apply: (s) => ({ ...s, steam: true, steamOs: 'all', ps5Extra: false, ps5Deals: false }) };
-    if (arg === 'windows' || arg === 'win') return { kind: 'update', apply: (s) => ({ ...s, steam: true, steamOs: 'windows', ps5Extra: false, ps5Deals: false }) };
-    if (arg === 'mac' || arg === 'macos') return { kind: 'update', apply: (s) => ({ ...s, steam: true, steamOs: 'mac', ps5Extra: false, ps5Deals: false }) };
-    if (arg === 'ps5' || arg === 'ps') return { kind: 'update', apply: (s) => ({ ...s, steam: false, ps5Extra: true, ps5Deals: true }) };
+    if (arg === 'steam' || arg === 'pc') return { kind: 'update', apply: (s) => ({ ...s, steam: true, steamOs: 'all', ps5Extra: false, ps5Deals: false, ...SUBSCRIPTIONS_OFF }) };
+    if (arg === 'windows' || arg === 'win') return { kind: 'update', apply: (s) => ({ ...s, steam: true, steamOs: 'windows', ps5Extra: false, ps5Deals: false, ...SUBSCRIPTIONS_OFF }) };
+    if (arg === 'mac' || arg === 'macos') return { kind: 'update', apply: (s) => ({ ...s, steam: true, steamOs: 'mac', ps5Extra: false, ps5Deals: false, ...SUBSCRIPTIONS_OFF }) };
+    if (arg === 'ps5' || arg === 'ps') return { kind: 'update', apply: (s) => ({ ...s, steam: false, ps5Extra: true, ps5Deals: true, ...SUBSCRIPTIONS_OFF }) };
     return { kind: 'show' };
   }
   const onOff = arg === 'on' || arg === '1' || arg === 'true' ? true : arg === 'off' || arg === '0' || arg === 'false' ? false : null;
@@ -266,6 +299,8 @@ function parseTextCommand(rawText) {
   if ((cmd === '/ps5' || cmd === '/ps') && onOff !== null) return { kind: 'update', apply: (s) => ({ ...s, ps5Extra: onOff, ps5Deals: onOff }) };
   if (cmd === '/ps_extra' && onOff !== null) return { kind: 'update', apply: (s) => ({ ...s, ps5Extra: onOff }) };
   if (cmd === '/ps_deals' && onOff !== null) return { kind: 'update', apply: (s) => ({ ...s, ps5Deals: onOff }) };
+  if (cmd === '/gamepass' && onOff !== null) return { kind: 'update', apply: (s) => ({ ...s, gamepass: onOff }) };
+  if ((cmd === '/gfn' || cmd === '/geforcenow') && onOff !== null) return { kind: 'update', apply: (s) => ({ ...s, geforcenow: onOff }) };
   if (cmd === '/os' && VALID_STEAM_OS.has(arg)) return { kind: 'update', apply: (s) => ({ ...s, steamOs: arg }) };
   return { kind: 'show' };
 }

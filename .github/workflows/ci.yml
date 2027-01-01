@@ -28,6 +28,7 @@ jobs:
           node --check translations.js
           node --check apps/sales/bot/src/worker.js
           node --check apps/sales/cron/src/index.js
+          node --test apps/sales/bot/test/worker.test.mjs
           node scripts/validate-dialog-accessibility.mjs
           node --check scripts/sync-hub.mjs
           node --test scripts/sync-hub.test.mjs scripts/hub-browser.test.mjs
