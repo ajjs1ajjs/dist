@@ -711,6 +711,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2027-01-01T15:38:59.954Z"
+    },
+    {
+      "id": "6f212058a4fdceb3e89c48be",
+      "createdAt": "2027-01-01T19:00:31.861Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Phasmophobia</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>389 грн</s> ➡️ <b>272 грн</b>\n👍 Відгуки: <b>94%</b> (690K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/cd8cc07c32f757ceca02f046aa63d71dd102950a/capsule_616x353_alt_assets_16.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/739630"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_739630",
+          "entry": {
+            "title": "Phasmophobia",
+            "price": 272,
+            "percent": 30,
+            "timestamp": "2027-01-01T19:00:31.861Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "19c515902baa7f594e3cd300",
+      "createdAt": "2027-01-01T19:00:31.861Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Timberborn</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>700 грн</s> ➡️ <b>490 грн</b>\n👍 Відгуки: <b>96%</b> (41K)\n🍎 Mac: <b>Apple Silicon</b>\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/7d214b4263511c6d73ae887f478495fb132730c2/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1062090"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1062090",
+          "entry": {
+            "title": "Timberborn",
+            "price": 490,
+            "percent": 30,
+            "timestamp": "2027-01-01T19:00:31.861Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
