@@ -7,29 +7,47 @@
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=vilnodesk)
-- **Windows 10/11 (x64 portable, `v0.2.10`):**
-  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.10/VilnoDesk-0.2.10-windows-x64-portable.zip`
-- **macOS Apple Silicon (`v0.2.10`):**
-  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.10/VilnoDesk-0.2.10-macos-arm64.dmg`
+- **Windows 10/11 (x64 portable, `v0.3.0`):**
+  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.3.0/VilnoDesk-0.3.0-windows-x64-portable.zip`
+- **macOS Apple Silicon (`v0.3.0`):**
+  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.3.0/VilnoDesk-0.3.0-macos-arm64.dmg`
 
 ## Перевірка цілісності (SHA-256)
 
 ```bash
 # macOS
-shasum -a 256 VilnoDesk-0.2.10-macos-arm64.dmg
+shasum -a 256 VilnoDesk-0.3.0-macos-arm64.dmg
 
 # Windows (PowerShell)
-Get-FileHash .\VilnoDesk-0.2.10-windows-x64-portable.zip -Algorithm SHA256
+Get-FileHash .\VilnoDesk-0.3.0-windows-x64-portable.zip -Algorithm SHA256
 ```
 
-Контрольні суми з [SHA256SUMS.txt](https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.2.10/SHA256SUMS.txt)
+Контрольні суми з [SHA256SUMS.txt](https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.3.0/SHA256SUMS.txt)
 
 ```text
-562ed52bc8f2c801dd8e34bbfa261198eb6bac8a18cf38a4a6c515f754400931  VilnoDesk-0.2.10-macos-arm64.dmg
-d0ad759f537f9ee01d7e14664c5d254e97119085259fcacdac79aced1f427308  VilnoDesk-0.2.10-macos-arm64.dmg.sig
-20507173fdaecbc10e92e5d99f7b29d6b3376b9a8b6d7d9e032c676c4404e373  VilnoDesk-0.2.10-windows-x64-portable.zip
-1a3db6a7755eba3358edabda46ef364be3cee9edf38c68e9bd11ee5b8e513575  VilnoDesk-0.2.10-windows-x64-portable.zip.sig
+9c9c2f4875369ec4bb76b0da1afd955c3f5b0e39df8b0a43999310b836c4445a  VilnoDesk-0.3.0-macos-arm64.dmg
+fc118c63c337b6ef3a42dc4c8c106bedbcf362cf9cdd3df73a6ea5841eaf142f  VilnoDesk-0.3.0-macos-arm64.dmg.sig
+9573f38bba874e8333c53dd49337f37416059e9ccba6fd9add68469cd7878619  VilnoDesk-0.3.0-windows-x64-portable.zip
+b662436a39c794fd48c5950c7134ce6a077c89a5a36f534fb90e70193537526f  VilnoDesk-0.3.0-windows-x64-portable.zip.sig
 ```
+
+## Постійний доступ (налаштувати один раз)
+
+Починаючи з v0.3.0, на комп’ютері, яким керуватимуть:
+
+1. У картці **«Постійний доступ»** (головне вікно або налаштування) натисніть **«Увімкнути»**: запуск разом із системою, робота у фоні, комп’ютер не засинає. На macOS з’являться запити дозволів, на Windows — один запит адміністратора.
+2. Коли ваш пристрій підключиться вперше, натисніть **«Дозволяти завжди»**.
+
+Після цього комп’ютером можна керувати, коли VilnoDesk згорнутий чи в треї, а Windows-ПК — і коли заблокований (служба `VilnoDeskService`, копія програми в `C:\Program Files\VilnoDesk`; вона знімає екран і вводить лише поки сеанс заблоковано, видаляється в налаштуваннях). На робочому комп’ютері встановлення служби може потребувати згоди IT.
+
+Межі:
+
+- Після перезавантаження потрібен один вхід у Windows чи macOS.
+- Згорнуте або відключене вікно віддаленого робочого столу (RDP) зображення не віддає.
+- Ctrl+Alt+Del не надсилається: якщо Windows вимагає його перед паролем, віддалено розблокувати не вийде.
+- Службу перевірено на Windows Server 2025 (установлення, знімок заблокованого екрана, прийняття вводу, видалення), але ще не на Windows 10/11; ввід пароля на екрані блокування вручну не перевірявся.
+- Заблокований Mac не перевірявся.
+- Закрита кришка ноутбука присипляє його, попри налаштування.
 
 ## Оновлення
 
@@ -49,23 +67,26 @@ d0ad759f537f9ee01d7e14664c5d254e97119085259fcacdac79aced1f427308  VilnoDesk-0.2.
 
 Починаючи з v0.2.10 прокрутка віддаленого екрана плавна й іде в той самий бік, що на вашому комп’ютері (раніше напрямок був перевернутий); Ctrl+прокрутка доходить до віддаленого комп’ютера. Оновіть обидва комп’ютери, насамперед той, яким керуєте.
 
+Починаючи з v0.3.0 довірений пристрій записується одразу, навіть коли вікно сховане, комп’ютер не засинає, поки VilnoDesk працює (вимикається в налаштуваннях), а Windows-ПК можна бачити й заблокованим після ввімкнення постійного доступу. Оновіть обидва комп’ютери.
+
 ## Файл логу
 
 Починаючи з v0.2.3 VilnoDesk записує помилки захоплення екрана, відмітки про перший кадр і падіння програми:
 
 - Windows: `%APPDATA%\andreichuk\VilnoDesk\config\logs\vilnodesk.log`
 - macOS: `~/Library/Application Support/dev.andreichuk.VilnoDesk/logs/vilnodesk.log`
+- Служба Windows: `C:\Program Files\VilnoDesk\logs\vilnodesk.log`
 
 Маніфест автооновлень (Ed25519): `https://ajjs1ajjs.github.io/dist/apps/vilnodesk/latest.json`
 
 ## Встановлення на Windows 10/11 (x64 portable)
 
-1. Завантажте `VilnoDesk-0.2.10-windows-x64-portable.zip` і розпакуйте `VilnoDesk.exe` у зручну папку.
+1. Завантажте `VilnoDesk-0.3.0-windows-x64-portable.zip` і розпакуйте `VilnoDesk.exe` у зручну папку.
 2. Запустіть `VilnoDesk.exe` — 7-денний тріал стартує автоматично. Якщо Windows SmartScreen покаже попередження (без EV-сертифіката), натисніть **Докладніше → Все одно запустити**.
 
 ## Встановлення на macOS (постійний самопідписаний сертифікат, без Apple Developer ID)
 
-1. Відкрийте `VilnoDesk-0.2.10-macos-arm64.dmg` і перетягніть **VilnoDesk.app** у папку **Applications**.
+1. Відкрийте `VilnoDesk-0.3.0-macos-arm64.dmg` і перетягніть **VilnoDesk.app** у папку **Applications**.
 2. Один раз виконайте в **Терміналі** (`⌘ Пробіл` → «Термінал» → `Enter`):
 
 ```bash
@@ -73,7 +94,7 @@ xattr -cr /Applications/VilnoDesk.app
 ```
 
 3. Запустіть **VilnoDesk** з `Applications`. 7-денний тріал стартує автоматично.
-4. Надайте дозволи у **Системні параметри → Конфіденційність і безпека**:
+4. Натисніть **«Увімкнути»** в картці «Постійний доступ» і надайте дозволи у **Системні параметри → Конфіденційність і безпека**:
    - **Запис екрана** (Screen Recording) — для трансляції вашого екрана.
    - **Універсальний доступ** (Accessibility) — для дистанційного керування мишею/клавіатурою.
    - **Локальна мережа** (Local Network) — для автоматичного пошуку ПК у LAN (mDNS).
