@@ -639,6 +639,41 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2026-12-31T23:00:40.043Z"
+    },
+    {
+      "id": "4acd7d4d89f89046627c8c9c",
+      "createdAt": "2027-01-01T00:00:46.730Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>The Jackbox Party Pack 9</b>\n🏷️ Знижка: <b>-45%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>330 грн</b>\n👍 Відгуки: <b>84%</b> (613)\n🍎 Mac: macOS\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850960/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1850960"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "disableNotification": true,
+      "receipts": [
+        {
+          "key": "steam_discount_1850960",
+          "entry": {
+            "title": "The Jackbox Party Pack 9",
+            "price": 330,
+            "percent": 45,
+            "timestamp": "2027-01-01T00:00:46.730Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
