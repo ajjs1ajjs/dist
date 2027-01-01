@@ -1,14 +1,14 @@
 {
-  "version": "0.3.0",
-  "notes": "VilnoDesk v0.3.0 — дозвіл один раз: комп’ютер відповідає згорнутий, у треї, а Windows-ПК і заблокований. Оновіть обидва комп’ютери.",
+  "version": "0.3.1",
+  "notes": "VilnoDesk v0.3.1 — закрили віддалений робочий стіл: увійдіть через екран входу ПК. Оновіть обидва комп’ютери й знову увімкніть «Постійний доступ» на Windows.",
   "macos": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.3.0/VilnoDesk-0.3.0-macos-arm64.dmg",
-    "sha256": "9c9c2f4875369ec4bb76b0da1afd955c3f5b0e39df8b0a43999310b836c4445a",
-    "signature": "HzRuwIi5HRIrIzTwaApy8i09aeRgYYNU750u8jsQGAgQkdFoaDCXoWb+dVjeeHwwgCBDN0WsD1nHrbA1EIovCg=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.3.1/VilnoDesk-0.3.1-macos-arm64.dmg",
+    "sha256": "05731c446bdf7d4e9743fc5a3814164474fe77dd55ae5e4cf39568536040e0d2",
+    "signature": "0EaljUolQoYBUx01LN9Pzp3YIFiL88Tez1zLKm4JarpLpzCL2VFvjjm3abjlq5b3GY9ApnI1+LajwRslY9qAAQ=="
   },
   "windows": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.3.0/VilnoDesk-0.3.0-windows-x64-portable.zip",
-    "sha256": "9573f38bba874e8333c53dd49337f37416059e9ccba6fd9add68469cd7878619",
-    "signature": "TWYUmkxKy8S0n8sjybIjVlEEKXtQVOb6pioIJ64Fq0JPyKJUxJctZ8O3tlcUHvFRD2uf2YdBORH6mxzgpZaZAw=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.3.1/VilnoDesk-0.3.1-windows-x64-portable.zip",
+    "sha256": "8fcf7c328d057b8345a658dad715b247b53e0c7b94f8f6277f8898fd15e758c6",
+    "signature": "+kkL4ElHWe1CK/4+gauenwXEJRK9ULkVyjA0QquYE9cAUf6DhXvXO63K7fudgN5B7nQ+p4RQF2XSCli5PdA+AQ=="
   }
 }
