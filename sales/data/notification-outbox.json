@@ -600,6 +600,74 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2027-01-02T17:00:52.276Z"
+    },
+    {
+      "id": "4689129657ee9626baeec784",
+      "createdAt": "2027-01-02T18:00:30.131Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>House Flipper 2</b>\n🏷️ Знижка: <b>-68%</b>\n💰 Ціна: <s>992 грн</s> ➡️ <b>317 грн</b>\n👍 Відгуки: <b>87%</b> (18K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190970/a21c39496d6abc69cba4fd9ad78ab489b3f3b115/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1190970"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1190970",
+          "entry": {
+            "title": "House Flipper 2",
+            "price": 317,
+            "percent": 68,
+            "timestamp": "2027-01-02T18:00:30.131Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "a63d3e69b4d2a52fb2f6a70a",
+      "createdAt": "2027-01-02T18:00:30.131Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Palworld</b>\n🏷️ Знижка: <b>-30%</b>\n💰 Ціна: <s>600 грн</s> ➡️ <b>420 грн</b>\n👍 Відгуки: <b>94%</b> (435K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/00d734574d232ce830d00f870f01dc44afd06b8b/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1623730"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1623730",
+          "entry": {
+            "title": "Palworld",
+            "price": 420,
+            "percent": 30,
+            "timestamp": "2027-01-02T18:00:30.131Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
