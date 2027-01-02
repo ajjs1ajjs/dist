@@ -880,6 +880,108 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2027-01-02T19:01:26.927Z"
+    },
+    {
+      "id": "3db64e265c7c199fdb024e76",
+      "createdAt": "2027-01-02T20:00:31.309Z",
+      "text": "🔥 <b>ХІТ-ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>The Planet Crafter</b>\n🏷️ Знижка: <b>-50%</b>\n💰 Ціна: <s>499 грн</s> ➡️ <b>249 грн</b>\n👍 Відгуки: <b>96%</b> (72K)\n\n#pc #steam #знижки #хіт",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284190/0cb237d6b6c54c8a571a13dfbd5837398571084d/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/1284190"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_1284190",
+          "entry": {
+            "title": "The Planet Crafter",
+            "price": 249,
+            "percent": 50,
+            "timestamp": "2027-01-02T20:00:31.309Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "a8a09cce2da434bc51db8f13",
+      "createdAt": "2027-01-02T20:00:31.309Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Resident Evil Requiem</b>\n🏷️ Знижка: <b>-43%</b>\n💰 Ціна: <s>1 999 грн</s> ➡️ <b>1 139 грн</b>\n👍 Відгуки: <b>96%</b> (122K)\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1798076642",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/3764200"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_3764200",
+          "entry": {
+            "title": "Resident Evil Requiem",
+            "price": 1139,
+            "percent": 43,
+            "timestamp": "2027-01-02T20:00:31.309Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "e2d2ef933460bbe996f0c302",
+      "createdAt": "2027-01-02T20:00:31.309Z",
+      "text": "🧩 <b>ЗНИЖКА НА DLC У STEAM (PC)!</b>\n\n🎮 <b>End of Zoe</b>\n🏷️ Знижка: <b>-75%</b>\n💰 Ціна: <s>489 грн</s> ➡️ <b>122 грн</b>\n👍 Відгуки: <b>86%</b> (1.4K)\n\n#pc #steam #dlc #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/530611/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити DLC в Steam",
+              "url": "https://store.steampowered.com/app/530611"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_dlc_530611",
+          "entry": {
+            "title": "End of Zoe",
+            "price": 122,
+            "percent": 75,
+            "timestamp": "2027-01-02T20:00:31.309Z",
+            "type": "dlc"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
