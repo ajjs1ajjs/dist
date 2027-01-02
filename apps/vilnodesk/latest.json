@@ -1,14 +1,14 @@
 {
-  "version": "0.3.2",
-  "notes": "VilnoDesk v0.3.2 — кнопка Ctrl+Alt+Del для ПК, які просять її перед паролем. Оновіть обидва комп’ютери, на Windows натисніть «Увімкнути» й «Дозволити Ctrl+Alt+Del».",
+  "version": "0.4.0",
+  "notes": "VilnoDesk v0.4.0 — потокова передача файлів і папок (drag-and-drop), апаратне H.264 на macOS (VideoToolbox) і динамічний ABR, системний звук (loopback), фізичні сканкоди клавіш, автоперепідключення, буфер зображень, масштаб 1:1/Zoom, режим приватності (Curtain), Lock/Reboot, Wake-on-LAN, журнал аудиту й автооновлення служби Windows.",
   "macos": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.3.2/VilnoDesk-0.3.2-macos-arm64.dmg",
-    "sha256": "9c44afe05941340afa894f63745c218a37a6a7337a0dd3bdb6f9da96a246cb81",
-    "signature": "Vt1D0vaEU0qB7O0IJSjxd0sOnBr0k8J3blp8wd79MZIYcCQhC4nsgr4d0f9UP7SqexERtTG8MDXlQQYGVdIkBg=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.4.0/VilnoDesk-0.4.0-macos-arm64.dmg",
+    "sha256": "74a55ffeea96432c62b8021288a2fa20260bf35b5ead739e78489f66e6058c56",
+    "signature": "mzMDOlQBZrQOSmsD+HB1e66gid9f4M8th6UncPlVfVEcOfJqjde++eiKIOozOkmwcnXHe3aJNrmXlMTJf/5ZCg=="
   },
   "windows": {
-    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.3.2/VilnoDesk-0.3.2-windows-x64-portable.zip",
-    "sha256": "d418c93ca9778a6baa48d7d27fb7df923ef2ead7d80723b90c9935645d706feb",
-    "signature": "mLNUthB2qPWdsZ4F8/PIpnXwoUOQNsEWcgmcKOwOSg1hRBvLLwKto+mQb6N5zrNHIpxw23gqlXtCh3hM2vUuDg=="
+    "url": "https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.4.0/VilnoDesk-0.4.0-windows-x64-portable.zip",
+    "sha256": "61e9b5087405b3bb4672d773eb23c8a9ae8e449736b7aee9b66ff3d228e45d12",
+    "signature": "R5eStTDTQfrMU0AtYTtxlMG1EMZD+BskQY/GdYqNWsX3Z0gVg68tpiPtQeFSmZb/gWCm1VN5SWWeJ2uvIkdABQ=="
   }
 }

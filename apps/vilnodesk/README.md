@@ -7,28 +7,28 @@
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=vilnodesk)
-- **Windows 10/11 (x64 portable, `v0.3.2`):**
-  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.3.2/VilnoDesk-0.3.2-windows-x64-portable.zip`
-- **macOS Apple Silicon (`v0.3.2`):**
-  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.3.2/VilnoDesk-0.3.2-macos-arm64.dmg`
+- **Windows 10/11 (x64 portable, `v0.4.0`):**
+  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.4.0/VilnoDesk-0.4.0-windows-x64-portable.zip`
+- **macOS Apple Silicon (`v0.4.0`):**
+  `https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.4.0/VilnoDesk-0.4.0-macos-arm64.dmg`
 
 ## Перевірка цілісності (SHA-256)
 
 ```bash
 # macOS
-shasum -a 256 VilnoDesk-0.3.2-macos-arm64.dmg
+shasum -a 256 VilnoDesk-0.4.0-macos-arm64.dmg
 
 # Windows (PowerShell)
-Get-FileHash .\VilnoDesk-0.3.2-windows-x64-portable.zip -Algorithm SHA256
+Get-FileHash .\VilnoDesk-0.4.0-windows-x64-portable.zip -Algorithm SHA256
 ```
 
-Контрольні суми з [SHA256SUMS.txt](https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.3.2/SHA256SUMS.txt)
+Контрольні суми з [SHA256SUMS.txt](https://github.com/ajjs1ajjs/dist/releases/download/vilnodesk-v0.4.0/SHA256SUMS.txt)
 
 ```text
-9c44afe05941340afa894f63745c218a37a6a7337a0dd3bdb6f9da96a246cb81  VilnoDesk-0.3.2-macos-arm64.dmg
-c9ab93a4985d00f744d9d7541aa58bb9b3c9b140f2a5e2706025fcb3bd9c5b1b  VilnoDesk-0.3.2-macos-arm64.dmg.sig
-d418c93ca9778a6baa48d7d27fb7df923ef2ead7d80723b90c9935645d706feb  VilnoDesk-0.3.2-windows-x64-portable.zip
-6378f6c51406f9946217eb93971f04256bafc6e114785ae3fe051fbb3dab5760  VilnoDesk-0.3.2-windows-x64-portable.zip.sig
+74a55ffeea96432c62b8021288a2fa20260bf35b5ead739e78489f66e6058c56  VilnoDesk-0.4.0-macos-arm64.dmg
+18b6eaf81ea430ef9c9d3cf204a788949fd656b3e9341927961551b08f55bc6a  VilnoDesk-0.4.0-macos-arm64.dmg.sig
+61e9b5087405b3bb4672d773eb23c8a9ae8e449736b7aee9b66ff3d228e45d12  VilnoDesk-0.4.0-windows-x64-portable.zip
+9d760327b7a670eb147a84d179b472f53a52bbb3537bd05495a1499703d87315  VilnoDesk-0.4.0-windows-x64-portable.zip.sig
 ```
 
 ## Постійний доступ (налаштувати один раз)
@@ -76,6 +76,8 @@ d418c93ca9778a6baa48d7d27fb7df923ef2ead7d80723b90c9935645d706feb  VilnoDesk-0.3.
 
 Починаючи з v0.3.2 переглядач надсилає Ctrl+Alt+Del на заблокований Windows-ПК чи екран входу, якщо це дозволено на тому ПК. Оновіть обидва комп’ютери та знову натисніть «Увімкнути».
 
+Починаючи з v0.4.0 додано потокову передачу файлів і папок (drag-and-drop, скасування, опційне підтвердження), апаратне кодування H.264 на macOS (VideoToolbox) і динамічний ABR без перебудови OpenH264, системний звук (loopback із ресемплінгом), фізичні сканкоди клавіш і опцію `Cmd↔Ctrl`, автоперепідключення, буфер зображень, режими масштабу `Fit / Fill / 1:1` (Zoom + `Alt`-панорамування) та хоткеї моніторів `Ctrl+Alt+1..9`, режим приватності (Curtain), віддалені `Lock` і `Reboot`, Wake-on-LAN в адресній книзі, журнал аудиту підключень та автоматичне оновлення служби `VilnoDeskService` під час автооновлення на Windows.
+
 ## Файл логу
 
 Починаючи з v0.2.3 VilnoDesk записує помилки захоплення екрана, відмітки про перший кадр і падіння програми:
@@ -88,12 +90,12 @@ d418c93ca9778a6baa48d7d27fb7df923ef2ead7d80723b90c9935645d706feb  VilnoDesk-0.3.
 
 ## Встановлення на Windows 10/11 (x64 portable)
 
-1. Завантажте `VilnoDesk-0.3.2-windows-x64-portable.zip` і розпакуйте `VilnoDesk.exe` у зручну папку.
+1. Завантажте `VilnoDesk-0.4.0-windows-x64-portable.zip` і розпакуйте `VilnoDesk.exe` у зручну папку.
 2. Запустіть `VilnoDesk.exe` — 7-денний тріал стартує автоматично. Якщо Windows SmartScreen покаже попередження (без EV-сертифіката), натисніть **Докладніше → Все одно запустити**.
 
 ## Встановлення на macOS (постійний самопідписаний сертифікат, без Apple Developer ID)
 
-1. Відкрийте `VilnoDesk-0.3.2-macos-arm64.dmg` і перетягніть **VilnoDesk.app** у папку **Applications**.
+1. Відкрийте `VilnoDesk-0.4.0-macos-arm64.dmg` і перетягніть **VilnoDesk.app** у папку **Applications**.
 2. Один раз виконайте в **Терміналі** (`⌘ Пробіл` → «Термінал» → `Enter`):
 
 ```bash
