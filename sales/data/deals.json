@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2027-01-02T14:00:31.199Z",
+  "lastUpdated": "2027-01-02T14:17:08.196Z",
   "sourceUpdates": {
-    "steam": "2027-01-02T14:00:31.199Z",
-    "playstation": "2027-01-02T14:00:31.199Z",
-    "gamepass": "2027-01-02T14:00:31.199Z",
-    "geforcenow": "2027-01-02T14:00:31.199Z"
+    "steam": "2027-01-02T14:17:08.196Z",
+    "playstation": "2027-01-02T14:17:08.196Z",
+    "gamepass": "2027-01-02T14:17:08.196Z",
+    "geforcenow": "2027-01-02T14:17:08.196Z"
   },
   "steam": [
     {
@@ -162,6 +162,26 @@
       "reviewLabel": "дуже схвальні"
     },
     {
+      "id": "3240220",
+      "title": "Grand Theft Auto V Enhanced",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
+      "originalPrice": 1349,
+      "discountPrice": 674,
+      "discountPercent": 50,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/3240220",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 7,
+      "platforms": [
+        "windows"
+      ],
+      "reviewCount": 250588,
+      "reviewPercent": 85,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "413150",
       "title": "Stardew Valley",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/capsule_616x353.jpg?t=1786554168",
@@ -184,26 +204,6 @@
       "reviewLabel": "виключно схвальні",
       "macSupport": "macos",
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
-    },
-    {
-      "id": "3240220",
-      "title": "Grand Theft Auto V Enhanced",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
-      "originalPrice": 1349,
-      "discountPrice": 674,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/3240220",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 8,
-      "platforms": [
-        "windows"
-      ],
-      "reviewCount": 250588,
-      "reviewPercent": 85,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "108600",
@@ -487,30 +487,6 @@
       "reviewLabel": "виключно схвальні"
     },
     {
-      "id": "281990",
-      "title": "Stellaris",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/a87012836a8ca34bca814140d20521021baf2b51/capsule_616x353.jpg",
-      "originalPrice": 1349,
-      "discountPrice": 134,
-      "discountPercent": 90,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/281990",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "platforms": [
-        "windows",
-        "mac",
-        "linux"
-      ],
-      "popularRank": 17,
-      "reviewCount": 142615,
-      "reviewPercent": 84,
-      "reviewLabel": "дуже схвальні",
-      "macSupport": "macos",
-      "macCheckedAt": "2026-12-29T22:33:14.273Z"
-    },
-    {
       "id": "728880",
       "title": "Overcooked! 2",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/d589548e5ab1c6fdbe74875dc558d14488399bd3/capsule_616x353.jpg",
@@ -527,9 +503,33 @@
         "mac",
         "linux"
       ],
-      "popularRank": 19,
+      "popularRank": 18,
       "reviewCount": 63507,
       "reviewPercent": 90,
+      "reviewLabel": "дуже схвальні",
+      "macSupport": "macos",
+      "macCheckedAt": "2026-12-29T22:33:14.273Z"
+    },
+    {
+      "id": "281990",
+      "title": "Stellaris",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/a87012836a8ca34bca814140d20521021baf2b51/capsule_616x353.jpg",
+      "originalPrice": 1349,
+      "discountPrice": 134,
+      "discountPercent": 90,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/281990",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "popularRank": 19,
+      "reviewCount": 142615,
+      "reviewPercent": 84,
       "reviewLabel": "дуже схвальні",
       "macSupport": "macos",
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
@@ -997,14 +997,14 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "2185060",
-      "title": "Two Point Museum",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185060/c4a0ecc4916b1a9a4f70e46535d35fa43833f206/capsule_616x353.jpg",
-      "originalPrice": 1278,
-      "discountPrice": 599,
-      "discountPercent": 53,
+      "id": "251570",
+      "title": "7 Days to Die",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/capsule_616x353.jpg",
+      "originalPrice": 835,
+      "discountPrice": 459,
+      "discountPercent": 45,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2185060",
+      "url": "https://store.steampowered.com/app/251570",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
@@ -1014,9 +1014,9 @@
         "linux"
       ],
       "popularRank": 34,
-      "reviewCount": 10455,
-      "reviewPercent": 95,
-      "reviewLabel": "виключно схвальні",
+      "reviewCount": 277067,
+      "reviewPercent": 87,
+      "reviewLabel": "дуже схвальні",
       "macSupport": "macos",
       "macCheckedAt": "2026-12-29T22:35:08.680Z"
     },
@@ -1041,14 +1041,14 @@
       "reviewLabel": "дуже схвальні"
     },
     {
-      "id": "251570",
-      "title": "7 Days to Die",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/capsule_616x353.jpg",
-      "originalPrice": 835,
-      "discountPrice": 459,
-      "discountPercent": 45,
+      "id": "2185060",
+      "title": "Two Point Museum",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185060/c4a0ecc4916b1a9a4f70e46535d35fa43833f206/capsule_616x353.jpg",
+      "originalPrice": 1278,
+      "discountPrice": 599,
+      "discountPercent": 53,
       "currency": "UAH",
-      "url": "https://store.steampowered.com/app/251570",
+      "url": "https://store.steampowered.com/app/2185060",
       "isSpecial": true,
       "isFree": false,
       "isPopular": true,
@@ -1058,9 +1058,9 @@
         "linux"
       ],
       "popularRank": 35,
-      "reviewCount": 277067,
-      "reviewPercent": 87,
-      "reviewLabel": "дуже схвальні",
+      "reviewCount": 10455,
+      "reviewPercent": 95,
+      "reviewLabel": "виключно схвальні",
       "macSupport": "macos",
       "macCheckedAt": "2026-12-29T22:35:08.680Z"
     },
@@ -1156,6 +1156,26 @@
       "macCheckedAt": "2026-12-29T22:35:08.680Z"
     },
     {
+      "id": "648800",
+      "title": "Raft",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/capsule_616x353.jpg",
+      "originalPrice": 430,
+      "discountPrice": 288,
+      "discountPercent": 33,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/648800",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": true,
+      "popularRank": 38,
+      "platforms": [
+        "windows"
+      ],
+      "reviewCount": 326559,
+      "reviewPercent": 93,
+      "reviewLabel": "дуже схвальні"
+    },
+    {
       "id": "1627720",
       "title": "Lies of P",
       "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/capsule_616x353.jpg",
@@ -1177,26 +1197,6 @@
       "reviewLabel": "дуже схвальні",
       "macSupport": "apple_silicon",
       "macCheckedAt": "2026-12-29T22:33:14.273Z"
-    },
-    {
-      "id": "648800",
-      "title": "Raft",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/capsule_616x353.jpg",
-      "originalPrice": 430,
-      "discountPrice": 288,
-      "discountPercent": 33,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/648800",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": true,
-      "popularRank": 39,
-      "platforms": [
-        "windows"
-      ],
-      "reviewCount": 326559,
-      "reviewPercent": 93,
-      "reviewLabel": "дуже схвальні"
     },
     {
       "id": "275850",
@@ -2868,7 +2868,7 @@
       "platforms": [
         "windows"
       ],
-      "reviewCount": 317277,
+      "reviewCount": 317674,
       "reviewPercent": 81,
       "reviewLabel": "дуже схвальні"
     },
@@ -3237,25 +3237,6 @@
       ],
       "reviewCount": 12695,
       "reviewPercent": 92,
-      "reviewLabel": "дуже схвальні"
-    },
-    {
-      "id": "2420110",
-      "title": "Повне видання Horizon Forbidden West™",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420110/capsule_616x353.jpg",
-      "originalPrice": 1699,
-      "discountPrice": 849,
-      "discountPercent": 50,
-      "currency": "UAH",
-      "url": "https://store.steampowered.com/app/2420110",
-      "isSpecial": true,
-      "isFree": false,
-      "isPopular": false,
-      "platforms": [
-        "windows"
-      ],
-      "reviewCount": 21157,
-      "reviewPercent": 87,
       "reviewLabel": "дуже схвальні"
     },
     {
@@ -3707,6 +3688,25 @@
       "reviewLabel": "дуже схвальні",
       "macSupport": "apple_silicon",
       "macCheckedAt": "2026-12-29T23:00:41.800Z"
+    },
+    {
+      "id": "2399420",
+      "title": "Le Mans Ultimate",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399420/eefeee37cce081143c54630d2b29879499eba20e/capsule_616x353.jpg",
+      "originalPrice": 1450,
+      "discountPrice": 797,
+      "discountPercent": 45,
+      "currency": "UAH",
+      "url": "https://store.steampowered.com/app/2399420",
+      "isSpecial": true,
+      "isFree": false,
+      "isPopular": false,
+      "platforms": [
+        "windows"
+      ],
+      "reviewCount": 16596,
+      "reviewPercent": 79,
+      "reviewLabel": "переважно схвальні"
     },
     {
       "id": "2215200",
@@ -6229,13 +6229,6 @@
       "price": 113,
       "percent": 34,
       "timestamp": "2026-12-18T02:00:32.195Z",
-      "type": "discount"
-    },
-    "steam_discount_221100": {
-      "title": "DayZ",
-      "price": 539,
-      "percent": 55,
-      "timestamp": "2026-12-03T14:00:33.257Z",
       "type": "discount"
     },
     "steam_discount_241260": {
