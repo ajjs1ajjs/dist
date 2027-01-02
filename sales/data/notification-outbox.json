@@ -565,6 +565,40 @@
       "status": "delivered",
       "attempts": 1,
       "claimedAt": "2027-01-02T14:17:18.056Z"
+    },
+    {
+      "id": "97f4cca1594379c391360f3e",
+      "createdAt": "2027-01-02T17:00:35.484Z",
+      "text": "🔥 <b>ТОП ЗНИЖКА В STEAM (PC)!</b>\n\n🎮 <b>Victoria 3</b>\n🏷️ Знижка: <b>-70%</b>\n💰 Ціна: <s>1 349 грн</s> ➡️ <b>404 грн</b>\n👍 Відгуки: <b>70%</b> (42K)\n🍎 Mac: macOS\n\n#pc #steam #знижки",
+      "photoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/5d2299303d12bf1266714fbebf6feaa2ddf4afeb/capsule_616x353.jpg",
+      "replyMarkup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🛒 Купити в Steam",
+              "url": "https://store.steampowered.com/app/529340"
+            },
+            {
+              "text": "🌐 PC знижки",
+              "url": "https://ajjs1ajjs.github.io/dist/sales/#/?platform=pc"
+            }
+          ]
+        ]
+      },
+      "receipts": [
+        {
+          "key": "steam_discount_529340",
+          "entry": {
+            "title": "Victoria 3",
+            "price": 404,
+            "percent": 70,
+            "timestamp": "2027-01-02T17:00:35.484Z",
+            "type": "discount"
+          }
+        }
+      ],
+      "status": "pending",
+      "attempts": 0
     }
   ],
   "notificationSettings": {
