@@ -151,7 +151,7 @@
       <div class="prod-cols">
         <div class="prod-prose">
           <p data-i18n="p.nocturne.intro.0">Nocturne — швидке браузерне розширення (Manifest V3) для Chrome, Edge, Brave, Opera та Vivaldi, яке вмикає комфортний темний режим на будь-яких сайтах без сліпучих білих спалахів під час завантаження (Zero-Flash) та без гальмування важких SPA-додатків на кшталт YouTube, Notion, Google Docs чи Google Таблиць.</p>
-          <p data-i18n="p.nocturne.intro.1">Гібридний 3-рівневий рушій автоматично визначає нативні темні сайти, підвантажує cross-origin CDN-стилі, розуміє Tailwind, shadcn/ui, Bootstrap, Material 3, шари CSS та вкладений Shadow DOM, а також має двосторонній WCAG-захист контрасту. 7 днів безкоштовного тріалу без телеметрії; далі — разова оплата 250 ₴ (~$6, Visa/Mastercard) за довічну ліцензію.</p>
+          <p data-i18n="p.nocturne.intro.1">Гібридний самоадаптивний рушій 2.0 автоматично визначає нативні темні сайти, підвантажує cross-origin CDN-стилі, розуміє Tailwind, shadcn/ui, Bootstrap, Material 3, color-mix(), шари CSS та вкладений Shadow DOM, а також має самоаудит екрана (Self-Audit) і двосторонній WCAG-захист контрасту. 7 днів безкоштовного тріалу без телеметрії; далі — разова оплата 250 ₴ (~$6, Visa/Mastercard) за довічну ліцензію.</p>
         </div>
         <aside class="prod-facts">
           <h3 data-i18n="pd.facts.title">Коротко</h3>
@@ -201,12 +201,12 @@
       <ul class="feat-list">
           <li data-i18n="p.nocturne.feat.0">7-денний безкоштовний тріал без реєстрації та телеметрії + разова довічна ліцензія 250 ₴ (~$6)</li>
           <li data-i18n="p.nocturne.feat.1">Zero-Flash старт на document_start + локальний LRU-кеш CSS на домен</li>
-          <li data-i18n="p.nocturne.feat.2">Tailwind, shadcn/ui, Bootstrap, daisyUI, Bulma, Material 3, стилі з CDN, шари CSS та Shadow DOM</li>
-          <li data-i18n="p.nocturne.feat.3">Авто-детект нативних темних сайтів + 33+ готових фіксів (Google Docs/Таблиці/Gemini, Rozetka, OLX, Privat24, Дія, Jira)</li>
-          <li data-i18n="p.nocturne.feat.4">Перцепційна математика OKLab і двосторонній WCAG-захист контрасту (&gt;= 4.5) на меню, ролях і пастельних бейджах</li>
+          <li data-i18n="p.nocturne.feat.2">Tailwind, shadcn/ui, Bootstrap, daisyUI, Bulma, Material 3, color-mix(), градієнти, CDN-стилі, шари CSS, Web Components і Shadow DOM</li>
+          <li data-i18n="p.nocturne.feat.3">Розумний Self-Audit екрана (автоперехід на режим сумісності для білих canvas-додатків без подвійної інверсії фреймів) + анонімні онлайн-правила сумісності</li>
+          <li data-i18n="p.nocturne.feat.4">Перцепційна математика OKLab, шаровий WCAG-захист контрасту (&gt;= 4.5), порятунок іконок/чекбоксів у ::before/::after та захист темних логотипів</li>
           <li data-i18n="p.nocturne.feat.5">6 палітр (Dark, Black AMOLED, Slate, Dracula, Catppuccin, Warm) для всіх сайтів або для одного + яскравість, контраст і фільтр синього</li>
           <li data-i18n="p.nocturne.feat.6">Гарячі клавіші (Alt+Shift+D глобально, Alt+Shift+S для сайту), локалізація UK/EN та кнопка репорту зламаного сайту</li>
-          <li data-i18n="p.nocturne.feat.7">Режим «Лише вибрані сайти», вибір елементів, які не затемнювати, власний CSS для сайту й розклад (ОС / час / сонце)</li>
+          <li data-i18n="p.nocturne.feat.7">Режим «Лише вибрані сайти», Picker 2.0 (4 дії на елемент навіть у Shadow DOM, живе прев’ю й «До всіх схожих»), власний CSS і розклад (ОС / час / сонце)</li>
       </ul>
     </section>
 
@@ -358,7 +358,7 @@
   <div class="toast" id="toast" role="status"></div>
 
 <script src="../../translations.js?v=2f02bd6462" defer></script>
-  <script src="./i18n.js?v=96e9b7ac5c" defer></script>
+  <script src="./i18n.js?v=d37dde77cd" defer></script>
   <script src="../../app.js?v=2f02bd6462" defer></script>
 
 </body>
