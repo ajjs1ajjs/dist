@@ -6,9 +6,9 @@
 ## Завантажити
 
 - [Усі релізи](https://github.com/ajjs1ajjs/dist/releases?q=lanka)
-- Версія `v0.3.0`:
-  `https://github.com/ajjs1ajjs/dist/releases/download/lanka-v0.3.0/Lanka-0.3.0-macos-arm64.dmg`
-  `https://github.com/ajjs1ajjs/dist/releases/download/lanka-v0.3.0/Lanka-0.3.0-windows-x64.exe`
+- Версія `v0.3.1`:
+  `https://github.com/ajjs1ajjs/dist/releases/download/lanka-v0.3.1/Lanka-0.3.1-macos-arm64.dmg`
+  `https://github.com/ajjs1ajjs/dist/releases/download/lanka-v0.3.1/Lanka-0.3.1-windows-x64.exe`
 
 Хеші — у `SHA256SUMS.txt` релізу.
 
@@ -25,7 +25,7 @@ xattr -cr /Applications/Lanka.app
 
 ## Встановлення на Windows 10/11 x64
 
-1. Запустіть `Lanka-0.3.0-windows-x64.exe`. SmartScreen: **Докладніше → Однаково запустити**.
+1. Запустіть `Lanka-0.3.1-windows-x64.exe`. SmartScreen: **Докладніше → Однаково запустити**.
 2. Натисніть **Встановити Lanka** та дозвольте зміни (лише цього разу). Програма встановиться в `Program Files` і з'явиться в меню «Пуск».
 
 ## Перший запуск
